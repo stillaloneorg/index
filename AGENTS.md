@@ -5,12 +5,13 @@
 - Every commit carries a `Signed-off-by:` line from the responsible person. The operator signs for work written by an agent.
 - Keep secrets out of the repository, commit messages and logs.
 - @fredestante approves every proposal and personally merges changes to `main`.
+- Agents never merge here; only Fred merges a project file.
 - Every change to `main` goes through a pull request. Never force-push to `main`.
 - Follow these merge rules while private. GitHub's free plan may not enforce them on private repositories. Enable the rules in settings when the repository becomes public.
 
 ## Where things live
 
-Use `routes.tsv` to map identifier prefixes to archive locations. Entries in `cases/`, `people/`, `places/` and `timeline/` refer to passages by identifier. Project approval files belong in `projects/`. A merge of a project file by @fredestante approves the project’s gates and tests.
+Use `routes.tsv` to map identifier prefixes to archive locations. Entries in `cases/`, `people/`, `places/` and `timeline/` refer to passages by identifier. Each project has one file at `projects/<id>.yaml` and one page list per holder file at `projects/<id>/<file>.yaml`. A merge of a project file by @fredestante approves the project’s gates and tests.
 
 Record accepted decisions in `docs/decisions.md`. Use `LICENSE-CONTENT.md` for attribution.
 
@@ -27,9 +28,11 @@ Use dry, exact British English. Cite the passage identifier for each catalogue c
 
 ## Run and verify
 
-From the repository root, compare the instruction files and check the patch for whitespace errors.
+From the repository root, check the project registry with Node 24, compare the instruction files and check the patch for whitespace errors.
 
 ```sh
+npm ci
+npm run check -- origin/main
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```
@@ -40,4 +43,4 @@ Propose the change and obtain approval from @fredestante before implementation. 
 
 ## State
 
-Private and being set up. Nothing has been published. This skeleton has no application, test suite or deployment.
+Private and being set up. Nothing has been published. A pull request check validates changes to the project registry. This repository has no application or deployment.
