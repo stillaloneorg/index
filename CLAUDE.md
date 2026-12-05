@@ -5,7 +5,7 @@
 - Every commit carries a `Signed-off-by:` line from the responsible person. The operator signs for work written by an agent.
 - Keep secrets out of the repository, commit messages and logs.
 - @fredestante approves every proposal and personally merges changes to `main`.
-- Agents never merge here; only Fred merges a project file.
+- Agents never merge here, with one exception: pull requests that only add new page lists to the draft or approved collection `us-bluebook` are merged with `merge-lists` (`scripts/merge-lists.ts` in `stillaloneorg/site`), run by an agent on Fred's Mac under his own GitHub sign-in, after the check passes. Only Fred merges a project file, and changes to existing lists stay merged by hand.
 - Every change to `main` goes through a pull request. Never force-push to `main`.
 - Follow these merge rules while private. GitHub's free plan may not enforce them on private repositories. Enable the rules in settings when the repository becomes public.
 
