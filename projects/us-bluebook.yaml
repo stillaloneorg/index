@@ -1,0 +1,28 @@
+# Project Blue Book, US National Archives microfilm T1206 (add-blue-book-images):
+# 128,733 catalogue pages in 10,716 catalogue records of series 597821 (case
+# files), 595175 (administrative files) and 23857152 (rolls 88-94), fetched from
+# the National Archives Catalogue. One page list per catalogue record, written in
+# batches of 199 records in the order of the fetch's page list.
+# Rights (fact sheet settled 2026-11-28; decision 82; launch collection, 308.3):
+# federal records in the public domain; the Catalogue marks series 597821
+# "Unrestricted" for use and access. Fold3 made the scans in partnership with
+# NARA and may not claim copyright in them. Published as released, with the Air
+# Force's redactions and a removal contact. Credit: NARA, RG 341, T1206; scan
+# by Fold3 in partnership with NARA.
+id: us-bluebook
+kind: collection
+title: Project Blue Book (US National Archives, T1206)
+holder: US National Archives
+language: en
+translation: false
+unit: page
+unit_total: 128733
+holder_units: 10716 catalogue records
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
