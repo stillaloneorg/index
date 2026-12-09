@@ -1,0 +1,28 @@
+file: "28999745"
+holder_url: https://catalog.archives.gov/id/28999745
+file_sha256: 8d0b042f6c4cbe7059a342adf3256363c6473c7838b2f7a882d8f7528581bffa
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    holder_url: https://catalog.archives.gov/medialive/45/9997/28999745/content/TB0106/T1206-ProjectBlueBook/T1206_0047/images/0129.jpg
+    holder_sha256: 2b3835e7b2bfe7ae68a43ee16ab55e7d7394b0189f2c51822166a8bb6f83933d
+    sha256: 59791a693f1838154a5d3d3b52c8d5697c6efc2a0bf2eca7135ee5ce153d84fd
+    read_sha256: ef8c3c473aaa3cf2fbf5508761baa0dda36cfd9dd0506e45e539b865100507bb
+    page_sha256: 42fc61f55338e8944fbebf267262af6ab9d61dc87cbe4728c02d0acf2bee5bf2
+    small_sha256: 1d8cbf55f7744c92241cd03b88410486cc13bb504e6ee9ac818b908fdbc21a35
+  - page: 2
+    holder_url: https://catalog.archives.gov/medialive/45/9997/28999745/content/TB0106/T1206-ProjectBlueBook/T1206_0047/images/0130.jpg
+    holder_sha256: c6fcd5f28b66dfb8c13b0e6cb47b92a0292a0e18fd4818fc5d7df771eb1bad4e
+    sha256: f1cbc0aef77048ccf52fcf27a04f3a5576bc8513b68ece012e21aaa3a58c1499
+    read_sha256: 3955f01c53f95fabf7c5c9a3623ca08d90a29c57054a52f95859bcc2b9ba027d
+    page_sha256: ec8c31ab1ec962eab7023e0a40fa84ac537f6d2f503423c8f63bfe603be3cab5
+    small_sha256: 0039dabfd89db4e42ddf80778c785dd978f2f59e42f9c6f4b5421b97878d10a8
+  - page: 3
+    holder_url: https://catalog.archives.gov/medialive/45/9997/28999745/content/TB0106/T1206-ProjectBlueBook/T1206_0047/images/0131.jpg
+    holder_sha256: 0012ff734c3621376e20809c8ceec8b2b53d82f0d2ebe6ad62ec95e064cb44fa
+    sha256: e802dd290c0702a2e6dee0c2a9da20b920a3a44663dbac41dcfca513c0251934
+    read_sha256: b4d55e8cdd728b8007ef87fbaba0964a134a2c7aeb2f328b5fb1ad4e238ece51
+    page_sha256: 805844f2290a56f65d1bd1a5914b3d26f3845ec3623aeff2e9b7c1f2a1411a6c
+    small_sha256: d3b0c5e3c880dc2032b10b0173b4372bd6689eb1d28f98ae8d75dfa671003c2d
