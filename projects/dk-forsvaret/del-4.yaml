@@ -1,6 +1,4 @@
-# Pages 1-3, 5-7, 9 and 10 repeat del-3 pages 81-83, 85-87, 89 and 90 (identical
-# scans). Pages 4 and 8 repeat del-3 pages 84 and 88 and are held in both parts.
-# The repeats stay ordinary pages, read in both parts (design D-7).
+# Pages 1-10 are held: they repeat del-3 pages 81-90 (the holder's files overlap; identical scans).
 file: del-4
 holder_url: https://www.forsvaret.dk/globalassets/fko---flyvevabnet/flk/dokumenter/ufo-arkiv/-flv_ufo_materiale_side280-329-.pdf
 file_sha256: 6aa215b943c4a84d42bfc74ed6b91fc2d4d9ec053c9d1743ddf4689ee1fae33f
@@ -9,43 +7,35 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    sha256: 3c9902033b3f9482491bc7d6635394974897eae87f58802d8b1ff097103725e1
-    page_sha256: 45dfc6e1a4fa0891c655caba9eee077ebd91d0154d9d32d889c734c16b67a9b0
-    small_sha256: 2394fa5add4eecef8ee0713175c3d73cd8473559684b2f613bdb08e68efa824e
+    text: held
+    scan: none
   - page: 2
-    sha256: c0eaa567016be6ecda2fc24d2a5fa3e785a3dd32e1b5fcf094aa6c9a615ec223
-    page_sha256: 9b2c845dbaad1b91a8441daf3d4810cd57b774321c3f61417020356bda674a8c
-    small_sha256: a45c7d7d86b91ab099d7ce4b055070b6ed29b2b25a722084d9817155cbf3ba2d
+    text: held
+    scan: none
   - page: 3
-    sha256: 65af45a62727078c3c2737dee41eae20fd62be8a22fba4666d02217dd84c2a98
-    page_sha256: 823d0cd17fea311258364ff1eb8ff90f202e180807820f32189ca7e9b36ecd84
-    small_sha256: 1d237aca33bbaf77845f814d3331b9c20153379a88c4963b22d8a6f75ecda13a
+    text: held
+    scan: none
   - page: 4
     text: held
     scan: none
   - page: 5
-    sha256: 9df5fb4786bcbdded86af87f076e20ffa9da48d86a088acb393ba6d042b04378
-    page_sha256: c3cf1acd55a369b52f240ed97818fa99e66afe0a45072a4dd85014a274b22c03
-    small_sha256: 7b7767fc6251da45d73e8ce247d9dea7061f31e56edc4170b45ef9f989b152bd
+    text: held
+    scan: none
   - page: 6
-    sha256: 45f90cd1f2d58f0069ed0f5633e21a1053d90d4b50bc87e1e033bf6ae140e346
-    page_sha256: a27b88e002f3c79b8d1f1942f5ee46301498936b79ddde24d14bb4afe737ad54
-    small_sha256: 75f3888c648e0b5e99e665df6d8a9b34267829d614c1b18d6bc5798d93647b39
+    text: held
+    scan: none
   - page: 7
-    sha256: d95475314e060bffe59e332f803144aea580b1adeb5ac2aa2e7de2bbad07a28a
-    page_sha256: a0de5c008d11bc4f350fc088b4f015941bfc6c3c8b46c923093cf3587b2f9e81
-    small_sha256: 0661c9bf352d451f62ca11f97372efdfc3820b77f58bfd228efbf7db342e379e
+    text: held
+    scan: none
   - page: 8
     text: held
     scan: none
   - page: 9
-    sha256: edf35449bb7d8a3c70ea22c92a52eadfdc1ee71844bc9ae29631512b31d56cea
-    page_sha256: 934959b0058fda9a63ad8464d188c9895570f482d5fcb56f0e2059a6b921d900
-    small_sha256: f592b1c63e633676d10d355c79b30cab6e1c91996b06242fad81631d0241d50b
+    text: held
+    scan: none
   - page: 10
-    sha256: 8420ff8ef0192213736ad9b2fd3bd31f84396537611ef2dea1f48fb37c574cb3
-    page_sha256: b3dc1765ecc349171260d42745ac6554dd6c2675d4bd806965987744e51e379e
-    small_sha256: 56fca07f3efad2649ecea30b86d9159ecb658aba2b7f8141fe5dc5eef0025c4d
+    text: held
+    scan: none
   - page: 11
     sha256: 21f8b4d7b385bc7431cc8e52f9aa97ed4677077e96ef99d2315026a99f9c37d9
     page_sha256: 3c312a18f23bca80506c98118018b266f21d30599713e564e170b6d9b261f0ef
