@@ -18,10 +18,13 @@
 # 1010267) was filmed by a private citizen and gets no page list.
 # Release 07 DOW-UAP-D180, the 298-page personnel file of a named airman,
 # is held in full for personal data. The two PDFs use `text: held` throughout.
-# Source: the inventory was measured from PDFs downloaded per file from
-# the Internet Archive item. The supplied manifest records their SHA-256
-# digests. Matching Release 01 mirror copies to the holder's loose PDFs
-# file by file remains [unverified], as does other third-party material.
+# Source: the 338 PDFs were downloaded per file from the Internet Archive
+# item on 2026-12-11; page counts were measured from them with pdfinfo and
+# agree with the item's per-file page derivatives, and the download's
+# manifest records each file's SHA-256. unit_total counts all 13,248 pages,
+# the 392 held pages included. Matching Release 01 mirror copies to the
+# holder's loose PDFs file by file remains [unverified], as does other
+# third-party material.
 id: us-pursue
 kind: collection
 title: PURSUE Releases 01-08 (US Department of War)
