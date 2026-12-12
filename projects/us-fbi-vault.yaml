@@ -1,23 +1,24 @@
 # FBI Records: The Vault, "UFO" (catalogue C0529, https://vault.fbi.gov/UFO):
 # the FBI's FOIA release of its general flying-disc file, 1947-1954, in 16 PDF
-# parts (UFO Part 01 to UFO Part 16 (FINAL)). 1,616 pages is the catalogue's
-# figure, not yet counted from our own download; the inventory replaces it.
+# parts (UFO Part 01 to UFO Part 16 (FINAL)). Our hand download of the 16
+# parts (2026-12-12) counts 1,616 pages, one scan image per page, matching
+# the catalogue.
 # Probably headquarters file 62-HQ-83894, whose NARA copy (RG 65) is also in
 # PURSUE release 01; overlap not measured.
-# Rights (DRAFT, not yet decided; decision 82): records made by FBI staff in
+# Rights (decision 82; inserts decided by Fred 2026-12-12, 691a): records made by FBI staff in
 # their official duties are works of the US Government, with no copyright
 # under 17 U.S.C. 105; released under FOIA and posted for public reading.
 # Published as released, with the FBI's FOIA redactions and a removal contact.
 # Credit: FBI Records: The Vault, "UFO", Parts 01-16.
 # Third-party inserts (newspaper clippings, letters and reports from private
 # citizens) are published as released under decisions 82 and 141, as for
-# us-bluebook. Under the dk-forsvaret rule (decision 142) the clipping and
-# letter pages would instead be listed `text: held`; Fred chooses before the
-# lists. Nothing else is held. The one-page "Roswell UFO" item (C0524) and the
+# us-bluebook (Fred, 2026-12-12: "i want everything"); the dk-forsvaret
+# hold rule (decision 142) does not apply. Nothing is held. The one-page
+# "Roswell UFO" item (C0524) and the
 # Vault's Majestic 12 file (C0527) are separate releases and stay out.
-# Before approval: vault.fbi.gov answered automated requests (robots.txt
-# allows /UFO) with a browser check on 2026-12-11, so the FBI's own terms and
-# the page counts were not read; the 16 PDFs come by a hand download.
+# vault.fbi.gov answered automated requests (robots.txt allows /UFO) with a
+# browser check on 2026-12-11, so Fred downloaded the 16 PDFs by hand in his
+# browser on 2026-12-12; nothing was fetched by script.
 id: us-fbi-vault
 kind: collection
 title: UFO (FBI Records, The Vault)
