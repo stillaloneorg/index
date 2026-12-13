@@ -11,7 +11,8 @@
 # Holder links at launch (P225, decision 207, answering decision 205):
 # agents fetch each PDF from the Internet Archive's per-file copy (item
 # pursue-uap-documents-2026). Still Alone stores no PDFs or scan images at
-# launch. The signed-out holder check required for opening is [unverified].
+# launch. Signed-out holder check (2026-12-13): all 338 holder links answer
+# a PDF with no sign-in (333 at once, 5 after a redirect or a retry).
 # Held (fact sheet item 140): the whole Release 01 COMETA report, privately
 # authored, reserves reproduction, translation and adaptation rights on PDF
 # p. 9 and shows private contact details on p. 2. FBI-UAP-PR003 (DVIDS
