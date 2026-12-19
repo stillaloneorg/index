@@ -1,0 +1,15 @@
+file: C0145-0398
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2024/08/CASO-N%C2%B0-1982-15042024.pdf
+file_sha256: 63bf8ea991620bfa3fcb5b9b87288e5165810e3974667f541e6452586464f3cc
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: f6ebe39cd87b0e0fee74c87e96990b9e98c28a2dd81537e559978ca2236e8e80
+    page_sha256: e10432e3e951f52c576c8ec7b7e59c66f5db7c0dd8bec829f47a7a98b2d7ca6b
+    small_sha256: ffea575b2429f3ea01bb0c3c1342d1c1e25ff85dc10f31e5ba281615af368179

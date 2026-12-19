@@ -1,0 +1,27 @@
+file: C0145-0257
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/07/CASO-N%C2%B0-2143-22072025.pdf
+file_sha256: fc5214939917b37ed2d60e6fb84e5c82259dce3203077af89292b37e4e356b70
+page_count: 9
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: cc85d54067587e5018c2f42d1a4b60f7ee7ee83838521c95b50d082c38ee3838
+    page_sha256: 4d28e2a15c5fe5017f89c2ef3c36e29489f0b0a1147ea923fcabecd56e8698a9
+    small_sha256: ba9065c961418b0aca0a0a4ae886b9f9256d6f7aa552ddb9215954cc88a2cce9
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9
+    scan: holder_link

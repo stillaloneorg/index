@@ -1,0 +1,13 @@
+file: C0145-0384
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2024/08/CASO-N%C2%B0-1991-06052024.pdf
+file_sha256: 6e82ab069abed1481b666bf58f720791c700a76b61944bb5e9f8b74d810350fa
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 0017823a7230ef92d9e0b0c2d2bcceea789238a66e903c41de1d3adef13cf659
+    page_sha256: 222cf24ccae97d257cbfb689a628dceba8bedb47aeba889881e86ed16ca04e8a
+    small_sha256: 638483ec91387fead77f156ff156b1e0fe7edf092ff01bada2b163f3b1d0a9f2
