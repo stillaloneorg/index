@@ -1,0 +1,35 @@
+# Brazilian Air Force UFO fund (Arquivo Nacional), catalogue C0047: the fonds
+# BR DFANBSB ARX, 904 digitised dossiers (Ministério da Aeronáutica, COMAR,
+# COMDA, CINDACTA, EMAER, SNI and other public bodies), 3,566 pages counted.
+# Taken on 2026-12-18 from the Arquivo Nacional's own image server
+# (https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/), which
+# has no robots.txt; each file name keeps its SIAN dossier code.
+# Rights: Lei 9.610/98 art. 8 IV leaves official acts outside copyright
+# (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), so the Air
+# Force's and other public bodies' orders, reports, messages, filled official
+# forms, routing slips, file covers and folio sheets are published. Works a
+# private person or company wrote or drew stay theirs (art. 7) and are listed
+# `text: held`: private letters and statements on their own paper, press
+# cuttings, book and journal pages, private technical studies, and pages that
+# are mainly a private photograph or drawing. A page review of every page's
+# text (2026-12-19) held 826 such pages and 348 it could not settle (most with
+# no readable text, and official forms that are mainly a witness's drawing),
+# 1,174 in all; a held page is published only after a reviewed list change.
+# Credit: Arquivo Nacional, fundo BR DFANBSB ARX, with each dossier's code.
+id: br-an-ovni
+kind: collection
+title: Fundo OVNI da Aeronáutica (Arquivo Nacional, Brazil)
+holder: Arquivo Nacional
+language: pt
+translation: true
+unit: page
+unit_total: 3566
+holder_units: 904 digitised dossiers in SIAN
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
