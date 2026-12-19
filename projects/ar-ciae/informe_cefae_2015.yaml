@@ -1,0 +1,37 @@
+file: informe_cefae_2015
+holder_url: https://www.argentina.gob.ar/sites/default/files/informe_cefae_2015.pdf
+file_sha256: e36aa08624676a8039feeb1d058a13fcebd8d9d7cb1cd8771a92f1f7f91e203a
+page_count: 12
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 119f50f8aca76f3e830c6db82afa59f4aefb47fc90e8efac38c68d3887f87c2e
+    page_sha256: b83748a565fea4d640155b249c6d3e2a0d2352bc7427c5bb0b0b0ecb6897b56e
+    small_sha256: 39d065367b2b71964e3af8446dcda9552d733d0e13a7c30ea85813bafebf02f6
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 549516b7f9a19d83a442cea5fa8a582bf783b50d78dc816128a884cb90e7a59e
+    page_sha256: 9b2e1dbc49d1b3cb993b90af6abffbb72fb65fede236f8c8d90b1211e920a69f
+    small_sha256: dd94393b5d45b7950d32009541734256c677fa7f51190b4fd2e07a86c34ec4fe
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9
+    scan: holder_link
+  - page: 10
+    scan: holder_link
+  - page: 11 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: f53d461d0bd808dd6fbba857e6a6a5013ea470fba84221e0830929b7a584ad29
+    page_sha256: 2afd1819d9f64023036ad76d9db1512fccf065b045742ef6240a06fbd76789b3
+    small_sha256: d7079569c16be7847c5f6c350e173cc04c6d97b7650fc948b4746b61d15716e6
+  - page: 12
+    scan: holder_link
