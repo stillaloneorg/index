@@ -1,0 +1,52 @@
+# Catalogue C0145. Chile’s civil aviation authority publishes closed reports
+# by month, with the observation, investigation and classification. Dates of
+# sighting, filing, resolution and upload can differ. Preserve the report number
+# and dates as printed. C0145-NNNN identifies the source file, not the case.
+# https://sefaa.dgac.gob.cl/category/casos-resueltos/
+# Counted with pdfinfo on 2026-12-19. Omit 197 byte duplicates and the
+# separate SpaceX paper. See plan.md for the crosswalk and masking list.
+# [Ley 20.285 arts. 5, 10 and 19](https://www.bcn.cl/leychile/navegar?idNorma=276363)
+# governs access subject to law. Under
+# [Ley 17.336 arts. 18(c), 71 B and 88](https://www.bcn.cl/leychile/navegar?idNorma=28933)
+# the agency retains rights in staff work. Apply the
+# [DGAC terms](https://www.dgac.gob.cl/condiciones-de-uso) to unchanged DGAC
+# material on its [SEFAA service](https://sefaa.dgac.gob.cl/) on the stated
+# first-party assumption. Coverage of this subdomain is implicit, with
+# moderate confidence. Credit “Fuente: Dirección General de Aeronáutica Civil,
+# www.dgac.gob.cl”. Exclude branding and outside media. Limit English output
+# to independently written factual descriptions and editorial notes. The terms
+# do not expressly authorize a translated edition.
+# Preserve the Spanish, separate editorial notes and translations, imply no
+# endorsement.
+# Link the 5,102 image pages, 1371/2 and the 51 additional text pages
+# identified above. Keep official analysis, classifications and observational
+# facts. In both languages omit private correspondence, submission links,
+# contact details, exact residential locations, press copy and third-party
+# illustrations. Apply this to native text, captions, OCR, hyperlink targets
+# and search snippets. Give a labelled factual account of witness and outside
+# expert contributions. Keep omissions visible. Use only the agency URL as the
+# source link.
+# Suppress witness contacts and exact home locations as marked in plan.md
+# before indexing. Omit submission URLs on already linked pages too. Keep the
+# 0795/3 private mailbox out of every public field. Never index screenshot OCR
+# or expose raw OCR of figures. For 0900 and 0902 retain withdrawal and closure.
+# Omit witness images, maps and logos.
+# 1,389 files, 5,778 pages including 0 held. Publish cleared text
+# with holder links on 5,154 pages. Show scans on 624 pages.
+id: cl-sefaa
+kind: collection
+title: Chile’s SEFAA and CEFAA investigations of anomalous aerial reports
+holder: Dirección General de Aeronáutica Civil (DGAC), SEFAA
+language: es
+translation: true
+unit: page
+unit_total: 5778
+holder_units: 1,389 distinct case PDFs
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

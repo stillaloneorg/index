@@ -1,0 +1,38 @@
+# C0471. Fond Р-1947, unit 14. The dates 30 June–2 July 1908 refer to
+# the optical phenomena. These are later research notes, including a 1962
+# letter, copied newspaper and journal material, source lists and drawings.
+# https://tunguska.tsc.ru/ru/archive/cae/1947/1-47/14/
+# Reviewed 40 JPEGs on 2026-12-19. One frame per page, including spreads.
+# 1593 duplicates 1592. Hold letter 1589–90 and 22 newspaper and periodical
+# extracts 1594–99, 1602–07, 1610–11, 1614, 1616–21 and 1623.
+# Mixed leaves include 1592. Index its upper and middle bibliographic notes
+# (including issue 1 and issues 23–24) and the weather-reporting note. Omit
+# the lower newspaper extract headed “Северное сияние”.
+# Publish only the factual notes, references, measurements and descriptions
+# specified in plan.md for other frames. Preserve original calendar labels.
+# Rights: Russian Civil Code art. 1259(5)–(6) supports the factual index.
+# Archival custody does not establish government authorship or a licence to
+# reuse a photograph.
+# https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/
+# Credit ГАТО, КСЭ, Томский научный центр СО РАН and Институт систем
+# информатики СО РАН via Тунгусский феномен, with frame URL and the
+# digital collection references in plan.md. Translation by Still Alone.
+# 39 files, 39 pages including 24 held. Publish cleared text
+# with holder links on 15 pages. Show scans on 0 pages.
+id: ru-tomsk
+kind: collection
+title: Tunguska sky observations in the Tomsk expedition research notes
+holder: State Archive of Tomsk Oblast (ОГКУ ГАТО), KSE collection
+language: ru
+translation: true
+unit: page
+unit_total: 39
+holder_units: 39 distinct photographs of archival sheets and openings
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
