@@ -1,0 +1,53 @@
+# Australian aviation and Defence FOI releases on UAP. Retrieved 2026-12-19. 17
+# sources, 368 page units including 16 held. Publish 349 as edited text or factual
+# descriptions with scan: holder_link and 3 with scans. Held pages are excluded
+# from text, previews and search. The inventory cites publisher URLs. The two ATSB
+# records and 13 Defence releases came via the Internet Archive.
+# Airservices Australia FOI 10/25/26 and 35/25/26, Australian Transport Safety
+# Bureau FOI 25-26(10) and (21), and Department of Defence releases
+# 116 and 845 (2022–23), 044, 308, 386, 710, 908, 957, 1009 and 1011
+# (2023–24), 772 (2024–25), 852 and 1842 (2025–26). These are
+# separate FOI products from the RecordSearch files in au-naa-ufo. Cite the
+# release reference and physical page, preserving redactions and distinguishing
+# repeat drafts.
+# ATSB material under CC BY 4.0 apart from identified exclusions. Credit the
+# Australian Transport Safety Bureau, link
+# https://creativecommons.org/licenses/by/4.0/ and identify transcriptions. Keep
+# the two-event table and both pages of the 1969 occurrence record. Do not infer a
+# landing from the reported marks.
+# https://www.atsb.gov.au/copyright-statement
+# Airservices 10/25/26 pp. 1 and 4 restrict copying and onward disclosure. Both
+# reports and the 2025 standard remain link-only for scans. Index the release
+# identity, document structure and subject. Exclude operational identifiers,
+# narratives and contact details. Permission request au-2026-002 remains
+# outstanding.
+# https://www.airservicesaustralia.com/about-us/freedom-of-information/
+# Defence reserves rights outside its stated personal and non-commercial uses and
+# conditions for news media. Publish original factual descriptions only. Exclude
+# correspondence text, contact blocks, names of private people, clips and logos.
+# Record exemption slips as release metadata only. No reconstruction of suppressed
+# data.
+# https://www.defence.gov.au/copyright
+# In 908/23/24 hold the Streem digests and licensed press content on pp. 6–7, 9,
+# 11–12, 29–30, 32–35, 37 and 39–40. In 1842/25/26 hold the journalist's enquiry
+# on pp. 3 and 5. Keep the official response on pp. 1–2 and 4 as facts. The three
+# pages of 044/23/24 contain Defence background answers. Credit the Commonwealth
+# of Australia, Department of Defence, Airservices Australia and ATSB as
+# applicable.
+id: au-foi-uap
+kind: collection
+title: Australian aviation and Defence FOI releases on UAP
+holder: Airservices Australia, Australian Transport Safety Bureau, Department of Defence (Australia)
+language: en
+translation: false
+unit: page
+unit_total: 368
+holder_units: 17 PDFs
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

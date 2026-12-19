@@ -1,0 +1,31 @@
+# ENPECYT, 2011, 2013, 2015 and 2017. The belief items are 33.2(5) and
+# 31.1(5).
+# 9 PDFs added on 2026-12-19. 436 pages counted.
+# The four questionnaires each contain the item on p. 13. The 2011, 2015
+# and 2017 dictionaries cite it on pp. 8, 28 and 96 respectively. See also
+# the 2013 methodology pp. 34 and 97 and 2015 methodology pp. 30, 41 and 91.
+# Show the 12 pages bearing the belief item, including each questionnaire and the corresponding dictionary and methodology entries. Hold the remaining 424 pages as unrelated.
+# Survey forms are blank, sample contacts are placeholders and INEGI channels
+# are institutional.
+# Rights. Términos de Libre Uso de la Información del INEGI permit copying,
+# redistribution, publication and adaptation. Preserve metadata. Credit INEGI
+# with product, edition and URL. Identify Still Alone changes and translations
+# without implying endorsement.
+# https://www.inegi.org.mx/inegi/terminos.html
+id: mx-inegi
+kind: collection
+title: Mexican public perceptions of unidentified flying objects (ENPECYT)
+holder: Instituto Nacional de Estadística y Geografía (INEGI)
+language: es
+translation: true
+unit: page
+unit_total: 436
+holder_units: 4 questionnaires, 3 data dictionaries and 2 methodological reports
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

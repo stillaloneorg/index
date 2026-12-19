@@ -2,25 +2,34 @@
 # with government reply 21/8662. C0166 covers the 2008 and 2009 written
 # questions in 16/9554 and 16/13570. Four PDFs taken on 2026-12-18
 # from https://dserver.bundestag.de/ (individual links in the inventory).
-# 114 pages counted, including the two weekly compilations.
-# Rights: UrhG §5 and the Bundestag terms cover official printed papers.
+# Added the federal information commissioner's reports for 2010–11
+# (17/9100) and 2012–13 (18/1200) on 2026-12-19. Six PDFs, 366 pages.
+# Rights: official printed papers under UrhG §5(2). Preserve the originals
+# and cite their sources under §§62–63. No third-party rights assumed.
 # https://www.gesetze-im-internet.de/urhg/__5.html
 # https://www.bundestag.de/services/impressum
 # Show both C0164 papers in full. For C0166 show only 16/9554 PDF p. 14
 # (question 16) and 16/13570 PDF pp. 24–25 (questions 28–30).
-# Hold unrelated pages. Transcribe only the indicated exchanges.
+# Show 17/9100 pp. 2 (contents), 44 (§5.1.1), 77 (commissioner’s account
+# of the Berlin ruling) and 113 (UFO subject index). Show 18/1200 pp. 44
+# and 56–57, including the opening of §5.1.1 with the UN resolution and
+# research request continued on p. 57. Page 58 concerns other litigation.
+# Hold all pages outside the selections above. Transcribe only the exchanges,
+# relevant locators and passages about access to the UFO briefing and litigation.
+# Credit the federal data protection and information freedom commissioner
+# (BfDI) for the two reports.
 # Credit: Deutscher Bundestag, Hartfrid Wolff, Peter Hettlich, Lars Haise
 # and co-signatories, and the Bundesregierung. Cite each Drucksache and
 # distinguish Still Alone’s transcription and translation.
 id: de-bundestag
 kind: collection
-title: UFO questions in the Bundestag
+title: Bundestag UFO questions and access to the research briefing
 holder: Deutscher Bundestag
 language: de
 translation: true
 unit: page
-unit_total: 114
-holder_units: 4 Bundestag printed papers
+unit_total: 366
+holder_units: 6 Bundestag printed papers
 famous_cases: []
 state: draft
 gate:

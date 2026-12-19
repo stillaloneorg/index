@@ -1,9 +1,10 @@
-# Cámara de Representantes, Ministerio de Defensa Nacional and Unidad de
-# Acceso a la Información Pública, catalogue C0706, C0708, C0709, C0711.
+# Uruguay's CRIDOVNI records. Original catalogue C0706, C0708, C0709, C0711.
 # Uruguay’s parliamentary request 5073 and reply, CRIDOVNI appointments
 # 71494, 76347 and 87230, Defence decision 75477 and UAIP resolution 16/020
 # on secrecy.
-# 7 PDFs taken on 2026-12-18 (31 pages counted, 17 held).
+# 7 PDFs taken on 2026-12-18. On 2026-12-19 we added 4 complete PDFs from
+# IMPO, the Air Force, Presidencia and the House, plus 11 FAU text prints.
+# 22 PDFs, 369 pages counted, 19 shown, 347 held for scope or press and 3 linked.
 # House request:
 # https://documentos.diputados.gub.uy/docs/L50/Oficio/05073.pdf
 # Defence appointments:
@@ -15,23 +16,33 @@
 # Rights: Uruguay Ley 9.739 art. 45(5) permits faithful reproduction of
 # public documents and official minutes.
 # https://www.impo.com.uy/bases/leyes/9739-1937/45
-# Show the other in-scope scans. Link resolution 75477 pp. 1–2 and transcribe the Spanish text faithfully with marked omissions of the requester’s name in Visto, Resultando and operative point 1. Keep UAIP’s AA anonymous.
+# Show in-scope official pages. Exclude press content, private correspondence
+# and personal contact details from scans, text, previews and descriptions.
+# For each #page link hold all other PDF pages as out of scope. Show the
+# decree in Diario Oficial 26.758 p. 4, MIEM's Diagnóstico p. 33 (note 51)
+# and Diario 4622 p. 16 (Oficio 5073). Link Alas 1998 p. 67 for the FIDAE
+# reference only. Withhold the magazine article and photo in every output.
+# Show the four institutional entries 129, 131, 194 and 242. Hold the news account 597 and public communiqués 228, 360, 403, 435, 461 and 473 in full.
+# Credit https://fau.mil.uy/api/noticias/ for these records. Keep only the
+# CRIDOVNI entries in 129, 131 and 194 and the reorganisation in 242.
+# Link resolution 75477 pp. 1–2 and transcribe the Spanish text faithfully with marked omissions of the requester’s name in Visto, Resultando and operative point 1. Keep UAIP’s AA anonymous.
 # In bulletin 12.284
 # keep only PDF page 2, resolution 71494 (printed pages 6167–6168). Hold the
 # contents and all other instruments. Preserve anonymisation. Use factual
 # summaries in other languages.
 # Credit: Cámara de Representantes, Gustavo Salle Lorier, Ministerio de
-# Defensa Nacional and Unidad de Acceso a la Información Pública.
+# Defensa Nacional, Unidad de Acceso a la Información Pública, IMPO, Fuerza
+# Aérea Uruguaya, Escuela Militar de Aeronáutica, MIEM and Presidencia.
 # Transcription by Still Alone (changes marked).
 id: uy-cridovni
 kind: collection
 title: Uruguay’s UFO commission and records access decisions
-holder: Cámara de Representantes, Ministerio de Defensa Nacional and Unidad de Acceso a la Información Pública
+holder: Cámara de Representantes, Ministerio de Defensa Nacional, Unidad de Acceso a la Información Pública, IMPO, Fuerza Aérea Uruguaya, Escuela Militar de Aeronáutica and Presidencia de la República
 language: es
 translation: false
 unit: page
-unit_total: 31
-holder_units: 1 question and reply, 3 appointments and 2 access decisions
+unit_total: 369
+holder_units: 1 question, 1 reply, 3 appointments, 2 access decisions, 4 single-page references and 11 FAU web records
 famous_cases: []
 state: draft
 gate:

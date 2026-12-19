@@ -1,0 +1,34 @@
+# Guardia Civil, reports of unidentified flying objects in Spain, 1953–1983.
+# One Ovniteca facsimile taken on 2026-12-19, 24 pages counted. Official
+# transmittals dated 16 July 1992, 25 September 1984 and 14 October 1983
+# (pp. 1, 16 and 17), regional returns (pp. 2–15) and case tables (pp. 18–24).
+# https://ovniteca.net/index.php/catalogos-de-casos/casos-ovni-guardia-civil-1953-1983
+# Rights: official acts under TRLPI art. 13 and routine factual returns
+# assessed under art. 10. No separate licence found for the annexes.
+# https://www.boe.es/eli/es/rdlg/1996/04/12/1/con
+# https://www.boe.es/buscar/act.php?id=BOE-A-2011-17560
+# Show all 24 edited pages. No whole pages held. Use only the rotated,
+# redacted copy for scans, OCR and translation. Omit addressees, addresses,
+# signatures and identifying witness details, including in repeated accounts.
+# Hold private letters, press and personal contact data. Mentions of press
+# reports are part of the official returns. No clipping is enclosed here.
+# Credit Guardia Civil, Dirección General de la Guardia Civil, via Ovniteca.
+# Preserve dates and meaning. Mark Still Alone edits, transcription and
+# translation. No implied endorsement.
+id: es-guardia-civil
+kind: collection
+title: Guardia Civil UFO reports in Spain, 1953–1983
+holder: Guardia Civil
+language: es
+translation: true
+unit: page
+unit_total: 24
+holder_units: 3 transmittals, 14 pages of regional returns and 7 pages of case tables
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

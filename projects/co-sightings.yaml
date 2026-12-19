@@ -1,0 +1,44 @@
+# Three Colombian records, 412 pages. Show 2, hold 405 and link 5.
+# Santander, Colombia. Communiqué 806 of 5 September 2010 and Agencia UNAL
+# note 481 of 6 September.
+# 2 PDFs added on 2026-12-19. 2 pages counted.
+# Hold both press pages. The ministry reported an unconfirmed fireball and
+# UNAL discussed a possible meteoroid. Credit Dirección de Gestión del Riesgo
+# and Universidad Nacional de Colombia for these separate accounts.
+# Rights. UNGRD reserves site rights in section 2 of its terms. UNAL lists
+# some rights reserved. Cite the events as facts without reproducing news
+# prose or photographs.
+# https://portal.gestiondelriesgo.gov.co/Paginas/Politicas-de-Privacidad-y-Condiciones-de-Uso.aspx
+# https://agenciadenoticias.unal.edu.co/detalle/unos-30-meteoroides-grandes-chocan-con-la-tierra-al-ano
+# Acuerdo 017/2017, article 1. Local accounts of sightings at Peña de Juaica
+# in the adopted tourism plan.
+# 1 PDF added on 2026-12-19. 410 pages counted.
+# Retain the related entries at Peña de Juaica, Cerro Pan de Azúcar (strange
+# lights, p. 107), Cerro del Majui and the tourism discussion on p. 190.
+# Link PDF pp. 106–108 and 315–316, show pp. 190 and 368, and hold all other
+# pages of the plan. Cite the municipal gazette parallels on pp. 315–316
+# and 368 without duplicating the text. Verify text against the scan because
+# the embedded OCR is poor.
+# Rights. Colombia, Ley 23 de 1982 art. 41 permits faithful reproduction of
+# municipal agreements unless prohibited. Transcribe the relevant official wording faithfully against the scans. Link photo-bearing pages and omit the photographs. Display only the relevant official passages on the two text pages.
+# The footer identifies the council office.
+# https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3431
+# https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/ley_0023_1982.pdf#page=23
+# Credit Concejo Municipal de Tenjo via Alcaldía de Tenjo.
+id: co-sightings
+kind: collection
+title: Colombian sighting accounts in Santander and Tenjo
+holder: Dirección de Gestión del Riesgo via UNGRD, Agencia UNAL and Concejo Municipal de Tenjo, Cundinamarca
+language: es
+translation: false
+unit: page
+unit_total: 412
+holder_units: 2 press items printed to PDF and 1 municipal agreement with the adopted plan
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

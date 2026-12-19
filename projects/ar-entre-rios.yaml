@@ -1,24 +1,36 @@
-# Legislatura de Entre Ríos, Cámara de Senadores, catalogue C0006. The Entre
-# Ríos Senate proposal for a provincial register of anomalous phenomena
-# (PRFA, 15702 / 33732 M.E.) and declarations on the 2018 and 2024–2026 international UFO congresses in Victoria.
-# 6 PDFs (11 pages). Three Senate items (18245, 18246, 57570) are Word files saved as .pdf; left out until they are converted and their pagination is checked.
-# Senate downloads:
+# Legislatura de Entre Ríos. C0006 covers the Senate material. The Chamber
+# records extend it.
+# 6 PDFs added on 2026-12-19. 160 pages counted, 171 in the draft.
+# Keep all 11 Senate pages on the PRFA reporting bill and Victoria congress
+# declarations. Senate items 18245, 18246 and 57570 remain deferred pending
+# Word conversion.
 # https://www.senadoer.gob.ar/senadores/sanzberro-victor-horacio/
-# Rights: Entre Ríos Ley 11.191 arts. 2 and 7(2) allow copying and
-# redistribution of legislative information.
+# Show both Chamber proposals in full, E26316 (2 pages) and E28108 (3). Show
+# A06-146 p. 10 and A07-143 p. 6. Retain the full legislative trail for 26.316
+# and 25.578: D04-12042023 pp. 3, 5, 27–28, 35 and 47–49, including the
+# declaration and grounds (27–28), passage (48) and reference to the enacted
+# text (49), and D07-24052022 pp. 3, 6, 16, 49 and 53–55, including the vote
+# and result (54–55). Include only the relevant entries, motions and
+# cross-references on mixed pages. Index repeated wording once with both
+# citations. Hold all remaining agenda and journal pages. Chamber PDFs
+# retrieved via the Internet Archive. The inventory retains the hcder.gov.ar
+# URLs. Capture timestamps for A06, A07, D04 and D07 are 20251223154648,
+# 20250811073017, 20250403135228 and 20250710145529 respectively.
+# E26316 and E28108 use 20250909183707 and 20260122010121.
+# Rights. Ley 11.191 arts. 2 and 7(2) allow copying and redistribution of
+# legislative information from both chambers.
 # https://www.argentina.gob.ar/normativa/provincial/ley-11191-123456789-0abc-defg-191-1100evorpyel/actualizacion
-# Show the six PDFs and publish their Senate text. Exclude chamber journals.
-# Credit: Legislatura de Entre Ríos, Cámara de Senadores and named sponsors.
-# Transcription and translation by Still Alone (changes marked).
+# Credit both chambers and named sponsors. Mark Still Alone transcriptions and
+# translations.
 id: ar-entre-rios
 kind: collection
 title: Entre Ríos UFO reporting bill and conference declarations
-holder: Legislatura de Entre Ríos, Cámara de Senadores
+holder: Legislatura de Entre Ríos, Cámara de Senadores and Cámara de Diputados
 language: es
 translation: true
 unit: page
-unit_total: 11
-holder_units: 6 PDF items (reporting bill and declarations); 3 Word-only declarations deferred
+unit_total: 171
+holder_units: 6 Senate PDFs and 6 Chamber PDFs, with 3 Senate Word files deferred
 famous_cases: []
 state: draft
 gate:

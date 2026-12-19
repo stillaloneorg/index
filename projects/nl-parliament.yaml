@@ -3,11 +3,23 @@
 # 2026D48651 (C0439) were taken on 2026-12-18 from
 # https://www.staten-generaal.nl/eu/id/vmz2jjrmpqq0/document_extern/woo_besluit_met_betrekking_tot/f=/vmz2jl06buqo.pdf
 # https://www.tweedekamer.nl/downloads/document?id=2026D48651
-# Five pages. Show the four redacted Senate pages. Publish the complete 5 October 2026 Defence letter once from the native DOCX and show its matching official PDF as the scan from https://zoek.officielebekendmakingen.nl/kst-1280959.pdf
+# Show the four redacted decision pages. Publish the complete 5 October 2026 Defence letter once from the native DOCX and show its matching official PDF as the scan from https://zoek.officielebekendmakingen.nl/kst-1280959.pdf
+# Added C0433 U181806 Woo appendices on 2026-12-19, 50 pages, 55 total.
+# https://www.eerstekamer.nl/id/vmz2jl7dq3ri/document_extern/documenten_bij_woo_verzoek_met/f%3D/vmz2jlzevgbi.pdf
 # Rights: Auteurswet arts. 11 and 15b for the official decision and
 # unreserved government material. See https://wetten.overheid.nl/BWBR0001886/
 # and https://www.tweedekamer.nl/applicaties/disclaimer
-# Hold any private annex letters and expressly reserved appendices. None are in this PDF.
+# https://www.eerstekamer.nl/Begrip/colofon
+# Give the Senate source URL and extraction date for each item.
+# In the appendices show pp. 1–4 (law), 5 (inventory) and 38 (Senate
+# receipt stamp). Link p. 6 and publish only the clerk's forwarding
+# date and committee routing. Omit all contact details and the invitation.
+# Hold pp. 7–8 (publisher invitation), 9–11 (Defensiekrant mailing and
+# subscriber footer), 12–20 (POLITICO), 21–22 and 39–40 (private NGO
+# mail), 23–32 and 41–50 (two copies of a third-party briefing without
+# a reuse grant) and 33–37 (citizen letter and photographs). Describe
+# the briefing once via the inventory on p. 5. Preserve all masking.
+# Exclude held material and omitted details from OCR, previews and search.
 # Credit: Eerste Kamer der Staten-Generaal, U181806. For 2026D48651
 # credit Tweede Kamer der Staten-Generaal and Ministerie van Defensie.
 # Mark Still Alone’s transcription and translation separately.
@@ -18,8 +30,8 @@ holder: Eerste Kamer and Tweede Kamer der Staten-Generaal
 language: nl
 translation: true
 unit: page
-unit_total: 5
-holder_units: 1 Senate decision and 1 House letter
+unit_total: 55
+holder_units: 1 Senate decision, 1 Woo appendix file and 1 House letter
 famous_cases: []
 state: draft
 gate:

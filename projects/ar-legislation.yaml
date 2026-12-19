@@ -1,0 +1,43 @@
+# Argentine provincial and municipal records, 19 December 2026.
+# Six PDFs, 361 pages. Show 11 pages and hold 350.
+# Buenos Aires Chamber of Deputies, Diario de sesiones, 4 June 1987.
+# Show only the official routing entry for P/14/87-88 on PDF p. 14
+# (printed 360), identifying the two committees. Exclude the underlying
+# private submission. Hold all other pages.
+# Capilla del Monte, Digesto Municipal, decrees 086/00, 157/02, 066/09
+# and 061/17 on meetings and the Centro de Informes Ovni. Show 157/02
+# pp. 1–2 and the other decrees. Remove both identity-number occurrences
+# and the residence from p. 1 in the scan and text, including translations
+# and previews, before release.
+# The address in 066/09 and 061/17 is the centre’s public address.
+# https://ciouritorco.com.ar/contact/
+# Magdalena, SIBOM 6217. Show all of ordinance 3900/21 (6 October 2021)
+# on PDF pp. 6–7 and decree 1309 through its closing signatures on pp. 92–93.
+# Crop before 3901/21 on p. 7 and exclude the preceding household case on
+# p. 92 in all outputs. Hold all other pages.
+# Rights. For US publication use the [Copyright Office government-edicts rule, §313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf#page=37) for the municipal enactments. For diario1154 p. 14 reproduce only the official P/14/87-88 routing entry and identify the two committees. Exclude the underlying private submission.
+# Civil and Commercial Code arts. 235(g) and 237 classify public property.
+# They supply no general copyright licence. The chamber reserves rights to
+# its website.
+# https://www.argentina.gob.ar/normativa/nacional/ley-26994-235975/actualizacion
+# Cite the chamber page for the referral facts:
+# https://intranet.hcdiputados-ba.gov.ar/diarios/diario1154.pdf#page=14
+# Credit the provincial chamber and both municipalities by document, including
+# the Magdalena executive for decree 1309.
+id: ar-legislation
+kind: collection
+title: UFO legislation and municipal decrees in Argentina
+holder: Cámara de Diputados de la Provincia de Buenos Aires, Municipalidad de Capilla del Monte and Municipalidad de Magdalena (Honorable Concejo Deliberante)
+language: es
+translation: false
+unit: page
+unit_total: 361
+holder_units: 1 provincial session journal, 4 municipal decrees and 1 municipal bulletin
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

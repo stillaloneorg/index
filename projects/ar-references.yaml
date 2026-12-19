@@ -1,0 +1,43 @@
+# Three Argentine reference works, 138 pages. Show 3, hold 134 and link 1.
+# Translate only the edited AGN essay. Keep the ESGA entry in Spanish.
+# Hernán Comastri, Las cartas a Perón, Bicentenario del Archivo General de la
+# Nación. The essay mentions flying saucers in the context of the Secretaría
+# de Asuntos Técnicos correspondence, AR-AGN-SAT01.
+# 1 PDF added on 2026-12-19. 1 page counted.
+# Show the one-page text edition. Still Alone removed the illustrations and
+# marked four omissions of private letter quotations. No letters or
+# attachments included. No holds on this essay.
+# AGN edition: https://www.argentina.gob.ar/node/271576
+# Rights. Credit Hernán Comastri and Archivo General de la Nación under CC BY
+# 4.0. Retain the source, licence and change notice.
+# https://www.argentina.gob.ar/terminos-y-condiciones
+# https://creativecommons.org/licenses/by/4.0/
+# ESGA publications, separate from the CIAE annual reports.
+# 2 PDFs added on 2026-12-19. 137 pages counted.
+# Show the RESGA title entry on PDF p. 16 (printed 139) and the author entry
+# on p. 83 (printed 166) as two references to one Juan Carlos Sáez article,
+# issue 93 (1977). Credit ESGA for the bibliographic entries. No article text.
+# Link the August 2019 bulletin contents on p. 2 for the bibliographic pointer
+# only. Keep the news digest on p. 8 held. Hold all other bulletin and index
+# pages as outside scope.
+# Rights. Ley 27.275 arts. 2 and 7 cover reuse of federal information. The
+# index records publication facts. That basis does not clear the news
+# extracts.
+# https://www.argentina.gob.ar/normativa/nacional/ley-27275-265949/texto
+id: ar-references
+kind: collection
+title: UFO references in Argentina’s national archives and Air War College publications
+holder: Archivo General de la Nación and Fuerza Aérea Argentina (Escuela Superior de Guerra Aérea)
+language: es
+translation: true
+unit: page
+unit_total: 138
+holder_units: 1 essay printed to PDF, 1 RESGA index and 1 Observatorio Aeroespacial bulletin
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
