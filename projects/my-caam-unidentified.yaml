@@ -1,0 +1,46 @@
+# Malaysian procedures for unidentified aircraft. See inventories/my-caam-unidentified.tsv.
+# 4 source files, 13 pages, 0 held and 0 text-only. Page positions start at 1.
+# F39-h-asia-2-17.pdf · ATID-ATS • historical unidentified aircraft procedure · PDF leaves
+# 42-43,115 · 3 pages
+# https://www.caam.gov.my/wp-content/uploads/2021/02/3.-ATID-ATS-Ed02-eff20161115-1.pdf#page=43
+# F39-h-asia-2-18.pdf · CAD 11 revision 01 • unidentified aircraft · PDF leaves 42-44 · 3 pages
+# https://www.caam.gov.my/wp-content/uploads/2021/11/CAD-11-Air-Traffic-Services-ATS-ISS01_REV01.pdf#page=43
+# F39-h-asia-2-19.pdf · CAD 11 revision 00 • unidentified aircraft · PDF leaves 40-42 · 3 pages
+# https://www.caam.gov.my/wp-content/uploads/2021/04/CAD-11-Air-Traffic-Services-ATS.pdf#page=41
+# F39-h-asia-2-21.pdf · CAD 1101 • air traffic management and identification · PDF leaves
+# 193,220,323-324 · 4 pages
+# https://www.caam.gov.my/wp-content/uploads/2021/04/CAD-1101-Air-Traffic-Management.pdf#page=323
+# Rights: Act 332 excludes official legislative and regulatory texts of government and statutory
+# bodies from literary works. Publish the binding directive provisions. Separate copied ICAO
+# guidance, diagrams and other outside material.
+# https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20332%20-%20Copyright%20Act%201987%20Cetakan%20Semula%202013.pdf#page=15
+# Compare subclauses across ATID-ATS, CAD 11 revisions 00 and 01, and CAD 1101. Check the target
+# leaves against the text, since some fragments point inside the selection.
+# Credit: Malaysia — Civil Aviation Authority. Malaysian procedures for unidentified aircraft.
+# Cite the original author or issuing office, document reference, date, source URL and page.
+# Identify Still Alone excerpts and transcription.
+# F39-h-asia-2-17.pdf · Original PDF positions 42-43,115. Apply local ranges after extraction.
+# F39-h-asia-2-18.pdf · Original PDF positions 42-44. Apply local ranges after extraction.
+# F39-h-asia-2-19.pdf · Original PDF positions 40-42. Apply local ranges after extraction.
+# F39-h-asia-2-21.pdf · Original PDF positions 193,220,323-324. Apply local ranges after
+# extraction.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: my-caam-unidentified
+kind: collection
+title: "Malaysian procedures for unidentified aircraft"
+holder: "Malaysia — Civil Aviation Authority"
+language: "en"
+translation: false
+unit: page
+unit_total: 13
+holder_units: "4 aviation directives and revisions"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

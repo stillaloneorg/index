@@ -1,0 +1,51 @@
+# Operation UAP23 and military sighting logs (A-2023-00696). See
+# inventories/ca-dnd-op-uap23.tsv.
+# 1 source file, 84 pages, 1 held and 57 text-only. Page positions start at 1.
+# DND search order of 12 February 2023, briefing and sighting reports, via The Canada Report.
+# Request covered 1940 through July 2023. Source (T-U6-3)
+# https://www.thecanadareport.ca/canada-military-ufo-uap-records/ 1 PDF, 84 physical pages
+# including holds. File URLs in inventory.
+# Rights: Crown ownership subject to agreement. Canadian term runs through the 50th year after
+# the year of first publication.
+# https://laws-lois.justice.gc.ca/eng/acts/C-42/section-12.html DND/CAF permits accurate,
+# unaltered non-commercial copies in whole or part under its conditions, including lawful,
+# non-misleading use without preferential treatment. Excludes personal data, CAF insignia and
+# other protected IP. Changes require permission.
+# https://www.canada.ca/en/department-national-defence/corporate/intellectual-property/crown-copyright.html
+# Hold press, private letters, third-party publications, personal contact data and uncleared
+# contributions. Publish every separable, unchanged official passage. Use scan: holder_link
+# where only the text clears, including for restricted symbols. Preserve released redactions.
+# Publish Canadian orders, briefing text and official log entries. Separate public messages,
+# airline submissions and foreign contributions. Check joint NORAD authorship and compare logs
+# with ca-dnd-cirvis.
+# Credit: Department of National Defence / Canadian Armed Forces, ATI A-2023-00696 via The
+# Canada Report. Give complete title, authoring body, date, reference, page and copy URL. For
+# covered Canadian works state that this is an independent copy of an official work published by
+# DND/CAF, with no affiliation or endorsement.
+# A-2023-00696.pdf · Use DND dispatch and routing fields, dispositions and attributable military
+# material. Remove outside mail, media queries, personal contact blocks and contractor forms
+# without independent authority.
+# English and French correspondence (25–26). No new translations under this permission.
+# Hold the Quinte News clipping on 41. Omit direct numbers on 45 and 51–52, CAF
+# insignia on 47 and 69–83 and outside illustrations. On Serco forms 22–24 use only
+# independently stated incident facts, excluding the forms and their wording.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: ca-dnd-op-uap23
+kind: collection
+title: "Operation UAP23 and military sighting logs (A-2023-00696)"
+holder: "Department of National Defence"
+language: "mul"
+translation: true
+unit: page
+unit_total: 84
+holder_units: "One ATI release package (84 PDF pages, 82 reported disclosed)"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

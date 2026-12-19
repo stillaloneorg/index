@@ -1,0 +1,37 @@
+# Infrasound record of the Kyiv flash. See inventories/ua-gcsk-kyiv.tsv.
+# 1 source file, 1 page, 0 held and 1 text-only. Page positions start at 1.
+# F39-h-eu-north-east-29.html · Kyiv flash of 19 April 2023 — infrasound event report and signal
+# record · 1 page
+# https://www.gcsk.gov.ua/19-kvitnya-2023-roku-o-2157-za-kiiivskim-chasom-infrazvukovimi-zasobami-gczsk-na-teritoriii-ukraiini-zareestrovana-visokoenergetichna-akustichna-podiya.html
+# Rights: Publish event time, location and recorded physical facts under the factual information
+# distinction in Law 2811-IX. The Centre reserves rights and calls for a backlink. Link its
+# plotted image unless an applicable reuse grant is confirmed.
+# https://www.wipo.int/wipolex/en/legislation/details/23798
+# https://www.gcsk.gov.ua/19-kvitnya-2023-roku-o-2157-za-kiiivskim-chasom-infrazvukovimi-zasobami-gczsk-na-teritoriii-ukraiini-zareestrovana-visokoenergetichna-akustichna-podiya.html
+# Verify that the capture includes the embedded 111.png. Exclude HTML from the count and
+# distinguish measured data from later interpretations.
+# Credit: Головний центр спеціального контролю, Державне космічне агентство України. Infrasound
+# record of the Kyiv flash. Cite the original author or issuing office, document reference,
+# date, source URL and page. Identify Still Alone excerpts and transcription.
+# Plot source:
+# https://www.gcsk.gov.ua/111.png
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: ua-gcsk-kyiv
+kind: collection
+title: "Infrasound record of the Kyiv flash"
+holder: "Головний центр спеціального контролю, Державне космічне агентство України"
+language: "uk"
+translation: true
+unit: page
+unit_total: 1
+holder_units: "1 embedded signal plot, 19 April 2023, C0487"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

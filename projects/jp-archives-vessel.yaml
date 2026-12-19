@@ -1,0 +1,34 @@
+# National Archives exhibits on the hollow vessel. See inventories/jp-archives-vessel.tsv.
+# 2 source files, 2 pages, 0 held and 0 text-only. Page positions start at 1.
+# F39-h-asia-2-85.html · 2026 exhibition • comparison of two hollow vessel manuscripts · 1 page
+# https://www.archives.go.jp/exhibition/jousetsu_08_09.html
+# F39-h-asia-2-87.html · Woman of the hollow vessel (historical analogue, exhibit narrative) · 1
+# page
+# https://www.archives.go.jp/exhibition/digital/hyoryu/contents/12.html
+# Rights: National Archives of Japan permits credited copying without alteration of meaning.
+# Check manuscript image notices separately.
+# https://www.archives.go.jp/sitepolicy/ Compare the two exhibition texts and identify the
+# distinct manuscripts. Label as historical analogues.
+# Credit: National Archives of Japan. National Archives exhibits on the hollow vessel. Cite the
+# original author or issuing office, document reference, date, source URL and page. Identify
+# Still Alone excerpts and transcription.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: jp-archives-vessel
+kind: collection
+title: "National Archives exhibits on the hollow vessel"
+holder: "National Archives of Japan"
+language: "ja"
+translation: true
+unit: page
+unit_total: 2
+holder_units: "2 digital exhibit narratives, C0408"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

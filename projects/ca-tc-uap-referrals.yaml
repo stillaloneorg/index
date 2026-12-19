@@ -1,0 +1,53 @@
+# Transport Canada UFO and UAP referrals (2008–2024). See inventories/ca-tc-uap-referrals.tsv.
+# 1 source file, 154 pages, 1 held and 75 text-only. Page positions start at 1.
+# Aviation Operations Centre reports and CADORS referrals, September 2008 to February 2024. The
+# Canada Report hosts the ATI attachment. Source (T-U6-2)
+# https://www.thecanadareport.ca/transport-canada-ufo-reports/ 1 PDF, 154 physical pages
+# including holds. File URLs in inventory.
+# Rights: Crown ownership subject to agreement. Canadian term runs through the 50th year after
+# the year of first publication.
+# https://laws-lois.justice.gc.ca/eng/acts/C-42/section-12.html Publish released Canadian
+# federal works accurately and unchanged, in whole or part, for free public non-commercial use
+# unless a notice says otherwise. No revision, adaptation or translation under this permission.
+# https://www.canada.ca/en/canadian-heritage/services/crown-copyright-request.html Transport's
+# site terms apply to its own site. Use the federal rule here.
+# https://tc.canada.ca/en/corporate-services/important-notices Hold press, private letters,
+# third-party publications, personal contact data and uncleared contributions. Publish every
+# separable, unchanged official passage. Use scan: holder_link where only the text clears,
+# including for restricted symbols. Preserve released redactions. Keep official incident
+# summaries and forwarding notes. Separate carrier, NAV CANADA and public messages from federal
+# reporting. Do not reproduce the publisher's article or illustrations.
+# Credit: Transport Canada, ATI A-2023-00619 via The Canada Report. Give complete title,
+# authoring body, date, reference, page and copy URL. For covered Canadian works state that this
+# is an independent copy of an official work published by the Government of Canada, with no
+# affiliation or endorsement.
+# A-2023-00619-Release-Package.pdf · Separate Transport Canada and RCMP summaries from NAV
+# CANADA, airline and witness submissions. Exclude individual signatures and contacts.
+# English and French reports (e.g. 69–70). No new translations under this grant.
+# Keep routing and incident facts apart from incoming mail and NAV CANADA report
+# continuations. Omit private narrative on 87, 89–90, 93, 95, 106, 115, 117 and 129.
+# Page 90 contains only the continuation of a witness account. Exclude personal
+# addresses and direct contacts in email chains. Public operations lines are institutional.
+# FAA notices on 119, 121, 123, 140 and 153–154 · US official-duty work only under
+# 17 USC §§101 and 105(a) in the US. Exclude outside contributions.
+# https://www.copyright.gov/title17/92chap1.html#105
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: ca-tc-uap-referrals
+kind: collection
+title: "Transport Canada UFO and UAP referrals (2008–2024)"
+holder: "Transport Canada"
+language: "mul"
+translation: true
+unit: page
+unit_total: 154
+holder_units: "One ATI release package (A-2023-00619)"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

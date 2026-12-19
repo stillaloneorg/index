@@ -1,0 +1,35 @@
+# Five Eyes UAP question in the Canadian House of Commons. See
+# inventories/ca-commons-five-eyes.tsv.
+# 1 source file, 70 pages, 0 held and 0 text-only. Page positions start at 1.
+# F39-h-anglo-25.pdf · Hansard 362 — Five Eyes question on PDF page 26, mixed sitting · 70 pages
+# https://www.ourcommons.ca/Content/House/441/Debates/362/HAN362-E.PDF
+# Rights: The Speaker permits accurate non-commercial reproduction of proceedings, in whole or
+# part. Identify the copy as unofficial and retain the Speaker’s notice. Separate tabled outside
+# works.
+# https://apps.ourcommons.ca/en/important-notices Label the other business in the full 70-page
+# sitting and keep Parliament’s disclaimer.
+# Credit: Parliament of Canada (House of Commons). Five Eyes UAP question in the Canadian House
+# of Commons. Cite the original author or issuing office, document reference, date, source URL
+# and page. Identify Still Alone excerpts and transcription.
+# F39-h-anglo-25.pdf · Five Eyes question confirmed on PDF 26. Preserve Speaker’s notice on the
+# full sitting.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: ca-commons-five-eyes
+kind: collection
+title: "Five Eyes UAP question in the Canadian House of Commons"
+holder: "Parliament of Canada (House of Commons)"
+language: "en"
+translation: false
+unit: page
+unit_total: 70
+holder_units: "1 Hansard sitting, 44th Parliament, first session, no. 362"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

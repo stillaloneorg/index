@@ -1,0 +1,39 @@
+# Jordanian military declarations on the Aqaba and Souf crashes. See
+# inventories/jo-jaf-crashes.tsv.
+# 2 source files, 2 pages, 0 held and 0 text-only. Page positions start at 1.
+# F39-h-mideast-ru-5.html · Aqaba border crash of unidentified flying object, 18 November 2024 ·
+# 1 page
+# https://www.jaf.mil.jo/NewsViewen.aspx?NewsId=52226
+# F39-h-mideast-ru-6.html · Souf, Jerash, 31 October 2024 — unidentified drone crash (identified
+# class, peripheral) · 1 page
+# https://www.jaf.mil.jo/NewsViewen.aspx?NewsId=51186
+# Rights: Jordan’s copyright statute excludes official documents and public news. Publish the
+# official declarations and facts. Respect the JAF site reservation for its design, images and
+# separate editorial writing.
+# https://www.wipo.int/wipolex/en/legislation/details/2594
+# https://www.jaf.mil.jo/NewsViewen.aspx?NewsId=52226 Check attribution to General Command and
+# exclude unrelated images. Tag Souf as a drone comparator and Aqaba as unidentified. Do not
+# count both as unresolved.
+# Credit: Jordan Armed Forces. Jordanian military declarations on the Aqaba and Souf crashes.
+# Cite the original author or issuing office, document reference, date, source URL and page.
+# Identify Still Alone excerpts and transcription.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: jo-jaf-crashes
+kind: collection
+title: "Jordanian military declarations on the Aqaba and Souf crashes"
+holder: "Jordan Armed Forces"
+language: "en"
+translation: false
+unit: page
+unit_total: 2
+holder_units: "2 public declarations, October–November 2024"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

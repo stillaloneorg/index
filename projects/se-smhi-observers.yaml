@@ -1,0 +1,34 @@
+# Weather observers on a UFO and a strange light. See inventories/se-smhi-observers.tsv.
+# 1 source file, 2 pages, 0 held and 2 text-only. Page positions start at 1.
+# F39-h-eu-north-east-8.pdf · Var tredje timme – livet som väderobservatör · observer interviews
+# mentioning UFOs and a strange light · PDF leaves 23,95 · 2 pages
+# https://www.smhi.se/download/18.18f5a56618fc9f08e832a22c/1717801351770/Meteorologi_115%2520Var%2520tredje%2520timme%2520-%2520Livet%2520som%2520v%25C3%25A4derobservat%25C3%25B6r.pdf
+# Rights: SMHI permits use of its material with source acknowledgement and accurate context.
+# Publish SMHI text. Separate interviewees’ original contributions and separately credited
+# images.
+# https://www.smhi.se/en/about-smhi/about-this-website/copyright-on-smhis-website Check speaker
+# boundaries and credits on the two leaves. Use the website terms only for SMHI-owned material.
+# Credit: Source: SMHI. Supply publication title, date and leaf.
+# F39-h-eu-north-east-8.pdf · Original PDF positions 23,95. Apply local ranges after extraction.
+# F39-h-eu-north-east-8.pdf · Keep SMHI narrative and interviewer questions on original 23 and
+# 95. Exclude outside answers and unlicensed images.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: se-smhi-observers
+kind: collection
+title: "Weather observers on a UFO and a strange light"
+holder: "SMHI"
+language: "sv"
+translation: true
+unit: page
+unit_total: 2
+holder_units: "1 pair of interview extracts from one volume"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
