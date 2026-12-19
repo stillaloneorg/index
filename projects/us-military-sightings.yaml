@@ -1,0 +1,37 @@
+# National Archives and Records Administration (NARA), College Park and
+# Riverside. Four PDFs and one JPEG, 26 pages including holds.
+# C0616 Project Grudge, 1951 letter and photograph from NARA's release
+# https://declassification.blogs.archives.gov/2014/03/28/what-on-earth-is-it/
+# C0617 RG 331, file 37153, 1945 night phenomena and armament traffic
+# https://catalog.archives.gov/id/778709
+# C0618 RG 181, Point Mugu, 1959 Navy memo and police reports
+# https://catalog.archives.gov/id/291645977
+# C0612 Office of Military Government for Bavaria, Unconventional Aircraft, 3 May 1948, RG 260. 17 USC §§101, 105 cover this directive, the C0616 Air Force form and annotations, C0617 pp. 3, 6, 9 and 13–17, the IX TAC report quoted on p. 7, and C0618 Navy text including the preparing officer’s findings on pp. 4 and 6.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# C0617 pp. 2, 5 and 10 are UK Air Ministry records. Apply the Crown
+# waiver for unpublished public records under OGL v3.0.
+# https://cdn.nationalarchives.gov.uk/documents/information-management/waiver-information.pdf
+# https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+# C0617 p. 3 bears the US Air Corps designation Lt-Col. AC (https://www.archives.gov/files/calendar/genealogy-fair/2014/handouts/session-5-pesentation-legloahec.pdf#page=32). On p. 7 publish the IX TAC quotation also found on p. 9, linking the mixed scan. Hold only SHAEF originals pp. 1, 4, 8 and 11–12 pending evidence of national control or a licence. RAF rank or stationery alone does not establish Crown control over joint command traffic before 1957 (https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/copyright-and-related-rights/ and https://www.archives.gov/research/holocaust/finding-aid/military/rg-331.html).
+# Fred’s 82/141 and 706a cover the C0616 incoming letter and C0618 police accounts. Authors retain rights. Link both C0616 scans. Omit the sender’s street address and signature from 0011 and transcribe only the federal routing sheet on 002, excluding the private photograph until permission or expiry. Link C0618 p. 3 and omit the observer’s age and street address in item 6. Suppress these details from previews and search and keep private witness names out of descriptions. Show other released scans.
+# Credit: NARA, US Army Air Forces, US Air Force, US Navy, reporting police
+# departments and UK Air Ministry. Contains public sector information
+# licensed under the Open Government Licence v3.0.
+id: us-military-sightings
+kind: collection
+title: Foo fighters, flying discs and Point Mugu
+holder: National Archives and Records Administration, College Park and Riverside
+language: en
+translation: false
+unit: page
+unit_total: 26
+holder_units: One Army directive, two Air Force items, one Allied packet and one Navy file
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

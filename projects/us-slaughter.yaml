@@ -1,0 +1,31 @@
+# US District Court for the District of Columbia, catalogue C0674.
+# Slaughter v. Department of the Air Force, 1:24-cv-00862-RCL, document 28,
+# memorandum opinion filed 2 March 2026. One PDF taken on 2026-12-18 from
+# the US Government Publishing Office (GovInfo), 13 pages counted.
+# https://www.govinfo.gov/app/details/USCOURTS-dcd-1_24-cv-00862
+# Rights: federal judicial work under 17 USC §§101, 105 and the
+# government edicts doctrine.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.supremecourt.gov/opinions/19pdf/18-1150_new_d18e.pdf
+# Only the opinion is included. Exclude party pleadings. Every page is
+# `text: publish`, `scan: shown`.
+# Credit: Judge Royce C. Lamberth, US District Court for the District
+# of Columbia, via GPO GovInfo.
+id: us-slaughter
+kind: collection
+title: Slaughter v. Air Force and access to UAP files
+holder: US District Court for the District of Columbia via the Government Publishing Office
+language: en
+translation: false
+unit: page
+unit_total: 13
+holder_units: One memorandum opinion
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

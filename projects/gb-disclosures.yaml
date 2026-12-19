@@ -1,0 +1,41 @@
+# Ministry of Defence UFO registers for 1997–2009 (C0233), taken on
+# 2026-12-14 from https://www.gov.uk/government/publications/ufo-reports-in-the-uk.
+# See inventory URLs for the other releases.
+# Credit by catalogue ID and publisher
+# C0218 Civil Nuclear Constabulary / Civil Nuclear Police Authority
+# C0235, C0236 Ministry of Defence, RAF Bentwaters and Rendlesham replies
+# C0238 Ministry of Defence Police, three replies
+# C0306 UK Hydrographic Office, FOI2022/04817 (also listed in C0238)
+# C0255 Scottish Government, Transport Scotland correspondence
+# C0314 Parliamentary Ombudsman, HC 59 (2005–06), including case A29/02
+# C0316 UK Space Agency, FOI UKSA 125
+# C0324 Welsh Government, ATISN 27055 (English)
+# 26 PDFs and three HTML releases, 219 pages. C0306 FOI2022/07464, UK Hydrographic Office, 27 June 2022. Summarise the private follow-up questions on pp. 1–3 and retain all UKHO text.
+# Rights: Open Government Licence v3.0 for the official releases
+# (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+# https://www.gov.uk/help/terms-conditions
+# https://www.gov.scot/crown-copyright/
+# https://www.gov.wales/copyright-statement
+# Parliamentary material in HC 59 also falls under the Open Parliament Licence
+# https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/
+# Preserve all redactions. Publish official text and scans except as listed. On linked pages publish the edited text only and link the original scan. Apply edits before indexing, previews and search. Summarise private questions factually wherever embedded, including repeats, retaining all agency answers. This applies to the two C0218 requests, C0238 requests (use the visible 02051 text once, ignoring the doubled OCR layer), C0306 and C0324. In C0238 FOI2016/01713 p. 2 omit individual health characterisations and keep incident counts and police actions. In C0233 2009 pp. 1, 3 and 37 summarise only the first-person reports at 1 Jan 01:30, 29 Jan Colchester and 7 Nov 08:45, omitting the health claim. In C0255 keep the official messages on pp. 1–2 without excluded Scottish logos, credit the quoted ministerial answer to UK Parliament under OPL v3, and hold p. 3 solely for the private email pending permission. Describe its subject as a request for Scotland’s position on UAP.
+# Credit: contains public sector information licensed under the Open Government
+# Licence v3.0. Credit each issuer above. Mark Still Alone transcriptions.
+# HC 59 by John Colmans, foreword by Ann Abraham. Count FOI2022/04817 once under C0306, cross-reference C0238. Credit ONS (C0248) https://www.ons.gov.uk/help/terms-conditions and Office for Nuclear Regulation (C0249) https://www.onr.org.uk/access-to-information/copyright under OGL v3. Index the two official answers with factual request summaries only. Credit Senedd, Darren Millar and Edwina Hart (C0256) under the linked OGL v3 https://senedd.wales/commission/access-to-information/re-using-public-sector-information/ for WAQ68924, WAQ68925, WAQ68934 and the shared answer only. Mark extracts and changes. Link all three HTML originals.
+id: gb-disclosures
+kind: collection
+title: UK sighting registers, Rendlesham and disclosure files
+holder: Ministry of Defence, Ministry of Defence Police, CNC/CNPA, UK Hydrographic Office, ONS, ONR, Scottish Government, Welsh Government, Senedd, UK Space Agency and Parliamentary Ombudsman
+language: en
+translation: false
+unit: page
+unit_total: 219
+holder_units: 13 annual registers, 12 disclosure files, one Ombudsman report and three web pages
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

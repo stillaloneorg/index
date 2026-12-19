@@ -1,0 +1,40 @@
+# NASA Headquarters (C0603), Kecksburg records search, correspondence
+# and bibliography, and Science Mission Directorate (C0604), study terms,
+# Federal Register notice, public agenda and Independent Study Team report.
+# 5 PDFs taken on 2026-12-18 from NASA, 81 pages counted (40 and 41).
+# https://www.hq.nasa.gov/pao/FOIA/Kecksberg-UFO.pdf
+# https://science.nasa.gov/uap/
+# Rights: 17 USC §§101, 105 for work prepared in federal duties.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# NASA confirms that all team members were regular or special government
+# employees. The signed terms, p. 3, assign the report and work products
+# to the team. This includes the subpanel reports on PDF pp. 26–35.
+# https://science.nasa.gov/uap/faqs/
+# https://science.nasa.gov/wp-content/uploads/2023/04/UAPISTTermsofReference_Signed.pdf
+# Use NASA media for information and education without implying endorsement.
+# https://www.nasa.gov/nasa-brand-center/images-and-media/
+# C0603 incoming correspondence follows Fred's 82/141 and 706a decisions.
+# Senders retain rights. Exclude external presentations, independent work
+# without reuse rights and third-party images. Publish all text. Show scans
+# except report PDF p. 4, `scan: holder_link` for the red sprite photograph
+# credited to Stephane Vetter (TWAN). Keep the caption and credit.
+# Credit: NASA, UAP Independent Study Team, Washington National Records
+# Center and Department of Defense for the identified footage.
+id: us-nasa
+kind: collection
+title: NASA’s Kecksburg search and UAP study
+holder: NASA Headquarters and Science Mission Directorate
+language: en
+translation: false
+unit: page
+unit_total: 81
+holder_units: One FOIA packet and four Independent Study Team publications
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

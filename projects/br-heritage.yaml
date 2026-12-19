@@ -1,0 +1,44 @@
+# Brazilian UFO heritage, tourism and commemorations. Taken on 2026-12-18
+# from the São Paulo state assembly (C0051, https://www.al.sp.gov.br/),
+# the councils of Barra do Garças (C0056, https://www.barradogarcas.mt.leg.br/),
+# Buritama (C0057, https://sapl.buritama.sp.leg.br/), São Paulo (C0058,
+# https://splegisconsulta.saopaulo.sp.leg.br/ and https://www.saopaulo.sp.leg.br/)
+# and Varginha (C0059, https://sapl.varginha.mg.leg.br/), the Fundação
+# Cultural do Município de Varginha (C0071, 2023 registration dossier,
+# https://fundacaoculturaldevarginha.com.br/patrimoniocultural/bens-protegidos/bens-imateriais/)
+# and the Peruíbe gazette (C0081, https://www.peruibe.sp.gov.br/).
+# C0052 is Beto Fantinel’s Rio Grande do Sul PL 236/2022, SEI 10861-01.00/22-1 via UNALE. 11 PDFs, 781 pages including holds.
+# Rights: Lei 9.610/98 art. 8 IV excludes the texts of official acts
+# (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm). Publish the
+# legislative acts and proceedings, registration decisions, administrative
+# records and factual inventory entries. C0056 covers only Lei 1.840.
+# In C0081 release only DOM-E-013 p. 4 and DOM-E-028 p. 2.
+# In C0071 hold essays, interviews, reprints and private submissions without
+# separate grounds. Art. 7 protects independent works, including photographs,
+# maps and artwork. Where the text is factual and the image is protected,
+# publish only the registry text and link the scan. Hold identifying child
+# and health material. Preserve redactions.
+# Omit private witnesses from descriptions. Before indexing text, scans or translations, crop C0081 DOM-E-013 p. 4 to Resolução 06/2023 in the right column and DOM-E-028 p. 2 to Portaria 11/2023 in the left. Remove signature CPFs and exclude unrelated notices and candidate IDs.
+# Link mixed justifications. Keep legislative wording, closing requests and references. Exclude quoted tourism and news copy on PL 1527/2023 p. 2, the adapted UFO article on Buritama p. 9 and borrowed history and 3AF text before the final municipal proposal on PL 210/2016 p. 4.
+# C0071 mixed pages retain only registry facts, titles, dates, locations, credits and source references under art. 8 IV–VI. On these pages exclude commentary, interview wording, artwork, photos, comics, blurbs and article text even in OCR. Keep the fact of the register’s creation on p. 231 and register criteria on p. 234. Suppress personal IDs, contacts and signatures in private consents and petition sheets, especially pp. 242–245, 255, 265 and 267–321.
+# Also link the unpaginated C0051 law https://www.al.sp.gov.br/repositorio/legislacao/lei/2011/lei-14606-26.10.2011.html. The C0057 Word bill repeats PL 25 on PDF p. 7.
+# Credit: the issuing assembly, councils, foundation and gazette above,
+# named authors and the dossier team on p. 379. Mark Still Alone
+# transcriptions and translations and retain original credits.
+id: br-heritage
+kind: collection
+title: Varginha, UFO tourism and local commemorations
+holder: São Paulo and Rio Grande do Sul state assemblies, municipal councils of Barra do Garças, Buritama, São Paulo and Varginha, Fundação Cultural do Município de Varginha and Município de Peruíbe
+language: pt
+translation: true
+unit: page
+unit_total: 781
+holder_units: 8 legislative PDFs, one registration dossier and 2 gazette issues
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,31 @@
+# Liberia Civil Aviation Authority, catalogue C0415. Section 4.3 of the
+# Manual of Standards – Air Traffic Management (MOS-ATM) lists the
+# observations controllers must collect and where to send the report.
+# 1 PDF taken on 2026-12-18 (191 pages counted, 190 held).
+# LCAA standards:
+# https://lcaa.gov.lr/sites/default/files/documents/MOS-ATM.pdf
+# Rights: Liberia Intellectual Property Act 2016 §9.4(b) excludes official
+# administrative texts.
+# https://www.wipo.int/wipolex/en/legislation/details/16994
+# Scope: Hold all except printed and PDF page 165. Link the original scan
+# and transcribe only §4.3 through the Ministry of Defense instruction. Stop
+# before §4.4.
+# Credit: Liberia Civil Aviation Authority, MOS-ATM §4.3. Transcription by
+# Still Alone (changes marked).
+id: lr-aviation
+kind: collection
+title: Liberia’s air traffic rule for reporting UFOs
+holder: Liberia Civil Aviation Authority
+language: en
+translation: false
+unit: page
+unit_total: 191
+holder_units: 1 reporting rule in 1 manual
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
