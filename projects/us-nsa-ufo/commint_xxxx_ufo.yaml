@@ -1,0 +1,18 @@
+file: commint_xxxx_ufo
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/commint_xxxx_ufo.pdf
+file_sha256: 1281bdf8dd525a1fc0630f18a0c11cbbe5b445ec8964ed3c81b5005e9a9fac00
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 9af6909ec735e7a474fced7afbd438c119bc46a128d6488fbf02227f918e06eb
+    page_sha256: e20edc2c236e64fe6b0402dd0fec041b415b1df67bf95ab7ed066a3c737ed1d4
+    small_sha256: 763c8ad4d7d25daff870c68e66e029d08fbc0e04144823582da07843ad68f4bb
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 2e9983f3c3fb15cb586912d2a5f50a000dc43802fcb321399eb24215a3ec0324
+    page_sha256: 7269123569c3b565f98129f77330000c3a9e7a2eaa2269afdee16ea413d52f39
+    small_sha256: 34d2f3aee2e510a33eb299def3f1c17954cd236494819c42b893f7af8b022cf4

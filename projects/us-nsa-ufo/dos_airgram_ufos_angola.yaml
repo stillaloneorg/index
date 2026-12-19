@@ -1,0 +1,14 @@
+file: dos_airgram_ufos_angola
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/dos_airgram_ufos_angola.pdf
+file_sha256: 0c1f8a7dd2945cf67999bd061f11e1efc211f31070d82898deeff2ff72022008
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 960c542ae7611a2566ffb2b128d7b7378dd87a8cbbc2b3bce6bf5b79642c8228
+    page_sha256: 8167e3a73503cc73310aae4ea5b005c1bb7859de499f7005365cc7a9d5af09d7
+    small_sha256: 3d7002fa62f69e4bbf5dcea33220ad12acf35adcc69e0bb2d1daad6435b56c18

@@ -1,0 +1,30 @@
+file: memo_record_info_request
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/memo_record_info_request.pdf
+file_sha256: 92f24372f17ff8a9750ee33f972af157b24f8b69b719c212988cfcaa5afa7eff
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 6960dd84b49ba9dea196ff9f7132d559e169a057e28e802ed7b95f678c1cfd05
+    page_sha256: 2d0179cae609d05eb0a461ef657701fc7a036aaa82a8cd933dc712ad9eeac38b
+    small_sha256: fa7b8f2c4508c2b5f2da0db79399c8fec34809cdef34cba9f1f7836d2e7983d5
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 6c395927d62796e4ece61780ecddc780fd6cd76cd9e11e7626fc31d94f460447
+    page_sha256: fe325f6e552babe9ebe61ab8e49e49c5ea92ae37087881a1758b96e83472fbad
+    small_sha256: 04560b51af04d72cbf985d6393e811a17480bf0ff24780003a25717631e17c47
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 3a316b6f42d95030dd8522136bc339b5d14b91880bb0816225636697e5791cb2
+    page_sha256: 6ece2e7822ad6e2d35663c7b4a01e0f035035ab66be7cf551674b79c27426163
+    small_sha256: 182094fc0b06f545917c10f85ec445d7852540806795c14c41e51c58f25a0e77
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: ff8177017bd5bd7649c0dbbf570b540f385c28904b81be2221cbb742068896bf
+    page_sha256: 4f18cd2751a0903acd3031b6387fd9d561fcf989a7ce8ce97f6fc750387013c4
+    small_sha256: 847057944f3d1f201169fc71d4692d6f8853164c1954b3d8bc96263c6d717bce
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 481e58eae97248b63881fbc72ae5c2925222d21d40b8792db9216528a3e3dfa5
+    page_sha256: 9448f236ac2a183f2146784dbb27c1eb2819f3bfb8c6d329fd6ef8a90e17777f
+    small_sha256: d9d62fd13da6a292f30c3c0435dadffef929448396fed240ed17da1f8e9e9e71

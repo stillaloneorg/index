@@ -1,0 +1,18 @@
+file: dos_report_tunisian_firefall
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/dos_report_tunisian_firefall.pdf
+file_sha256: b8ef8305608e72adfc579731c99a09d25fb5797098d36b806e51109d1fdec5fd
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 2192e17f51074b6091f565805f58368152b0ff7d3f444269ea7db2c7cf0e2372
+    page_sha256: d73817b8fe7cb6836282362a973f107c44cecda02b440663c0bfa32fd8c6657a
+    small_sha256: e02126f8bbb8b3a90aea2c75e14a9c3b0e85baefc9fea23bfade83280d889b5c
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 1413b10cd39c79aba15a56bfe5aa8360b01c9b9fa82685a3ce943497999c8a14
+    page_sha256: 2acb09704912359283004cc566b8ef6288ed2d63d73f72fa4e8ea82cf9cef806
+    small_sha256: eda4a587b028d88477adf841698d5811e6941ab19b416d03159be4373dbac921

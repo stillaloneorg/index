@@ -1,0 +1,36 @@
+file: report_bibliography
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/report_bibliography.pdf
+file_sha256: 7f2edf720a4bc5eecf578fb3bb6a3156e99a7b19956e8bed444805aacf73da48
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: edcf26e6ecb560b48315d272b5c8c24656bce88695c87978df3875d766ae8d13
+    page_sha256: be1888eaf1acfd2b2a6cdadacc323f1d4a8c6fcc0932f7d08163dd93ef04e8aa
+    small_sha256: cd86564aa369c61fda4e456eb55aca43eda80daef1be11d0aaf834ce77cd5bc9
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 85f50f2470e0fde7dca46c627378468c87d999040e890ddbc60d561e8a181285
+    page_sha256: e5d57ffefb2dd4f9b65ec8b412937d00e474faafc7950483eb11c012f3b9a766
+    small_sha256: ff01401e29b875c6b9f285bb49de60479c91fe5b0e579c798cf1a960d07840fb
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 2b43b4ecaea67aad74e7460b2b187fb008cf1c9b88ac31aab908d2ab9097da64
+    page_sha256: c900980efdad7868c28168e077561be54e778d34b5639303eeece4b6747a44f3
+    small_sha256: 6f556bb482874de9aa36da29fc46fbfb05261a270d5895edb50a809c03dcba35
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 9e70ed1c420043c15e984867d977f9fa63aa617688ddd09faefbaa589f30a7b9
+    page_sha256: 57fe073571d4dd8a60508b7268f0e0d13fca7436a8f831241c44194c0e4c0ab2
+    small_sha256: ddea044ace688d186b98387107ef4a9c2a1493db9b9b7cd0849b17f192b5263a
+  - page: 9
+    scan: holder_link
+  - page: 10
+    scan: holder_link

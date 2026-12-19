@@ -1,0 +1,14 @@
+file: dos_airgram_subject_ufos_v2
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/dos_airgram_subject_ufos_v2.pdf
+file_sha256: a9101cd0743b84af1791d6981a8042e39aecbffde2d514d7abdb710f936f2360
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 620538d6a43028b79eddbf4752de49ac7d219ccabde62fa90fa50b3b5ef13871
+    page_sha256: 0621bcd62deb6686741b61500dd99d8decdd35533b5d6e1a14a76384db10e259
+    small_sha256: 70252f48951dbc5951a1e59607967b42522ca5a5f5336daac7155f1a48118961

@@ -1,0 +1,18 @@
+file: usaf_fact_sheet_95_03
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/usaf_fact_sheet_95_03.pdf
+file_sha256: a71cbca02b22233c51851bf146c93ba7109f6f9d8c6f8e290b32efeba6ed3705
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 7e174b6f9fe9867ffb04b3ae130322fa72fdbb8fa8611a74c13f9aaf4c79c460
+    page_sha256: 04f573032d766d63b7752e4c6afa24fdf6749de989771ff76d5cfbae853a340d
+    small_sha256: 620960c4f6dbe11a0e3dd733844ba3416c0449d041957fff966f25497cd38100
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 89fa34237c487e3dee52314220af54fde8075124d2a507493c9a4bf3a29c276e
+    page_sha256: a32c3c6c1961762ac9c0eb2418302e9d87c0c187cba3e736dd9a914dc77c2353
+    small_sha256: 5fd396008b75186a013711f9c99005306defa54084a9829e762f2275513c412b

@@ -1,0 +1,14 @@
+file: dos_airgram_sighting_object
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/dos_airgram_sighting_object.pdf
+file_sha256: 7e7a83470f84e680a289e4dfb830375392ce704f560ee3e961de7d3a4b4b84b8
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 0d729810010174f00ce17ede13fb301a6515c422577778f192c3f3fad65d4b56
+    page_sha256: 31c2cf64bc9f7be1ae0ae409055a73a6c1ad68ae0e625571b98d0f86d7b407dc
+    small_sha256: a30020f8a10b135e6f3c0d55febe2c77ef064094df94b34698dd97871edb637b

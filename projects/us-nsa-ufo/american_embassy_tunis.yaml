@@ -1,0 +1,14 @@
+file: american_embassy_tunis
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/american_embassy_tunis.pdf
+file_sha256: 24f71c4fd13535c27a506b3fdf5eb08467f98add6e1ea1e75bf19123a0477cd0
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 76b50caf6a76afa03b328891b938d2564daba6b48d65f986efa11d6cd2b56b4d
+    page_sha256: c4a3f86aa506f6d4d4223d1a4711d3c3c98e9fdbb8e02625586665669071ffdd
+    small_sha256: 83edd8deffe8cff168d0bafaa613feae24f14f9d16bcf366fb0d027f9fffcba7

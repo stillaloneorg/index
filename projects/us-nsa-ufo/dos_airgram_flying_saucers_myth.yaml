@@ -1,0 +1,26 @@
+file: dos_airgram_flying_saucers_myth
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/dos_airgram_flying_saucers_myth.pdf
+file_sha256: 0d78f33e22cf246629ef31972225bc3e8e6816dc2bfaca6832cc09243eb34dc1
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 3f266534132aa8f65f16044929ee84c332585f7fd19f7b307e160095ad67d550
+    page_sha256: 00b1be747a27d1def935b746a6d0005ed9d422ab73595de17a4171c7db19e0f8
+    small_sha256: 4d2b604adbe9ad220ed19098bcf5ba2e56cd661ad1ead28dd08b00b47c8cdff6
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none

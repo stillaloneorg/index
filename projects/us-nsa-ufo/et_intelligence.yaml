@@ -1,0 +1,18 @@
+file: et_intelligence
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/et_intelligence.pdf
+file_sha256: 752c6bbfd47427ee8e030559573701fb9287a624f6a7704d79aa7b4b25f7394b
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 309e169483e8c8cc2192e6db874a2e44c7d6e02fb18cbea470cb6889d6e97e31
+    page_sha256: f5114809ea969266384ad35720f177609bac9873d06113d0abf1ec7b262fb1d7
+    small_sha256: 724e4940637faf4a5fa97a16d6bd3fb7268f77105c2ad9ff85f62d1dc58c8875
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: d08b57c2062ecae39a68531923f7fb5baf12ea68210ce4c00daf360cf70e0fd9
+    page_sha256: 4687fb22ae00f9e88b9b0af11d21b9f986eacd72cdf03aee57069acaecc74879
+    small_sha256: ecc9322ddf51af1106d7c5cb482f334fd8bd6edc850b4d3966e520be2e2744c5

@@ -1,0 +1,22 @@
+file: now_you_see
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/now_you_see.pdf
+file_sha256: 9dbed22fb075c1b28659afeec75a79e9223d26496fd75d0690c3fcac30d6f2b5
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 4755b8592a53a1f1460bf52885e1dc0d356b894e12403406b2d24937d50cb442
+    page_sha256: 78df4ffc475bff9cb778afcebca327685d991b615d8e3b4b083f252b8e85a50b
+    small_sha256: e5b3321eccc2a3e4b17506434393d613ad354f6fb06b88fc44f6dbe025d268a0
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: b5731426255a02102efced48ffc9486e7a52fcc8b3e3623ed663468e9a4276fd
+    page_sha256: f6e355970736d7042b5ef4940526b6c0167e594f50280a61bd72a3d9a5229d3a
+    small_sha256: 41929ce785bda9facf17243eafba37b2e4d85bb8f620c13d017afaad3c59e69b
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: fa285915b0471869f2017726af1d750bb0aa77392e53f8e219c3af4e6c9a17b5
+    page_sha256: fe81f8267e9315f01e67469570e85f3d5ff5d87c5ea161a2cda475d4158ff757
+    small_sha256: a55d4394e2999cb398c25e10b3d784aa7f46f7f1a23716ece6a37ca27d07f501

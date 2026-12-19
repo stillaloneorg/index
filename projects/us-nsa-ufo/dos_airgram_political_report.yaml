@@ -1,0 +1,14 @@
+file: dos_airgram_political_report
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/dos_airgram_political_report.pdf
+file_sha256: c706d9af3dda339fbf4adc2b4da05d619d28f6757e1bdada9fa96a8be8f58bce
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: e833ab164614e206863d67fa05949696a0462a8d3ed6abcee7768c809529e248
+    page_sha256: 5bda13143bc42b15b9ef9e0edafacf9dea4e212b7a2e3be2c508f636f76d55df
+    small_sha256: c83ec98b5e1b58d0000262f05060fe1a0c377f332a8c629cf6b73f0628ae0cf0

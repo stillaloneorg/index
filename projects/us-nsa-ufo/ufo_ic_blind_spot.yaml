@@ -1,0 +1,32 @@
+file: ufo_ic_blind_spot
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/ufo_ic_blind_spot.pdf
+file_sha256: 392536fe896ca59a16ec1a9f58711e356b147e1334587873bfb545fbabe71500
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 8f08d2702c1dc889598e4c0090bdf8650df18d961be6f2c4563d63f813e7b44f
+    page_sha256: 243fb1e652ab2419543d87abc2b595d6b12528e1a8f753c041f1488d186503a1
+    small_sha256: 0014587c45de61c6f6c4a796a20e8dd4dc526c26d6bee4d63143d5884598fffd
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
