@@ -1,0 +1,17 @@
+file: C0145-1258
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-1308-20102020.pdf
+file_sha256: 0c46b778d2dec3cb548e89893c23a3ac6e241a4a8313b8166a5270ec2b422760
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 032c67c7d029866747827a9c6d8dbb2732b2569f8ff0aee26495b46121b123d4
+    page_sha256: 971ecf50da26dd329f2a4211664763fa7b9e80593cd5b0d59a2da3b0b46aec0a
+    small_sha256: 7faa46510f57b8c47838c15045d4178625f783083d2112d07c42b50c9a2b9928

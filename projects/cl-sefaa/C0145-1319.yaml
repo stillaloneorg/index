@@ -1,0 +1,13 @@
+file: C0145-1319
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-N%C2%B0-1197.pdf
+file_sha256: e8d5d7996fa52905bc144e4894bb675f97d16bd8d16cd9ef48fa89ad7ccbe662
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 8297da6a4ec8ccb11abcc3876e25d928ad6062278b5bbf2b05892df5da42e7b4
+    page_sha256: 33cd98d70f13a0afb1e96fe56f5a70c66f0e2315822ddf8af6b091b7f057b743
+    small_sha256: a3aba1fe6acc0d1538e7767fcbd3b79392e263c8d7e5c85ffa452b06a5362c48

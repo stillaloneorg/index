@@ -1,0 +1,13 @@
+file: C0145-1405
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-No-1094-21042020.pdf
+file_sha256: c6d3f0fbb806ac25aa83f5d269d88a24a57ad0b9dc777bd10fe54a97fbc51589
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 946f454620d2da4b5f1a9cd565c30eb19a28001102fc331eb5d8c197316dc1fe
+    page_sha256: 52baf42e3c235cc9cc0edabb1609ddda65db191df0ee8554c0e850872d2be0eb
+    small_sha256: 01659cbbaba984565894fa68b1c83cda29648096b54e9b51c6fe2874b56a01b5

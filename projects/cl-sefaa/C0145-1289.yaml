@@ -1,0 +1,29 @@
+file: C0145-1289
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-510-31122014.pdf
+file_sha256: 56f1d05df32aacf49c0f8487e0795507964e0580f3e7ee346e15d1baf2d10222
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 33ec7a1c4543abb4fd7169bfa45c05f167e802640db7499b3094340ae9958ace
+    page_sha256: 9de632e7ee77e570d11db3230c5c14550194a074a1dda53a1ec12352ff13e0cc
+    small_sha256: 956549ef9d6672c9c9baf748936f9563eb71bc046ffcbd53409de90fc7b6c0ea
+  - page: 5
+    scan: holder_link
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ab9b71f0a07825f9bff1fcd095acce01432f045066b63f587eac7f00b4699bf6
+    page_sha256: 76a2f40208aafd381992829f731931a61999aa5cc2e098a7b386e88f3b0ba28a
+    small_sha256: 58ad1ff00f55dd52832d133072b2ea2d94a0caf7444be2e69bf68ccb6f3cb316
+  - page: 7
+    scan: holder_link
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: dbf3d1c48ad682c99bc9f95563cc68551310ba87d6aef524d9dddbb89a098ba9
+    page_sha256: b23676f0290f34140689244f6c49a2ed2089ee9c3a55e87bebbd4eee3c8d0617
+    small_sha256: 321ae473087071442bd8020eff866132319280fa4c936421c434e553111af669

@@ -1,0 +1,31 @@
+file: C0145-1281
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-1304-14102020.pdf
+file_sha256: 752b0bce3062db8533df72f2bd13b5292bd53a13c8174aeba2148f061b2ed929
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 3d35c45062beba19a1ff2bd9f174c1bbc839f47a1149a74919387484add54ff7
+    page_sha256: 3e9c1d6e5dd92ef645ca26359a503b874cd30c329bac9d888e871fa6a9b02656
+    small_sha256: 99840cd5f1f33a531729b98f0d4c912f21dba9d7f195ffe4945ebbb19c10087b
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9
+    scan: holder_link
+  - page: 10 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 9985a1cb8a9aa6c4432b96589b852b175a417b8bcc1aae00bdd4bd02edcd517e
+    page_sha256: 3780b39ef0d8863a0b14af044f3ca11685e703ff182abb6da386d74cd2a5515f
+    small_sha256: 6413dc5018b8c336ba83da7543c7c896ee5f0842c7fead955e82cbd776d3f864

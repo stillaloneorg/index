@@ -1,0 +1,15 @@
+file: C0145-1232
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-1434-28012021.pdf
+file_sha256: 71d0153c1177e4f81b2b8d8a24d4009481cff31c6782409c7beac0ab7492aecd
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 04cc64a5e54edce68f9c77345422b186483f9471965e57b65d5e7d60b6d5ec40
+    page_sha256: dbd2809904db6fb8fe538b754a211b090e090b362bda620714830b7af61c8042
+    small_sha256: cd37dad68a35c42604e90d089c24998065af1a80dd354cfd16232e35cf110cad
