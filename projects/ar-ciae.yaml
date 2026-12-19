@@ -1,0 +1,32 @@
+# Centro de Identificación Aeroespacial (CIAE) of the Fuerza Aérea Argentina,
+# catalogue C0002. The CIAE's (until 2019 CEFAE's) published annual reports
+# 2015-2025, its 2019 case-resolution report, its list of members and
+# advisers (August 2026) and its "comentarios de nuestros testigos" sheet:
+# 13 PDFs taken on 2026-12-18 from the attachments of
+# https://www.argentina.gob.ar/fuerzaaerea/centro-de-identificacion-aeroespacial,
+# 1,189 pages counted.
+# Rights: content published on argentina.gob.ar is licensed CC BY 4.0
+# (https://www.argentina.gob.ar/terminos-y-condiciones) and public
+# information is reusable under Ley 27.275 art. 2. Scope is these 13 files;
+# external media linked from the activity logs are separate works and are
+# not taken. Every page is `text: publish`, `scan: shown`.
+# Credit: Fuerza Aérea Argentina, Centro de Identificación Aeroespacial
+# (CIAE), CC BY 4.0; transcription and translation by Still Alone (changes
+# marked).
+id: ar-ciae
+kind: collection
+title: Argentine Air Force sighting reports (CIAE)
+holder: Fuerza Aérea Argentina, Centro de Identificación Aeroespacial
+language: es
+translation: true
+unit: page
+unit_total: 1189
+holder_units: 13 published reports and attachments
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
