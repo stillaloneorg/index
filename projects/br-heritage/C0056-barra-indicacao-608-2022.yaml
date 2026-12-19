@@ -1,0 +1,17 @@
+file: C0056-barra-indicacao-608-2022
+holder_url: https://sapl.barradogarcas.mt.leg.br/media/sapl/public/materialegislativa/2022/885/indicacao_608-22_-_pedro.pdf
+file_sha256: 637f96a7a40371394329bd99dc984621a7ad6de9f6925bbe0468d1aab11671a3
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: c49baad9994151384de234c375fc952f30fbd1ddc3d9bab5a859ecd86c7e1d62
+    page_sha256: c329aaa2bd4cc843e68806bfed087c3a82da2bf397fa5015ada848d4667d4430
+    small_sha256: b9b8dd43af87c362b036098e2b46298ba6b8f835602912768dbc9737704776d3
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 8c7bd793caf09d00cc1e87eabc20fad70d835be397bd69cf8a6da5157f278e07
+    page_sha256: d69758330e66346b68824fd533dc517abe53b31fdb55fee6dad61ebcfe0897c3
+    small_sha256: 3b45d587a240b17561655c5ced364b80d1e4dab1a66e4033d2589bf0268c6dd4
+  - page: 3
+    scan: holder_link
