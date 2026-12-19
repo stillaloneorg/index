@@ -1,0 +1,31 @@
+file: 733667-001-004
+holder_url: https://catalog.archives.gov/id/733667
+file_sha256: 5278a72a7527ca8bd4294172ab4cb6a7dd255347d1e61998ea2e52eebfa464c2
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 5e1f41496cd709acfb0c8cbfd3287d434c415c3b272b68f2eb0f691282a8fe24
+    page_sha256: 5823b5ca30596c674ff3ffb2ce70abc1a9155a974a6cce21c1515e09204a153c
+    small_sha256: 7e4bb4675d33e33e5f87c0724f2f9ee8dddfcef8d937a49a2143f6a7089ee5c0
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: e5132e58be4d4c52facc055739885e43e0c5fc12ae307a9ddb5add139da16d47
+    page_sha256: 53c383a693fc8cbefe41c2f49e6a5cdec4e93a52322090569e43ca6a4bf375fc
+    small_sha256: ac46c504ea1a769e143193b842109460df10d0237c03fa98ebe7925339f2d014
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: cf15d4ef739084eb50e87f21ef4b7eadb51b249e69e41ad782ecc61576970711
+    page_sha256: fa01ef3f014a05f15edbeed96c1db6a54cf7b7c191c39b0b241355fd403fbdfa
+    small_sha256: 0bd81208537a1f96d06a1e281a64a0b5bafdd529ff0ce954af2e8d0425f50ef3
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: a481c49a767ae7b7d9e0fa38cc20143556cdfc62fcd54908499629a1022fcbc6
+    page_sha256: 04cb4d4b92f00e48b2c5c22ac4850dbe6ed92d65c0acfe89c6a79c65c5f8e23f
+    small_sha256: 6a36d8a1bbbd5358078eb99044f39430bb5983c2f67aceb313a522009ff48c7b
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 710919ec5566130aa01e312ed7bfde8be146d42f16dd30c5bee03ee788de0f1e
+    page_sha256: 62f7cb10a9db8dc9ed51e34ec955f5d8a1166c9a51d54cd85c991e6e7549898b
+    small_sha256: cdbbced521ed58f1feae6b1e4379192ab84263b7887a0ff0a9fada45bfde6cb3
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 6a436ec00cd383ba958f66049dfbdf169ab816f684b9fd2ba339d4ebb7847382
+    page_sha256: e25e962ff7bfa4a87d212b64f44a506632cf82f05245be503c72dc560f0a06dc
+    small_sha256: 536b95650f1a371c5d6d774aae7d7e925f0edde0d4952feb7f0066a686d2b627
