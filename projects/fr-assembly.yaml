@@ -4,21 +4,33 @@
 # https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE66367.pdf
 # Rights: Assembly terms for faithful reproduction of public parliamentary
 # documents at https://www.assemblee-nationale.fr/dyn/info-site
-# Show both pages intact, free of charge. No commercial, advertising or
+# Show both Assembly pages intact, free of charge. No commercial, advertising or
 # promotional use. Keep the original separate from any transcription.
 # Mark any future translation unofficial.
 # Credit: Assemblée nationale, Michel Bouvard and the Ministry of Higher
 # Education and Research. Link the original exchange at
 # https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE66367
+# Sénat, 13 June 1980, oral question 2631 on UFO reports and GEPAN.
+# Complete sitting retrieved on 2026-12-19, 31 pages. Two PDFs, 33 pages.
+# Show PDF pp. 1 and 16–17 intact (printed pp. 2712–2713 for the exchange).
+# Page 1 contains the explicit contents entry for the UFO question, pointing
+# to printed p. 2712. Transcribe just the entry and exchange. Hold pp. 2–15
+# and 18–31 as outside the selection.
+# Rights: https://www.senat.fr/mentions-legales.html
+# Distribute free and unaltered. Credit www.senat.fr, Sénat, sitting and
+# question above, Francis Palmero and Industry Minister André Giraud.
+# Notify the webmaster before linking. Label the noncommercial source
+# link “sur le site du Sénat” and point to the complete sitting:
+# https://www.senat.fr/comptes-rendus-seances/5eme/pdf/1980/06/s19800613_2697_2727.pdf
 id: fr-assembly
 kind: collection
-title: France’s National Assembly asks about sightings
-holder: Assemblée nationale
+title: French parliamentary questions on UFO reports and investigations
+holder: Assemblée nationale and Sénat
 language: fr
 translation: false
 unit: page
-unit_total: 2
-holder_units: 1 written question and ministerial reply
+unit_total: 33
+holder_units: 1 written exchange and 1 Senate sitting
 famous_cases: []
 state: draft
 gate:

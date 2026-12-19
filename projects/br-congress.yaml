@@ -5,7 +5,12 @@
 # record (63 pages). Senado Federal (C0084), the request for the 24 June
 # 2022 special session, its printed edition and eight guest presentations
 # from https://www25.senado.leg.br/web/atividade/materias/-/materia/152222
-# (292 pages including the 73rd special session transcript 25017). 21 PDFs, 355 pages counted, including holds.
+# (292 pages including the 73rd special session transcript 25017).
+# Added 2026-12-19 from https://legis.senado.leg.br/escriba-servicosweb/reuniao/pdf/14943
+# (28 pages). 22 PDFs, 383 pages counted, including holds.
+# In the 8 September 2026 committee record retain only Ulf Bogdawa's
+# comparison of early drones to flying saucers on p. 16. Credit the speaker
+# and Senado Federal. The rest of the drone hearing is outside scope.
 # Rights: Lei 9.610/98 art. 8 IV excludes the texts of official acts
 # (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm). Apply this to
 # formal requests, procedural papers and official proceedings.
@@ -29,8 +34,8 @@ holder: Câmara dos Deputados and Senado Federal
 language: pt
 translation: true
 unit: page
-unit_total: 355
-holder_units: 10 Chamber records and 11 Senate files including the special session transcript
+unit_total: 383
+holder_units: 10 Chamber records and 12 Senate files including the special session and drone hearing transcripts
 famous_cases: []
 state: draft
 gate:

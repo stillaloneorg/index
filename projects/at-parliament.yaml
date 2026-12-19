@@ -1,0 +1,28 @@
+# Austrian Parliament, Nationalrat, XX. GP, 134th sitting, 8 July 1998.
+# One complete stenographic record retrieved on 2026-12-19, 189 PDF pages.
+# https://www.parlament.gv.at/dokument/XX/NRSITZ/134/fname_114257.pdf
+# Show PDF pp. 115 and 117 (printed pp. 113 and 115). Transcribe Karl
+# Maitz on interception and identification and Herbert Scheibner's reply
+# about the Draken. Hold all other pages as outside this selection.
+# Rights: Parliament designates Nationalrat stenographic records as free
+# works. CC BY 4.0 applies to the search and API results.
+# https://www.parlament.gv.at/recherchieren/open-data/daten-und-lizenz/stenographische-protkolle/index.html
+# Credit: Parlament Österreich, Nationalrat, sitting and speakers above.
+# Identify Still Alone's transcription and translation separately.
+id: at-parliament
+kind: collection
+title: Austria’s Nationalrat on Draken interceptions
+holder: Parlament Österreich, Nationalrat
+language: de
+translation: true
+unit: page
+unit_total: 189
+holder_units: 1 Nationalrat sitting
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
