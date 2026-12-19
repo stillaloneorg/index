@@ -1,0 +1,15 @@
+file: C0006-senadoer-50015
+holder_url: https://www.senadoer.gob.ar/descargas/50015
+file_sha256: dc86c0552b85d8f95bbaedc80dabffd8b1b8f760c0cf14c8365eb7e8bfd1edb4
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 3d8b6d7b615bea6c631cf74db1cb121e75ab13ecfdf42f8e930effbc62e384bd
+    page_sha256: 12102b9b554e8b5cff8a70129dc1b0e9a9c70653f6ae654d48e91bd03be60c2b
+    small_sha256: 7f16dffa3db901af277fedb907df569672067e200cc96815220b29dde2466f3e
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: c2ee39811b61679f107e1d8e87cc3bc3ca3590e91626ec981456f498115e538c
+    page_sha256: 514d7efcd9cc591a0b24a95c68ed6a92c840d73b55eaa8c5819bfd92a114330f
+    small_sha256: 0fecfa7df302363a3279ea173dfec5d8d420e78af2cb51a3a015281eb0f503fa

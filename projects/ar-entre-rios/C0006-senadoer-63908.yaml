@@ -1,0 +1,15 @@
+file: C0006-senadoer-63908
+holder_url: https://www.senadoer.gob.ar/descargas/63908
+file_sha256: b0b102ebc8ce30a97c33bc0d36b6dfa871d1fe495aef84afba9e9f258778b7bd
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ead7635e2f7b157060eba9452cf3649b954084b2dc349226c202cff8f98090c3
+    page_sha256: fc9689725f8e6547b8110e5697e3ab69fcb38164c7041db313449807ec29362a
+    small_sha256: 17bde556b6936c4587b2f52c9ad0cd8268bb818b9748bbe1b4389a26f92ddf0d
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 495bb4ba57baaf3e8148a5db8c2a5f779d85b15eb7fdbf4b3f7dc9bdbbe8f486
+    page_sha256: a0557be0682c558db0a6905da754c88c6bdf0d614a2bbed1a6be95400856f132
+    small_sha256: caa8e48d2f7716fc137f971299f2f65f04512c66e0c95cb6687a89dd1fc2e7f4
