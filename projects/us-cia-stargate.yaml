@@ -1,0 +1,46 @@
+# CIA Electronic Reading Room, Star Gate remote viewing program. Fred's C36a
+# decision of 2026-12-19 includes the full program, regardless of UFO content.
+# CIA describes the joint CIA, DIA and Army release and its CREST provenance at
+# https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers/
+# https://www.cia.gov/stories/story/cia-posts-more-than-12-million-pages-of-crest-records-online/
+# Sources are the original PDFs in https://archive.org/details/stargatefiles
+# (12,065 records, 89,461 images) and https://archive.org/details/ciareadingroom
+# (365 supplements and two transfer records, 3,103 images). Gross catalogue
+# counts include held pages. The 31 topical additions stay in us-cia-ufo.
+# Rights checked 2026-12-19. In the US, official-duty federal employee works
+# are public domain under 17 USC 101 and 105(a), subject to statutory exceptions.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.usa.gov/government-copyright
+# Underlying rights survive translation or inclusion in a federal compilation.
+# https://www.law.cornell.edu/uscode/text/17/103
+# CIA's site notice applies only to CIA.gov. Check authorship on mirrored copies.
+# https://www.cia.gov/site-policies/
+# Publish federal reports, tasking, session notes, drawings and administration
+# as released. Preserve redactions. Hold private letters, personal contact data,
+# press, third-party publications and unlicensed contractor or foreign material.
+# Retain separable federal text on mixed pages with scan: holder_link.
+# The 1,223 preliminary holds cover identified third-party material, including
+# Nature 251(5476) and the Chinese Journal of Somatic Science. Retain DIA cover
+# forms. On CIA-RDP96-00789R000401020003-2 p. 2 publish only the President's
+# statement and link the scan. No relevance holds. Confirm ranges at ingest.
+# Credit the originating office, author and photographer, record ID, date and
+# page. Released by CIA, Star Gate collection, via Internet Archive. Credit
+# Still Alone for transcription. No agency endorsement implied.
+id: us-cia-stargate
+kind: collection
+title: Star Gate remote viewing program records
+holder: Central Intelligence Agency
+language: en
+translation: false
+unit: page
+unit_total: 92564
+holder_units: 12065 Star Gate PDFs and 367 additional CIA Reading Room PDFs
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
