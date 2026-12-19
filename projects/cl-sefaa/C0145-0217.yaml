@@ -1,0 +1,35 @@
+file: C0145-0217
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/08/CASO-N%C2%B0-2061-05022025.pdf
+file_sha256: 29b341efc45ff2e6b16270c0f5074d899d1cdd750789ad3a1aa75a3f84199858
+page_count: 12
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 21aba30d77077139a573aacbe425a635d66bc3f14694877f83b70032aa352261
+    page_sha256: 6d1f88ce881fd57a6320bfbdea837da5bec8414286d0716d289c74e3627df6e8
+    small_sha256: e6c372ae855a532ccfcfbb9b188f45dff0d5a270e34abd921f8526b6977d6f63
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 1facb6a93392aaf86ae0c48a5e9356ee0c123eeac41788930964e212465b0c3f
+    page_sha256: ebdee7db20e01907d3b0d655329aea4580a28bb5637646f878034f18d41605ac
+    small_sha256: 350535f4aac89126745c3b3bd84c8921ecc816788f3935bf3d8ab5976f58fbb8
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9
+    scan: holder_link
+  - page: 10
+    scan: holder_link
+  - page: 11
+    scan: holder_link
+  - page: 12
+    scan: holder_link

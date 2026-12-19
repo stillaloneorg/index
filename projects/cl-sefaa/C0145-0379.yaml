@@ -1,0 +1,19 @@
+file: C0145-0379
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2024/08/CASO-N%C2%B0-1984-23042024-1.pdf
+file_sha256: 748e143a513de66188c592eb7dfb134ca984e541f215d4fc028426581763c2c1
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: f2a37a83ecad0fd89db14d8992c92953971a3df9e156e002630377d4d27a7338
+    page_sha256: 887f635aa0fc4e57ae24fe8e7aa90ee3875fd1580b0d669385f1e79bfd2cf818
+    small_sha256: 5a16fe96a619312c5ba5cf236b8ce6d72479ef8881a182e208e4d5fc64a1af7a
