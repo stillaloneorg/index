@@ -1,0 +1,15 @@
+file: C0006-senadoer-57571
+holder_url: https://www.senadoer.gob.ar/descargas/57571
+file_sha256: 1d565ece81ca81e6153830274f01c366cc1ca66bce21b36ce709f77be6f5ec99
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d6681112943f46437f6e0485fca3f87e6688f1d2ee3bd2e1f0a55ed727176197
+    page_sha256: 162af5a85d33f6e63cf4d53b9cf6d7911e72b9871400ffcaf609436f5bffe484
+    small_sha256: bae01d3beda327c55eb568d00db82ca8a5198cd957eeed0367e67db9fb94c489
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5aedc4f6c7c47927c812a5e8b7594cb62aa395871ec0b8f8edd6b833f2241c38
+    page_sha256: 162b96ece4dcf99e9e56786955c1c15aa68272f8260134098349bb79207a2bb7
+    small_sha256: 79f3472fc987c0afb96e4ef2e7f25f71a89b480aca5311caabc4c4fdb4c6a0c7

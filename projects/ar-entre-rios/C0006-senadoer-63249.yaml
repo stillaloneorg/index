@@ -1,0 +1,19 @@
+file: C0006-senadoer-63249
+holder_url: https://www.senadoer.gob.ar/descargas/63249
+file_sha256: 8d8ea3f63bc9a9d5c48caffa855f11d48297c19849c687ef1157f8427eaf6679
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 2ceb6e5a4e755c7f3d231778da3c326abf117fd8bf45a4210001b41d87226ec3
+    page_sha256: 41ad5c12233f066f5f627ae9fc209eb100a3a7924a31b80a255423f188ab698f
+    small_sha256: a461109a3e39396d04a0b956ddd093f3ddc121852e675e5f563d5e7e9553f444
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: a9a452a327c4c0251cadc6360550662fffe7327125a4a05e48113a89df0cbc8f
+    page_sha256: fa34e9f4127ae02e28bca035909ba48bf0cc7fc24d9cc2865b04b6a1defc827f
+    small_sha256: c0184c6ed8806d55a30a31ea0144f17817e2f23932b9ac3f9911ed83081e74e3
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 50854fae26b1e388db9be4497793408de369dbdcf99e9d665f32dba3d6835921
+    page_sha256: d6c1f09d29a73416c8e3e16186042d26ad034126afad7159fae76ef268055e51
+    small_sha256: 6516ff2d9a48afd03dedf1259beda01b62ccccf3da371f4ed788fbde1c692fa4
