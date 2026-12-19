@@ -1,6 +1,6 @@
 # Operation UAP23 and military sighting logs (A-2023-00696). See
 # inventories/ca-dnd-op-uap23.tsv.
-# 1 source file, 84 pages, 0 held and 40 text-only. Page positions start at 1.
+# 1 source file, 84 pages, 1 held and 57 text-only. Page positions start at 1.
 # DND search order of 12 February 2023, briefing and sighting reports, via The Canada Report.
 # Request covered 1940 through July 2023. Source (T-U6-3)
 # https://www.thecanadareport.ca/canada-military-ufo-uap-records/ 1 PDF, 84 physical pages
@@ -25,6 +25,10 @@
 # A-2023-00696.pdf · Use DND dispatch and routing fields, dispositions and attributable military
 # material. Remove outside mail, media queries, personal contact blocks and contractor forms
 # without independent authority.
+# English and French correspondence (25–26). No new translations under this permission.
+# Hold the Quinte News clipping on 41. Omit direct numbers on 45 and 51–52, CAF
+# insignia on 47 and 69–83 and outside illustrations. On Serco forms 22–24 use only
+# independently stated incident facts, excluding the forms and their wording.
 # Withhold press, private correspondence, third-party publications and personal contacts from
 # all outputs. Preserve redactions. On linked pages publish only cleared text or independent
 # facts. Never expose a contact-bearing source. Blank checks mean review remains open.
@@ -32,8 +36,8 @@ id: ca-dnd-op-uap23
 kind: collection
 title: "Operation UAP23 and military sighting logs (A-2023-00696)"
 holder: "Department of National Defence"
-language: "en"
-translation: false
+language: "mul"
+translation: true
 unit: page
 unit_total: 84
 holder_units: "One ATI release package (84 PDF pages, 82 reported disclosed)"

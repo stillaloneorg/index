@@ -1,5 +1,5 @@
 # NRC sighting reports and sky observation correspondence. See inventories/ca-nrc-sightings.tsv.
-# 5 source files, 531 pages, 22 held and 64 text-only. Page positions start at 1.
+# 5 source files, 531 pages, 40 held and 97 text-only. Page positions start at 1.
 # 1992 main and supplement, 1994 and 1995 via AFU, Chris Rutkowski collection. AI-2025-15 is a
 # copy of A-2023-46 via The Canada Report.
 # Rights: Credit full title, public agency, date, page and URL. Use accurate unchanged portions
@@ -9,12 +9,20 @@
 # https://www.canada.ca/en/canadian-heritage/services/crown-copyright-request.html
 # https://www.nrc.canada.ca/en/corporate/transparency/terms-conditions
 # https://www.copyright.gov/title17/92chap1.html#105
-# Retain NRC and RCMP reporting. Exclude the added 1994 and 1995 indexes, Usenet messages,
+# Retain NRC and RCMP reporting. Exclude the added 1994 and 1995 indexes, Usenet commentary,
 # Reuters and outside contributions. In the access file keep staff text and blank form labels,
 # isolate witness material, and check the ODNI excerpt against us-uap-reports.
 # AI-2025-15-Copy-of-A-2023-46-Release-Package.pdf · Private letter, mailing-list footer and
 # press extracts. Keep staff monitoring headers, official replies, form fields and US report
 # pages 45–49. Suppress external contributions and contact blocks.
+# English and French, including French operational messages (1994, 97 and 183).
+# Extract police questions, form labels and incident facts separately from witness
+# answers and sketches. The 1992 supplement adds outside summaries and a private
+# Dauphin narrative. Exclude private submissions in the later composites as well.
+# On 1994 pp. 40–41 and 1995 p. 55 preserve identifiable military report content
+# apart from the Usenet wrapper. Suppress the direct contact on 1994 p. 42.
+# AI-2025-15 · Page 50 attributes the photos on 51–54 to an acquaintance.
+# Keep NRC analysis on 50 and 55. Exclude the four photographs.
 # Withhold press, private correspondence, third-party publications and personal contacts from
 # all outputs. Preserve redactions. On linked pages publish only cleared text or independent
 # facts. Never expose a contact-bearing source. Blank checks mean review remains open.
@@ -22,8 +30,8 @@ id: ca-nrc-sightings
 kind: collection
 title: "NRC sighting reports and sky observation correspondence"
 holder: "National Research Council Canada"
-language: "en"
-translation: false
+language: "mul"
+translation: true
 unit: page
 unit_total: 531
 holder_units: "Four annual and supplementary composites and one access release"

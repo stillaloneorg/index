@@ -1,5 +1,5 @@
 # Transport Canada UFO and UAP referrals (2008–2024). See inventories/ca-tc-uap-referrals.tsv.
-# 1 source file, 154 pages, 0 held and 51 text-only. Page positions start at 1.
+# 1 source file, 154 pages, 1 held and 75 text-only. Page positions start at 1.
 # Aviation Operations Centre reports and CADORS referrals, September 2008 to February 2024. The
 # Canada Report hosts the ATI attachment. Source (T-U6-2)
 # https://www.thecanadareport.ca/transport-canada-ufo-reports/ 1 PDF, 154 physical pages
@@ -23,6 +23,14 @@
 # affiliation or endorsement.
 # A-2023-00619-Release-Package.pdf · Separate Transport Canada and RCMP summaries from NAV
 # CANADA, airline and witness submissions. Exclude individual signatures and contacts.
+# English and French reports (e.g. 69–70). No new translations under this grant.
+# Keep routing and incident facts apart from incoming mail and NAV CANADA report
+# continuations. Omit private narrative on 87, 89–90, 93, 95, 106, 115, 117 and 129.
+# Page 90 contains only the continuation of a witness account. Exclude personal
+# addresses and direct contacts in email chains. Public operations lines are institutional.
+# FAA notices on 119, 121, 123, 140 and 153–154 · US official-duty work only under
+# 17 USC §§101 and 105(a) in the US. Exclude outside contributions.
+# https://www.copyright.gov/title17/92chap1.html#105
 # Withhold press, private correspondence, third-party publications and personal contacts from
 # all outputs. Preserve redactions. On linked pages publish only cleared text or independent
 # facts. Never expose a contact-bearing source. Blank checks mean review remains open.
@@ -30,8 +38,8 @@ id: ca-tc-uap-referrals
 kind: collection
 title: "Transport Canada UFO and UAP referrals (2008–2024)"
 holder: "Transport Canada"
-language: "en"
-translation: false
+language: "mul"
+translation: true
 unit: page
 unit_total: 154
 holder_units: "One ATI release package (A-2023-00619)"

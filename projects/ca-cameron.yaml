@@ -1,6 +1,6 @@
 # Canadian UFO records in the Grant Cameron papers, including Magnet and Second Storey. See
 # inventories/ca-cameron.tsv.
-# 29 source files, 752 pages, 163 held and 18 text-only. Page positions start at 1.
+# 29 source files, 752 pages, 239 held and 34 text-only. Page positions start at 1.
 # Preserve AFU spelling, spacing and sequence in file keys. The holder compiled papers from
 # several creators. Attribute the underlying works individually. Check US naval Project Magnet
 # material separately from Canadian Transport records.
@@ -19,8 +19,8 @@
 # Canadian Embassy correspondence.pdf · Exclude private recipient contact fields from archive
 # replies.
 # Project Magnet Gov Files 1.pdf · Extract the response without the direct contact field.
-# Project Magnet Gov Files 2.pdf · Exclude incoming mail. Preserve agency referral on 7 and
-# check requester details on replies.
+# Project Magnet Gov Files 2.pdf · Exclude incoming mail. Keep the official referral on 7 and
+# omit private contact details.
 # Project Magnet Gov Files 3.pdf · Incoming requests, enclosed private accounts or association
 # material. Keep departmental replies and routing sheets.
 # Project Magnet Gov Files 4.pdf · Incoming requests, enclosed private accounts or association
@@ -29,7 +29,7 @@
 # translated request. Keep agency responses and routing slips.
 # Project Magnet Gov Files 6.pdf · Incoming requests include student letters. Suppress private
 # addresses and school identifiers.
-# Project Magnet Gov Files 7.pdf · Private inquiries on 1 and 3. Retain departmental responses
+# Project Magnet Gov Files 7.pdf · Exclude private mail and postcards. Keep replies
 # and parliamentary business.
 # Project Magnet Material 2.pdf · Book extract and private inquiry. Keep agency letters without
 # home addresses.
@@ -46,6 +46,20 @@
 # Project Magnet Official Status 1.pdf · Private correspondence, email and later commentary.
 # Keep memorandum passages, the archive return form on 21 and agency replies. Remove contact
 # fields.
+# English and French, including departmental replies in Gov Files 3. No new translations
+# of Crown text under the copying permission. For Commons proceedings (e.g. Flying Saucer
+# Observatory  2, 17–20) use accurate unofficial non-commercial excerpts per the Speaker.
+# https://apps.ourcommons.ca/en/important-notices
+# Canadian Government Documents 1–5 · Separate private requests, NICAP mail, Sentinel
+# and news clippings from official replies. Keep forwarding endorsements on 1 pp. 12–13
+# and the departmental reply on 2 p. 9. Omit residential addresses on 5 pp. 18–19.
+# Canadian Embassy correspondence · Private Smith letters on 7 and 21 and Bray letter
+# on 24. Project Magnet Material 2 · Private notes on 1, 9–12 and 18–19, letter on 14–15.
+# Exclude Bray’s note in MTerial 1 p. 1. Suppress direct numbers on Material 2 p. 21.
+# Official status 2 p. 11 starts the web article.
+# Flying Saucer Observatory 1 · Press on 11–12. Use only facts from the handwritten
+# notes on 9 and official text apart from the caption on 24. In volume 2 exclude the
+# private note on 9 and the Globe article on 15–16. Use only the quoted official text on 1.
 # Withhold press, private correspondence, third-party publications and personal contacts from
 # all outputs. Preserve redactions. On linked pages publish only cleared text or independent
 # facts. Never expose a contact-bearing source. Blank checks mean review remains open.
@@ -53,8 +67,8 @@ id: ca-cameron
 kind: collection
 title: "Canadian UFO records in the Grant Cameron papers, including Magnet and Second Storey"
 holder: "Archives for the Unexplained (AFU), Grant Cameron collection"
-language: "en"
-translation: false
+language: "mul"
+translation: true
 unit: page
 unit_total: 752
 holder_units: "29 PDFs from four Cameron groups at AFU"
