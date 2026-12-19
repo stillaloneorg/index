@@ -1,0 +1,34 @@
+# UFO files (National Archives of Australia), catalogue C0019: 80 digitised
+# Commonwealth files (RAAF, Department of Air, Department of Defence,
+# Department of Transport and others; series such as A703 580/1/1, A9755,
+# B5758 and E1327), 10,781 pages counted. Taken on 2026-12-18 from The Black
+# Vault's mirror of NAA RecordSearch scans
+# (https://www.theblackvault.com/documentarchive/australian-ufo-documents/);
+# each file name keeps its NAA series, control symbol and item barcode.
+# RecordSearch answers automated requests with a bot check.
+# Rights (Fred, 2026-12-19, C8a): Commonwealth works made before 1 January
+# 1976 are out of copyright (Copyright Act 1968 as amended in 2019; NAA:
+# https://www.naa.gov.au/help-your-research/using-collection/copyright).
+# Pages dated 1975 or earlier are published as released; pages made later are
+# listed `scan: holder_link`, `text: held` until NAA answers request
+# au-2026-001. Each page is dated from the years its scan's text shows, an
+# undated page from its dated neighbours (about 8,800 pages open, 2,000 held
+# [estimated]). Credit: National Archives of Australia, with each file's series,
+# control symbol and barcode.
+id: au-naa-ufo
+kind: collection
+title: UFO files (National Archives of Australia)
+holder: National Archives of Australia
+language: en
+translation: false
+unit: page
+unit_total: 10781
+holder_units: 80 digitised files in RecordSearch
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
