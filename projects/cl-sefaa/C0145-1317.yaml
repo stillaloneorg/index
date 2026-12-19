@@ -1,0 +1,13 @@
+file: C0145-1317
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-N%C2%B0-1157-20072020-1.pdf
+file_sha256: 53847adda24abe9c81d2ee922a5829f0d1c6ea8a71a676cf55924b81919d45d1
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 04a042bcfe2684a6ac5b38e4dc0eac8a7cfe51e89d2ce19a804c1fabb2510543
+    page_sha256: 24100f78e14ccd11b84e4a77d3fae0102586e2b3ccbc6c4f2f9c8a5c99638197
+    small_sha256: 56c90f77e2d409d7d27ecbaa73e39d21176043f963221a80f164898cf5fb7ece

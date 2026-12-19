@@ -1,0 +1,13 @@
+file: C0145-1380
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-No-1114-18052020-1.pdf
+file_sha256: b40b5ac9dc3b15d4f77941948aabb4270f6d61ed178df15e0245d65b70337adb
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: b92ee8272635e7190a6726ef971c4ecf5b074a1683f9e4552c976d8beff0b9d7
+    page_sha256: bcf371cc8a015d384e75351a04f6fa23a3086341fb40751513784a0ee7187379
+    small_sha256: 80af2af7807e11f2537d12b7e688b32e419f3039751009debe9f5457cc63014b

@@ -1,0 +1,15 @@
+file: C0145-1220
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-1389-04012021.pdf
+file_sha256: d32451a5415baf2ce4f1678c03121a3d27d4658a9b565d164c8b77dbd0d586cf
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: b8797a6ec0fdc04dbf90ebd538d779358e988d0f761ca5fe67340d2e8072d6d7
+    page_sha256: 34e1909447ab72066065418b917196a6c160b8d05569725521b58522a3c9c1bb
+    small_sha256: 99a51351a70522e0d916f1f71d721e57ae9ac4d804456cf3615bc8b75a4d5a82

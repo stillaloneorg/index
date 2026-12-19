@@ -1,0 +1,17 @@
+file: C0145-1292
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-No-1182.pdf
+file_sha256: d70a4d81d58d7de645c824999adfa1be690630779f9dbf44755638d603660ffe
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: a5687e20ed81c9a8d821acb49b27a5358357d81aad586bdbf7134e8fdc25dcb9
+    page_sha256: 8e070e081f4482d1a1352ac59026b381d1921768021c6a99d6b0210e7ee4e711
+    small_sha256: 95b6b0c04ecc22ca81cfe6d3140e7d4bcdaf67374cc3f5aa9da4c1ac7d2f2afc
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 0b0d928e4606f8830cc45bf1f45a006e843d1e7b381e373b072866cfbaeddab8
+    page_sha256: 3d1bc2241aeadecfab345fd2875a717c66cf1a1a40f9a3779083bfe537a6a3d5
+    small_sha256: 79f3472fc987c0afb96e4ef2e7f25f71a89b480aca5311caabc4c4fdb4c6a0c7

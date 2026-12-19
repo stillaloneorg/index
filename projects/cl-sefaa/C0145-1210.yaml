@@ -1,0 +1,39 @@
+file: C0145-1210
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-1335-20112020.pdf
+file_sha256: b190b423003c1fb9b64125771097e5b612a2ef75c27befe87932f84b474fd4d1
+page_count: 14
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: bccd2704cc7a39240708ec3268fd2472f6a771c36656aad01a075875e8daa395
+    page_sha256: da2fd9c72caf659ebd38d5681bd0f0fc9bb3439319c3a010d22ceba1f0fc2423
+    small_sha256: c209d187a2dfba266774988d04b16e6b6dc69361fe6cbf80a8d2a3f1080457b3
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9
+    scan: holder_link
+  - page: 10
+    scan: holder_link
+  - page: 11
+    scan: holder_link
+  - page: 12
+    scan: holder_link
+  - page: 13
+    scan: holder_link
+  - page: 14 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: e5230a2a32d7d5c553be59246617039f8f1b9507ffa0960f7042f6d7816cef04
+    page_sha256: 8c78dc751b33259e31977415d43734c2bddc9bab7a4d27c4686740e4ea2c2400
+    small_sha256: 29335e0777cd3c85a60e4719055ebf7e57876a5f9f33f96e6fa7b006ad0d85d0

@@ -1,0 +1,13 @@
+file: C0145-1342
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-No-1233.pdf
+file_sha256: 6e419800eab0a84793f1b24572bc64e3e0bd4132d72f9ae91b6bef876dd19dc4
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: e0c099f88695654de6f89096fba8d48589933d7b352e9bbcdffc6d9d5320b714
+    page_sha256: e98e10977617483fcec571c2bfdedd15d646b82f0c5fa2c260d97ce098502e26
+    small_sha256: d1b47ace63b7fe857957f0c34124bfe7a2f0dd619159e2dc93647bad984800f6
