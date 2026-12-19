@@ -1,0 +1,99 @@
+# State UAP study legislation, hearing records and implementation. 50 inventory
+# entries, 161 provisional pages across Connecticut, New Hampshire and New Jersey.
+# Individual record URLs are in inventories/us-state-uap-legislation.tsv.
+# Preserve jurisdiction-specific credits, official versions, privacy and page
+# selections below. Original section row numbers refer to the section inventory.
+#
+# Connecticut — joint inventory rows 1–21; 21 entries, 55 provisional pages.
+# Original section row 1 corresponds to joint row 1.
+# Section records: inventories/us-state-uap-legislation.tsv, Connecticut rows 1–21.
+# Connecticut UAP study bills and HB 5422 hearing submissions. 21 inventory
+# entries, 55 provisional pages.
+# Sources: Individual record URLs are in inventories/us-state-uap-legislation.tsv, Connecticut rows 1–21.
+# https://www.cga.ct.gov/ASP/CGABILLSTATUS/cgabillstatus.asp?bill_num=HB05422&selBillType=Bill&which_year=2026
+# https://cga.ct.gov/2025/TOB/H/PDF/2025HB-05057-R00-HB.PDF
+# https://cga.ct.gov/2025/TOB/H/PDF/2025HB-05781-R00-HB.PDF
+# https://www.cga.ct.gov/2026/JFR/H/PDF/2026HB-05422-R00APP-JFR.PDF
+# HB 5057 and 5781 are 2025 proposals. The 2026 HB 5422 record includes File
+# 629 and the Appropriations Committee hearing of 12 March. The 39 estimated submission pages include two index appearances. Compare row 8 with the table of contents of row 9; index matching facts once.
+# Rights: Apply the government edicts doctrine to official legislative work.
+# Review factual staff analysis, fiscal notes and UConn and DESPP testimony
+# individually for research use under 17 USC §107. Use independent factual
+# index entries.
+# https://www.supremecourt.gov/opinions/19pdf/18-1150_7m58.pdf
+# https://www.law.cornell.edu/uscode/text/17/106
+# https://www.law.cornell.edu/uscode/text/17/107
+# https://www.law.cornell.edu/supremecourt/text/499/340
+# https://portal.ct.gov/en/Policies/Disclaimer
+# Hold private testimony, advocacy, press and personal contacts. Link scans
+# with state arms or seals and the standalone and embedded indexes. Keep the
+# committee’s own summaries and cleared government enclosures.
+# Credit: Connecticut General Assembly, office, session, bill, stage and page.
+# Identify hearing authors, affiliation and date, distinguishing private
+# submissions.
+# Keep private testimony held, including row 9 p. 12. Use independent facts for rows 11–12 unless a specific grant or recorded §107 assessment covers more.
+
+#
+# New Hampshire — joint inventory row 22; 1 entry, 3 provisional pages.
+# Original section row 1 corresponds to joint row 22.
+# Section records: inventories/us-state-uap-legislation.tsv, New Hampshire row 22.
+# T-14b-9, C0625. General Court of New Hampshire, 2025 session, HB 436,
+# 25-0511. Introductory sheet and printed pp. 1–2, three provisional PDF pages per the research manifest, pending a working PDF.
+# https://gc.nh.gov/bill_Status/pdf.aspx?id=5952&q=billVersion
+# Rights: Publish the introduced legislative work, including its official
+# introductory material. The government edicts doctrine covers legislative
+# authorship within legislative duties even without enactment.
+# Georgia v. Public.Resource.Org, II.A–B, https://www.supremecourt.gov/opinions/19pdf/18-1150_7m58.pdf
+# Show the official pages. Hold personal contacts and separately supplied
+# private or press material only where present. Link any affected scan.
+# Credit: New Hampshire General Court, HB 436 as introduced, 2025, PDF page.
+# Stable legislative reference: [introduced text, 25-0511](https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=518&sy=2025&txtFormat=html). Publish the official text.
+
+#
+# New Jersey — joint inventory rows 23–50; 28 entries, 103 provisional pages.
+# Original section row 1 corresponds to joint row 23.
+# Section records: inventories/us-state-uap-legislation.tsv, New Jersey rows 23–50.
+# New Jersey drone resolutions, UAP study legislation and grant notice. 28
+# inventory entries, 103 provisional pages.
+# Sources: Individual record URLs are in inventories/us-state-uap-legislation.tsv, New Jersey rows 23–50.
+# https://pub.njleg.state.nj.us/Bills/2024/AR/173_I1.PDF
+# https://pub.njleg.state.nj.us/Bills/2026/ACR/74_I1.PDF
+# https://www.njleg.state.nj.us/bill-search/2024/A5712
+# https://pub.njleg.state.nj.us/Bills/2024/PL25/269_.PDF
+# https://nj.gov/highereducation/documents/pdf/OSHE-NGO-FY26-NewJerseyAirTrafficCollegiateTrainingInitiative.pdf
+# A5712 and S4432 include seven bill versions, six committee statements, four
+# fiscal estimates and two enactment formats. AL25 chapter 269 shows amendments
+# on five pages. PL25 has three enacted pages. The FY26 OSHE notice implements
+# the aviation grant provision. Credit OSHE separately.
+# Rights: Apply the government edicts doctrine to official legislative work.
+# Review factual Office of Legislative Services estimates for research use
+# under 17 USC §107. Apply NJ.gov §F to the OSHE notice and blank form, subject
+# to item restrictions and §G on marks.
+# https://www.supremecourt.gov/opinions/19pdf/18-1150_7m58.pdf
+# https://www.law.cornell.edu/uscode/text/17/107
+# https://www.nj.gov/nj/legal.shtml
+# Hold private inserts, press and personal contacts. Link covers with the Great
+# Seal, OLS logo pages and OSHE p. 1. In the OSHE notice show only pp. 1, 2, 4 and 6 for the centre requirement. Omit unrelated instructions and the contact sheet. Credit OSHE under NJ §F–G.
+# Credit: New Jersey Legislature, chamber, committee or OLS, session, measure,
+# version and page. For the FY26 notice credit OSHE, Air Traffic-Collegiate
+# Training Initiative, and page.
+# Preserve the distinct five-page amendment format and three-page enactment, including centre clauses on enacted p. 2. Original rows 2, 4 and 7 remain unverified.
+
+#
+id: us-state-uap-legislation
+kind: collection
+title: "State UAP legislation, hearing records and implementation"
+holder: "Connecticut General Assembly; New Hampshire General Court; New Jersey Legislature and Office of the Secretary of Higher Education"
+language: "en"
+translation: false
+unit: page
+unit_total: 161
+holder_units: "Connecticut: 21 documents; New Hampshire: one introduced bill; New Jersey: 28 documents"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

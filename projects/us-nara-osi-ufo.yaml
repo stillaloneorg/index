@@ -1,0 +1,48 @@
+# Air Force Office of Special Investigations UFO files, 1948–1968. T-NARA-2, RG
+# 341, series NAID 45484701.
+# Source: National Archives and Records Administration (NARA),
+# https://catalog.archives.gov/id/45484701
+# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# https://catalog.archives.gov/medialz/bulk-downloads/uaps/zips/textual-and-microfilm/45484701.zip
+# https://catalog.archives.gov/medialz/bulk-downloads/uaps/JSON/catalog-export-45484701.json
+# Draft count from ZIP member listing: 57 OSI investigation folders in 7,994 JPEG
+# scans, 7,994 pages before matching and clearance.
+# Rights: Released works prepared by US federal officers or employees in their
+# official duties are generally in the US public domain under 17 USC §§101 and
+# 105(a). Check NARA use notes and authorship of each enclosure.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.archives.gov/faqs
+# The [series export](https://catalog.archives.gov/medialz/bulk-downloads/uaps/JSON/catalog-export-45484701.json) flags full access restriction under (b)(6) and unrestricted use. [NARA distributes the actual package](https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download). Check the released copies individually and preserve deletions.
+# Publish eligible official reports and exclude private witness contacts,
+# letters and privately supplied photos from scans, text and search.
+# Publish eligible text and scans. Retain redactions. Hold private letters, press,
+# third-party publications and personal contact data. On mixed pages omit those
+# portions, publish safe text and use scan: holder_link where the scan cannot be
+# shown safely.
+# Check the release of each folder against NARA and preserve deletions. Match
+# incident numbers and images against us-bluebook (C0613). The Aerial Phenomena
+# Branch maintained this distinct series.
+# Credit: US Air Force, RG 341, series 45484701. Cite the record title, NAID, date
+# and page or frame as available. Source: US National Archives and Records
+# Administration. Transcription by Still Alone where applicable.
+# The fragment after the ZIP URL identifies the exact member. Verify its path,
+# size and CRC before assigning a local source.
+# Publish official transmittal [330781979](https://catalog.archives.gov/id/330781979), 45484701-001-007-0001.jpg, with its unclassified stamp intact. Apply holds only to identified private material. Declassification alone does not settle privacy.
+id: us-nara-osi-ufo
+kind: collection
+title: "Air Force Office of Special Investigations UFO files, 1948–1968"
+holder: "National Archives and Records Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 7994
+holder_units: "57 OSI investigation folders in 7,994 JPEG scans"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

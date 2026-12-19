@@ -1,0 +1,45 @@
+# NOAA UAP correspondence and final AARO records release. 1 inventory entry,
+# 81 counted pages. The 31 final response PDFs (149 pages) already occur in us-foia.
+# Sources: Individual record URLs are in inventories/us-noaa-uap.tsv.
+# https://www.theblackvault.com/documentarchive/what-timothy-gallaudets-noaa-emails-reveal-about-his-interest-in-uaps/
+# DOC-NOAA-2024-000220 is the separate Gallaudet production via The Black
+# Vault. Keep the official NOAA final response filenames and leave that batch’s
+# case number unset. Compare with C0621 interim releases by message and
+# attachment.
+# https://www.noaa.gov/information-technology/foia-reading-room/unidentified-anomalous-phenomena-uap-and-aaro-records
+# Verify duty status, especially for former officials. Separate private
+# commentary, quoted news and external attachments from agency correspondence.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: National Oceanic and Atmospheric Administration, originating office
+# or author, record title, identifier, date and page. Credit copies via The
+# Black Vault where applicable. Transcription by Still Alone.
+# DOC-NOAA-2024-000220: exclude the unrelated holiday invitation on p. 5; hold mirror, Yahoo digest and TTSA mailing on pp. 3, 10, 58. Preserve cleared federal forwards and replies on 59–60 and 70–72 without quoted media.
+# For 0.7.2690.5059 publish the redacted agency exchange on p. 1 and only official framing and separable facts from pp. 2–3 (linked). Check repeated press summaries across the final release.
+# The 0.7.2690.5059 publication instruction above applies to the already-indexed copy in us-foia (original NOAA row 28).
+# Existing-inventory correction for us-foia data row 65 (line 66), C0621-2026-12_0.7.2690.5059_Redacted: change linked=2 to linked=2-3 on that row; update the retained copy in place at merge. Original gross total after corrections was 230 pages; retained total after URL deduplication is 81.
+id: us-noaa-uap
+kind: collection
+title: "NOAA UAP correspondence and final AARO records release"
+holder: "National Oceanic and Atmospheric Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 81
+holder_units: "One Gallaudet release; 31 final response PDFs already in us-foia"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

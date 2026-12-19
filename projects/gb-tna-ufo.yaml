@@ -1,0 +1,114 @@
+# Air Ministry and Ministry of Defence UFO records at Kew. 1 inventory
+# entry, 6 counted pages; 66 unpaginated catalogue leads in a separate TSV.
+# Sources: The counted PDF URL is in inventories/gb-tna-ufo.tsv. Discovery URLs
+# for original rows 1–66 are in catalogue-leads/gb-tna-ufo.tsv.
+# https://discovery.nationalarchives.gov.uk/details/r/C14703137
+# https://discovery.nationalarchives.gov.uk/details/r/C507596
+# https://discovery.nationalarchives.gov.uk/details/r/C1227740
+# https://discovery.nationalarchives.gov.uk/details/r/C18319493
+# https://eaufo.co.uk/documents/defe-44-119.pdf
+# The Discovery entries identify 45 AIR 2 parts, AIR 16/1199, four AIR 20
+# pieces and 16 DEFE 24 records. File names are proposed. Count only the six
+# known pages of DEFE 44/119, DSI/JTIC report 7. Match both parts before
+# treating the EAUFO copy as complete.
+# https://discovery.nationalarchives.gov.uk/API/records/v1/details/D7548380
+# https://discovery.nationalarchives.gov.uk/API/records/v1/details/D7548390
+# Rights: Use attributed transcriptions of eligible, released Crown material
+# under the Open Government Licence v3.0. Link scans to Kew pending image
+# clearance. The mirror supplies no further grant.
+# https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/
+# https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+# Hold closed extracts, private letters, press, unlicensed photographs and
+# personal contacts. Review police, parliamentary, public witness and appendix
+# contributions separately. Keep redactions and publish separable cleared text.
+# Credit: Originating office, date, The National Archives, series, piece and
+# folio, Crown copyright where applicable. Credit EAUFO for DEFE 44.
+# Transcription by Still Alone. Contains public sector information licensed
+# under the Open Government Licence v3.0.
+# Discovery records include 18 undigitised entries. Reconcile parts D7548380 and D7548390 before treating the copy as complete. Use Kew image terms separately from OGL text. No piece-reference match in the supplied gb-disclosures or gb-ufo-sources filenames or URLs. Check record contents before import.
+# Catalogue leads: catalogue-leads/gb-tna-ufo.tsv.
+# Original data row numbers, proposed file name | original URL.
+# Pages, source, held, checked and linked are blank for every lead.
+# 1. air-2-16918-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703137
+# 2. air-2-16918-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703138
+# 3. air-2-16918-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703139
+# 4. air-2-16918-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703140
+# 5. air-2-16918-5.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703141
+# 6. air-2-16918-6.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703142
+# 7. air-2-17318-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703143
+# 8. air-2-17318-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703144
+# 9. air-2-17318-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703145
+# 10. air-2-17318-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703146
+# 11. air-2-17526-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703147
+# 12. air-2-17526-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703148
+# 13. air-2-17526-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703149
+# 14. air-2-17526-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703150
+# 15. air-2-17526-5.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703151
+# 16. air-2-17526-6.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703152
+# 17. air-2-17527-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703153
+# 18. air-2-17527-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703154
+# 19. air-2-17527-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703155
+# 20. air-2-17527-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703156
+# 21. air-2-17527-5.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703157
+# 22. air-2-17982-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703158
+# 23. air-2-17982-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703159
+# 24. air-2-17982-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703160
+# 25. air-2-17982-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703161
+# 26. air-2-17983-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703162
+# 27. air-2-17983-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703163
+# 28. air-2-17983-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703164
+# 29. air-2-17983-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703165
+# 30. air-2-17984-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703166
+# 31. air-2-17984-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703167
+# 32. air-2-17984-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703168
+# 33. air-2-17984-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703169
+# 34. air-2-17984-5.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703170
+# 35. air-2-17984-6.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703171
+# 36. air-2-18183-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703172
+# 37. air-2-18183-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703173
+# 38. air-2-18183-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703174
+# 39. air-2-18183-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/C14703175
+# 40. air-2-18565-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/D1683217
+# 41. air-2-18565-2.pdf | https://discovery.nationalarchives.gov.uk/details/r/D1683218
+# 42. air-2-18565-3.pdf | https://discovery.nationalarchives.gov.uk/details/r/D1683219
+# 43. air-2-18565-4.pdf | https://discovery.nationalarchives.gov.uk/details/r/D1683220
+# 44. air-2-18565-5.pdf | https://discovery.nationalarchives.gov.uk/details/r/D1683221
+# 45. air-2-18565-6.pdf | https://discovery.nationalarchives.gov.uk/details/r/D1683222
+# 46. air-16-1199.pdf | https://discovery.nationalarchives.gov.uk/details/r/C507596
+# 47. air-20-9994.pdf | https://discovery.nationalarchives.gov.uk/details/r/C1227740
+# 48. air-20-9320.pdf | https://discovery.nationalarchives.gov.uk/details/r/C1225338
+# 49. air-20-9321.pdf | https://discovery.nationalarchives.gov.uk/details/r/C1225339
+# 50. air-20-9322.pdf | https://discovery.nationalarchives.gov.uk/details/r/C1225340
+# 51. defe-24-3356-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C18319493
+# 52. defe-24-3357-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C18053812
+# 53. defe-24-3358-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C17680764
+# 54. defe-24-2821-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460000
+# 55. defe-24-2822-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460001
+# 56. defe-24-2823-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460002
+# 57. defe-24-3124-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460007
+# 58. defe-24-3125.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16459675
+# 59. defe-24-3126-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460008
+# 60. defe-24-3127-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460010
+# 61. defe-24-3128-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460012
+# 62. defe-24-2862-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460003
+# 63. defe-24-3129-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460013
+# 64. defe-24-2863-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460004
+# 65. defe-24-2879-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460005
+# 66. defe-24-3122-1.pdf | https://discovery.nationalarchives.gov.uk/details/r/C16460006
+id: gb-tna-ufo
+kind: collection
+title: "Air Ministry and Ministry of Defence UFO records at Kew"
+holder: "The National Archives, Kew"
+language: "en"
+translation: false
+unit: page
+unit_total: 6
+holder_units: "One six-page EAUFO copy, DEFE 44/119, completeness unverified"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
