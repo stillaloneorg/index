@@ -1,0 +1,15 @@
+file: C0458-ap02_programa
+holder_url: https://www3.congreso.gob.pe/Docs/comisiones2024/Cultura/files/sesiones-extraordinarias/audiencia_p%C3%BAblica/02_audiencia/ap02_programa.pdf
+file_sha256: ca74ddffdcdff238413f861b736998058c9dfeda86be255daf9d361794c1f9d7
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 94bc0b5ac9ccfab814ebeff0431c65b7f7b933ac193ca633118aad5ceabb02ff
+    page_sha256: e09c7dc1925da1accd4d364cf08018d273258094085fe6ed45a5f14a13079366
+    small_sha256: 4c543388ce3f6ea9e3cef1318a8f647a9a87a2ad49cb9ea3eba40cd218497ce5
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 8f88471ba1fef3b9a5306b59897e4124d060de4e9933681f1b3af545b338a21c
+    page_sha256: 977d32d9394ac681d4ca9dd4567cb348eec8d869ddad2d14bc1759108c228bf7
+    small_sha256: 583e1d81b4a7cb46f189718d45a374f63a17ba5455028c45b6b4044c6f025373

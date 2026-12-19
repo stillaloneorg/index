@@ -1,0 +1,23 @@
+file: C0460-1338197-oficio-0403-20231123-1
+holder_url: https://www3.congreso.gob.pe/Docs/transparencia-portal/files/2023/1338197-oficio-0403-20231123-1.pdf
+file_sha256: 2e0758c5064e84cb3b20aae8ebf651b9a24d9a048eb36f376509ba8a34da8aae
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: b67dc86b54843a2a0866d964004fff4807738312eb7bcd315b250a05ba841283
+    page_sha256: 127a7305f03564e19b8674c5acf13b60a8a0232491ffc98accb80ef6ffef9a9e
+    small_sha256: c3f72c645c969284bdfa5db555bc04228652a6e1fc49ecd232756d559ba0278c
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 7602f9079aa00ca5d5d6ba1b863024910d43e301bdde6c5eec85eb9681fa88c0
+    page_sha256: 5b3faa87a8be21f524ba8ecdcbc9f8c3485da24f3dd4902a66097380b1c6800c
+    small_sha256: e4c487c4bf400c598765f5cb5ae1ab2fb2626337332453d1a839dda123f961da
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link

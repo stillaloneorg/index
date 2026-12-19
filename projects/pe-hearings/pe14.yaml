@@ -1,0 +1,39 @@
+file: pe14
+holder_url: https://cdn.www.gob.pe/uploads/document/file/6086403/5386139-resolucion-n-003869-2023-jus-ttaip-primera-sala.pdf?v=1710968255
+file_sha256: 6983fc48156ad8c6b9627933ff8aa530cf691f815ee3fa2294e11af2f7d81904
+page_count: 11
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: c1b118eff49fe98c4f53d3db851e34c51d5c7a1537ada65600846fd823d894f9
+    page_sha256: 087ea8832241c9ac3e19fe7c281d101af5704be4b4edb8520ac12f2cab1cea73
+    small_sha256: 34f99f3948b316c3e65da283b47e2926f41a192a34d95569e60a08bc77bc14d0
+  - page: 5
+    scan: holder_link
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 46f74c59f0ffb9f2fff55eb5b5feb7e039c2f8c1ddc5071e3a6e1725a474175d
+    page_sha256: bda7d469c4f3712dba5ea6f40f810cb2b6d1a24ed2b15634d3c51a7df3946f4d
+    small_sha256: b42f4e2f72bc4448c855b53afade6061e0fae8ccba3ffdddd25c9d9e6377503d
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: a19be3948889b2921083570d13c221a512cb708e4e54742dde1dbd7e35c958e3
+    page_sha256: 56781640ff5223cd8de2370c26451e918df35ef7fa53f0ea0ea65fe654c9a15d
+    small_sha256: 8bda4b27313b8a20f2aede3bff15887672db0b674ab28e7c9a62f39049673f89
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ddf7f34ae34c958c8e96314203c8e452114fec3ab243e7c86c5e84d946ffe815
+    page_sha256: 58884b84b86af05a923ffd11ae0b931e29228e8c18657624af4d4afc37365523
+    small_sha256: db7f425c3ca383b82f9898e2da85c788149254018afdf1b7c30fd0e092b3d509
+  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 3480e035bdb601e8d9e15bd32f7abf854d74ab680e2c006f1086c9c27759b8f7
+    page_sha256: 3d90f32b34dca3785159024d5d4a72d8606c190af3b561a0f239f29b13cd6d1c
+    small_sha256: 069766ed658470d08be55efbe71e20c54e0d03383f3c1e4f2a3fed96d1c15ee2
+  - page: 10
+    scan: holder_link
+  - page: 11
+    scan: holder_link

@@ -1,0 +1,41 @@
+file: pe12
+holder_url: https://cdn.www.gob.pe/uploads/document/file/7666276/6495133-resolucion-n-002622-2024-jus-ttaip-segunda-sala.pdf?v=1740085647
+file_sha256: de6715c2a6316b6d8abb3a400985c44652f3bf2c668cdccbf7953bf7c47abfda
+page_count: 12
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 54694c16388beb3d362f094c3bac17ad7aa788c3bf01f148adfa67411388847b
+    page_sha256: a7b249159f3a58f21448e9a13f7207f4db2fa0159ae23008c3e6c9b7a6004aae
+    small_sha256: 6dcc9d3c02ee2d2a6744750afa5232ced8739de9066813b981e3753cac3fa40c
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5ece509d321fc497e3a00b366c03a28b0414ecfb547cff6082c6df051c032af5
+    page_sha256: 262fdd24b4a59b3d3828492d88aca8adfb22834f47a0827e330fad43bfbc38e3
+    small_sha256: 182dba32c803080e1d59c204b5d1d74d1c0047413a2d3bc3b4b92725a8b691b3
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 0a73ec9a4f0bd9ce4bb876c403750f81c9870a14517e73383c43db29dcad8d0b
+    page_sha256: 2cf0014899a02b7a13ce45ddf793dcd4205f43c4c30c7a3f9d405f09ea319a00
+    small_sha256: 6154a9d98694e6ad972be3503f24ee0fc1ae2553724baa79fe05f04a4f8e5869
+  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d2793482dc30f2e2191069e1daa45a642e0a47dd34e969f4c70d1ee86ab53d89
+    page_sha256: ebd29d585d25fe03a837f4e85626c326cbac2d8fb3655a7739a61a07e890adbb
+    small_sha256: a9e4e8f0c1a1218d477ce586158f66572e41313ad9a79fca827410052022a4cc
+  - page: 10 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: fa06c2ea143c874f4a7cb5a90230c74f239d29220bac29df8b86f523065d6647
+    page_sha256: f0112dbb5665009ec5290acc31f5b6fc02a02f1f6492259d07232d529017aef4
+    small_sha256: 0ab72696c66c2893b88915be3fb45b37472d1c9c4ac8d2319d2d3def1a471847
+  - page: 11
+    scan: holder_link
+  - page: 12
+    scan: holder_link

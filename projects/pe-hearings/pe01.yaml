@@ -1,0 +1,29 @@
+file: pe01
+holder_url: https://cdn.www.gob.pe/uploads/document/file/5032640/Resoluci%C3%B3n%20N%C2%B0%20001188-2023-JUS-TTAIP-PRIMERA%20SALA.pdf?v=1692804618
+file_sha256: 783f30ea4d693aa57359b6a5ea04eebd7b41fe86b4b6ffc357b4889986ba1057
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ed559ab8357133fd4eccd16607382ad010bf52fe77b977e6ee6d92ec762e0323
+    page_sha256: dc4f7544189d5a7d9e58b90b897d05f5f7177638096fb2f492ee42430aca198b
+    small_sha256: 0d4da612824bb594f6080ad493b4810e83607445675d2a72870d971efbfe8dfb
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d920016251cdae08dfcebb8300aa20bfb9cd63fa4234174ade243198b0ba4bb7
+    page_sha256: 49406dc711f9b302072cd1a04af84ed83e056d4a7eb6ba583861276d2129bc25
+    small_sha256: b88c81886681f922d6bd0462a3eb0318a5ee9cd14efb0882b53bf578a0c865a2
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5c740c8eb2f7a87c7c7750ee544b2d2f28ef8e2302c21392c18f6f0b188f36b6
+    page_sha256: 228de20dcee189865bfb232cdae062a9a37b0959b8b230462d74ca79aa4a8ea7
+    small_sha256: 6f01113512f5fb8713668279a515f4ed512df06a52b1af9f9dda1c36ea36cdc7
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d22eb4750467e17fb2433617eb1a2170b857ccbc7a909be9795adf61a7e8020f
+    page_sha256: ae517f00365adc62154cb9239e9b9901c1b4614ed8501feed72370f0f0b6f939
+    small_sha256: d24636a2843ac2dc9ef3c3bb8b933475d5b16fbd1666faa6803e9be3263ac195
+  - page: 7
+    scan: holder_link

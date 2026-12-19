@@ -1,0 +1,15 @@
+file: pe04
+holder_url: https://www3.congreso.gob.pe/Docs/comisiones2023/DefensaNacional/files/plan_de_trabajo/actas/d%C3%A9cimo-tercera-sesion-ordinaria/acta_ordinaria_13_04.03.24.pdf
+file_sha256: eb616c02cb27335b8e9016d14d6159c8d25dad08243aa91934e263b7e83c1901
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: dd461df52e3b294b02dccb7c08a0a6d6abfe3b308f80fd3600a83c561fda36b6
+    page_sha256: 08dc2b779954353b79de49c86f040e870442381e6c8c758ffaadd5e5c0696c83
+    small_sha256: cd1fd6a1e3c658ba25885488f32feb95d445af1b89543a33f488c3756910d1f0
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 619a608fc882480c11342befbac9e928acd373dbb783be5e1bb7e1e2a807b537
+    page_sha256: 0691c0662974d9a8147ede1a1aeca2038344190acf10e9772ddb13ca7b5729c0
+    small_sha256: b26e2322684d4b7ae6aed118f01ee3b254593df22f48e49cbffccb2707b90cc7

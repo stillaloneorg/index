@@ -1,0 +1,29 @@
+file: pe13
+holder_url: https://cdn.www.gob.pe/uploads/document/file/5483858/4891226-resolucion-n-002781-2023-jus-ttaip-primera-sala.pdf?v=1701089950
+file_sha256: ccd0b2366cecb855109e290bf0af4088ef8838000bb01651ee956b7057115fae
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d51b86c12e1b54b8e0331e7734dc10e2b33e11a3e020f8739e50eddd75fa5414
+    page_sha256: a50481769ee96c2f6b62a9d56bda76cafdbf4fe6ec628a63e113afefad0a209d
+    small_sha256: 49d2fc9ef6b38d4fbd83e89d46a7225931ad577478941f9215e11e001c6b07bc
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 9cf22655b3ed814f79fb4dc7a62b3747f9ad2121530c64a50487446c973ac574
+    page_sha256: d615690f111160fc83a35bb64a92f74a77271d8dd5d654cfd9b0dc7821936096
+    small_sha256: c0b7d0a0cc2bb3740b907354c8d20def313608be98f8568838b151df06c8778c
+  - page: 7
+    scan: holder_link
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: eab395d16f2e6d3b6ccc861434f0fb73cf71f081d7f338e8983e1f96ba40abe8
+    page_sha256: b20a5714b6c6c4f40c9afb561d754bd8da4dd21ec85b111faf2a8d92116358b6
+    small_sha256: 06ec2d58a6cc1412c46ce1d5daa197dc63a19e7a1136be9a0a6b425d94051f8a
