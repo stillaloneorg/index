@@ -1,0 +1,44 @@
+# T-6-35. Archives New Zealand, Meteorological Office, Research –
+# Meteorological – Unidentified Flying Objects, 42/6/23 part 1, 1968–1984.
+# Collections Search locator (one viewer item, no direct PDF yet)
+# https://collections.archives.govt.nz/web/arena/search#/?q=42%2F6%2F23
+# 311 images reported by Basterfield, including the cover; 0 counted pages. Match
+# FL62798573, FL62798595 and FL62798710 before assigning page numbers.
+# https://ufos-scientificresearch.blogspot.com/2021/02/previously-unseen-archives-new-zealand.html
+# Rights: Archives NZ applies CC BY 2.0 to archival material it makes
+# available on Collections Search unless stated otherwise. Confirm the
+# digital item and exceptions. Publish covered scans and text with notices
+# intact. Separate permission may be needed for copies supplied offline.
+# https://www.archives.govt.nz/about-us/strategies-policies-and-statements/our-policies/using-our-websites/copyright
+# https://creativecommons.org/licenses/by/2.0/legalcode.en
+# Publish official analyses, replies and interdepartmental correspondence.
+# Keep release masks. Hold press, private letters, third-party publications,
+# personal contact data and unlicensed enclosures. Assess UN material on
+# its own terms. On mixed pages publish cleared text with scan: holder_link
+# if the image contains excluded material. Hold only pages with no safe part.
+# Credit: named creator or originating office, full file title, 42/6/23
+# part 1, image ID, Archives New Zealand Te Rua Mahara o te Kāwanatanga,
+# item permalink, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+# Identify Still Alone transcriptions and describe any edits.
+# Catalogue leads: catalogue-leads/nz-anz-meteorological.tsv.
+# Original data row numbers, proposed file name | original URL.
+# Pages, source, held, checked and linked are blank for every lead.
+# 1. 42-6-23-part-1 | https://collections.archives.govt.nz/web/arena/search#/?q=42%2F6%2F23
+# Original row 1 identifies 42/6/23 part 1. Replace the search fragment with the verified item permalink after matching FL62798573, FL62798595 and FL62798710. Apply Archives NZ terms to verified online material, excluding third-party content and marks.
+id: nz-anz-meteorological
+kind: collection
+title: "Meteorological Office research on unidentified flying objects (1968–1984)"
+holder: "Archives New Zealand Te Rua Mahara o te Kāwanatanga"
+language: "en"
+translation: false
+unit: page
+unit_total: 0
+holder_units: "Catalogue lead only: 42/6/23 part 1"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

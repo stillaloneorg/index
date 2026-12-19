@@ -1,0 +1,57 @@
+# Air Force UFO policy, public affairs, missile records and photographs (RG
+# 342). 248 inventory entries, 261 counted pages.
+# Sources: Individual record URLs are in inventories/us-nara-rg342.tsv.
+# 4600th Air Base Wing supplement to AFR 80-17 on UFOs
+# https://catalog.archives.gov/id/41049902
+# Air Force community relations file 5: 2, 1970
+# https://catalog.archives.gov/id/38222946
+# Air Force guided missile folders 471.6, 1952
+# https://catalog.archives.gov/id/23129262
+# Air Force UFO correspondence, REL 2-4-1, 1965
+# https://catalog.archives.gov/id/24899425
+# Tinker Air Force Base supplement to AFR 80-17 on UFOs
+# https://catalog.archives.gov/id/26421022
+# Air Force UFO photographs and scientific study material, 342-B
+# https://catalog.archives.gov/id/542326
+# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# https://www.archives.gov/faqs
+# The 4600th Air Base Wing and Tinker supplements to AFR 80-17 are distinct
+# issues. Compare amendments and supersession dates. Keep REL 2-4-1
+# correspondence separate from the 1970 community relations folder.
+# Use only 23129262-0425-004, pp. 2–14, from 471.6 (1952).
+# ZIP fragments identify individual 342-B members. Verify each path and CRC.
+# Check reproduction rights for publications in 471.6. Match both sides of the
+# 342-B prints and credit photographers. Review commercial images, art,
+# insignia and scientific exhibits independently of official captions.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: National Archives and Records Administration, originating office or
+# author, record title, identifier, date and page. Include the record group
+# where established, series and item NAIDs and frame number. Transcription by
+# Still Alone.
+# For [23129262-0425-004](https://catalog.archives.gov/id/333334717), show 2–14 as report correspondence with routing versos, excluding the generic cover. In the 95-sheet [community relations folder](https://catalog.archives.gov/id/47323287) select UFO correspondence and directly related enclosures only. Read repeated 342-B member names once by exact name, size and CRC.
+id: us-nara-rg342
+kind: collection
+title: "Air Force UFO policy, public affairs, missile records and photographs (RG 342)"
+holder: "National Archives and Records Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 261
+holder_units: "Five textual series and 70 image pairs from 342-B"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
