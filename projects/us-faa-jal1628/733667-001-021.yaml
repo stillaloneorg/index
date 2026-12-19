@@ -1,0 +1,31 @@
+file: 733667-001-021
+holder_url: https://catalog.archives.gov/id/733667
+file_sha256: f0fcf3353cb08c35ec453f136f07dcdea51e04d50ad2d4abfa5e8ac6722772fc
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 5e1f41496cd709acfb0c8cbfd3287d434c415c3b272b68f2eb0f691282a8fe24
+    page_sha256: 5823b5ca30596c674ff3ffb2ce70abc1a9155a974a6cce21c1515e09204a153c
+    small_sha256: 7e4bb4675d33e33e5f87c0724f2f9ee8dddfcef8d937a49a2143f6a7089ee5c0
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: a8d24e33b50208ee63e6c407aad3aac52d7f450207bba55ac74395d7eeef4ed2
+    page_sha256: 8b01462488de50e6d5e3d4a913622d616fe9f8e2f54f9dc8f88fb0e22176cbe7
+    small_sha256: 54a0f4f031bf2833671190e1b497dcaa299b8ae646454eb1c0fb4b8869754503
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: af9f408149e9d518b5838a0837b0768f32770ff4a740f369f45d23e91299c4ec
+    page_sha256: 523e84a4072cce424dca190bf4fc4da8732c4b5669179cd20b37838e53d05411
+    small_sha256: 56c39d2ee1103f976479350153b52dcf9467d58c12e321cb40421dae0a17243c
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: dead97fb8a4b467b88f53f5beb88fd82f6209b0cf37c1eb4e9fe3c060d773d8a
+    page_sha256: 98ff1d24af84c4deb614b9136a0a34585b30c59a42a308c7dade076c7bd7df0d
+    small_sha256: db7937e03b468a8a1b2ffdef61714b8a56c113d72ca1b1a2399005ae5a6799f0
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 8474d3e5b3d95e5bdea37bfe81462824c6b18ebab4269af2edc950f6ef437f12
+    page_sha256: c7d5732d07c98df8c51d70f22bb5a476d4c8940dc53eb7069425b2cebc5e5c7e
+    small_sha256: ecf61c8fa88441d32ae99c1120a91f347c345d764b989f5c52161f1eabf32642
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: c0359bca1677653053e7a4952ab985b23774232863599249d8e54e5ac7a245d1
+    page_sha256: 4629c95b95e9b48a05aeffb59bdcaa46fc3dfaa20ea95d2a3e059af2fb34ffd5
+    small_sha256: 9f280c099b5e40d7bf2a2cad55fd5fb10d577685f41c52cb6082e525160955c7
