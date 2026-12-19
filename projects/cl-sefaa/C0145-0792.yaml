@@ -1,0 +1,17 @@
+file: C0145-0792
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/07/Informe-de-Publicacion-de-caso-N%C2%B01890-25052023.pdf
+file_sha256: c9f33d94019de931c456d46534ea2822c79b1a40ee0399a430b8009cadcbe412
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: a0e488f367d7b340263b0ad34ce30371aaf6403eadd9cc7d3e81ffabe78068fe
+    page_sha256: 772e03480eca96a75ff4d74df3fda5bf25ce45bb9c94c2dd3661ef5c9b07a240
+    small_sha256: 8423ad68488662fcf4fd17a3ac8918ef224df8c9d2edf80c75577b8da435adf7
