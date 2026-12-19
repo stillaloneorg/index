@@ -2,16 +2,20 @@
 # Agency), catalogue C0509. The 37 DIRD reports written for DIA's Advanced
 # Aerospace Weapon System Applications Program under contract HHM402-08-C-0072
 # (2009-2010), as DIA released them, and DIA's FOIA-00349-2018 response
-# (13 October 2022, 25 pages) on contract HHM402-08-R-0211. 38 PDFs taken
+# (13 October 2022, 25 pages), which answers a request about HHM402-08-R-0211,
+# the number the letter gives (apparently the solicitation behind the
+# contract). 38 PDFs taken
 # from The Black Vault's mirror of the DIA releases on 2026-12-18
 # (https://www.theblackvault.com/documentarchive/the-advanced-aerospace-weapon-system-applications-program-aawsap-documentation/),
 # 1,522 pages counted. DIA's reading room lists the same reports
 # (https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/).
-# Rights (Fred, 2026-12-19, C4a: own project): DIA's letters and memoranda are
-# works of the US Government (17 U.S.C. 105). The DIRDs are contractor-written
-# reports released in full by DIA; each carries "COPYRIGHT WARNING: Further
-# dissemination of the photographs in this publication is not authorized".
-# What is held in the DIRDs is Fred's call (C9) and is set in the page lists.
+# Rights: DIA's letter is a work of the US Government (17 U.S.C. 105). The
+# DIRDs are contractor-written reports released in full by DIA, so 105 does
+# not cover them; each carries "COPYRIGHT WARNING: Further dissemination of
+# the photographs in this publication is not authorized". Fred decided on
+# 2026-12-19 (C9a) to publish them as DIA released them, with a removal
+# contact: `text: publish` on every page, `scan: shown` except on pages with
+# photographs, which are listed `scan: holder_link`.
 # Credit: Defense Intelligence Agency, AAWSAP DIRDs and FOIA-00349-2018.
 id: us-dia-aawsap
 kind: collection

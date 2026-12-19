@@ -9,11 +9,15 @@
 # Rights (Fred, 2026-12-19, C8a): Commonwealth works made before 1 January
 # 1976 are out of copyright (Copyright Act 1968 as amended in 2019; NAA:
 # https://www.naa.gov.au/help-your-research/using-collection/copyright).
-# Pages dated 1975 or earlier are published as released; pages made later are
-# listed `scan: holder_link`, `text: held` until NAA answers request
-# au-2026-001. Each page is dated from the years its scan's text shows, an
-# undated page from its dated neighbours (about 8,800 pages open, 2,000 held
-# [estimated]). Credit: National Archives of Australia, with each file's series,
+# Only Commonwealth pages whose creation before 1976 is established are
+# published: a whole file when every year its pages show is 1975 or earlier
+# and its control symbol is not later; in other files a page that itself
+# shows a year of 1975 or earlier, with no later year on its dated
+# neighbours. Every other page is listed `scan: holder_link`, `text: held`
+# until NAA answers request au-2026-001 or a page review dates it (6,095
+# pages open, 4,686 held by this rule). Letters and enclosures written by
+# private people are not Commonwealth works; they are held until Fred
+# decides (C15). Credit: National Archives of Australia, with each file's series,
 # control symbol and barcode.
 id: au-naa-ufo
 kind: collection
