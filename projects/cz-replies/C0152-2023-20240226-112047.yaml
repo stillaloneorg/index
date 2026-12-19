@@ -1,0 +1,52 @@
+file: C0152-2023-20240226-112047
+holder_url: https://www.hrad.cz/file/edee/2024/02/odpoved-podle-zakona-c.-106-1999-sb.-c.j.-kpr-8644/2023-20240226-112047.pdf
+file_sha256: 20b91a46f7c89f51be5fa3a3a9818a2cdd8f45d7821b6eb96fbf62d220d4bcf9
+page_count: 16
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 472b9dd9c2d509f833a45af4709ef6bc3632f4e8470e9c3417ffa9ecf376ed0e
+    page_sha256: ce290bc719c458c60a5b081f721391b51e0daf3a3c474702cde10e20ac74ad8f
+    small_sha256: 063ecd4cc011c9ee4eafbc183182697708a7612f7e0f44a72fee2f131b90984d
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 7072b65d88ba583245a0f7f0125ebf008616a87a2594b6194aec33b732b616ee
+    page_sha256: cf36220b11facf867e95a24b6876f5cb5d945ce230a6a7f3b869937718492cf0
+    small_sha256: c797d4cbad904dc6c8551cb8b0fbf5fb7508dd29d9a4e74f646536299525cebb
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 1b8c0971c88e5695c77794a6d880caf0fcfe03d500bb82b259bbaccab67e0075
+    page_sha256: 5342a67ccb723da3e64426bd9f8e1e7ce43765c3e92402e25445244bb7d5f229
+    small_sha256: b2cc042050b53e54ffebdcdee78e29b9df831a72f07387b85d83dbce7e4e674f
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 0c42e7000b7c73287abfaee221c7111115013b69a13f4afded39bb07b33983a1
+    page_sha256: 50f0317cea43e8ace64373de02ec5d85c3d6f7419b18f2439d53edce79fd36f0
+    small_sha256: 95662ef63a197522ab22395493332759785a5f7736f41dce2a5a6cf63645d0f3
+  - page: 10
+    scan: holder_link
+  - page: 11
+    scan: holder_link
+  - page: 12
+    text: held
+    scan: none
+  - page: 13
+    text: held
+    scan: none
+  - page: 14
+    text: held
+    scan: none
+  - page: 15
+    text: held
+    scan: none
+  - page: 16
+    text: held
+    scan: none
