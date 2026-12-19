@@ -1,0 +1,41 @@
+# Genkai three lights in Saga safety council records. See inventories/jp-saga-genkai.tsv.
+# 2 source files, 38 pages, 0 held and 38 text-only. Page positions start at 1.
+# F39-h-asia-2-96.pdf · Genkai three lights — council minutes including other business · 37
+# pages
+# https://www.pref.saga.lg.jp/kiji003115090/3_115090_up_vsohjjso.pdf
+# F39-h-asia-2-97.html · Nuclear safety council meeting 100 — Genkai three lights agenda · 1
+# page
+# https://www.pref.saga.lg.jp/kiji003115090/index.html
+# Rights: Saga reserves site content outside statutory exceptions. Publish formal directives,
+# dates, facts and qualifying public political speeches under Copyright Act arts. 13 and 40.
+# Separate outside testimony and protected editorial material.
+# https://www.pref.saga.lg.jp/kiji00348029/index.html
+# https://www.japaneselawtranslation.go.jp/ja/laws/download/1980/09/s45Aa000480206en2.0_h18A121.pdf
+# Locate the exchange in the 37-page minutes and check each speaker’s role. Verify the agenda
+# and redact private participants’ contacts.
+# Credit: Japan — Saga Prefecture. Genkai three lights in Saga safety council records. Cite the
+# original author or issuing office, document reference, date, source URL and page. Identify
+# Still Alone excerpts and transcription.
+# F39-h-asia-2-96.pdf · Minutes contain multiple speakers and non-government material. Use
+# separable official facts and eligible public statements only.
+# F39-h-asia-2-97.html · Use meeting facts and agenda items, excluding site layout.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: jp-saga-genkai
+kind: collection
+title: "Genkai three lights in Saga safety council records"
+holder: "Japan — Saga Prefecture"
+language: "ja"
+translation: true
+unit: page
+unit_total: 38
+holder_units: "2 meeting records, minutes and agenda"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

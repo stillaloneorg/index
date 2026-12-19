@@ -1,0 +1,39 @@
+# UFO narratives in Estonian folklore and fieldwork. See inventories/ee-elm-folklore.tsv.
+# 3 source files, 8 pages, 1 held and 2 text-only. Page positions start at 1.
+# F39-h-eu-north-east-23.pdf · Imepärane muistendi-maailm
+# F39-h-eu-north-east-22.pdf · Folklore 101
+# F39-h-eu-north-east-24.pdf · Mall Hiiemäe
+# Rights: Folklore 101, PDF page 3, gives CC BY 4.0. Use the Mäetagused journal grant for
+# covered work. Credit authors, journal, title and source, link the licence, describe changes
+# and omit separately owned material. The conference abstract lacks this grant and remains held
+# under Estonian Copyright Act §§4 and 13.
+# https://www.folklore.ee/folklore/about-journal
+# https://folklore.ee/tagused/
+# https://creativecommons.org/licenses/by/4.0/
+# https://www.riigiteataja.ee/public-api/api/v1/en/akt/520102025003/blob-html
+# F39-h-eu-north-east-23.pdf · Original PDF positions 3. Apply local ranges after extraction.
+# F39-h-eu-north-east-22.pdf · Original PDF positions 60,69,78-81. Apply local ranges after
+# extraction.
+# F39-h-eu-north-east-22.pdf · Omit author email on original 60 and separately owned oral
+# testimony from the licensed article.
+# F39-h-eu-north-east-24.pdf · Original PDF positions 24. Apply local ranges after extraction.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: ee-elm-folklore
+kind: collection
+title: "UFO narratives in Estonian folklore and fieldwork"
+holder: "Eesti Kirjandusmuuseum"
+language: "mul"
+translation: true
+unit: page
+unit_total: 8
+holder_units: "Two journal selections and one conference abstract"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

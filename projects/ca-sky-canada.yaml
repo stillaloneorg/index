@@ -1,0 +1,39 @@
+# Sky Canada project previews in English and French. See inventories/ca-sky-canada.tsv.
+# 2 source files, 32 pages, 0 held and 0 text-only. Page positions start at 1.
+# English and French renditions of one report. The longer English layout is excluded.
+# F39-h-anglo-9.pdf · Sky Canada — Ciel-Canada-Apercu-Janvier-2025.pdf · 16 pages
+# https://ised-isde.canada.ca/site/science/sites/default/files/documents/Ciel-Canada-Apercu-Janvier-2025.pdf
+# F39-h-anglo-10.pdf · Sky Canada — Sky-Canada-Preview-January-2025.pdf · 16 pages
+# https://ised-isde.canada.ca/site/science/sites/default/files/documents/Sky-Canada-Preview-January-2025.pdf
+# Rights: ISED permits accurate non-commercial reproduction with title, author and source. Mark
+# this an unofficial copy unaffiliated with the Government of Canada.
+# https://ised-isde.canada.ca/site/ised/en/terms-and-conditions
+# https://ised-isde.canada.ca/site/ised/en/copyright-written-permission Pair official French and
+# English editions. Verify diagram credits and contact lines on leaf 2. No new translation or
+# adaptation without permission.
+# Credit: © His Majesty the King in Right of Canada, represented by the Chief Science Advisor of
+# Canada, 2025. Unofficial copy without endorsement. Give the complete title and author from
+# each language edition and link its original PDF.
+# F39-h-anglo-9.pdf · Crown notice on page 2. Cite the French edition separately.
+# F39-h-anglo-10.pdf · Crown notice on page 2. Use the January preview as issued, without
+# translating under the copying permission.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: ca-sky-canada
+kind: collection
+title: "Sky Canada project previews in English and French"
+holder: "Office of the Chief Science Advisor of Canada"
+language: "mul"
+translation: true
+unit: page
+unit_total: 32
+holder_units: "2 preview editions issued in January 2025, C0114"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

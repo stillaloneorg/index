@@ -1,0 +1,37 @@
+# NRC sighting reports and sky observation correspondence. See inventories/ca-nrc-sightings.tsv.
+# 5 source files, 531 pages, 22 held and 64 text-only. Page positions start at 1.
+# 1992 main and supplement, 1994 and 1995 via AFU, Chris Rutkowski collection. AI-2025-15 is a
+# copy of A-2023-46 via The Canada Report.
+# Rights: Credit full title, public agency, date, page and URL. Use accurate unchanged portions
+# of released federal works for non-commercial access unless separately restricted. Identify
+# Still Alone as independent, unofficial and unendorsed. No adaptation or translation under that
+# permission.
+# https://www.canada.ca/en/canadian-heritage/services/crown-copyright-request.html
+# https://www.nrc.canada.ca/en/corporate/transparency/terms-conditions
+# https://www.copyright.gov/title17/92chap1.html#105
+# Retain NRC and RCMP reporting. Exclude the added 1994 and 1995 indexes, Usenet messages,
+# Reuters and outside contributions. In the access file keep staff text and blank form labels,
+# isolate witness material, and check the ODNI excerpt against us-uap-reports.
+# AI-2025-15-Copy-of-A-2023-46-Release-Package.pdf · Private letter, mailing-list footer and
+# press extracts. Keep staff monitoring headers, official replies, form fields and US report
+# pages 45–49. Suppress external contributions and contact blocks.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: ca-nrc-sightings
+kind: collection
+title: "NRC sighting reports and sky observation correspondence"
+holder: "National Research Council Canada"
+language: "en"
+translation: false
+unit: page
+unit_total: 531
+holder_units: "Four annual and supplementary composites and one access release"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

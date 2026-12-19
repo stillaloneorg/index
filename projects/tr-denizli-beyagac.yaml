@@ -1,0 +1,38 @@
+# The Beyağaç report of 20 May 1839. See inventories/tr-denizli-beyagac.tsv.
+# 2 source files, 2 pages, 0 held and 1 text-only. Page positions start at 1.
+# Turkish transcription and Ottoman Turkish original on consecutive municipal plates.
+# F39-h-mideast-ru-1.jpg · Tarihi Belgeler Işığında Denizli — Beyağaç, 20 May 1839, p. 150 —
+# transcription and reference BOA-HAT.1622.43-1 · 1 page
+# https://www2.denizli.bel.tr/userfiles/yayin//Tarihi-Belgeler-Isiginda-Denizli/sayfalar/Denizli-arsivi-150.jpg
+# F39-h-mideast-ru-2.jpg · Tarihi Belgeler Işığında Denizli — Beyağaç, 20 May 1839, p. 151 —
+# Ottoman text in facsimile · 1 page
+# https://www2.denizli.bel.tr/userfiles/yayin//Tarihi-Belgeler-Isiginda-Denizli/sayfalar/Denizli-arsivi-151.jpg
+# Rights: Turkey’s Law 5846 arts. 26–27 limit the economic term. Publish the nineteenth-century
+# original text independently of modern editorial matter. Check first publication, authorship
+# and any rights in a new edition or translation.
+# https://www.wipo.int/wipolex/en/legislation/details/17020 Check BOA-HAT.1622.43-1, distinguish
+# modern annotation from transcription on 150 and verify that 151 is a faithful facsimile.
+# Credit the Ottoman source and municipal edition.
+# Credit: Denizli Metropolitan Municipality. The Beyağaç report of 20 May 1839. Cite the
+# original author or issuing office, document reference, date, source URL and page. Identify
+# Still Alone excerpts and transcription.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: tr-denizli-beyagac
+kind: collection
+title: "The Beyağaç report of 20 May 1839"
+holder: "Denizli Metropolitan Municipality"
+language: "mul"
+translation: true
+unit: page
+unit_total: 2
+holder_units: "2 municipal plates, printed pages 150–151"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

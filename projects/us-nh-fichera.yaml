@@ -1,0 +1,27 @@
+# State v. Fichera and the admissibility of UFO testimony. See inventories/us-nh-fichera.tsv.
+# 1 source file, 14 pages, 1 held and 0 text-only. Page positions start at 1.
+# Supreme Court of New Hampshire, State v. Fichera, 2005-122, 9 June 2006, via The Black Vault.
+# Rights: The government edicts doctrine covers the court opinion and notice on PDF 2–14. Credit
+# the court, docket, date and page. Exclude third-party additions.
+# https://www.supremecourt.gov/opinions/19pdf/18-1150_7m58.pdf
+# fiche058.pdf · Court notice begins on 2. Exclude the mirror front.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: us-nh-fichera
+kind: collection
+title: "State v. Fichera and the admissibility of UFO testimony"
+holder: "Supreme Court of New Hampshire"
+language: "en"
+translation: false
+unit: page
+unit_total: 14
+holder_units: "One Supreme Court opinion, docket 2005-122"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

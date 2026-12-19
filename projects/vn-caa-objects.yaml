@@ -1,0 +1,56 @@
+# Vietnamese aviation authority reports on airport disruptions. See
+# inventories/vn-caa-objects.tsv.
+# 5 source files, 5 pages, 1 held and 4 text-only. Page positions start at 1.
+# F39-h-asia-2-52.html · Unidentified airborne objects and airport disruption • deputy director
+# interview summary · 1 page
+# https://caa.gov.vn/hoat-dong-nganh/khi-vat-the-bay-khong-xac-dinh-uva-de-doa-an-ninh-an-toan-hang-khong-20260320141104608.htm
+# F39-h-asia-2-53.html · Q2 2026 coordination review • reporting unidentified flying objects and
+# Da Nang trials · 1 page
+# https://caa.gov.vn/Pages/Print.aspx?NewsId=20260817084551036
+# F39-h-asia-2-54.html · Airport disruption review • February 2026 reports, drone comparator · 1
+# page
+# https://caa.gov.vn/hoat-dong-nganh/danh-gia-tinh-hinh-hoat-dong-va-xu-ly-uav-anh-huong-den-hoat-dong-bay-tai-cac-cang-hang-khong-20260317161909309.htm
+# F39-h-asia-2-55.html · 13 August 2026 • suspected UAVs near Tan Son Nhat identified as
+# illuminated kites · 1 page
+# https://caa.gov.vn/an-ninh-an-toan/chu-dong-bao-dam-an-toan-bay-khi-phat-hien-dieu-gan-den-gan-khu-vuc-tan-son-nhat-20260814111236161.htm
+# F39-h-asia-2-56.html · 11 August 2026 • Tan Son Nhat runway safety response, UAV comparator ·
+# 1 page
+# https://caa.gov.vn/hoat-dong-nganh/vu-viec-tau-bay-khong-nguoi-lai-uav-xuat-hien-tai-khu-vuc-hoat-dong-bay-cua-cang-hkqt-tan-son-nhat-20260812143731444.htm
+# Rights: Intellectual Property Law art. 15 excludes administrative documents and bare news.
+# Publish the agency notices and incident facts. Separate authored interviews, press narratives
+# and illustrations.
+# https://www.wipo.int/edocs/pubdocs/en/wipo-pub-1081-3-en-intellectual-property-adjudication-in-viet-nam.pdf#page=63
+# Identify the interview source on F39-h-asia-2-52 and the issuing units on the other pages.
+# Keep the kite determination distinct from suspected drones.
+# Credit: Vietnam — Civil Aviation Authority. Vietnamese aviation authority reports on airport
+# disruptions. Cite the original author or issuing office, document reference, date, source URL
+# and page. Identify Still Alone excerpts and transcription.
+# F39-h-asia-2-52.html · VTV interview. Broadcast press.
+# F39-h-asia-2-53.html · Limit to official administrative passages and factual incident data,
+# excluding reporting, photos and interview prose.
+# F39-h-asia-2-54.html · Limit to official administrative passages and factual incident data,
+# excluding reporting, photos and interview prose.
+# F39-h-asia-2-55.html · Limit to official administrative passages and factual incident data,
+# excluding reporting, photos and interview prose.
+# F39-h-asia-2-56.html · Limit to official administrative passages and factual incident data,
+# excluding reporting, photos and interview prose.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: vn-caa-objects
+kind: collection
+title: "Vietnamese aviation authority reports on airport disruptions"
+holder: "Vietnam — Civil Aviation Authority"
+language: "vi"
+translation: true
+unit: page
+unit_total: 5
+holder_units: "5 aviation reports and operational notices"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

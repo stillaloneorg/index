@@ -1,0 +1,36 @@
+# Icelandic survey of belief in UFOs. See inventories/is-hi-ufo-survey.tsv.
+# 1 source file, 2 pages, 0 held and 2 text-only. Page positions start at 1.
+# F39-h-eu-north-east-5.pdf · Könnun á íslenskri þjóðtrú og trúarviðhorfum · UFO questions 48
+# and 69 (Icelandic, same survey as English edition) · PDF leaves 44,108 · 2 pages
+# https://fel.hi.is/sites/fel.hi.is/files/2024-02/Thjodtruarkonnun_2023_isl.pdf
+# Rights: Copyright Act 73/1972 arts. 1–2 protect authored works. Publish factual response
+# counts by category with source. Do not replicate protected question wording, compilation or
+# layout without a grant.
+# https://www.wipo.int/wipolex/en/legislation/details/14735
+# https://www.althingi.is/altext/lagasofn/nuna/1972073.html Check denominators against the
+# English tables. Keep small cells anonymous and label the population and collection year.
+# Credit: Háskóli Íslands · Félagsvísindastofnun. Icelandic survey of belief in UFOs. Cite the
+# original author or issuing office, document reference, date, source URL and page. Identify
+# Still Alone excerpts and transcription.
+# F39-h-eu-north-east-5.pdf · Original PDF positions 44,108. Apply local ranges after
+# extraction.
+# Withhold press, private correspondence, third-party publications and personal contacts from
+# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
+# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+id: is-hi-ufo-survey
+kind: collection
+title: "Icelandic survey of belief in UFOs"
+holder: "Háskóli Íslands · Félagsvísindastofnun"
+language: "is"
+translation: true
+unit: page
+unit_total: 2
+holder_units: "1 survey extract, questions 48 and 69"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
