@@ -1,0 +1,28 @@
+file: "311000347"
+holder_url: https://catalog.archives.gov/id/311000347
+file_sha256: 6e3a577fb0732591d5c92e5cf72599522b3498ebdeac410ace8d875eaa899ac7
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/23857158/23857158-013-013/23857158-013-013-0001.tif
+    holder_sha256: a0fa3958f1debf0bdfce6f44934721be721d4386c576588c74204caedb23f7f6
+    sha256: 3494bc5fd4ae1d5aac1ed6fead045b8f5b2cfdbc5ae77ef9d6aedef0a6b45e72
+    read_sha256: 55d25e2d5fd15739b27b7e722c7a0e34efb712d065867fbac29dab00f7949f2e
+    page_sha256: b5014c922f85d68806ed2bb2b59270f5582cecf301f6f50799e4e4baa2c1e109
+    small_sha256: 8bbbb0ad877794e079364a115546da49293c1c1475f7293d971645b3d6620b0d
+  - page: 2
+    holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/23857158/23857158-013-013/23857158-013-013-0002.tif
+    holder_sha256: 43dc098053b55bfcea6a415413dc81570cab7c6a8b4464edd5107243dbf64d61
+    sha256: 9d674b3fffe70293e964f20e9e4c188e75d3b30a95abe2d5a7d3184eeb56dd45
+    read_sha256: 5350a2acfaf0a89487294b65f7e16b5ffacd98ae2f4b656d0d0211d18668d75e
+    page_sha256: 889df18744cad8ab7d1c76c24fc9d0dd2bc71f095275111eccc4840aa5f32134
+    small_sha256: bcbfa10b8db5af882be672cc37abf75bc2e98d1148c49d96e8c8435ca2de13f2
+  - page: 3
+    holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/23857158/23857158-013-013/23857158-013-013-0003.tif
+    holder_sha256: 980abed0b640dfe3b6864bd587a1ed2c7d08be9c0ec671e12c876b16eebabc75
+    sha256: fd2c4b5c792774f6bedff1922b40eba7b9fba306b7059e645470c5badcfa9b65
+    read_sha256: 5958496404cc38d33dc64508f6dd60a047c6af2e3dfae418148ac2f47c30974e
+    page_sha256: 5df634769cb1c7d3f145dc0c0a8e2913ebaf79111a7f2b0131ca7d668668f692
+    small_sha256: 2862acf530f33f6c00014ea1631e2c707bb75e1aacdd6a587ec1314764509c4e

@@ -1,0 +1,21 @@
+file: "311001049"
+holder_url: https://catalog.archives.gov/id/311001049
+file_sha256: 16cafa96fef7fb4d4c201df880c777910649f48c0681c2b46b5fac1730bf2556
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/23857158/23857158-014-015/23857158-014-015-0001.tif
+    holder_sha256: cc2f8f7fe3eb29a2908a8f6bbce75a486cf8bea92a4e2213d55d5dffc126d4a1
+    sha256: 09bc1cec169c564d4806de4276ef5d1d565cb4d5ed71fe51f2c6935f0202ca9d
+    read_sha256: 492fd991944db2c88d41c2ccdad8ed1e77987cfe8afe80410fa74f2dbb1df076
+    page_sha256: 7784461648a5a0bc34b504a874b128686e64585970fdb7f8ca4be6bc55f9d74a
+    small_sha256: dd723f8ddcb7c824a67a858a3c1a49633dabe9df26bfd65b411244121a21e6d3
+  - page: 2
+    holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/23857158/23857158-014-015/23857158-014-015-0002.tif
+    holder_sha256: 3a3f38023deb05afab67ae5e99c8d839d147f4a0d9c860f574f0d907bec0a3c5
+    sha256: 4db9a0d4793d91ea3da82ae207cc833b2f1f0722d5e8e3cd64c7bc9fd6a1e430
+    read_sha256: eea797a5ae4e48991846a33a2fc93716946da472c4bb6fa1dadaa62865f0e2c7
+    page_sha256: 074438a4a3c9644ce4e0b5a737e743dbcd3865faf98db41325fb402d66827999
+    small_sha256: 783719670713cf67a57fe00672951f651e93dd303b20f61ced5916e44cca510d
