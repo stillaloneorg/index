@@ -1,0 +1,35 @@
+file: 733667-001-013
+holder_url: https://catalog.archives.gov/id/733667
+file_sha256: 686c3e2a72927513ff4f2a746132f5846a1d1d07b20edd2ee10909543370dbe3
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 5e1f41496cd709acfb0c8cbfd3287d434c415c3b272b68f2eb0f691282a8fe24
+    page_sha256: 5823b5ca30596c674ff3ffb2ce70abc1a9155a974a6cce21c1515e09204a153c
+    small_sha256: 7e4bb4675d33e33e5f87c0724f2f9ee8dddfcef8d937a49a2143f6a7089ee5c0
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: ec083acbcf33ca18f8dc9d085e8d7532e702a95f6b2c56c99ea55ffa7bb85fe3
+    page_sha256: 0c779440ac16e31aa13d9853976172f3afda6966a7406680f7b22f527ef05c6b
+    small_sha256: e31f71da9dd3f553700246192bd7b5d28dcc4a9ef228a79a876740ab4d5e726f
+  - page: 3
+    sha256: 4ab6c6c356a0729eea70333b831fb201b26e65d3bef0755e2f5dd7388d980a0c
+    page_sha256: 75f83251f621b6d450f7b795b29306c23eef5ca9da4942ae5444b1aa00a957bf
+    small_sha256: 0b4231dd48e298f4976656bcdf9fc9870b970baae5e1a81bf1811c516953b914
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: f53c4c3bc29fe8d8d17607ed6fef51055f07f88de4abaac470b9fccaeb3a208e
+    page_sha256: 9b7758f04f79fc56b5e14bad4e0332521c750d066c130010a8f281c28fc8ebab
+    small_sha256: 7c0d3a491a37065820a1245b71cca01cd8ad76bd7a21caf0c3a0a5e0efcad6bd
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 339e5e3728c3c6c04377ea62305e169b69326a51ec76ab6a4a0caae56e80aae5
+    page_sha256: 51a91cb61575b7a3a41a9988882bb7e6371ce6948c2af4058446ec1d5e2ef7fd
+    small_sha256: d48d88a8bf3ba4005db3da90a674f87708f6abc6c6a6069f7174cabd704591d3
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 4deaf067326a64ffddbeb62a8b58371b248dee4a240175e47d835f295299e699
+    page_sha256: 6dcfc8ab72c93a1ba86957c811d2812c5c6cdc4f6c421848716d646eafa822da
+    small_sha256: 7a463b321026c468382f1de4513388591ee40d63a2d87b0a51c7f172d1cf41fa
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 21eab6dc9465c35e5c1476e5d975534f171c46f1c44e927f4d38be387e175596
+    page_sha256: 31cf8b937b8e923863a036216e7648644503b3d4a3260b0c77fb7f0c2f7ab286
+    small_sha256: a907b1af2fcd68c4522b1128f5aae98498a5bfd224b5f9aee76807ff47bee895
