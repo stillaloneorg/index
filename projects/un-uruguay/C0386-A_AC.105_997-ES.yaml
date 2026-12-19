@@ -1,0 +1,15 @@
+file: C0386-A_AC.105_997-ES
+holder_url: https://digitallibrary.un.org/record/713693/files/A_AC.105_997-ES.pdf
+file_sha256: 282a63a362a7691813f6c8a73950e0920c661d280d5b65eb34aeaa72da24b99c
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: ae3dab13452759e33f3c8d5a82fca25670bf45ce3c3015cb75111a2fbeb2ac56
+    page_sha256: df4e4991fe5e7a4e0415614344fb3f1bcf80d49c41b7a37a7d30910949637206
+    small_sha256: 40bf8394d694510500a3dc8b7b391ec2941019ee421919ae32cad63daa626b52
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 3628dc179469123bc175bbfdaa8f1c44bfdfc030761771c96195b9a0e9cb6a27
+    page_sha256: 00057a37c5d5486172f3ca4a31750da2ca5bc0907633e7fed72d32a054a4160f
+    small_sha256: b903d3cde731ef2b0e12ba11dac940c1b3b010d1957432e013adb0d1147f77bd
