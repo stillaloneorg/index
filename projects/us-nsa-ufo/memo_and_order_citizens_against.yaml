@@ -1,0 +1,22 @@
+file: memo_and_order_citizens_against
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/memo_and_order_citizens_against.pdf
+file_sha256: fc8db4fd0dfeb7a6eae1ed8ede894a70dbb390be396a1c6f67681c48a25ec244
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 95bedf7bc4ce398ddf397f13d3b88fd4460fd9240fd428d5f0425956ec15668e
+    page_sha256: 1dc7afc8cce357510b707970baa3e4a507af82f4d7f5e8215c21bee3e914b828
+    small_sha256: 494308a86ff426c7cc6c067e55fd5f121c7868eebbb5959d8dd6c08791e53d49
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 6e620e23334c09ceaaba8eca4b06295cced7d7a45f5f41f382f7b9a62c5ba34b
+    page_sha256: 79a43f6f5abae9fff429f99864b970f1c210d5ee9bce5253d2ce086eadfd46ba
+    small_sha256: 18d635e9b42e59011ec414f0cc85042ca3b2a8ba940b370e05f2a3facf34e7ce
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 32b856f482c9b7470cf9b97be03ba681c164b466742e85528f5455cef8237d63
+    page_sha256: 8c5e7f83634cf3be5de22a91137e108f8f9a34254aa5c5348697503a0ed57c4e
+    small_sha256: dc90ac88acc7309a8a3927c11c4d334ddf0b5aa203e1440bbe19a1b4f486a740

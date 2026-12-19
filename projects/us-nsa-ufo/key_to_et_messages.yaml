@@ -1,0 +1,54 @@
+file: key_to_et_messages
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/key_to_et_messages.pdf
+file_sha256: e3bb8ddaf3b477971236749267cc5d6e1d41d783105b99c000ab4e54d30096d5
+page_count: 12
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 3e36204de9cfa27e9bcf0709771d646302f87b422ba4e2b58047f2ff993944d4
+    page_sha256: a1c6b011c6c86f04156410a16cee085acfa1b4abd6a2b660d628fad12acd6a5e
+    small_sha256: 26b290303628f7c7a60f5aa9709862a8013b33dedb9decd7871e48e9ec8bd2f0
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: ef968dab8cc38dc9ee77929787a875aba1524065fb331094343b4348f6a0b730
+    page_sha256: e2479f57dde3d91f6caecca329610a3d103266c8bfe99594d02c1934bf056bc3
+    small_sha256: 82c60b8ea5275e333b1047ced13ea4a4d71446bce726c2e93eb68a9aab942d09
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 032b762e8b09bd6b60b5ee11f96fc932a2af15bade26cecaf2967051b018d019
+    page_sha256: 336e6f09a14419ce1b3a4c5b27d9c4acee6483378b1a6ab08e366eeed58acd45
+    small_sha256: e24e03d5db7efde18b547be658a1c58e3da447fc5888136bbf1e479fa047a0cd
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 9a90936a826a0fc9fd4b72b6f262f86258cebc734454abd1a575b9a87c88f8e2
+    page_sha256: 5d663f0c48f9fe9961e207b8e88304cef9a75439b2c58b1f35a521c4f81add62
+    small_sha256: e56e0c4a06359eb64dce87a49e6e2a01791e81981d87bd1c69ef9581574d0ebf
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: ecc41e565e03e41bc97bc6abde58eda324a5ff606fad1bccfe97d702298ca909
+    page_sha256: effa50d4bce2864a5e2941564774b1ae875e95fe1d5920972ebe1f703f393d4c
+    small_sha256: d603e85066f564bb442e92688df2350d14b8327dd9a38ac72b59ac166e18d705
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 23abd6946928c1f2519260ff43f06b47a7fd298ef1a91bd983dbfc016255fb67
+    page_sha256: f059b779dba153af041a85fb62c112f727043d06a2f5badf7cd2b7e74496eb01
+    small_sha256: 5d7d8be47babee5bbafc8cfbf47a2d790e97c9acdd3240de12d2ad2a324a7d9b
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 396caa2a4ac1ab11b2d239eef00d08043c757bfb16c4630c735c6e721892d694
+    page_sha256: 9fff2729f98255e7d1fe5c450995f41f0c1bb2290b04e0050f990bdb1b8b53b9
+    small_sha256: 9d10e4f906d73c2ac7a640f628f9bb33c759fc93c29f4bbd621e6f4d35985c9b
+  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 7f4270447fd8c2c04ac650d5711b8adc539a32bb0d08967c66a9c36105475c0e
+    page_sha256: da1b7cf1367c019a49ce930c1ee28213a3062c51d1e2eae8ad0c78056bf6088e
+    small_sha256: 3dc775b2767ab1c5c436accaed547ae875cf19ce96aa15fc7b35be654375218c
+  - page: 10 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 82dffdd94478dd7ee8b3ac91ed5d87194110ba8d9c1b26a26bb8100b698e3695
+    page_sha256: 15f54e810a84a92f85ddf543ce1a52451b169604b6eb58832019f11bba2612f7
+    small_sha256: 1890dcc69a2eee48bf8fdc8ff3dc0d01f05ef67a8b02ae8a978d06bfce6e26be
+  - page: 11 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: bf9be0dad8bc09e2fd1ed9934957e3cf46509993aebf84eb19340633842eb789
+    page_sha256: a9f1f10c1352f4769b04337d5c142a759db62643df7a9e6effc5e4a0888a56d1
+    small_sha256: 22f851f250a2d2673b07b1356be697fadf9eab0f857f028d99928489db84068a
+  - page: 12 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 771cc1219640513762e5c94a4fccc0fd9416474993f38df109c93b7fb1edd800
+    page_sha256: fb37c84802c9b4bd69fa39112dda5bc9e9c833460be20ff2d995ba98f8244261
+    small_sha256: db511575093c7d3925b3e4b903b50b5aac9a32285adb679c1d6c4d425214d425

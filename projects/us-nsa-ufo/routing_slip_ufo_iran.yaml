@@ -1,0 +1,34 @@
+file: routing_slip_ufo_iran
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/routing_slip_ufo_iran.pdf
+file_sha256: ac2e0ba68307cf5a11c660d2451c588cf976d9b914259e61bd5dd924b4f25948
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 809f79655dd1fc3a13666369e419b4d5b72822c23b32db07934253c93d3bfca9
+    page_sha256: 7dbf05914ee4dc86b0a2e51e4e79e4c4fbc6e4e2c84a4254d6622e05946419df
+    small_sha256: 87cb246fdc2c6064fb2324ea850388a42fd9b76fdb57d6a33d41d585b0ed5fb9
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 1f8dffc363988adc01264ea208ca786847bddf696c586d9ea80c17ea480dd1d4
+    page_sha256: b921d580d48a39ed3c39df77740f51fa50d1ac281802acc1c3e0751459abbd2d
+    small_sha256: ac71b9024e00e39b4b0904bdc1010054bca4c1525054b4f1811a32361f47d2be
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 0fb76499d62d5b25e8832bfa03df8f55c6111dea23c8b859a7662ee9d6e36f58
+    page_sha256: 910a7536d2e448ef45650af440e2af550f7dab8d1f958214729562bac6b98c7d
+    small_sha256: 931873ae69cd7475f0004c2cec3556304325c527ea192bb436a3b5ae609d117c
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: d41738c168ef1f23da6abef2119a6453e8b5088c8a0116b510e93f0281b21914
+    page_sha256: 63fee6d070a6005ffede79a75ecf08555f29e88b83a6fd959882c1e44f5dd68c
+    small_sha256: a6107f9b535e3790631246a93be64b11a5cbf0422d4855914c02f2ec37f07a09
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: b16357041051370155ea35354e0f89c4865b3d17e7167220de13ba1858025da4
+    page_sha256: f01370aec2dc41d5d92a14eed416ce29ef9c692aba812cac143d08c96073b5fe
+    small_sha256: d6a72cb8d9f9aa14aeda4c6d06961bacbe23e1c70531d17d6d9ef96e893a0acc
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: ced757d89126d70b5d070d7b42ac8719b277c63a6f2ca26444319aefdd2f4c30
+    page_sha256: 2a546b229fbc7882b60874baf82b6ae6bd3156cf8e2493d3a05da1aa742c3e29
+    small_sha256: ddad249cba1758ef294ba246a1e32a549712791578e13e7306e2e5bcc9fe59b1

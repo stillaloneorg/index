@@ -1,0 +1,14 @@
+file: dos_airgram_ufo_fell_teran
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/dos_airgram_ufo_fell_teran.pdf
+file_sha256: 448af1aae45711635d964b7efde65887a29615cf566e2426238e709559c9788c
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: dd45a849809a7832aa8a7cdba2a9563c2c72f884b34d9037eaa55c4b0a8bb025
+    page_sha256: 98db277a4f7292c286a0e855c65726de58e43f5df9eb307c7d04203ec6a0e82b
+    small_sha256: a88888a7c635fdccc9fdec41d8f43defd7e5d59636b764ca42bcb89ffa940adc

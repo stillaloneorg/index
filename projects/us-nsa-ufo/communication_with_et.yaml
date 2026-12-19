@@ -1,0 +1,42 @@
+file: communication_with_et
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/communication_with_et.pdf
+file_sha256: b3a6b230e3deebc9ad14b3482fac83146ae20356df2bbafc653f5a78e6cefe7a
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: e6392142435f4e6476d279eddf8ab45dfd85bdf88a2fb9293d40c67050aefc30
+    page_sha256: 7f0b7b809d470f3556befad0bdbfea481adeb00d52977a486e84e80a6955c1e6
+    small_sha256: 0f8c2a92f8960cc0188840c6f3fc36ccf488b7abd357c454dc135aae6a4b6663
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 299cf4972fea35687dc5877b8b61c2eecddcfb804dfa85c735fadb779e054b9c
+    page_sha256: f1ff1a45f27bc98a1aa078e02340d1b35a9325ee28c950b4d950265afbb28193
+    small_sha256: 7597eee82b9ab10062b12c71ebf489ce0d5d3e1d863e227630fbbde3f47db4dd
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 901e6084bdfb866c08a90f6c75c3824c940e54589a1884129ba67bf50cb4f399
+    page_sha256: 920da3d029249bb075ea8e22d6dbba75128213f0a91a945bb9a95704909e9d68
+    small_sha256: a3e62d8997b377b487d5e79bea3dd4aefa6b87a84870ff5959e8ad9d8437b242
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 46dc76e94c3b33630d26e7d09909fff58d5d31049417d043f170f6afb2205b66
+    page_sha256: 99b81fc6a5b0dec336c77dc9132d8b223c6e5dd9b1d5a473f05895e7c607452f
+    small_sha256: a82a1fa7125aab297c0d16bb1068f90b8e717f9e551642fc9871e49a60d4de16
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: a967cc21194e3d905db0c2eabaa5fd9916a2eb3f7c9cc32f7888077b2dc82c9a
+    page_sha256: cdc59e72bd218c7950566624cbb56436c2a05e39d4b0d2f1ce9b7e3da0d0da3b
+    small_sha256: d4474a2efca8c3c2d585fb3c274a064a341cb41131a2f70c6cb3d8ec2e189462
+  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: de6e51189c6098e6c948fedca07bacbf84117536ac3ec151007f437e07ab9481
+    page_sha256: 7d8b262b691bad878d69abc66f1d08d3b4202510baf3c556cff17276a825a5e0
+    small_sha256: 359ea3d3c9d5aa7c494fa45d4972ab9892bffc7222cc50421f9660074fe8ef03
+  - page: 10 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 669d4b3844b7b3a1d6f2f5b13cff654a8909a5549fb1bc4da7fafba42d781daa
+    page_sha256: 2b97f7a99b6f33f8ad47abad60e46b8570178d57f83030844700207d5cf97c22
+    small_sha256: 3d4d1dc9584d8c52eae2320a70c3eeb8f6b7514662c78cb83e90653741dbba6d

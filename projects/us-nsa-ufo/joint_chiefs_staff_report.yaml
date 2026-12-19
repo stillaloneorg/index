@@ -1,0 +1,22 @@
+file: joint_chiefs_staff_report
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/joint_chiefs_staff_report.pdf
+file_sha256: a25a514fd9f5600d7802d5a1737d175dd4585f2ec9340847d4d1943104ff4821
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 5ae44ebad8815e0529a54bdd07ced2e3482202995482a559fa5c19b1b199e7e7
+    page_sha256: b9065abe377ceffacf9c0257714b6dd2cf71a286d7052687bc5591172737e363
+    small_sha256: 7589b248f796264af4dc4e8bf783f7f045a08cddacbaee57cb594de0fc082a2d
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 030e245c3993d9239807976714a1fd3bb378baa15bc071642eb4b6db1b1dca55
+    page_sha256: 420c33d9b82391b33967bc91c5ebc7990921d3a819b417c858647413108f2818
+    small_sha256: efbfe54ada7f136100b09e212aa02508277278aebc9652c26d36b6cea8724bf4
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 0e19490c1704e876cd4db3a79199b9ef0f4b34a77f21ac9061c59e54c2a2e53a
+    page_sha256: 2a88c54cec83d6549a0f88df8ef96172bf671669ba6470d5f8d22df3b0bc0171
+    small_sha256: 73c2dbccfaadef0f47080ed388166e3d968217f3ec923e753956c20de21630d0

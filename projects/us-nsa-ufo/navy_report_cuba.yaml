@@ -1,0 +1,14 @@
+file: navy_report_cuba
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/navy_report_cuba.pdf
+file_sha256: 7cc2bfbef19e8b0b18ab7673772e8f93e9dfcd38a279721ca1daa52be336b2b1
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 950b34369a8211164e5edc235458bde3ec0b0e0bc2aff3e76e904fd229677d25
+    page_sha256: 7fe3837c8fbeaf7251a3dd5a11dc834e10d59ad03a8f60c86c3ac32cbff5ad68
+    small_sha256: b5988bbf4b1e02b96f738baef72e0eefbb58a5731ac52292d41072f094e4fbec

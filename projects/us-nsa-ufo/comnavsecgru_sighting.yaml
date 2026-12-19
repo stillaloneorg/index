@@ -1,0 +1,18 @@
+file: comnavsecgru_sighting
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/comnavsecgru_sighting.pdf
+file_sha256: 16705b9cea4771d4de4c0e812bd64b0bc1df63b03cc3ddd30b5649b145348b68
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 9a79bf0a7c2439eaef075cebc32d06aaec38e345d2aa05e71db5a5103461f6ee
+    page_sha256: 74225165d51a715ef71a8acfade3a2fe691823c1c5acc8eb3125e78d44c3c2a1
+    small_sha256: e8187f4985e96a38751cf3786d0a520dbe71e0ae0eba98e7e91e8c476edfd8f3
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 9fbfbd4e03ecf2ac4f6a952e24308dd753d9dd002d2de3e56d0e5a387f682dfa
+    page_sha256: 15faf0e8da1663b9199d788f20df23e88ffab7cf50b4f4c1b386f07e5f6cfa5a
+    small_sha256: 0a4b6e02a0cd989085e7c889aeced4b18f3614740e829b5b3ab37e251a922cd6

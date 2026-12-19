@@ -1,0 +1,66 @@
+file: affadavit_yeates
+holder_url: https://documents.theblackvault.com/documents/ufos/nsa/affadavit_yeates.pdf
+file_sha256: 940363582096cc6c3a71cea6a9f58b8f341687c828a04ce53d959d3a82aa19a9
+page_count: 15
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 3b9887942650119d23adc7fb5044e9efda85b8622d01d5daeb821e8552e11889
+    page_sha256: ba99fc9c2907c095eb74ba182f44903d3bbdc996d879d32ef001ed546b292c01
+    small_sha256: 126e9a5c7a6e5104368080acf29869044df401eee2fdfd51029c2c0b08f23433
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 48e2946fe410591ffef15523b408d79d2a5dccd9e0b88bc6020527dd09735bc6
+    page_sha256: f615d1f07628f23fd59d2cc6804977590183d41dd965f4c04436706d84dff6d0
+    small_sha256: 53fb63e72f5588263250904ff6d71c8fbfae279e0a5cad241cdb8e67255ccc49
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: d36b154d1b5a83c52abd7af2edf23fe0866ba11363717ae831bfa7863128f2e4
+    page_sha256: 477a3f84fa86459f65485a25e160a130ccf3a616cfec5d577aa3ccf959ed0f44
+    small_sha256: c22edb9372cb0edbcc2e3f080d27b8e5e42b3d617e14e73d6394a59f40c43c7a
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 8919fbf13ecddd04a16f8bd68b1a9e2c2a927c8db4abf618c519d5b987ec93cb
+    page_sha256: a6e802726a09d6de2304d8e48d29d7ef5fe44ca8450de7ab56c83d47199b966d
+    small_sha256: a2acd2d0c4dcafc6b3e6a6c586427bf14846f089d10ef46a3a0306973039b366
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 182bd4fc88061f24c79620e51b15bf30f06abe8ec40e7b2fa64b2240dd6790d7
+    page_sha256: 25b6ba82015c557b529c3c9b396c6f6537a29f26c7a1de418f8368f405b33037
+    small_sha256: a99cc4a331157101556d4530ce3ed44271adaee56e1e5b3b2867c677ec35100d
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 75e5d564cfdabd4d892d5037cb91a3d03cf90dee3205450a999a921f12b3a1e1
+    page_sha256: d6b1baf6063da3149c735f1c1cf8f39461e8de368f79c912a9bbca8f56bce686
+    small_sha256: 51d01883495e927e50cebaa631f5aa9e15b1dbe3cefc5b174fc8a0f5ca1cc5fd
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 6a07d441d7bbeac3f4350c71c902723bc0138f419c4c9afe74592b159a457a86
+    page_sha256: 6791364b1b92fae074d2874408bff3d27436c47e76824d366a113bb5a922db49
+    small_sha256: e6892946287c1193705f8da1460f377b8c4b464249e81ac8dd44622b7ee3d756
+  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 39183d498e9a792560ec5aa1c3311d71a7546a58e7731240b24b586ce7593033
+    page_sha256: 1f31691064242bbf570b82ec9df23ae2b449c2e6620d8082b98c9686b81cd01b
+    small_sha256: ffc6ca0574231c7c3cd773da2688d3956a9aa24a268dd6746987e471e1450f3c
+  - page: 10 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 6b0ac4ed63d74108006df41a3104c872813f489f40c15fbf4f7855a13f52a73a
+    page_sha256: 72a33fc850c81897fdd0ac80ec7eb9c8debaa6c57419ec67d9e49a820acb6877
+    small_sha256: 6aa6a395dc70fab0458578763c7b3b929c765edef224407123b7b5d2c653bba8
+  - page: 11 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: accc79499c24485d147cfebaa8af47b9ba7fddf479327d237bc3246ab4b088c3
+    page_sha256: 38b154ad8f09004e64beb4af79fa382724ffadb297d826d6e73bb6da5b304e5e
+    small_sha256: 29bf2e5a4ddb0fe0a4507b6c6b4494eae2ec048f3ad8ee4c51ee2ec4cd870753
+  - page: 12 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 1f5bf95de18dc0c8d22f38879df68bfea5ac2a6fbd8aba4998048139cdf2df46
+    page_sha256: d15dbe270368e45a172fcd79211477b141ab17a7e3c04fe0d419061e66a9a78c
+    small_sha256: 5446d5c8289f64ca1875b04494948c93f7baf625eeae6951df5321e560032011
+  - page: 13 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: af82c0a12a8354c5ab6d7993d34e5ace79c0c6370b27a9b2a985e73e70639f0f
+    page_sha256: c3d0c4e26124ae651eb5cc23ae1b8f1e3d53058628be0ecb44207f3a9fa4b14e
+    small_sha256: 831f32f73ba9eca3fe4be77b1d006b24b5867f1f6853bf512143feefec117133
+  - page: 14 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: c827772da01f7045ea234bd26871a447bce0d58649ae2006a4f0f22830bc8666
+    page_sha256: fa4c3c04afe8ff6fcd59109f0a131b7547fdd2272f937f1db96091623b0f5cd3
+    small_sha256: cbe5a6d29108893d052eb89a43c6ab3459f3547398143e5377e96da34d49aa98
+  - page: 15 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 0f64c36979dead86a4dd27178e65ce60405a46ab45c9e7eddaddae5bd9ae6390
+    page_sha256: 3c3a5a63e0598edeb64fa3bd8a358e4598f11fea8fe296194067f5e429e536b6
+    small_sha256: 676069028678d4b609e1c2e8b0930e96005a53dad493e7c3c82ad96149cb0764
