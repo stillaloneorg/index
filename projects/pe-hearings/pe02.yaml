@@ -1,0 +1,11 @@
+file: pe02
+holder_url: https://cdn.www.gob.pe/uploads/document/file/2393654/ORDFAP5-4.pdf.pdf
+file_sha256: 3db2af76d764c449e2262f60d50305f711bf96cdb1fb08a1b5191c73b993b5d9
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: da0cbca304540eb181e7cc898235902a626f75a9272cca663a5e2d2200162219
+    page_sha256: 11373230738d4b91c78da550dec1f8e6b9a467928bf48878ab3a74ded69cd627
+    small_sha256: a1eb1c51554b1cb9885b510fcb2fed90d3d0b137007b2089a6c1c1a5fb4bb07b

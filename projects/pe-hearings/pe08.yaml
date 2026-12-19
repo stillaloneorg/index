@@ -1,0 +1,25 @@
+file: pe08
+holder_url: https://www3.congreso.gob.pe/Docs/comisiones2023/DefensaNacional/Interface/files/informe-gestion-23-24/informe.pdf
+file_sha256: f6fd15d16cd76845a7dfa396bcf8272c42be00ed3949bd0f0900afcfd5e7f0e8
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 32aa2cbb637dd33467673f13ba36c943befd4f8727a9f67331c7035a3e8d4221
+    page_sha256: 4b7321dcac59da5ffb12db585a7573a900c7bb1788c614377301cd8fb66a52ff
+    small_sha256: 1e9d38073238c492009d985c6b9b1a15ee44a7c1c8abd70fea03a0614eb67536
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ede0a7330d723b1ad2f2f26a4e93da71949c4b96d5d84a1b6cd003cd4bd5e5f0
+    page_sha256: b80004c2da59f49adc84330f7bae2fb4461d0e630ca46e5ab72d4ab9d23fbb46
+    small_sha256: 34a493ceb2a5ba3d4256f5d5a20b626850337c08051a630905a5bf19188f0ede
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d559ac65cea0bbb7348412ea16fd6694bb0c4e20402d2767177bab349053d3f0
+    page_sha256: 28b2ea8c9c1e9df6d85b1fb321f4fa4f92d8bf3e92e9fa32a6ed11fcc23e838c
+    small_sha256: 5b70d5679906f2ece8ecb6e54b93b146cd425cb7ac8a21d384ef43dfdfc9209f
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 48b71bbf2befdbac8f40c00033c28b5647cf3e811419c8465882849dc6b3a7f4
+    page_sha256: e4919e6b8c82631c06d91aebbcacff3cdc001a91203089e286d7c5afffc68484
+    small_sha256: e51e61430116bba8fa233fea4b7337b649786497dba6df4c592fc271de9c68f1
+  - page: 5
+    scan: holder_link
