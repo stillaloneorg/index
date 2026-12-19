@@ -1,0 +1,23 @@
+file: C0075-7F5E4CC12D7AE7_terceiraacao
+holder_url: https://www.migalhas.com.br/arquivos/2026/1/7F5E4CC12D7AE7_terceiraacao.pdf
+file_sha256: c79f3932e986dafc60e5749f4cdcb4688a5d62b18ea9174d5761b965f0e4fdbf
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: eb388fd80aa17188a4b6597b4b6bf7c4b14d930358353f06e2ad320e5f48c403
+    page_sha256: 16ed54cf5436c441c115a127185bc6a5c84b7252d36ab51ff28115dea84fed95
+    small_sha256: 4da080e54c8e66d172c7c946c0f67b2c5bfda1f3f3e9bea2af820b518f476a2a
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 2ecac302447b6ddafa67a941f39944055071de84d415e258bdd41fbc466ee3e0
+    page_sha256: 6a805cd72b4345c5040a82dc1a77963ea4aa1213589ab71ec7a1e29de52f6aa8
+    small_sha256: cf075837367be96191485685579758c32d09338c4b7fdfa706078790696d7788
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: ae9f23ac25efea60b09c4d2c32998e02ce0efbe6eafbb91b52ca9c20a7fb21fb
+    page_sha256: e3eb634833c1b98ec697b437d5a8f2d32ac47a17c0ddaa8de19124ed1540dbe1
+    small_sha256: 39498cabb38fc25d5b511cbaf690eb6a8648583af928eb4d107c2443e1bd3e9e
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 917789cd505732839fddbeb7eea6abfeda1d2aacbda6cf09300915fb0eedb922
+    page_sha256: 8bd293790c714df57ebb1c95117bbd493e3ff42c670ca809a781067f86b4b99d
+    small_sha256: 0a44f6b985d84a69755109d807b0fede9bd5889e8c9699e07a675580568b333b
