@@ -1,0 +1,15 @@
+file: C0145-0993
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2022/04/INFORME-CASO-N%C2%B0-1724.pdf
+file_sha256: 7e5c2c8f8f02c7f6fdc617995afb6875864598953845d0d596afe38153bac3da
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 140d44a5b0a3f10e58d47382731b976467125ce585ac00e1d9ddc169f386a0d9
+    page_sha256: b57dd5d69bdbc2814a05ca10f4d0c8a2980b19b80fbc20a8bac75331781e6813
+    small_sha256: 5d6507bd3bacb38dbba35b7cb44e7175bde96f75219fadcf9a06dd9fac497124
