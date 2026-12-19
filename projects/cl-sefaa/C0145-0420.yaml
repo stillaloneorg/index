@@ -1,0 +1,27 @@
+file: C0145-0420
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2024/03/CASO-N%C2%B01967-11022024.pdf
+file_sha256: 1885248578f6ae1af05e681830eb952ea09b362e7ffa48a1f36e2f8cfabe6206
+page_count: 9
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: bf59e1514e7ad7aad1de51203f810e25763b08c5c3245bd6bc4b723ceb0488d7
+    page_sha256: c61e2de3b6386f0555213589aa39ca49ff6b7bd0513f8f05bcd8dd8b561bf3ae
+    small_sha256: c3f878a793b1101ba052fac95a8a3492b31455371a79d9e7c4e4948d96a28e27
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9
+    scan: holder_link
