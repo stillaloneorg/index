@@ -1,0 +1,19 @@
+file: C0054-camara-2950228
+holder_url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2950228
+file_sha256: dae6d23ed6db9d12668bd85018880a3811759a02f3189bbfd5618e84ee372abe
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 1ba3a008598d27e36d236e38cddbc46c736fe50078e6993509a7388917f56f76
+    page_sha256: 02fead316c43f44593fe06c766de764f21f1083bbc75cea7c478b11cb39f79c5
+    small_sha256: efb2210ed889e850bdf171807b3ae843c6913b9c51d83dc137fabd1402efa8e6
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: c6397e756a57e66eee79f966892a2df3784dae6153d4d8ac2a43085d108645aa
+    page_sha256: 6888127fd27fcee181e0b42bf3463becbbbbd118adecf106471f229e12b40a07
+    small_sha256: 7b546211d5dadede3a17d4915050331721f06fe2e876ec609d2f5ae47636ca5c
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: df2b64bd5f92ea208c16cc65fe960517f712e483361b32b981338bfa3f02cef7
+    page_sha256: 6f7a25d52e0005d2317b16fef8e620118199bda9e886b073673926e6a48f4616
+    small_sha256: 186792ef4ffa332b881f9dabbeacec65f99082f4f9e64fdc3710dde069a8d2e3
