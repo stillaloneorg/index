@@ -1,0 +1,19 @@
+file: C0060-decisao-0169-2018-nup-60502-001964-2017-01
+holder_url: https://www.gov.br/casacivil/pt-br/assuntos/colegiados/comissao-mista-de-reavaliacao-de-informacoes-cmri/decisoes-de-recurso-de-4a-instancia/deliberacoes-anteriores/2018/decisao-0169-2018-nup-60502-001964-2017-01.pdf
+file_sha256: 1f68e95fdec89a852a5f5833e976c97f76a5dd6cc110c8bed35687f7e2c631b4
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 29d5a82f14ced387aeab7146a8c4acfbdc6b7c3a8a66105d54eeee731dd275e0
+    page_sha256: 5fb045944a38131df0abb3cbeb941026c7db8de2d5a13dae234235a9c57967c5
+    small_sha256: 04c323476de5491f134d3a34ea4e2195e35089f897127e0a87a606a51930bbc8
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 585fedfd847e95ae22003b08824bbbd381ba0c9397adbd8ae62292c9af3e928c
+    page_sha256: e04de1e81a117ba81b0ee342f6b6573f1f4b891d139e7b7a441feec3a94e445c
+    small_sha256: 77c1b9d8fd06effb931991a640ff836e8c6ab3acb23106af541a2ca3a7d5002d
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: e7e27cdc5bfb7006e8f58532362e28d65571a8ee47583330e6f17e54e191308e
+    page_sha256: e978317c56b83b41a3430795354e881fd790269515c4328ee925ff96fe41025b
+    small_sha256: 580ad3138496d4849515ba1029b406dbc8f072887cc1cf1d17165207af45f245
