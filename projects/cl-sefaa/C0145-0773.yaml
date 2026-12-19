@@ -1,0 +1,21 @@
+file: C0145-0773
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/07/Informe-de-Publicacion-de-caso-N%C2%B0836-11072018.pdf
+file_sha256: a5479da0a238bfbc0e4c059b2a5b63e7a8c267feaef69211b9109d84aa5d9e53
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: db7bd8db37e5ccd7be361f4fb96f4fe0dade6a210293e90ce8664fdcd5072e65
+    page_sha256: 7053cdb01c159e4ebc79ad6542791a2a97c152ff80ce1cb78a73ae11986c9636
+    small_sha256: cb7b1c953826d20c0082fb555c1d08bfaac3f23c063f51d203ed84529f91e1a8
