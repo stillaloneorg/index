@@ -1,0 +1,17 @@
+file: C0145-0843
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/01/Informe-de-Publicacion-de-caso-N%C2%B0-1555-05062021.pdf
+file_sha256: f60fa04b6a883123417b7e5cc6033172572a55894cd05fb36a6a33559778f45a
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5340f14d793de0a98acae7b12a3316c79db6ae51541cf33eeb22bc9847bde305
+    page_sha256: 785ef0045232a73f734972c1eed2bec4d4cc0bfa5d336a78f838f3f057d27dd2
+    small_sha256: 11ad186940d8da99e36d704bb9ec31aab818621df1b2c61551ba12ae841266e8
