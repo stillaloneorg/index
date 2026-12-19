@@ -1,0 +1,29 @@
+# Arquivo Nacional, SNI (BR DFANBSB V8), Agência de Belém.
+# Two official microfilm derivatives, ACE 3252/83 and ACE 3370/83.
+# The count includes archival lead/end markers and repeated frames as physically
+# delivered. The dossier order is evidence of the SNI's own compilation.
+# 95 pages: ACE 3252/83 has 35 shown and 51 held; ACE 3370/83 has
+# 3 shown and 6 held (38 shown, 57 held total). Held pages suppress both
+# text and scan.
+# Rights: LAI (Lei 12.527/2011), public archival records; Lei 9.610/1998
+# art. 8 IV, official acts and administrative reports. Hold pages containing
+# identifiable private witness/medical/residential/identity data and
+# independent press material under LAI art. 31 and Lei 9.610 art. 7.
+# Credit Arquivo Nacional, fundo BR DFANBSB V8, ACE and original PDF page.
+id: br-sni
+kind: collection
+title: Registros do SNI sobre OVNIs (Arquivo Nacional, Brazil)
+holder: Arquivo Nacional
+language: pt
+translation: true
+unit: page
+unit_total: 95
+holder_units: 2 digitised SNI microfilm dossiers in SIAN
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

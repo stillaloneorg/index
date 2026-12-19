@@ -1,0 +1,45 @@
+# Air Intelligence Reports on unidentified objects, 1948–1953. T-NARA-3, RG 341,
+# series NAID 23857122.
+# Source: National Archives and Records Administration (NARA),
+# https://catalog.archives.gov/id/23857122
+# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# https://catalog.archives.gov/medialz/bulk-downloads/uaps/zips/textual-and-microfilm/23857122.zip
+# https://catalog.archives.gov/medialz/bulk-downloads/uaps/JSON/catalog-export-23857122.json
+# Draft count from the research manifest and the ZIP member listing: 134 UAP scan groups in
+# 1,325 TIFFs, 1,325 pages before matching and clearance.
+# Rights: Released works prepared by US federal officers or employees in their
+# official duties are generally in the US public domain under 17 USC §§101 and
+# 105(a). Check NARA use notes and authorship of each enclosure.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.archives.gov/faqs
+# Use unrestricted, access partly restricted. Publish released Air Force
+# intelligence reports. Separate foreign submissions, private statements and
+# externally supplied exhibits.
+# Publish eligible text and scans. Retain redactions. Hold private letters, press,
+# third-party publications and personal contact data. On mixed pages omit those
+# portions, publish safe text and use scan: holder_link where the scan cannot be
+# shown safely.
+# Verify MIME type, size and CRC against the ZIP for every derived URL. Match
+# C0613 by report number and page. Keep this selection separate from C0562 and
+# C0563.
+# Credit: US Air Force, RG 341, series 23857122. Cite the record title, NAID, date
+# and page or frame as available. Source: US National Archives and Records
+# Administration. Transcription by Still Alone where applicable.
+id: us-nara-air-intelligence
+kind: collection
+title: "Air Intelligence Reports on unidentified objects, 1948–1953"
+holder: "National Archives and Records Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 1325
+holder_units: "134 UAP scan groups in 1,325 TIFFs"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

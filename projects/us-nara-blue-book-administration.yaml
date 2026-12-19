@@ -1,0 +1,47 @@
+# Project Blue Book transfers and public inquiries at the National Archives. 74
+# inventory entries, 149 counted pages.
+# Sources: Individual record URLs are in
+# inventories/us-nara-blue-book-administration.tsv.
+# National Archives inquiries about UFO sightings and Project Blue Book
+# https://catalog.archives.gov/id/28270819
+# Project Blue Book transfer, appraisal and disclosure correspondence
+# https://prologue.blogs.archives.gov/wp-content/uploads/sites/9/2018/03/report.pdf
+# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# https://www.archives.gov/faqs
+# The RG 64 subject file (40027753) documents public inquiries. The separate
+# NARA posting includes 1975 transfer appraisal NN-375-209 and Air Force
+# correspondence. No record group is assumed for that PDF.
+# Retain federal replies and file notes. Hold private incoming letters,
+# addresses and uncleared annotations. Match any enclosed case sheets against
+# us-bluebook before indexing. Credit the Air Force on its letters.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: National Archives and Records Administration, originating office or
+# author, record title, identifier, date and page. Include the record group
+# where established, series and item NAIDs and frame number. Transcription by
+# Still Alone.
+id: us-nara-blue-book-administration
+kind: collection
+title: "Project Blue Book transfers and public inquiries at the National Archives"
+holder: "National Archives and Records Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 149
+holder_units: "73 RG 64 TIFFs and one transfer and appraisal PDF"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

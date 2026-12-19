@@ -1,0 +1,46 @@
+# State Department UFO cables and microfilm case files. 152 inventory entries,
+# 456 counted pages.
+# Sources: Individual record URLs are in inventories/us-state-ufo.tsv.
+# https://foia.state.gov/DOCUMENTS/FOIADocs/000054B3.pdf
+# https://foia.state.gov/DOCUMENTS/FOIA_Micro_July2024_7/F-1984-04226/DOC_0C09000001/C09000001.pdf
+# https://foia.state.gov/DOCUMENTS/FOIA_Micro_Aug2024/F-1985-00458/DOC_0C09000001/C09000001.pdf
+# https://foia.state.gov/DOCUMENTS/FOIA_Micro_Aug2024_2/F-1985-02424/DOC_0C09000001/C09000001.pdf
+# https://foia.state.gov/DOCUMENTS/FOIA_Micro_Oct2024_5/F-1988-04409/DOC_0C09000001/C09000001.pdf
+# https://foia.state.gov/DOCUMENTS/FOIA_Micro_Oct2024_7/F-1989-00841/DOC_0C09000001/C09000001.pdf
+# Use the complete path and case number. Document basenames restart in each of
+# the five 2024 microfilm releases. Index Algiers 0638 once across rows 1 and 52 (000054B3 and F-1985-02424/C09000001). Preserve their distinct markings and masks. Distinguish Kuwait cables 3223 and 486.
+# In F-1984-04226 remove the disputed Straith quotation and private address
+# from C09000001. Hold the private NICAP and Adamski correspondence on
+# C09000002 pp. 1–4 and keep State’s reply on pp. 5–6. Separate foreign
+# enclosures from US reporting. Credit the Virtual Reading Room, post and cable
+# number or FOIA case and path.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: United States Department of State, originating office or author,
+# record title, identifier, date and page. Transcription by Still Alone.
+# Row 143, F-1989-00841/C09000004: Separate the State routing sheet on 1 from the UN meeting records including A/SPC/32/PV.35 and the summary record on 39. Apply the [UN official-record policy](https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf) to eligible UN material and display only the UFO agenda passages.
+id: us-state-ufo
+kind: collection
+title: "State Department UFO cables and microfilm case files"
+holder: "United States Department of State"
+language: "en"
+translation: false
+unit: page
+unit_total: 456
+holder_units: "20 FOIADocs cables and 132 PDFs in five FOIA Micro cases"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

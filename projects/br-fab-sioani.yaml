@@ -1,0 +1,38 @@
+# T-LA-1. Sistema de Investigação de Objetos Aéreos Não Identificados.
+# Source: https://fenomenum.com.br/documentos-oficiais-do-sioani/
+# Individual files only. The 1,324 listed pages include any overlaps with
+# Arquivo Nacional ARX 8–57 (C0047). Compare images before adding pages.
+# A private transfer to the archive is described at
+# https://ufo.com.br/o-que-revelam-os-novos-documentos-do-sioani/
+# Verify each copy against public records or other release evidence.
+# Rights: Lei 9.610/1998 art. 8 III–IV excludes blank forms, their
+# instructions and official-act texts. Arts. 7 VII–VIII and 29 reserve rights in original images and other protected contributions.
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011 art. 31
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Publish official-act text and blank forms/instructions under [art. 8 III–IV](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm). Separate factual findings from filled witness responses and drawings. Keep
+# cleared text on mixed pages. Suppress private addresses, witness contact
+# details and medical data in scans, transcripts and searchable text.
+# Hold press, private letters and unlicensed third-party inserts. The 12
+# standalone illustrations have no separable official text. Hold each
+# until authorship and image reuse are established, including unnumbered 010.
+# Credit: Força Aérea Brasileira, SIOANI, case or unnumbered file, date
+# and sheet, copy via Fenomenum. Cite the archive code wherever matched.
+# Row 1 p. 1: suppress private fields and retain the form. Keep the illustration holds, including rows 5 and 8. Route exact Fenomenum matches to ARX 8–57 in br-an-ovni once, retaining the better source and provenance for each.
+id: br-fab-sioani
+kind: collection
+title: "Brazilian Air Force SIOANI case files (1968–1969)"
+holder: "Força Aérea Brasileira (SIOANI)"
+language: "pt"
+translation: false
+unit: page
+unit_total: 1324
+holder_units: "69 numbered cases and 10 unnumbered files via Fenomenum"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

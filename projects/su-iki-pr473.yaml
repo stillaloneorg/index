@@ -1,0 +1,40 @@
+# T-USSR-1. The 1979 study analyses 256 observations. CUFOS edition A-548.
+# https://cufos.org/resources/government-documents/
+# https://cufos.org/PDFs/pdfs/Phenomena_in_USSR_A-548.pdf#page=4
+# Page 4 credits NASA TM-75665 but gives February 1980. NASA/CASI records
+# 58 and 60 give that month for TM-75761 and August 1979 for TM-75665.
+# Both identify Leo Kanner Associates, NASW-3199, limited distribution
+# and copyright. Verify which translation was reset for this edition.
+# https://documents.theblackvault.com/documents/ufos/ufodocsnasa.pdf#page=11
+# https://documents.theblackvault.com/documents/ufos/ufodocsnasa.pdf#page=13
+# Rights: RF Civil Code arts. 1259(1), (5)–(6), 1260 and 17 USC
+# 101, 103, 105 and 106. Scientific authorship and contractor translation
+# require separate review. NASA sponsorship supplies no federal-work grant.
+# https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/
+# https://www.consultant.ru/document/cons_doc_LAW_64629/26eaf5de7ca59025f4388fe2980d3dd03dd5e775/
+# https://copyright.gov/title17/92chap1.html
+# Hold Haines's introduction (3), protected study text, translation,
+# graphics and CUFOS catalogue (79). Publish bare titles, names, edition
+# facts and independently formatted numeric data on linked pages. Omit
+# editorial prose and table design. Keep blank leaves in the sequence.
+# Credit: L. M. Gindilis, D. A. Menkov and I. G. Petrovskaya, IKI PR-473
+# (1979), English edition via Center for UFO Studies (1980).
+# Page 57 is translated concluding prose; page 78 is a bibliography. Publish independently formatted citation facts on 78. Pages 8, 14 and 80 are blank.
+# Index routing: Soviet research references. Group this English edition with research references, preserving translator and graphics restrictions.
+id: su-iki-pr473
+kind: collection
+title: "Observations of anomalous atmospheric phenomena in the USSR (IKI PR-473)"
+holder: "Space Research Institute (IKI), USSR Academy of Sciences, via CUFOS"
+language: "en"
+translation: true
+unit: page
+unit_total: 80
+holder_units: "1 CUFOS English edition of IKI preprint 473, June 1980"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,39 @@
+# Soviet Academy correspondence and Nit-3 research in the Knapp collection. 2
+# inventory entries, 141 counted pages.
+# Sources: Individual record URLs are in inventories/su-klas-translations.tsv.
+# The Academy packet begins with the 8 August 1978 Golubev transmittal and
+# Mumra account. The other packet contains Nit-3 excerpts attributed to unit
+# 73790 and a Gorizont-MO bibliography. Verify attribution and distinguish
+# inserted material.
+# https://gregdougall.wordpress.com/2026/02/27/russia-releases-ufo-files-before-usa/
+# https://bot313.com/thread-3/
+# Rights: RF Civil Code arts. 1259–1260 and 17 USC §§101, 103 and 106
+# distinguish underlying official records, facts and translated expression. No
+# licence for either English translation was established.
+# https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/
+# https://www.consultant.ru/document/cons_doc_LAW_64629/26eaf5de7ca59025f4388fe2980d3dd03dd5e775/
+# https://copyright.gov/title17/92chap1.html
+# Hold translated prose and scans. On linked pages independently record Academy
+# routing data (1), weather and observations (18–19, 68–69, 71) and Nit-3
+# citation facts (37). Omit private narratives, names from the roster, fax
+# contacts, press and editorial additions.
+# Credit: Originating office or attributed unit, report, date, fax part and
+# page, George Knapp / KLAS-TV. Academy copy via Greg Dougall’s Cosmic Love and
+# Nit-3 via bot313.
+id: su-klas-translations
+kind: collection
+title: "Soviet Academy correspondence and Nit-3 research in the Knapp collection"
+holder: "George Knapp / KLAS-TV collection"
+language: "en"
+translation: true
+unit: page
+unit_total: 141
+holder_units: "Two English fax compilations attributed to Soviet scientific and military offices"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

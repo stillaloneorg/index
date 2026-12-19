@@ -1,0 +1,47 @@
+# T-6-26. Library and Archives Canada (LAC), RG25-A-3-b, vol. 4399,
+# 1953–1958. Reporting of vital intelligence sightings (REVIS) and
+# Canada–US arrangements for reports from aircraft and ships.
+# ATI package A-2017-00718
+# https://telechargerdemandesaicompletees-downloadcompletedatirequests.bac-lac.gc.ca/eng/search/details/A-2017-00718
+# _01, 11881-40 part 1, item 1815652 (20 pages). _02, 11881-A-40
+# part 1, item 1815653 (173 pages). Counts from the track's LAC IIIF
+# metadata and the reviewer-confirmed PDFs. The original .item URLs are in the inventory.
+# Rights: LAC explicitly includes ATI packages under its Government of
+# Canada terms. Publish accurate scans and faithful text, in full or in
+# part, for non-commercial or cost-recovery use. No revisions or translations.
+# Commercial redistribution requires prior written permission.
+# https://www.canada.ca/en/library-archives/terms-conditions.html
+# Crown term runs from first publication under Copyright Act s 12.
+# The file dates alone do not establish expiry.
+# https://laws-lois.justice.gc.ca/eng/acts/C-42/section-12.html
+# Separately identify US official-duty federal works (US public domain
+# under 17 USC 101 and 105(a)) and apply that basis where it governs.
+# https://uscode.house.gov/us/usc/119-134/t17/s101/
+# https://uscode.house.gov/us/usc/t17/s105/
+# Keep released redactions. Hold private letters, press, third-party
+# publications, personal contact data and any other material lacking rights.
+# For mixed pages publish unchanged cleared extracts and use scan: holder_link
+# when the scan exposes excluded content or unauthorised official symbols
+# (Canada wordmark, Royal Arms or flag symbol). Hold only wholly uncleared pages.
+# Credit: Give the full title from the corresponding LAC entry, author
+# where available, LAC, reference, item, ATI number and page. Add “Copy of
+# the version available at [original URL]” using that row's full .item URL.
+# Identify Still Alone transcriptions separately.
+# Keep unaltered eligible text, including the Joint Intelligence Committee memorandum. Check symbols on each letterhead under [LAC terms](https://www.canada.ca/en/library-archives/terms-conditions.html). In _02 select reporting instructions and related exchanges, excluding unrelated intelligence traffic.
+id: ca-lac-revis
+kind: collection
+title: "REVIS and Canada–US reporting of sightings from aircraft and ships (1953–1958)"
+holder: "Library and Archives Canada"
+language: "en"
+translation: false
+unit: page
+unit_total: 193
+holder_units: "Two RG25 files in two PDFs from ATI release A-2017-00718"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

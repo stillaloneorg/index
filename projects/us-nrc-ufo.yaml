@@ -1,0 +1,43 @@
+# Nuclear Regulatory Commission UFO allegations and Pilgrim records (Nuclear
+# Regulatory Commission).
+# Source: two NRC releases from 2017 and 2021 via The Black Vault. T-MIR-25. 2
+# PDFs, 54 pages counted by the reviewer (44 and 10). Individual targets are in inventories/us-nrc-ufo.tsv.
+# https://www.theblackvault.com/documentarchive/nuclear-regulatory-commission-nrc-ufo-files-released/
+# Rights: in the United States, ordinary works prepared by federal officers or
+# employees as part of official duties are public domain under 17 USC §§101
+# and 105(a). FOIA release or archive custody alone gives no rights in outside
+# contributions.
+# https://www.copyright.gov/title17/92chap1.html#101
+# https://www.copyright.gov/title17/92chap1.html#105
+# https://www.usa.gov/government-copyright
+# Keep NRC responses, agency summaries and staff assessments. Separate plant
+# operator material, verbatim civilian reports and identifying details of
+# informants.
+# Publish cleared text and scans. Hold press, private letters, third-party
+# publications, unlicensed outside content, mirror artwork and personal
+# contact data. Preserve released redactions. On mixed pages publish the
+# cleared text and use scan: holder_link when the scan cannot be shown.
+# Preliminary held pages identify mirror material in the online PDFs. Verify
+# positions against local copies.
+# Compare before ingest: C0677.
+# Credit: Nuclear Regulatory Commission, originating office, record title,
+# date, reference and page. Copy via The Black Vault. Transcription by Still
+# Alone.
+# 2021: hold the mirror and private CAUS request on pp. 3–4. Publish the NRC reply on p. 5 without the correspondent’s address and retain eligible federal pages through 10.
+id: us-nrc-ufo
+kind: collection
+title: "Nuclear Regulatory Commission UFO allegations and Pilgrim records"
+holder: "Nuclear Regulatory Commission"
+language: "en"
+translation: false
+unit: page
+unit_total: 54
+holder_units: "two NRC releases from 2017 and 2021"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

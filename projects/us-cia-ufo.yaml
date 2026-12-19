@@ -1,0 +1,49 @@
+# CIA UFO records, Stargate files and disclosure history. 187 inventory
+# entries, 1128 counted pages.
+# Sources: Individual record URLs are in inventories/us-cia-ufo.tsv.
+# https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf
+# The CIA Electronic Reading Room records come via Internet Archive. Retain RDP
+# and processing identifiers. Separate Bryant exhibits and private requests
+# from agency decisions. In 07083374 check the federal declaration on pp. 3–19.
+# In The UFO Evidence keep identifiable Air Force text apart from NICAP
+# material.
+# https://www.cia.gov/readingroom/
+# https://archive.org/details/cia-collection
+# https://archive.org/details/ciareadingroom
+# https://www.cia.gov/site-policies/
+# For CIA-RDP96-00789R001400640001-6 verify the session notes and drawings on
+# pp. 1–21, protect participant identities and hold the personal account on p.
+# 22. Screen translated foreign sources and press excerpts separately.
+# Credit Gerald K. Haines and CIA’s Center for the Study of Intelligence for
+# the Studies in Intelligence article, vol. 40 no. 5. Review illustrations
+# independently. The article is a direct CIA posting.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: Central Intelligence Agency, originating office or author, record
+# title, identifier, date and page. Credit copies via Internet Archive where
+# applicable. Transcription by Still Alone.
+id: us-cia-ufo
+kind: collection
+title: "CIA UFO records, Stargate files and disclosure history"
+holder: "Central Intelligence Agency"
+language: "en"
+translation: false
+unit: page
+unit_total: 1128
+holder_units: "147 CREST files, 28 case files, 11 Stargate releases and one CSI article"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

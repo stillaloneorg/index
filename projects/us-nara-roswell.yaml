@@ -1,0 +1,46 @@
+# Air Staff Roswell Report source files. T-NARA-1, RG 341, series NAID 17618564.
+# Source: National Archives and Records Administration (NARA),
+# https://catalog.archives.gov/id/17618564
+# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# https://catalog.archives.gov/medialz/bulk-downloads/uaps/zips/textual-and-microfilm/17618564.zip
+# https://catalog.archives.gov/medialz/bulk-downloads/uaps/JSON/catalog-export-17618564.json
+# Draft count from ZIP member listing: 8,182 JPEG scans from the Roswell Report
+# source files, 8,182 pages before matching and clearance.
+# Rights: Released works prepared by US federal officers or employees in their
+# official duties are generally in the US public domain under 17 USC §§101 and
+# 105(a). Check NARA use notes and authorship of each enclosure.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.archives.gov/faqs
+# Partial privacy restrictions and possible copyright. Publish the Air Force
+# research files and official photographs. Separate witness statements, book
+# excerpts and privately supplied images.
+# Publish eligible text and scans. Retain redactions. Hold private letters, press,
+# third-party publications and personal contact data. On mixed pages omit those
+# portions, publish safe text and use scan: holder_link where the scan cannot be
+# shown safely.
+# Match C0698, C0701, us-nsa-ufo and us-pursue. Reconcile the PDF stems 40989235,
+# 40989321 and 40989313_split_1 against the scans, including RG341-23-253. Check
+# both sides of photographs.
+# Credit: US Air Force, RG 341, series 17618564. Cite the record title, NAID, date
+# and page or frame as available. Source: US National Archives and Records
+# Administration. Transcription by Still Alone where applicable.
+# The fragment after the ZIP URL identifies the exact member. Verify its path,
+# size and CRC before assigning a local source.
+id: us-nara-roswell
+kind: collection
+title: "Air Staff Roswell Report source files"
+holder: "National Archives and Records Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 8182
+holder_units: "8,182 JPEG scans from the Roswell Report source files"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
