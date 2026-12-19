@@ -1,0 +1,17 @@
+file: 12790.pdf
+holder_url: https://assets.publishing.service.gov.uk/media/5c1b71ee40f0b60bb17f6ec6/12790.pdf
+file_sha256: 2f85e90fa8e624af1d076786128ec93122a29b9a8c714faf31a476e4546fc6f6
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: f71aeeb02b4dafb864676beb23fe1d3b994770bc5c3e6e6fe687115d73025204
+    page_sha256: 0905be19b70fd1847069a98071042393f4e923ce489d7fab80bb2ffbf25c9dc1
+    small_sha256: f7dabcc89f1bd66920cc3679874b80ae6292d4ec6e66c823edadd011e66bdeb7
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ef76636f94de7632915a644ead080e303e626d47e268db1e35a7e368ea127e16
+    page_sha256: 33bdcd3b2f0035a41a0f24d3f34f40f94f36be6897a133a5c66f3c56fdb8aea3
+    small_sha256: 38827ef4699a44a0823da3016910bd3fb422373661cbdf237f66ed4aa4448062

@@ -1,0 +1,15 @@
+file: C0233-UFOReports2004WholeoftheUK
+holder_url: https://assets.publishing.service.gov.uk/media/5a7971b7ed915d07d35b5898/UFOReports2004WholeoftheUK.pdf
+file_sha256: dda70ab00bf412ec8c3d350fafe3742cd4cd32b187dbe1a9310946737a29f300
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: c62bd99281d71d9e583dd810e95243702178bb7ef842f6203eff605396bf2af3
+    page_sha256: 525b2dd1c4e0c04eca3e87e6a55c15d33ed4ad386ecfc9e52c334b75a5e92e65
+    small_sha256: b9e5029f5bfe660b68a62e9856e247685ec3a036ddf84253ad35e46d1f56f501
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 2297bcf8bc21b0683ae230a30583fafd34e7693fc264cfa1c109418a79eb602e
+    page_sha256: ae31a2178bc348d46e069f0387bd20731b1ca377cf3742e9162d07cf7cb57f9b
+    small_sha256: 00640371cc86ddf7a52fd5f5886352c5454594c552d4b71b1f5d6f7cf094ccf8

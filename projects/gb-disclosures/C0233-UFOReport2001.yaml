@@ -1,0 +1,23 @@
+file: C0233-UFOReport2001
+holder_url: https://assets.publishing.service.gov.uk/media/5a79dfc9ed915d042206ba86/UFOReport2001.pdf
+file_sha256: bcf4828b6542049be35f0671f81619f167cfed811907f919a67df2f0e522f788
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 10ea0bac9a47ce9df365a6de41073273ce5a5a4b72a66ae80c807d2d508290cf
+    page_sha256: 61852a74e9b92279209a17eae13e2915d636dd82f4f6734334349603239838aa
+    small_sha256: 6ba2e7f9c5e82c8146b2eef22a86dd6f2e7c2f0309bc213cf79fbc85271d972c
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: c0df847768329ea3f1cb8e08d6c571e9967e5ca08e07cda483fbeab24cd6d11d
+    page_sha256: ddbf0b6bb010734df4b7eded3738a1f2c77dee7934039cbf063a95846b048e74
+    small_sha256: 0aa9510ef7d91fdbccc6e787fde7f726170f651613c7008b4e132b49e230a376
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 8e3372ed4d656ccc05c5274ce284de1f0255f7f18ea4904f9e304b8c50a0a7f6
+    page_sha256: c50cd1a74d60c9d68bbeb3ebfa14e81f18f7d58a5533214461f92b65a09a122c
+    small_sha256: e85fa5541f4a313db75b29b14149b4db9e2bc6d03eb2c43af148b1194d5c0dc2
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 80cb4809b32c2afcbb5f1d0fa5929dedc365071ea76c9220d6a53983661ac28f
+    page_sha256: 1d1dbeb68bfa980e7f62fc6ac6ebaa9caca7f74aab1e4983cc7f5b6ee6ed302f
+    small_sha256: 6bcca24efdbaf6ae7985be9a2702470e52fdbe13a7dbd8946d3b13c22f361f9b

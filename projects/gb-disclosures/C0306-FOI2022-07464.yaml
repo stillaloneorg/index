@@ -1,0 +1,17 @@
+file: C0306-FOI2022-07464
+holder_url: https://assets.publishing.service.gov.uk/media/63dcf763e90e075d9e6926f0/FOI2022-07464.pdf
+file_sha256: 789a46fb02da1825de25e60b25890e801fa6f1b697c978fded7be21248771e3f
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: bf25395b49f566efb6306dd565f20e076a074deb35c6f6f821575bf45fa30887
+    page_sha256: 328a1e0f537ff1e996105264b733cc52e8d9814dab9a4fb43ee272d14a698824
+    small_sha256: 3fae8c9e29458aeab0c594dd2060b24d8df0a8f7713aeff32fa64ab09ee138eb
