@@ -1,0 +1,32 @@
+# Luxembourg’s Chambre des Députés. QP 7683 on Benelux air incidents
+# (C0416), the jurisdictional reply to QP 4808 (C0417) and the French
+# closure of petition 1836 (C0418). Three PDFs taken on 2026-12-18
+# from the Chamber, 3 pages counted in the order above.
+# https://wdocs-pub.chd.lu/docs/exped/0137/104/275044.pdf
+# https://wdocs-pub.chd.lu/docs/exped/0122/057/244574.pdf
+# https://wdocs-pub.chd.lu/docs/exped/0121/136/243365.pdf
+# Rights: Law of 18 April 2001 on reproduction of official acts.
+# https://legilux.public.lu/eli/etat/leg/loi/2001/04/18/n2/consolide
+# Show all three French documents faithfully. Exclude the petitioner’s
+# text and translations. Separate noncommercial terms for the unchanged
+# petition appear at https://www.petitiounen.lu/en/imprint
+# Credit: Chambre des Députés, Mars Di Bartolomeo (7683), Minister of
+# Internal Security responding to Sven Clement (4808) and Chamber
+# President Fernand Etgen (1836). Retain each original link.
+id: lu-chamber
+kind: collection
+title: Benelux air incidents and Luxembourg’s disclosure petition
+holder: Chambre des Députés, Luxembourg
+language: fr
+translation: false
+unit: page
+unit_total: 3
+holder_units: 1 question, 1 ministerial reply and 1 petition closure
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,38 @@
+# Brazilian UFO investigations and disclosure appeals. Taken on 2026-12-18.
+# Casa Civil, Comissão Mista de Reavaliação de Informações (C0060), three
+# decisions from https://www.gov.br/casacivil/pt-br/assuntos/colegiados/comissao-mista-de-reavaliacao-de-informacoes-cmri/decisoes-de-recurso-de-4a-instancia
+# (12 pages). Justiça Federal de Santa Catarina, Florianópolis, and the
+# federal appeal system of the 4th Region (C0075), two judgments and one
+# appellate report and vote via https://www.migalhas.com.br/arquivos/2026/1/
+# (9 pages). Ministério Público Federal (C0079), the Apiwtxa inquiry
+# 1.10.001.000016/2015-03 via https://uapbrazil.com/caso-acre/ (65 pages).
+# 7 PDFs, 86 pages counted, including holds.
+# Rights: Lei 9.610/98 art. 8 IV excludes judgments and other official acts
+# (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm). Publish decisions,
+# orders, certifications, filed procedural records and official findings.
+# Hold private pleadings, independent exhibits, witness accounts, contributed
+# photographs and press material, including Migalhas reporting (art. 7).
+# Preserve redactions. Omit witness names from descriptions. Remove private submissions even when reproduced within an official act. Keep CMRI analysis and summaries, omitting verbatim appeal passages in 0262/2016 p. 2 and 298/2025 pp. 2–3. In terceiraacao p. 1 omit the appellant’s text between ‘O recorrente alega que’ and ‘Recurso tempestivo’.
+# In 40F952C48C28A0 p. 1 retain the court heading and procedural history only. Cut the verbatim pleading, medical allegation and Ev8 narrative from both scan and text before lifting the page hold.
+# MPF p. 4 is the private account with photographs. Exclude its verbatim reappearances in the orders on pp. 7, 57 and 61. Remove private email and mobile details on p. 11 and precise village coordinates on pp. 10–11, 16, 24, 58 and 62. Retain the official acts. Apply privacy cuts before all outputs, including descriptions and previews, before any raw page is made public. Omit identifying child and medical details.
+# Credit: Casa Civil (CMRI), Justiça Federal de Santa Catarina, 4th Region
+# federal judiciary and Ministério Público Federal, with case numbers and
+# named signatories. Credit Migalhas and UAP Brazil as mirrors. Mark Still
+# Alone transcriptions and translations.
+id: br-inquiries
+kind: collection
+title: Brazilian UFO investigations and disclosure appeals
+holder: Casa Civil (CMRI), Justiça Federal de Santa Catarina, Tribunal Regional Federal da 4ª Região and Ministério Público Federal
+language: pt
+translation: true
+unit: page
+unit_total: 86
+holder_units: 3 CMRI decisions, 3 court records and one MPF civil inquiry
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

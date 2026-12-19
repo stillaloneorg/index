@@ -1,0 +1,35 @@
+# Servicios a la Navegación en el Espacio Aéreo Mexicano (SENEAM), catalogue
+# C0428, C0429. SENEAM resolutions 37/14 and 28/15 and extraordinary
+# meetings CI-06/19, CI-07/19 and CI-08/19. The release under folio
+# 0911100001519 comprises four pages of radio traffic and an aviation
+# inspector’s letter.
+# 6 PDFs taken on 2026-12-18 (19 pages counted).
+# SENEAM transparency records:
+# https://www.seneam.gob.mx/gobmx/transparencia/tacuerdos_resoluciones.html
+# SENEAM release via UNAM:
+# https://corrientealterna.unam.mx/wp-content/uploads/2022/07/0911100001519_065-1_page-0007.pdf
+# Rights: Mexico’s Ley Federal del Derecho de Autor art. 14 VIII and X
+# excludes administrative texts and common facts. The release records
+# routine exchanges and an official letter.
+# https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
+# Link CI-06/19 and CI-08/19 pp. 1–2. Retain committee wording, dates, folios and decisions. Summarise private request prose in items 13–15 and 18–19 as facts. Show all other pages, including CI-07/19 and the separate radio log and inspector letter. Separate translations and exclude UNAM commentary.
+# Credit: SENEAM and the civil aviation inspector, with the release supplied
+# by Corriente Alterna, UNAM. Transcription and translation by Still Alone
+# (changes marked).
+id: mx-seneam
+kind: collection
+title: Tequesquitengo distress call and Mexican UFO records requests
+holder: Servicios a la Navegación en el Espacio Aéreo Mexicano (SENEAM)
+language: es
+translation: true
+unit: page
+unit_total: 19
+holder_units: 2 resolutions, 3 committee minutes and 1 transcript and letter file
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

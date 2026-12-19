@@ -1,0 +1,42 @@
+# Cámara de Representantes, Ministerio de Defensa Nacional and Unidad de
+# Acceso a la Información Pública, catalogue C0706, C0708, C0709, C0711.
+# Uruguay’s parliamentary request 5073 and reply, CRIDOVNI appointments
+# 71494, 76347 and 87230, Defence decision 75477 and UAIP resolution 16/020
+# on secrecy.
+# 7 PDFs taken on 2026-12-18 (31 pages counted, 17 held).
+# House request:
+# https://documentos.diputados.gub.uy/docs/L50/Oficio/05073.pdf
+# Defence appointments:
+# https://www.gub.uy/ministerio-defensa-nacional/institucional/normativa/resolucion-n-87230026-24-agosto-2026
+# Defence access decision:
+# https://www.gub.uy/ministerio-defensa-nacional/institucional/normativa/resolucion-n-75477020-05-mayo-2020
+# UAIP:
+# https://www.gub.uy/unidad-acceso-informacion-publica/institucional/normativa/resolucion-n-16020-sobre-entrega-informacion-informacion-reservada
+# Rights: Uruguay Ley 9.739 art. 45(5) permits faithful reproduction of
+# public documents and official minutes.
+# https://www.impo.com.uy/bases/leyes/9739-1937/45
+# Show the other in-scope scans. Link resolution 75477 pp. 1–2 and transcribe the Spanish text faithfully with marked omissions of the requester’s name in Visto, Resultando and operative point 1. Keep UAIP’s AA anonymous.
+# In bulletin 12.284
+# keep only PDF page 2, resolution 71494 (printed pages 6167–6168). Hold the
+# contents and all other instruments. Preserve anonymisation. Use factual
+# summaries in other languages.
+# Credit: Cámara de Representantes, Gustavo Salle Lorier, Ministerio de
+# Defensa Nacional and Unidad de Acceso a la Información Pública.
+# Transcription by Still Alone (changes marked).
+id: uy-cridovni
+kind: collection
+title: Uruguay’s UFO commission and records access decisions
+holder: Cámara de Representantes, Ministerio de Defensa Nacional and Unidad de Acceso a la Información Pública
+language: es
+translation: false
+unit: page
+unit_total: 31
+holder_units: 1 question and reply, 3 appointments and 2 access decisions
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

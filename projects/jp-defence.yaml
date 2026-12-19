@@ -1,0 +1,29 @@
+# Japan’s Ministry of Defense, catalogue C0407. Press conferences of
+# 28 April, 1 May, 8 and 15 September 2020 on reporting unidentified
+# objects. Four Japanese HTML transcripts taken on 2026-12-18 from
+# https://www.mod.go.jp/j/press/kisha/2020/0428a.html
+# https://www.mod.go.jp/j/press/kisha/2020/0501a.html
+# https://www.mod.go.jp/j/press/kisha/2020/0908a.html
+# https://www.mod.go.jp/j/press/kisha/2020/0915a.html
+# Count each original web page once. Link its HTML in place of a scan. Publish the ministry’s UFO statements and answers only. Describe the reporters’ questions factually and omit unrelated exchanges.
+# Rights: Public Data License 1.0 for the ministry’s own content.
+# https://www.mod.go.jp/j/info/contents.html
+# Credit: Ministry of Defense, Japan. Link each original and identify
+# Still Alone’s edits, transcription and translation.
+id: jp-defence
+kind: collection
+title: Japan’s 2020 sighting protocol
+holder: Ministry of Defense, Japan
+language: ja
+translation: true
+unit: page
+unit_total: 4
+holder_units: 4 ministry press conference web pages
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

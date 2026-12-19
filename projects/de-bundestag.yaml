@@ -1,0 +1,31 @@
+# Deutscher Bundestag. Catalogue C0164 pairs the 2026 inquiry 21/8323
+# with government reply 21/8662. C0166 covers the 2008 and 2009 written
+# questions in 16/9554 and 16/13570. Four PDFs taken on 2026-12-18
+# from https://dserver.bundestag.de/ (individual links in the inventory).
+# 114 pages counted, including the two weekly compilations.
+# Rights: UrhG §5 and the Bundestag terms cover official printed papers.
+# https://www.gesetze-im-internet.de/urhg/__5.html
+# https://www.bundestag.de/services/impressum
+# Show both C0164 papers in full. For C0166 show only 16/9554 PDF p. 14
+# (question 16) and 16/13570 PDF pp. 24–25 (questions 28–30).
+# Hold unrelated pages. Transcribe only the indicated exchanges.
+# Credit: Deutscher Bundestag, Hartfrid Wolff, Peter Hettlich, Lars Haise
+# and co-signatories, and the Bundesregierung. Cite each Drucksache and
+# distinguish Still Alone’s transcription and translation.
+id: de-bundestag
+kind: collection
+title: UFO questions in the Bundestag
+holder: Deutscher Bundestag
+language: de
+translation: true
+unit: page
+unit_total: 114
+holder_units: 4 Bundestag printed papers
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

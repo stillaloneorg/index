@@ -1,0 +1,29 @@
+# Kinmen Airport, Civil Aviation Administration, catalogue C0480.
+# The target is entry KNH-2023-0135 in the 2023 safety register.
+# The download taken on 2026-12-18 from the following address contained
+# the airport’s HTML home page. 0 PDF pages counted.
+# https://www.kma.gov.tw/UploadFileDefPage/files/SMS%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%B3%BB%E7%B5%B1/112%E5%B9%B4%E7%AC%AC4%E6%AC%A1SMS%E5%AE%89%E5%85%A8%E5%B7%A5%E4%BD%9C%E5%B0%8F%E7%B5%84%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84/%E9%99%84%E4%BB%B62-112%E5%B9%B4%E5%BA%A6_%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%B3%BB%E7%B5%B1%E5%AE%89%E5%85%A8%E5%8D%B1%E5%AE%B3%E4%BA%8B%E4%BB%B6%E5%BD%99%E6%95%B4-2023%E5%85%A8%E5%B9%B4%E5%BA%A6.pdf
+# Rights: Taiwan Open Government Data License v1.0, as adopted by
+# Kinmen Airport at https://www.kma.gov.tw/DefPage/index.aspx?MenuID=1186
+# Limit publication to the named entry. Exclude all other rows and pages.
+# Recover the Traditional Chinese register and verify KNH-2023-0135 (11 October 2023, 17:30 local). Link the mixed page, transcribe only this row and hold unrelated pages.
+# Credit: Kinmen Airport, Civil Aviation Administration. Preserve the
+# source link, year and incident number. Identify Still Alone’s changes
+# and translation.
+id: tw-kinmen
+kind: collection
+title: Kinmen Airport investigates a reported flying object identified as a kite
+holder: Kinmen Airport, Civil Aviation Administration
+language: zh-Hant
+translation: true
+unit: page
+unit_total: 0
+holder_units: 0 source pages acquired for KNH-2023-0135
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

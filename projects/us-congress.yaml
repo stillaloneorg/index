@@ -1,0 +1,34 @@
+# U.S. Congress through GPO (C0663, C0664, C0665), Congressional Research
+# Service via University of North Texas Libraries (C0690) and GAO (C0698).
+# Nine PDFs, 876 source pages including holds and 260 in scope. In C0663 crop to SA 797 (S2953–S2959, stop before SA 798), SA 2610 (S4943–S4950, PDF pp. 415–422) and SA 6344 (S3466–S3473, stop before SA 6345). Exclude the other 616 pages of the 2024 section.
+# https://www.govinfo.gov/app/details/CREC-2024-07-11
+# https://digital.library.unt.edu/ark:/67531/metadc992803/
+# https://digital.library.unt.edu/ark:/67531/metadc993849/
+# https://www.gao.gov/assets/nsiad-95-187.pdf
+# Rights: 17 U.S.C. §§ 101 and 105 cover federal legislative papers,
+# CRS analysis and GAO's search for records of the 1947 Roswell crash.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# C0690 76-52SP pp. 9–12 reproduce NICAP sketches and captions, p. 28 a third-party chart and pp. 126–127 the Low memo. Hold these inserts. On linked pages transcribe only Smith’s prose, headings and citations. Omit external book and article extracts, private hearing testimony and third-party graphics. No permission passes through the CRS reprint.
+# Remove identifiable medical details from 76-35SP p. 28 and 76-52SP p. 110 and identifying child and health details from p. 114 in all renditions. Omit private witness names from descriptions.
+# Cross-reference NAID 147873187 to NSIAD-95-187. Keep only SA 2610 between its heading on PDF p. 415 and SA 2611 on p. 422, including in scans.
+# Credit: U.S. Congress and GPO, Marcia S. Smith (CRS, Library of Congress),
+# UNT Libraries (digitization) and U.S. General Accounting Office (1995).
+# Still Alone transcriptions are marked separately.
+id: us-congress
+kind: collection
+title: Congress investigates Roswell and debates disclosure
+holder: U.S. Congress, GPO, Congressional Research Service via UNT Libraries, and GAO
+language: en
+translation: false
+unit: page
+unit_total: 876
+holder_units: Three Senate amendments, two bills, one committee report, two CRS studies and one GAO report
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

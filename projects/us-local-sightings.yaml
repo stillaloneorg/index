@@ -1,0 +1,30 @@
+# City of Socorro, New Mexico (C0505), council minutes of 3 and 18 February
+# 2014, and Washington State Legislature (C0702), Senate Resolution 8648
+# on the Maury Island incident, adopted 18 April 2017. 3 PDFs taken on
+# 2026-12-18 from the city and state legislative sites, 13 pages counted.
+# https://www.socorronm.gov/government/notices/city-council-agendas/
+# https://lawfilesext.leg.wa.gov/Law/Journals/2017/SJ_17_100.htm
+# Rights: apply the government edicts doctrine in Georgia v. Public.Resource.Org
+# to these legislative acts, including the council's adopted record.
+# https://www.supremecourt.gov/opinions/19pdf/18-1150_new_d18e.pdf
+# State and municipal records fall outside the federal employee rule.
+# Every page is `text: publish`, `scan: shown`. Exclude independent exhibits
+# and the journal's second printing of the resolution.
+# Credit: City of Socorro, City Council, and Washington State Senate.
+id: us-local-sightings
+kind: collection
+title: Socorro and Maury Island in local and state records
+holder: Socorro City Council and Washington State Senate
+language: en
+translation: false
+unit: page
+unit_total: 13
+holder_units: 2 sets of adopted minutes and one Senate resolution
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
