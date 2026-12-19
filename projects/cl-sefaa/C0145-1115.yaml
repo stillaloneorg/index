@@ -1,0 +1,21 @@
+file: C0145-1115
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-1572.pdf
+file_sha256: 8713e8acabd582397709c3dd44ba629100197b77753b72c41d09d059c61dace9
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 68d94d11827fa31392eaed26ff691d144733bdafceaf137b6a99267a0f696596
+    page_sha256: 907b91bebc483e78355cebe26b166c61744951e6c6ae162940d7205ca1e0fbb2
+    small_sha256: 90a9ef532689ef8920b3bd8ee9c4fcddad455c2f980ae2829a147674d2ae30a8

@@ -1,0 +1,17 @@
+file: C0145-1083
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-N%C2%B0-1588.pdf
+file_sha256: 9afbfbf8a24e1e92f84a10b5d97370a78f1ae9f578692a22c7d880aa5e270908
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: c992a80e258d9f038dd70768f2c90606e19dbef45c44b80975863a6e40412eeb
+    page_sha256: e1652892bfbbe011db3b914cf50e239ee08c94ab0394f463ab3c081a9d74112b
+    small_sha256: 83b7c8aa745e4594bf5d98b991cafceaf377a4e19243f99988e86a33bf3bc96a

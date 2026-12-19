@@ -1,0 +1,13 @@
+file: C0145-1142
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-N%C2%B0-1519.pdf
+file_sha256: d7e4277a983ff7819e1ac64f6eac30d3c2b84d01d41467c58b4e43e768f1e09b
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: e46cf0030a6e398fe5e999b864d063fd9f7835e997decc041a272b52dd3d8877
+    page_sha256: 69215f84d8f651a22261fd4e761986503f6940d2c1e53d075afc6fdd43d5488c
+    small_sha256: f36344222a6f936511e9a067540df106418cfe6ef3418c1202cb9a79736f6305
