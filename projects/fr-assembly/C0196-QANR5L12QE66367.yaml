@@ -1,0 +1,15 @@
+file: C0196-QANR5L12QE66367
+holder_url: https://questions.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE66367.pdf
+file_sha256: 27d17692d81c2d78feb9b28b557d5928ea3fcf1648f70dcd61f8d34b9549b3ce
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 6507e967db006db0153e8c8ad61d54570c51b2b0352c6df08a7bbc1c880cdd77
+    page_sha256: 20f6a1a826db5766ea4224b11b5d7d6a9bf68b44759b03eb566b4ce382de688f
+    small_sha256: dec3a6ddd58a868fde9c635d06891a1f385cacf4f41b36f8bf4b2a452eb1fd33
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 836e9a1c6ee7075540074b400a56426027a51a3c989f5ae7860f31a9bc1b5638
+    page_sha256: 402821a369ea24be35f051c9ab4fee53591680b24566fccb7239a96586f55a4c
+    small_sha256: deb3c7c649b452db4663ebe82289372f9c851a7a13e2825adb762f08374b2333
