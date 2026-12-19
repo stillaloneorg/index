@@ -1,0 +1,40 @@
+file: A1945_10-1-70_12254705
+holder_url: https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=12254705
+file_sha256: 2f3df5f7a5958eef452794c548928c0eb5cc0a4aece329a994387cb6111fb4fc
+page_count: 9
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: df585671de8cedf00fd5ee3a2f7c11e040c56c883af92c6dfbeef4e51b1a3c60
+    page_sha256: 3eb91f957022fbdbc9fc05440e78e57b6c6c6f5b8ab8d8dd77bcd124d8603949
+    small_sha256: 7790e92161c6c218cdd417713540596ba8928d663cc4b67a3554d5c2df6fcda5
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 78d6251397c0885e59d64c531c8f59268ab8b16787c234a75240f8c55d123d69
+    page_sha256: 749a16434445459b49feff66f35eafa20bbed803c1700e0d025005205e4412ef
+    small_sha256: e7454326be6e208ed8fd0d912e10a3e69982a9d7346419bbd3bcc13b473a2205
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 255f4143bcda34caf661cb34dff7471441c6c3f1b5e9928d0380c8cbce5e6067
+    page_sha256: d3c63536bc17d55398eab29526c2ec09d2c59247f8d4bf0aac5300629ee28457
+    small_sha256: f1c0a8a23374f6fa4f06214b7535e13c84d150f5e10df55ec1f228fa839bb1dc
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 595ad22f4baf236d56da972f43862c0d248eb4c7247d69dfbe3324aa78e47f66
+    page_sha256: 1200f25145ff570ac21672c6336beaa118d0b9fbcce4e453d640fa4bf738976a
+    small_sha256: 72b7900d089639c68a5803ef3d621cae9d8138b0c9911020144efae152690d94
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: de3c9f86b152921635f6431dbf0da6f3a85bed12ecf3558f4a7282ffa3018ba9
+    page_sha256: e47edbfefd091eaf69522ef7405f3d2fda2e635a209cb4decbe0a184de685710
+    small_sha256: 2e437156b1bb6a90602416528f8a40f6880749d92cc9caaaa68fb6abe555afca
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 046af19068119b98706b1af94933bb0ca91cc7e65d5a0761cb2990ddcd0697dc
+    page_sha256: a8ef6054a5b39d76e397fc2aeaaee9108012260ddc9f24fb1096b89c60bf7f0e
+    small_sha256: f983550d0148a8e6b776d00e1d3037590ac26eede25059cfbf159cc849cd7dd3
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9
+    text: held
+    scan: none

@@ -1,0 +1,18 @@
+file: A1533_1956-2773_1184434
+holder_url: https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=1184434
+file_sha256: 97e0629df839e2fd4273214cd0f828756e0d15f33b38cde8527e5049b7575bad
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: df585671de8cedf00fd5ee3a2f7c11e040c56c883af92c6dfbeef4e51b1a3c60
+    page_sha256: 3eb91f957022fbdbc9fc05440e78e57b6c6c6f5b8ab8d8dd77bcd124d8603949
+    small_sha256: 7790e92161c6c218cdd417713540596ba8928d663cc4b67a3554d5c2df6fcda5
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 7718d9d1a59c1b63a683ba43172e7a496f8f54dff8224352beb584c37e245ae6
+    page_sha256: 9dad4890603b7f589b4152e4ad1ece07eb1936e0f8cc5b5b491b0403fedc0337
+    small_sha256: ffd108b58ffb8af4ba3ec9e382af27e02cb1437a1a0aff75c112df0311ff5315
+  - page: 3
+    text: held
+    scan: none
