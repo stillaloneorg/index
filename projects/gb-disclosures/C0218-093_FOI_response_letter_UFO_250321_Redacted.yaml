@@ -1,0 +1,15 @@
+file: C0218-093_FOI_response_letter_UFO_250321_Redacted
+holder_url: https://assets.publishing.service.gov.uk/media/605deddd8fa8f53cac0c7759/093_FOI_response_letter_UFO_250321_Redacted.pdf
+file_sha256: c75b10d8fad14135eb920b78bc5f72a7cedf2fdba7ba7878737212bacd3a35cb
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d154f515aabf798516af50040ebebc91826b80a21cdd9c924730c6f31e4e9ee1
+    page_sha256: 56d9192b99dd158da5fd2937f2bed741d5861ff65942930a1ee8d90f50f5e038
+    small_sha256: 63dab84582d00cd059521c5158e0072e171306fe4ee424f5cc160b41a2593d29

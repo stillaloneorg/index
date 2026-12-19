@@ -1,0 +1,17 @@
+file: C0324-atisn27055
+holder_url: https://www.gov.wales/sites/default/files/publications/2026-06/atisn27055.pdf
+file_sha256: 9ca10537022bed1b3534fae565f42780812c1da82a9ce198f5d5708a45f84a57
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5337697493897a8157ab146f0c196b4ec21ca842bff1af755e81cfa81546b30d
+    page_sha256: 2beeca9c099e9f2b22c7db0691cb7a089f64ae93de3bdcd64c2a7082c8f430b0
+    small_sha256: ceb0090f3091140405000ddc1ffa1535704a42224798024fe268a8cf2815735a
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 6025879144586030306a70d9090c8b2e1aa97e4943829e21ff06955704272564
+    page_sha256: 460e70a3f3f536b1a3f3b3c9da9c2773ee08ef86b0e2ffd54721a79d920d1b50
+    small_sha256: 4ecf87c1cf2ad1148dbf9b88a078a8029cb82b40875ba97df63cad2d2614e198

@@ -1,0 +1,13 @@
+file: C0306-FOI2022-04817
+holder_url: https://assets.publishing.service.gov.uk/media/63dba45fe90e075d9c0e687c/FOI2022-04817.pdf
+file_sha256: b428547bd442cd546144baa1722f142c9a3a3c72bec8fcdf96112fe4325abbc6
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 55d06f263b44bab04b320a16ab07b346e9090e736d745e9f6aecb176111d9498
+    page_sha256: 19a300b7fe5eb891f71cadc7f2e8cfe54c0a628844dd3186de9dbb7f78095b0a
+    small_sha256: 2bfeb4348c4c11bcca4eb79bb9bfbf9296d5188cc8f1b7531b3cb5b6697372d3
