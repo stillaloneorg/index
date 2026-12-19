@@ -1,4 +1,4 @@
-# National Security Agency (NSA) UFO records released under FOIA,
+# National Security Agency (NSA) UFO records released under FOIA and MDR,
 # catalogue C0623, including NSA affidavits, communications intelligence,
 # diplomatic and military records, court records and press enclosures.
 # 53 PDFs from The Black Vault's NSA mirror (individual URLs in the inventory),
@@ -13,19 +13,20 @@
 # (https://uscode.house.gov/us/usc/119-124/t17/s101/ and
 # https://uscode.house.gov/us/usc/t17/s105/; https://www.usa.gov/government-copyright).
 # Hold press and magazine pages, photographs, private correspondence,
-# litigants' submissions, contractor reports, substantial foreign-source
+# private litigants' submissions, contractor reports, substantial foreign-source
 # texts or intercepted private messages, private contributions and unclear
 # attachments; exclude The Black Vault's cover pages and artwork. Keep
 # released redactions and screen surviving personal information.
-# Per text-review.csv and visual-review.csv, hold all text-review holds
-# and doubts resolved as hold by visual review (104 pages). All other
-# pages are `text: publish`, `scan: shown`; no `scan: holder_link` pages.
+# Hold 130 pages. Publish cleared text only with scan: holder_link on 22 mixed pages. Publish text and show scans on the remaining 552 pages.
+# Linked bibliography pages: omit contractor-authored abstracts marked (AUTHOR); retain federal catalogue entries and Catoe’s Library of Congress bibliography (https://ask.loc.gov/science/faq/409587).
+# Linked Callimahos pages: omit Oliver’s figures 1–2 (https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/communication_with_et.pdf#page=3), including cropped repetitions.
+# Linked Roswell pages: omit newspaper, book, affidavit and interview quotations; publish cleared federal text on p. 16.
 # Credit: originating agency, title, date, document ID and page; released
-# by NSA/CSS via FOIA, copy via The Black Vault. US Government work, US
+# by NSA/CSS via FOIA or Mandatory Declassification Review, copy via The Black Vault. US Government work, US
 # public domain for identified federal content. Transcription by Still Alone.
 id: us-nsa-ufo
 kind: collection
-title: NSA FOIA releases on UFOs
+title: NSA FOIA and MDR releases on UFOs
 holder: National Security Agency
 language: en
 translation: false
