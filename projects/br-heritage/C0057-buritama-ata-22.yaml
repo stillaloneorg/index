@@ -1,0 +1,28 @@
+file: C0057-buritama-ata-22
+holder_url: https://sapl.buritama.sp.leg.br/media/sapl/public/sessaoplenaria/22/ata/atas-22-02-2021-143501796-17290.pdf
+file_sha256: 547c6696bf8ad1a8d18e72e4b2db6fc715fa1e3b6c73f3546b9050d545f8fc35
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 7233b19b569c7e0671638bbc8c6b3c2573c3b0bff1f176d8aaf864695e10f3f5
+    page_sha256: 9ba3b20f6ddee231029987df0afae0337b6522621f84fd4493880ced0aeefc0b
+    small_sha256: 4e87e120e40cd8d3509077bba1d47f4b5df4ea62bea9cd08f741da89821d30f4
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    sha256: 37505bb23af4f040c47595541e22e2abba7f16b3f78aaa2ab2af27ac63d27be0
+    page_sha256: 1f40466773dceeb2f498075a5d3218365044c0780bf324ce4d19d9450ffd561e
+    small_sha256: 50995eb8885e7210893787e608a01a0494653d99dedcf2501ecce95c73e86f0b
+  - page: 5
+    sha256: 2b7433ce0d6061a6bfed0d2c4cb4b097bfa2aaa28173c0e07989cf6b24a8d827
+    page_sha256: 5ae5e4be0c3de16e932c14289337643c9cda803fc501f233a54da9bce5d4102f
+    small_sha256: c8b88265e0d8c44358027ad971bbc91ff813577c0343f9e2b61b15997e038a75
+  - page: 6
+    text: held
+    scan: none

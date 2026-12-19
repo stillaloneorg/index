@@ -1,0 +1,21 @@
+file: C0051-1000515230_1000652244_Propositura
+holder_url: https://www.al.sp.gov.br/spl/2023/10/Propositura/1000515230_1000652244_Propositura.pdf
+file_sha256: 4ec52789717147c0f7a7a45da0838f624e8c977bd2c986ee3bdb8aea2651b9b1
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 0924162e48ff71765ac727487a1d525bc70c654319b7ae48f5b7ebb6a5c98d4d
+    page_sha256: 1f6760c39e57aade1b11a1985c5acab541027014e3b617a59a3f4c3a6693feb0
+    small_sha256: 1a5cd69e57b227c68175259d8a16be3eff1a1b7e246b9946aefecf93333a2fe3
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 93cf8c7964cc052b8df937e4e0091bffb485fdbf4aa1f20c8f789e1edca35f2f
+    page_sha256: d3e123b4039a0dde346756c86171022897c84c7270896b73d55372d73085471e
+    small_sha256: db1d9d9e6ab3d5eeb2eef36bac13c659f866bed97dee2e742118e05ed21cfb2d
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 4eed29eee2b7c28dca94ff80f348edf6a416a9c5bbe69901d0aca0c125f49236
+    page_sha256: 93522d16a06fcaa713ff182c114867ea78d1e1ba394c8ea6db9db6d720963f1e
+    small_sha256: 393da20839c833ed291e4359cfd6b3c9ec2b4f4a047be5f00505d3a537fe2f50

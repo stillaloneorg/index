@@ -1,0 +1,23 @@
+file: C0071-varginha-ata-248
+holder_url: https://fundacaoculturaldevarginha.com.br/wp-content/uploads/2026/04/ATA-248a-REUNIAO.pdf
+file_sha256: c7de54da178e66f7c85955cd13aa17364546eae340a2cd342fef624e6b6053ee
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: d7b0ae86ceb112646fab4f1a70aa46663fd1d02da138eea246c0c7b6ac688db9
+    page_sha256: 18ecd1bb0b94f09d0c8b8c0b4fcddf044fc3a4a8d6ebafd43a2a3b43ef0ce4f8
+    small_sha256: b79036055842f10dd373c368de31d74b43c2896ee4f4b0a31dbb681ecea6ab0f
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
