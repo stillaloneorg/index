@@ -1,0 +1,19 @@
+file: C0145-1122
+holder_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-1586.pdf
+file_sha256: 63f0fa5977c9eb05a60263c4c5a71b33143c6194ff1ea2d7b0e5ee4628353620
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5b964cb0cea93df38f5f8397133a3a9ce7e50b1438afc993c95eec8d97a6dcca
+    page_sha256: 653bc39146b09ce7a4d6201995a32783d3691003197a981208553de7e53037d4
+    small_sha256: c89e56a9fca444217c36bad78dc06a65289be150688e648d2b6253e4e1d849ce
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
