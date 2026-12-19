@@ -1,0 +1,24 @@
+file: 2026-0174-P_z098_Unexplained_Airborne_Exchange
+holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P%20PART%203.zip
+file_sha256: a53fa14aa00a0757d3c60b664364ad9662ce61b5646a94dc9f1a08120ea3dfd8
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 52811b78ac1c251f32177ef72456510ae703ba83908dbadba7e2f3c61bb21706
+    page_sha256: af9ff2d2a29734f03bcdf1ddeba44b6162712f1be84db1eaced4cf408c7143ef
+    small_sha256: b737ec5d6cfbdebad32dc5804feed56bf66a945c6b45f3b293561b53b6d41cfb
+  - page: 2
+    sha256: 658e9f106ef9a1cef205b906c576df6d755852fc3c3fff030b4f2f6d5431a6f5
+    page_sha256: 4ce64712b8b2c64218caba0baf5cd01e8ede58febdc4f3d3048a0f151af3c292
+    small_sha256: 72ef3e8ce0b7cfb8e6588cf0ac30b9ae77bd5f2d302c9903efa17a641bc53ec5
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
