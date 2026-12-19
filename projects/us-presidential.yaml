@@ -1,0 +1,40 @@
+# UAP records of the Presidential Libraries (US National Archives). One
+# project for the libraries' UAP releases (Fred, 2026-12-19, C4a and C7a:
+# the large sets each get their own project; the libraries share one, in
+# English). First list set: George W. Bush Library FOIA 2026-0174-P
+# (catalogue BUSH-2026-0174-P, outside the C0600 overview; release notice
+# https://www.archives.gov/files/foia/pra-notifications/pdf/bush43/rn-plgwb-2026-107.pdf),
+# 133 PDFs downloaded from the library's posting on 2026-12-18: 2,635 pages
+# rendered, 2,609 listed after the 26-page repeat below. The other libraries' UAP files (NARA overview
+# https://www.archives.gov/research/topics/uaps/presidential-libraries) follow
+# as list pull requests, so unit_total stays null.
+# Rights: records made by federal staff in their official duties are works
+# of the US Government, with no copyright under 17 U.S.C. 105 (decision 82);
+# released under the Presidential Records Act and FOIA, published as released
+# with NARA's redactions and a removal contact. Letters from the public are
+# published as released under decisions 82 and 141. A SAIC contractor report
+# released with the records (395 pages) is not a federal duty work; it is
+# published on Fred's own decision for this release (2026-12-18, D1a: "I want
+# everything given it's public"), with the removal contact.
+# Held (`scan: none` or `holder_link`, `text: held`): published books and
+# articles with their own copyright and independent artwork (637 pages), and
+# identifiable child correspondence and health details (93 pages). The 26-page
+# GAO Roswell report repeated in the release (z079) is listed once. Credit:
+# National Archives, George W. Bush Presidential Library, FOIA 2026-0174-P.
+id: us-presidential
+kind: collection
+title: UAP records of the Presidential Libraries (US National Archives)
+holder: US National Archives
+language: en
+translation: false
+unit: page
+unit_total: null
+holder_units: Bush Library FOIA 2026-0174-P (133 PDFs); other libraries to follow
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
