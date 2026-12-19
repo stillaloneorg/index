@@ -1,0 +1,41 @@
+# FAA near-miss search results and Continental Express 2822 records. 2
+# inventory entries, 8 counted pages.
+# Sources: Individual record URLs are in inventories/us-faa-ufo.tsv.
+# https://archive.org/details/FAAUFONearMisses
+# https://archive.org/details/FAAContinentalFlight2822
+# CEDAR 2022-07854, obtained by Kyle Warfel, lists hits by report number. Keep
+# official fields and summaries, check narrative authorship and avoid inferring
+# confirmed near misses.
+# FOIA 2009-006063 contains a response, Houston ARTCC and TRACON logs and a
+# quality review. The request names 3 June while the records concern late May
+# 2009. Credit each facility and form date. Preserve requester masking.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: Federal Aviation Administration, originating office or author, record
+# title, identifier, date and page. Credit copies via Internet Archive where
+# applicable. Transcription by Still Alone.
+id: us-faa-ufo
+kind: collection
+title: "FAA near-miss search results and Continental Express 2822 records"
+holder: "Federal Aviation Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 8
+holder_units: "A CEDAR index and a Houston flight case, each in one PDF"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

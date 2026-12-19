@@ -1,25 +1,72 @@
-# City of Socorro, New Mexico (C0505), council minutes of 3 and 18 February
-# 2014, and Washington State Legislature (C0702), Senate Resolution 8648
-# on the Maury Island incident, adopted 18 April 2017. 3 PDFs taken on
-# 2026-12-18 from the city and state legislative sites, 13 pages counted.
-# https://www.socorronm.gov/government/notices/city-council-agendas/
-# https://lawfilesext.leg.wa.gov/Law/Journals/2017/SJ_17_100.htm
-# Rights: apply the government edicts doctrine in Georgia v. Public.Resource.Org
-# to these legislative acts, including the council's adopted record.
-# https://www.supremecourt.gov/opinions/19pdf/18-1150_new_d18e.pdf
-# State and municipal records fall outside the federal employee rule.
-# Every page is `text: publish`, `scan: shown`. Exclude independent exhibits
-# and the journal's second printing of the resolution.
-# Credit: City of Socorro, City Council, and Washington State Senate.
+# United States: state and local sightings and official response. Retrieved and checked 2026-12-19.
+# 16 local PDFs, 49 pages: 3 existing records (13 pages, retained with original unchecked status) and 13 additions (36 pages, 28 shown, 8 held).
+# Page numbering in the inventory is local to the extracted PDF. Original positions and rights follow.
+# Page decisions for additions specify final public derivatives. Preserve restricted originals; use separate rendered copies for omissions, removing underlying text, links, thumbnails and image layers from omitted areas. Verify rendering and extracted text before publication; held pages suppress text and scan. Keep held provenance URLs private.
+# Existing records retained unchanged: Socorro minutes 4 and 6 pages, Maury Island resolution 3 pages.
+# FAA release provenance: https://www.twz.com/34662/faa-documents-offer-unprecedented-look-into-colorado-drone-mystery. FOIA establishes provenance. 17 USC §§101, 105 (https://www.copyright.gov/title17/92chap1.html) covers federal employees’ official work in the US, including FAA-authored memoranda, notes and email portions. Separate state, county and private contributions.
+# State/local grounds: Fred’s public-record decision and §107 (https://uscode.house.gov/us/usc/t17/s107/) assessment. The research index documents agency responses, using factual records with attribution and only the exchange or short release needed to preserve evidence. Whole short notices are intended for dissemination with little apparent substitute market. Moderate confidence; no general open licence established. Apply to each identified state/local portion.
+# ct-2024-12-13.pdf — Connecticut DESPP: Related • Statement on drone sightings (unusual night reports), Dec 13 2024.
+# Original positions: 1. Source: https://portal.ct.gov/-/media/despp/press-releases/2024/drone-press-release-1213.pdf?rev=f00cc8dccbce4a1ea9682d6d24d04779
+# Rights: State/local public-record decision and §107 assessment above, with attribution. Agency statement; keep designated media contact. Crop both DESPP header emblems under the Connecticut arms and seal notice (https://portal.ct.gov/portal/policies/disclaimer/).
+# Local p. 1: text publish; scan shown with both emblems omitted.
+# ct-2024-12-16.pdf — Connecticut DESPP: Related • Update on drone sightings, Dec 16 2024.
+# Original positions: 1. Source: https://portal.ct.gov/despp/-/media/despp/press-releases/2024/drone-update-press-release-1216.pdf?rev=09e89427f67041058f01d12481d70dc1
+# Rights: State/local public-record decision and §107 assessment above, with attribution. Agency statement; keep designated media contact. Crop both DESPP header emblems under the Connecticut arms and seal notice (https://portal.ct.gov/portal/policies/disclaimer/).
+# Local p. 1: text publish; scan shown with both emblems omitted.
+# ny-2024-12-14.pdf — New York Governor: Related • Statement on additional drone activity at Stewart, Dec 14 2024.
+# Original positions: HTML (one logical page). Source: https://www.governor.ny.gov/news/statement-governor-kathy-hochul-additional-drone-activity
+# Rights: State/local public-record decision and §107 assessment above, with attribution. Governor agency statement; keep designated media contact if present. Rendering is text only.
+# Local p. 1: text publish; scan shown.
+# chase-county.pdf — Chase County Sheriff (NE): Related • Call sheet transmission and redacted enclosure.
+# Original positions: 31,32,33. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594220824556-%5BFAA%20Bumberger%5D1-2020-006226%20First%20Release_Redacted.pdf#page=31
+# Rights: State/local public-record decision and §107 assessment above, with attribution. P. 1 explicitly identifies the account as department-issued. Credit Chase County Sheriff, original pp. 31–33.
+# Local pp. 1-3: text publish; scan shown. Remove residual surname in 19:30 entry, reporter phone, precise coordinates, vehicle plate and identifying location details on pp. 2–3. Review images because text layer largely contains redaction labels.
+# ciac-19-25314.pdf — Colorado Information Analysis Center: Related • Unidentified UAS • CIAC 19-25314 and export #232169 (substantive extract).
+# Original positions: 73,74,75,79. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594221066668-Bumberger%20Second%20Release%201_Redacted.pdf#page=73
+# Rights: State/local public-record decision and §107 assessment above, with attribution. Credit Colorado Information Analysis Center, original 73–75 and 79; 76–78 empty form sections.
+# Local pp. 1-2;4: text publish; scan shown after removing individual analyst number and uncredited drone photograph on p. 1. Keep p. 2 and UAS attachment identification on p. 4. Local p. 3: text and scan held (contact sheet with emergency number beside redacted name).
+# county-sheriffs.pdf — CO county sheriffs via FAA: Related • Dec 30 interview summary and Nebraska call notes.
+# Original positions: 29,54. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594221402114-Bumberger%20Second%20Release%202_Redacted%20Reduced.pdf#page=29
+# Rights: FAA-authored official work under 17 USC §§101, 105; FOIA release provenance above. Credit FAA; original pp. 29 and 54.
+# Local pp. 1-2: text publish; scan shown after removing individual deputy and sergeant callbacks on p. 1. Retain public office numbers.
+# ciac-20-25487.pdf — CO State and county agencies / NE and IL police via FAA: Related • Unidentified UAS • CIAC 20-25487 original and update, Sedgwick, Dawes, Washington, Elgin reports, field report transmittal, Morgan County working group and McCook notification.
+# Original positions: 20,23,24,25,36,78,106,107,148,149,156. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594745422471-Bumberger%20Third%20Release_Redacted%20%287-6-20%29.pdf#page=20
+# Internal full release: /Users/dmc88/stillalone-sources/foia-e11/us-local-sightings/Bumberger-Third-Release.pdf (160 pages).
+# Rights: FAA-authored official work under 17 USC §§101, 105; FOIA release provenance above. State/local public-record decision and §107 assessment above, with attribution. Apply state/local grounds to the Sedgwick, Dawes, working group, McCook and Elgin portions. Private forwarded material and LES bulletins have separate restrictions.
+# Local pp. 1-4;6;11: text publish; scan shown for the later Sedgwick message preserving I-76 and earlier reports and adding Ovid follow-up, Dawes transmission, working group, McCook and Elgin records. P. 11 show transmittal only with recipient block and individual analyst line removed; instruction concerns absent attached working report. Local pp. 5;7-10: text and scan held. P. 5 private forwarded chain. Sender on pp. 7 and 9 expressly prohibits web posting and onward distribution of LES material, including bulletins on pp. 8 and 10 with direct numbers. Publish dates, request and cessation update as facts. Express wording supports hold; historical stamp alone is insufficient. Author has not granted reposting through FAA release.
+# elwell-2.pdf — CO / NE public safety agencies via FAA: Related • Elwell production 2 • local response and task force summary.
+# Original positions: 8,9,10,11. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594225130310-Elwell%202nd%20interim%20-%20Resp_2020-006224%20Prod%202%2020200622_Redacted.pdf#page=8
+# Rights: FAA-authored official work under 17 USC §§101, 105; FOIA release provenance above. Complete FAA briefing, original pp. 8–11; credit FAA.
+# Local pp. 1-4: text publish; scan shown.
+# morgan-gregor.pdf — Morgan County Sheriff (CO) via FAA: Related • Morgan County coordination and description of task force, Gregor release.
+# Original positions: 329,330. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594837947688-FAA%20%5BGregor%5D%20Response.2020-005892_Redacted_Reduced.pdf#page=329
+# Rights: FAA-authored official work under 17 USC §§101, 105; FOIA release provenance above. State/local public-record decision and §107 assessment above, with attribution. Official coordination on original p. 329; private reporter email and inquiry on original p. 330.
+# Local p. 1: text publish; scan shown. Local p. 2: text and scan held.
+# morgan-brush.pdf — Morgan County Sheriff (CO) meeting via FAA: Related • Brush UAS meeting note, Guard and patrol participants.
+# Original positions: 1. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594221811545-FAA%20notes%201-6-20%20Brush%20meeting.pdf#page=1
+# Rights: FAA-authored official work under 17 USC §§101, 105; FOIA release provenance above. FAA meeting note, original p. 1; credit FAA.
+# Local p. 1: text publish; scan shown.
+# ardentown.pdf — Village of Ardentown (DE): September 2025 Town Meeting minutes • UFO over the Green.
+# Original positions: 7. Source: https://ardentown.delaware.gov/files/2025/09/September-2025-Town-Mtg-Minutes_JRR.docx-4.pdf#page=7
+# Rights: State/local public-record decision and §107 assessment above, with attribution. Official September 2025 Town Meeting minutes, original p. 7; credit Village of Ardentown.
+# Local p. 1: text publish; scan shown after crop to Good & Welfare UFO bullet only, removing witness label. Keep report over the Green; exclude elections and adjacent personal items.
+# dawes-dc20-0016.pdf — Dawes County Sheriff’s Office (NE): Related • DC20-0016, Suspicious Circumstance, Whitney lights, January 4, 2020.
+# Original positions: 258,259,260,261. Source: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594221402114-Bumberger%20Second%20Release%202_Redacted%20Reduced.pdf#page=258
+# Rights: State/local public-record decision and §107 assessment above, with attribution. Credit Dawes County Sheriff; original 258–261 redacted cover, narrative and conclusion. Keep once; exclude duplicate report at 266–269 and the satellite basemap on 262 (also third release 22), which lacks image clearance.
+# Local pp. 1-4: text publish; scan shown.
+# nm-library.pdf — New Mexico Supreme Court Law Library: UAP/UFO Declassification • July 2021 library newsletter.
+# Original positions: 5. Source: https://lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2023/11/SCLL-Newsletter_July-2021.pdf#page=5
+# Rights: New Mexico Supreme Court Law Library July 2021 newsletter commentary by Ryan Wityak (identified as library staff in masthead). Hold under press rule; crop removes illustration but reproduces full authored article. No article reuse grant located in issue or court-site search.
+# Local p. 1: text and scan held; index Roswell, Socorro and federal report references.
 id: us-local-sightings
 kind: collection
-title: Socorro and Maury Island in local and state records
-holder: Socorro City Council and Washington State Senate
+title: "United States: state and local sightings and official response"
+holder: "US state and local agencies, with FAA public-records releases"
 language: en
 translation: false
 unit: page
-unit_total: 13
-holder_units: 2 sets of adopted minutes and one Senate resolution
+unit_total: 49
+holder_units: "Three existing local records and 13 selected additions including FAA release extracts"
 famous_cases: []
 state: draft
 gate:

@@ -1,0 +1,47 @@
+# Army UAP intelligence, task force correspondence and materials research. 5
+# inventory entries, 356 counted pages.
+# Sources: Individual record URLs are in inventories/us-army-uap.tsv.
+# https://www.theblackvault.com/documentarchive/lake-erie-saudi-arabia-and-dugway-army-records-trace-uap-surveillance-footprint/
+# https://www.theblackvault.com/documentarchive/inside-the-uap-task-force-heavily-redacted-communications-regarding-dr-travis-taylor-and-ufo-research-efforts-released/
+# https://www.theblackvault.com/documentarchive/army-and-to-the-stars-academy-of-arts-science-unveiling-the-secrecy-behind-the-ufo-material-testing-agreement/
+# https://documents2.theblackvault.com/documents/army/FA-24-0006.pdf
+# https://documents2.theblackvault.com/documents/army/FA-22-0005.pdf
+# Distinguish INSCOM’s FY2024 report input from SMDC’s task force
+# correspondence and DEVCOM’s TTSA agreement. Check withholding dividers
+# against the SMDC index. FA-24-0006 contains 61 PDF pages. Its letter refers
+# to 259 earlier pages outside this file.
+# Hold unlicensed contractor writing and TTSA exhibits. Keep Army decisions and
+# official agreement clauses. FA-21-0064 pp. 25–26 and FA-23-0015 pp. 141–142 render identically.
+# Retain the federal exchange once, omit the outside inquiry and contact details,
+# and reference both releases. Suppress requester details on p. 1 of rows 1, 4 and 5.
+# Keep the 0034F-25 insert on p. 4.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: Department of the Army, originating office or author, record title,
+# identifier, date and page. Credit copies via The Black Vault where
+# applicable. Transcription by Still Alone.
+id: us-army-uap
+kind: collection
+title: "Army UAP intelligence, task force correspondence and materials research"
+holder: "Department of the Army"
+language: "en"
+translation: false
+unit: page
+unit_total: 356
+holder_units: "Five FOIA releases from INSCOM, SMDC and DEVCOM"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

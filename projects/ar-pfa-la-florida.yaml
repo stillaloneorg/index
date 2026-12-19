@@ -1,0 +1,37 @@
+# T-LA-12. Police investigation with Universidad Nacional de San Luis
+# technical material. CEFORA identifies a signatory who confirmed the
+# file and describes recovery through private custody. Federal release
+# and continuing custody still need verification for this copy.
+# Source: https://www.cefora.com.ar/archivos/715
+# Five PDFs in CEFORA order, 12 + 5 + 7 + 6 + 7 pages.
+# Rights: Ley 27.275 arts. 2, 7, 8 and 12 allow redistribution of
+# disclosable information in covered public custody, subject to exceptions
+# and separation of restricted information.
+# https://www.argentina.gob.ar/normativa/nacional/ley-27275-265949/texto
+# Ley 11.723 arts. 1–2 protect original writing, drawings and photographs.
+# https://www.argentina.gob.ar/normativa/nacional/ley-11723-42755/actualizacion
+# Use [Ley 27.275 art. 2](https://www.argentina.gob.ar/normativa/nacional/ley-27275-265949/texto) for redistributable information in covered custody. Until that custody or another grant is documented, publish independently stated facts and the [CEFORA record](https://www.cefora.com.ar/archivos/715). Clear the police copy, university contribution and images separately.
+# Credit: Policía Federal Argentina, Delegación San Luis, and Universidad
+# Nacional de San Luis where credited, Dique La Florida, 1978, part and
+# folio, copy recovered and shared by CEFORA.
+# Preserve masks. Exclude restricted private letters, press, personal contacts
+# and protected inserts from scans, text and search. Publish separable facts;
+# use the safe catalogue record for links exposing private contacts.
+# F1 pp. 2, 4: remove witness addresses and identifiers. F5 pp. 4–5, 7: publish verified caption facts and location data separately from photographs and map. Private recovery alone does not establish covered custody.
+id: ar-pfa-la-florida
+kind: collection
+title: "Dique La Florida investigation in San Luis (1978)"
+holder: "Policía Federal Argentina, Delegación San Luis"
+language: "es"
+translation: false
+unit: page
+unit_total: 37
+holder_units: "5 parts of one investigation file with university material"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

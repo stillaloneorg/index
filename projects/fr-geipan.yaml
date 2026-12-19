@@ -1,0 +1,43 @@
+# French sighting investigations, technical notes and research from GEPAN to
+# GEIPAN. 100 inventory entries, 5350 counted pages.
+# Sources: Individual record URLs are in inventories/fr-geipan.tsv.
+# Use the CNES files for the case records, technical notes, information notes,
+# methods, studies and 1983 proceedings. Only technical notes 7 and 8 (79/05
+# and 79/06) come via Internet Archive.
+# https://www.geipan.fr/fr/cnes/export/cas
+# https://www.geipan.fr/fr/documentation-tab/7
+# https://www.geipan.fr/fr/documentation-tab/9
+# https://archive.org/details/FrenchUFOFiles
+# Rights: GEIPAN’s private and educational terms do not establish permission
+# for public scans or OCR. Check eligibility of released public information
+# under CRPA L321-1, L321-2 and L322-1, including activity and third-party
+# exceptions. Preserve meaning, attribution and last update.
+# https://www.geipan.fr/fr/mentions_legales
+# https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032256665
+# https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032255220
+# Apply [CRPA L321-1 and L321-2](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032256665) to each qualifying public contribution with attribution and last update. [Site terms](https://www.geipan.fr/fr/mentions_legales) alone do not authorize republication. Check Gendarmerie reports separately from private
+# forms. Screen photographs, witness drawings, identifiers, press, Paris V
+# contributions, student work, Fleximage and Louange material. Keep redactions.
+# Link affected scans when only the text clears.
+# Credit: CNES / GEIPAN, issuing service or author, record or note, page, URL,
+# last update and mirror if used. Where required add “ce document est extrait
+# du site Internet GEIPAN. Informations protégées - Tous droits réservés ©
+# CNES” and publication year.
+# Rows 7–30: replace blanket holds with page-specific exclusions after review. Start with factual case headers on rows 7, 27 and 29 p. 1, linked where the image cannot clear. Publish separable official findings. Retain specific holds for private statements, protected figures and student prose, including Gonin (row 91). Apply the same test to technical notes 7–8 (rows 99–100, 51 and 143 pages). Rights depend on the contribution.
+id: fr-geipan
+kind: collection
+title: "French sighting investigations, technical notes and research from GEPAN to GEIPAN"
+holder: "CNES – GEIPAN"
+language: "fr"
+translation: true
+unit: page
+unit_total: 5350
+holder_units: "45 case PDFs and 55 publications, methods papers, studies and proceedings"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

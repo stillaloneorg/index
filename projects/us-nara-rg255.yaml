@@ -1,0 +1,50 @@
+# Gemini VII communications and NASA Flying Saucer photographs (RG 255). 8
+# inventory entries, 348 counted pages.
+# Sources: Individual record URLs are in inventories/us-nara-rg255.tsv.
+# Gemini VII air-to-ground transcript, volume I
+# https://catalog.archives.gov/id/559951
+# NASA Flying Saucer photographs, 255-GS
+# https://catalog.archives.gov/id/5956182
+# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# https://www.archives.gov/faqs
+# Record 5011500 contains volume I of the air-to-ground transcript. Cite
+# mission time as well as PDF page. The seven photographic items run from
+# 255-GS-65-107 through 113. Retain their NASA identifiers and individual
+# credits.
+# ZIP fragments identify individual 255-GS members. Verify each path and CRC.
+# Check third-party photographs and inserted material separately. Use eligible
+# NASA media for factual reporting with credit and avoid implied endorsement.
+# https://www.nasa.gov/nasa-brand-center/images-and-media/
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold private letters, press, uncleared third-party material, personal
+# contacts and mirror inserts. Preserve redactions. Publish cleared text and
+# scans. On mixed pages omit restricted portions and link the scan only where
+# safe.
+# Credit: National Archives and Records Administration, originating office or
+# author, record title, identifier, date and page. Include the record group
+# where established, series and item NAIDs and frame number. Transcription by
+# Still Alone.
+# For volume [5011500](https://catalog.archives.gov/id/5011500): Show PDF 33–35, printed 32–34, for the bogey, booster and particle exchange, starting near 01:43 mission time. Omit unrelated mission traffic. Keep full source pagination.
+# Match against us-nasa and us-pursue by dialogue and image identifier. The seven 255-GS-65-107 through 113 photographs are separate ZIP members.
+id: us-nara-rg255
+kind: collection
+title: "Gemini VII communications and NASA Flying Saucer photographs (RG 255)"
+holder: "National Archives and Records Administration"
+language: "en"
+translation: false
+unit: page
+unit_total: 348
+holder_units: "One transcript volume and seven 255-GS photographs"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
