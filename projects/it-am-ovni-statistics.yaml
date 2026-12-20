@@ -1,0 +1,38 @@
+# Aeronautica Militare, RGS, statistical summaries for 1972–1990 and 1991–2000.
+# https://www.aeronautica.difesa.it/wp-content/uploads/2023/05/INT.Dperiodo1972-1990.pdf
+# https://www.aeronautica.difesa.it/wp-content/uploads/2023/05/INT.Dperiodo1991-2000.pdf
+# Link all six chart pages. Publish factual figures independently, omitting
+# artwork and emblems. Aggregate totals do not add individual sightings.
+# https://www.aeronautica.difesa.it/OVNI/
+# https://alienwatch.buzz/dossier/disclosure/italy
+# Rights: Law 633/1941 art. 5 excludes the text of official acts
+# https://www.wipo.int/wipolex/en/legislation/details/21564
+# CAD art. 52(2) provides for open reuse absent express licensing, with
+# exceptions including personal data. See AgID guidance on open data
+# https://www.agid.gov.it/sites/agid/files/2024-05/lg-open-data_v.1.0_1.pdf#page=86
+# The Ministry requires written consent for redistribution on its site
+# https://www.difesa.it/info/copyright/33051.html
+# Its reach to these Air Force files and official-act status are unresolved.
+# No independent grant from the mirror.
+# Exclude third-party contributions, press, private letters and personal
+# contacts.
+# Credit: Aeronautica Militare, Stato Maggiore Aeronautica, RGS,
+# title, period, page and original URL, via Alien Watch. Label extracts.
+# Inventory: 2 rows, 6 pages, 0 held, 6 linked.
+id: it-am-ovni-statistics
+kind: collection
+title: "Italian Air Force aggregate OVNI statistics (1972–2000)"
+holder: Aeronautica Militare
+language: it
+translation: true
+unit: page
+unit_total: 6
+holder_units: "2 statistical summaries of 3 pages each"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

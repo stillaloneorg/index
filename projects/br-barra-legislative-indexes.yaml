@@ -1,0 +1,40 @@
+# Six Plone indexes that can identify missing legislative records. The inventory points
+# to the indexes themselves.
+# Source: Câmara Municipal de Barra do Garças. 6 legislative finding aids, 2,352 gross
+# pages. Queue IDs 173–178. Direct URLs in inventories/br-barra-legislative-indexes.tsv.
+# https://www.barradogarcas.mt.leg.br/leis/projetos-de-lei/projetos-de-lei-legislativo/lista-de-projetos-de-lei-por-parlamentar-vereador/indice-de-projetos-legislativo.pdf/view
+# Link by file ID and PDF page: 173 (127) · 174 (75,111,129,300,307,366-367,514,1123) ·
+# 175 (123) · 176 (35,87) · 177 (11) · 178 (12).
+# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
+# isolated names or titles). Check original works and compilation rights under art. 7,
+# title protection under art. 10 and permission under art. 29. See
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011, art. 31.
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Review: Use identifiers, dates, isolated titles and official act text. Link mixed
+# pages for the index layout. Check original selection or arrangement under art. 7 XIII
+# and §2 before reproducing it.
+# Publish all cleared text and clean scans. For mixed pages, publish the separable
+# official text or record facts independently and use scan: holder_link. Exclude press,
+# private letters, third-party publications and personal contact data. Mask private IDs
+# and signatures. Preserve redactions. Hold only pages with no releasable body.
+# Credit: Câmara Municipal de Barra do Garças, legislative finding aids, document number
+# or title, date and page. Transcription or factual entry by Still Alone.
+# Inventory: 6 rows, 2,352 pages, 0 held, 15 linked.
+id: br-barra-legislative-indexes
+kind: collection
+title: "Barra do Garças indexes to requests, bills, motions and indications"
+holder: "Câmara Municipal de Barra do Garças"
+language: pt
+translation: true
+unit: page
+unit_total: 2352
+holder_units: "6 legislative finding aids"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

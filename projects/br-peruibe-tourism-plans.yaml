@@ -1,0 +1,38 @@
+# March 2018 and May 2023 plans cover the museum, meetings and tourism priorities.
+# Source: Prefeitura de Peruíbe. 2 editions of the Plano Diretor de Turismo, 302 gross
+# pages. Queue IDs 235–236. Direct URLs in inventories/br-peruibe-tourism-plans.tsv.
+# https://www.peruibe.sp.gov.br/wp-json/wp/v2/media?search=pdtur
+# Link by file ID and PDF page: 235 (51-52,73,102) · 236 (49,51,71,115).
+# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
+# isolated names or titles). Check original works and compilation rights under art. 7,
+# title protection under art. 10 and permission under art. 29. See
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011, art. 31.
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Review: Publish adopted provisions and common facts. Link mixed narrative, survey and
+# event pages. Separate school contributions, interviews, maps and third-party images.
+# Publish all cleared text and clean scans. For mixed pages, publish the separable
+# official text or record facts independently and use scan: holder_link. Exclude press,
+# private letters, third-party publications and personal contact data. Mask private IDs
+# and signatures. Preserve redactions. Hold only pages with no releasable body.
+# Credit: Prefeitura de Peruíbe, Secretaria de Turismo, Cultura e Esportes and ETEC de
+# Peruíbe, PDTUR, edition and page. Follow each technical sheet. Transcription or
+# factual entry by Still Alone.
+# Inventory: 2 rows, 302 pages, 0 held, 8 linked, 294 publish.
+id: br-peruibe-tourism-plans
+kind: collection
+title: "Peruíbe tourism plans and ufology policy"
+holder: "Prefeitura de Peruíbe"
+language: pt
+translation: true
+unit: page
+unit_total: 302
+holder_units: "2 editions of the Plano Diretor de Turismo"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,39 @@
+# The council newspaper mentions the anniversary on p. 2.
+# Source: Câmara Municipal de Varginha. 1 issue of Jornal da Câmara, no. 17 (2021), 8
+# gross pages. Queue IDs 74. Direct URLs in inventories/br-varginha-council-journal.tsv.
+# https://camaravarginha.mg.gov.br/downloads/jornal/edicao17.pdf
+# Hold by file ID and PDF page: 74 (1-8).
+# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
+# isolated names or titles). Check original works and compilation rights under art. 7,
+# title protection under art. 10 and permission under art. 29. See
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011, art. 31.
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Review: Hold the press issue (1–8). Publish a separate factual index entry. Release
+# any separable official instrument found on review. No permission established for the
+# reporting, interviews or photographs.
+# Publish all cleared text and clean scans. For mixed pages, publish the separable
+# official text or record facts independently and use scan: holder_link. Exclude press,
+# private letters, third-party publications and personal contact data. Mask private IDs
+# and signatures. Preserve redactions. Hold only pages with no releasable body.
+# Credit: Câmara Municipal de Varginha, issue of Jornal da Câmara, no. 17 (2021),
+# document number or title, date and page. Transcription or factual entry by Still
+# Alone.
+# Inventory: 1 row, 8 pages, 8 held, 0 linked.
+id: br-varginha-council-journal
+kind: collection
+title: "Jornal da Câmara de Varginha and the 25th anniversary of the case"
+holder: "Câmara Municipal de Varginha"
+language: pt
+translation: true
+unit: page
+unit_total: 8
+holder_units: "1 issue of Jornal da Câmara, no. 17 (2021)"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,40 @@
+# Volume 1 of PL 1351/1995, process 182125. The justification identifies Enciclopédia
+# Barsa (1987).
+# Source: Câmara Municipal de São Paulo. 1 SPLegis process volume, 41 gross pages. Queue
+# IDs 252. Direct URLs in inventories/br-sp-hynek-street.tsv.
+# https://splegisconsulta.saopaulo.sp.leg.br/Pesquisa/DetailsDetalhado/182125
+# Hold by file ID and PDF page: 252 (5-7).
+# Link by file ID and PDF page: 252 (4).
+# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
+# isolated names or titles). Check original works and compilation rights under art. 7,
+# title protection under art. 10 and permission under art. 29. See
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011, art. 31.
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Review: Publish the official bill, procedure and independent reasoning. Link p. 4 for
+# the legislative introduction only. Hold the biography continuation and encyclopedia
+# reproductions on pp. 5–7.
+# Publish all cleared text and clean scans. For mixed pages, publish the separable
+# official text or record facts independently and use scan: holder_link. Exclude press,
+# private letters, third-party publications and personal contact data. Mask private IDs
+# and signatures. Preserve redactions. Hold only pages with no releasable body.
+# Credit: Câmara Municipal de São Paulo, SPLegis process volume, document number or
+# title, date and page. Transcription or factual entry by Still Alone.
+# Inventory: 1 row, 41 pages, 3 held, 1 linked.
+id: br-sp-hynek-street
+kind: collection
+title: "São Paulo street naming proposal for Allan Hynek"
+holder: "Câmara Municipal de São Paulo"
+language: pt
+translation: true
+unit: page
+unit_total: 41
+holder_units: "1 SPLegis process volume"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

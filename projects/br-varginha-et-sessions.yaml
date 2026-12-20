@@ -1,0 +1,39 @@
+# Council sessions from 2022 to 2026 concerning commemorations, Memorial receipts, the
+# land exchange and access proposals.
+# Source: Câmara Municipal de Varginha. 18 minutes, 1 agenda and 17 SAPL reports,
+# 291 gross pages. Queue IDs 34–69. Direct URLs in
+# inventories/br-varginha-et-sessions.tsv.
+# https://sapl.varginha.mg.leg.br/api/sessao/sessaoplenaria/?id__in=45,49,67,69,71,4929,4937,4949,4953,4965,4966,5089,5107,5165&page_size=100
+# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
+# isolated names or titles). Check original works and compilation rights under art. 7,
+# title protection under art. 10 and permission under art. 29. See
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011, art. 31.
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Review: Publish minutes, orders and voting records. Separate quoted speakers’ private
+# submissions from the clerk’s account.
+# Publish all cleared text and clean scans. For mixed pages, publish the separable
+# official text or record facts independently and use scan: holder_link. Exclude press,
+# private letters, third-party publications and personal contact data. Mask private IDs
+# and signatures. Preserve redactions. Hold only pages with no releasable body.
+# Credit: Câmara Municipal de Varginha, session minutes, an agenda and SAPL reports,
+# document number or title, date and page. Transcription or factual entry by Still
+# Alone.
+# Inventory: 36 rows, 291 pages, 0 held, 0 linked.
+id: br-varginha-et-sessions
+kind: collection
+title: "Varginha council proceedings on the ET memorial and related proposals"
+holder: "Câmara Municipal de Varginha"
+language: pt
+translation: true
+unit: page
+unit_total: 291
+holder_units: "18 sets of minutes, 1 agenda and 17 reports from 18 sittings"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

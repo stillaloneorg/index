@@ -1,0 +1,50 @@
+# UN Digital Library, General Assembly items 123 (1977) and 126 (1978).
+# Sources include requests, reports, a draft and Special Political Committee
+# verbatim and summary records. Preserve each document type and language.
+# https://ask.un.org/faq/22686 and https://ask.un.org/fr/faq/237312
+# 44 individual PDFs (317 pages) plus 10 one-page decision extracts.
+# Use the local extracts for the decision rows. URLs identify parent volumes.
+# A/32/45, 32/424: EN 237, ES 247–248, FR 254–255, RU 274–275, ZH 278.
+# A/33/45, 33/426: AR 308, ES 252–253, FR 248, RU 296, ZH 281–282.
+# Numbers refer to PDF pages. English 33/426 is already accounted for.
+# Rights: ST/AI/189/Add.9/Rev.2 paras 2(a–b), 7, 10 and 14
+# https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf
+# https://docs.un.org/en/ST/AI/189/Add.9/Rev.2/Add.2
+# Official Records and symbol-bearing UN documents are normally public
+# domain. Publish scans and text, including official diplomatic letters.
+# Respect exceptional notices. Hold third-party publications, press, private
+# letters and personal contact details. For mixed pages link the scan and
+# retain all cleared official text, including UN summaries in their own words.
+# A/32/142 p. 7 in each edition reproduces an outside congress resolution.
+# Hold that appendix only. In Add.1 omit private correspondence quoted in
+# the address on PDF pp. 4–5 (AR EN ES FR) or 5–6 (ZH). Likewise omit
+# Cooper's letter on PDF pp. 2–3 of A/SPC/33/PV.36. Keep SR.36's account.
+# On A/SPC/32/PV.35 retain Friday's official remarks but omit the Sun
+# Herald excerpt (PDF p. 16), New York Post column (p. 20), Hynek and
+# Stringfield quotations (pp. 25–26), magazine survey wording (p. 28) and quoted
+# book passages (pp. 29–32, 35). Keep paraphrases, category names,
+# factual results and source references.
+# On A/SPC/33/PV.35 omit the Acapulco resolution (pp. 8–9) and Galley
+# interview quotations (pp. 13–14). Keep Friday's and Hynek's surrounding
+# remarks, paraphrase the interview and retain the official summary.
+# Credit: United Nations, General Assembly or Special Political Committee,
+# originating delegation where applicable, symbol, date, language, printed
+# page and Digital Library URL. Identify Still Alone extracts and translations.
+# Inventory: 54 rows, 327 pages, 5 held, 26 linked, 296 publish.
+id: un-grenada-ufo
+kind: collection
+title: Grenada’s UFO proposals at the UN General Assembly (1977–1978)
+holder: United Nations Digital Library, Dag Hammarskjöld Library
+language: mul
+translation: false
+unit: page
+unit_total: 327
+holder_units: "44 individual PDFs and 10 single-page decision extracts"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

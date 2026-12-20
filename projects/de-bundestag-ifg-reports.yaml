@@ -1,0 +1,39 @@
+# Bundestag editions of the fifth and
+# sixth BfDI information freedom reports, 2014–15 and 2016–17. Two PDFs,
+# 300 pages. The fifth report identifies the UFO study in §2.1.1. The
+# sixth documents the consequences for access to parliamentary research.
+# https://dserver.bundestag.de/btd/18/087/1808700.pdf#page=16
+# https://dserver.bundestag.de/btd/19/033/1903370.pdf#page=61
+# https://dserver.bundestag.de/btd/19/033/1903370.pdf#page=112
+# Rights: these are BT-Drucksachen. DIP 4(a–d), 5–6 and UrhG §5(2),
+# §§62–63 support unchanged official scans and attributed text. Mark
+# extracts, edits and Still Alone translations. Preserve context. For
+# commercial use mention free availability at https://dip.bundestag.de/
+# https://dip.bundestag.de/documents/nutzungsbedingungen_dip.pdf
+# https://www.gesetze-im-internet.de/urhg/__5.html
+# https://www.gesetze-im-internet.de/urhg/__62.html
+# https://www.gesetze-im-internet.de/urhg/__63.html
+# Publish the Commissioner's own reporting, including discussion of private
+# requests. Preserve anonymisation. Hold actual private submissions, personal
+# contacts, press and third-party publications. Link mixed pages and publish
+# only the cleared text. Keep separate BfDI and GuardInt editions out.
+# Credit: Deutscher Bundestag/Bundesrat – DIP, BT-Drs. 18/8700 or 19/3370,
+# BfDI, report number, period, section and page.
+# Inventory: 2 rows, 300 pages, 0 held, 0 linked.
+id: de-bundestag-ifg-reports
+kind: collection
+title: BfDI reports on access to Bundestag research and the UFO study
+holder: Deutscher Bundestag
+language: de
+translation: true
+unit: page
+unit_total: 300
+holder_units: 2 BfDI activity reports issued as Bundestag printed papers
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

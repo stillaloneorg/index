@@ -1,0 +1,35 @@
+# House of Commons Debates, Canada, 44th Parliament, first session.
+# Sitting 126 E and F (92 pages each) cover Q-805 on PDF p. 54. Sitting
+# 336 F (170 pages) covers Q-2800 and Q-2812 on PDF pp. 62 and 65.
+# https://www.ourcommons.ca/documentviewer/en/44-1/house/sitting-126/hansard
+# https://www.ourcommons.ca/Content/House/441/Debates/336/HAN336-F.PDF
+# Rights: Speaker’s Permission for proceedings, including parts in any medium.
+# https://apps.ourcommons.ca/en/important-notices
+# Publish accurate unofficial copies without commercial gain. Preserve notices
+# and identify excerpts. Parliamentary privilege does not transfer to the
+# copy. Use the House editions as issued.
+# Hold private letters, press, third-party publications or personal contact
+# data only where present. For mixed pages publish the cleared text verbatim
+# and link the scan. Unrelated business is a selection issue, not a rights
+# hold.
+# Credit: House of Commons of Canada, Debates (Hansard), Parliament and
+# session, sitting, date, language, printed page, question and original URL.
+# Unofficial reproduction by Still Alone.
+# Inventory: 3 rows, 354 pages, 0 held, 0 linked.
+id: ca-commons-hansard-uap
+kind: collection
+title: "House debates on written questions about UAP, 44th Parliament"
+holder: "House of Commons of Canada"
+language: mul
+translation: false
+unit: page
+unit_total: 354
+holder_units: "3 editions of 2 sittings, 126 E/F and 336 F"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

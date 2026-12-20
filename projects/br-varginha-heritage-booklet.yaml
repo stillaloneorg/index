@@ -1,0 +1,41 @@
+# Varginha, nossa história, nosso presente places the ET case among local heritage
+# assets.
+# Source: Fundação Cultural do Município de Varginha. 1 heritage education booklet
+# (2023), 84 gross pages. Queue IDs 226. Direct URLs in
+# inventories/br-varginha-heritage-booklet.tsv.
+# https://fundacaoculturaldevarginha.com.br/wp-content/uploads/2023/11/CARTILHA-PATRIMONIO-CULTURAL-VARGINHA-NOSSA-HISTORIA-NOSSO-PRESENTE.pdf
+# Link by file ID and PDF page: 226 (12-13,21,79).
+# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
+# isolated names or titles). Check original works and compilation rights under art. 7,
+# title protection under art. 10 and permission under art. 29. See
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011, art. 31.
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Review: Link the illustrated and editorial pages. Use registration names, dates,
+# locations and any official text separately. Omit authored teaching material, maps,
+# photos and contributed accounts without reuse rights.
+# Publish all cleared text and clean scans. For mixed pages, publish the separable
+# official text or record facts independently and use scan: holder_link. Exclude press,
+# private letters, third-party publications and personal contact data. Mask private IDs
+# and signatures. Preserve redactions. Hold only pages with no releasable body.
+# Credit: Fundação Cultural do Município de Varginha, heritage education booklet (2023),
+# document number or title, date and page. Transcription or factual entry by Still
+# Alone.
+# Inventory: 1 row, 84 pages, 0 held, 4 linked.
+id: br-varginha-heritage-booklet
+kind: collection
+title: "Varginha heritage education booklet and the ET registration"
+holder: "Fundação Cultural do Município de Varginha"
+language: pt
+translation: true
+unit: page
+unit_total: 84
+holder_units: "1 heritage education booklet (2023)"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

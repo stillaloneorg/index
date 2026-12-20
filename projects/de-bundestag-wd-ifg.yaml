@@ -1,0 +1,42 @@
+# Three Wissenschaftliche Dienste papers (27 pages) on access to parliamentary
+# research. They discuss the litigation including BVerwG 7 C 2.14. The two
+# original 2009 UFO studies are already catalogued and excluded here.
+# Link all pages and publish factual descriptions now.
+# Rights: follow the individual publication notices on PDF p. 2.
+# WD 3 - 3000 - 157/14 and WD 7 - 3000 - 028/16 reserve publication and
+# distribution to the Bundestag. Withhold scans and verbatim text (17 pages)
+# until consent from the head of Abteilung W covers the intended uses.
+# https://www.bundestag.de/resource/blob/406348/d17b64a8374b662b88b3a0437b8efa90/wd-3-157-14-pdf-data.pdf#page=2
+# https://www.bundestag.de/resource/blob/415586/7b3158660961c154d4da6d0c371bce16/WD-7-028-16-pdf.pdf#page=2
+# WD 3 - 3000 - 023/18 requires prior notification to WD 3 and source
+# credit. Notify WD 3 before German reproduction of these 10 pages.
+# No consent requirement stated there. No notification has been sent.
+# https://www.bundestag.de/resource/blob/654232/f80ed8a13476124f0346ff56e3875e15/WD-3-023-18-pdf-data.pdf#page=2
+# These staff papers fall outside the DIP rule for printed papers and
+# plenary minutes. IFG access alone supplies no general republication grant.
+# https://www.bverwg.de/250615U7C2.14.0 (paras 29–33)
+# https://www.gesetze-im-internet.de/urhg/__31.html
+# Clear translations separately under https://www.gesetze-im-internet.de/urhg/__23.html
+# Publish eligible German material as soon as its condition is satisfied.
+# Withhold press, private letters, personal contacts and third-party works.
+# Link mixed pages and retain cleared text only. Preserve redactions.
+# Credit: Deutscher Bundestag, Wissenschaftliche Dienste, Fachbereich,
+# full file reference, title, completion date and page. Label translations.
+# Inventory: 3 rows, 27 pages, 0 held, 27 linked.
+id: de-bundestag-wd-ifg
+kind: collection
+title: Bundestag research papers on the right of access to parliamentary studies
+holder: Deutscher Bundestag, Wissenschaftliche Dienste
+language: de
+translation: true
+unit: page
+unit_total: 27
+holder_units: 1 Ausarbeitung and 2 Sachstände
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
