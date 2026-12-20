@@ -9,8 +9,10 @@ pages:
     sha256: 763a487ec5c2896273986ecf407e693f2f6113bd358a95a0b3d0b34c8312a513
     page_sha256: 30dbc9f5869bd3b54c1124fcadd2e1bffb489359b87118633f9a4d53fe8070d1
     small_sha256: 20187d167675ad203ef12af478202d48bc1cd4e2c6a621f9bb393d70cf6d39ed
-  - page: 2
-    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 53887d02f4e81d3db651d428525d29b0815dc14c76ba408e052b1be079e072ff
+    page_sha256: dc5f2fae7bf201acf527d8caa61f3d57f6f6a30fc3425cde78e97befed3aead1
+    small_sha256: 9b9f5a87b48c9d7af5ae43d3c1a75cfc947f210f681a7a941fe4a56c19de03f8
   - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
     sha256: 7e91e93c56aa6238d6838819349fc48c44c8a018bbca4dcdfb854e1dac83d643
     page_sha256: e63c1007a6efffc178fbdc65525fc6dbbd8bcd6d222f390bd79fe6c599db13e5
@@ -19,8 +21,10 @@ pages:
     sha256: 6c53873f60a618d9fef7b4684f5065c74dc9a314eb7882341ee91220a74475cb
     page_sha256: ea600ba81d3593f25ede0f204018340c56e5f084accce9979925db97b265885f
     small_sha256: 24e7e601656d5d809afaf53dd7e6bb92fc3014a182902616d61cb559bc30c320
-  - page: 5
-    scan: holder_link
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: c46cf7b52a63edff3bdc3182c4759ca4ae986f2daae96bb6cb68f9e2efe964f3
+    page_sha256: 9b2ad8fdda2e11627f4634e815b1f90a88a2ba5d5dad00a6e678fa38b315f68e
+    small_sha256: e7e7f8848d5442165200a24a6761404812ff6d6c8c96f23ee8c396ec8cb070e4
   - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: 02764de321bf99b34a939495f3f32c95ee91778e0a1d86cabae07e831df61bdc
     page_sha256: b9b9b10e484a3e47b34ccea9b9f9144d774b7e964ebcf7fb577976f2d3579bdf
@@ -37,32 +41,46 @@ pages:
     sha256: 29c3cef3d186fd4ea7fa3738c0e8b5936163ecf9216c760f62559e7e811d7f46
     page_sha256: 3912022b1b9d3573d25fd5739149d567792b6713823b01c978738ba9b1d7841c
     small_sha256: 923ab4bc9d1ef0117b55342e945e62e42a375cf8f9caeea11215587e4d460910
-  - page: 10
-    scan: holder_link
+  - page: 10 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 405085a09b54c6895715f1747603b15372d7ade3c3be17ce04df39b3780b0b42
+    page_sha256: 20114380d04a7eaba81be7ccb5713ba8ed1d1a06d5d4dfd9d156980f6f8bf980
+    small_sha256: 2749875352f99b5825f9080cffe60d439c9dca904a4719c39b38203d62601893
   - page: 11 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: c2fdf0f4108f75e4cc8ec4cdd825b60ff0c2fb324e4b400bae85ced81fcd240d
     page_sha256: 4b0fcae0e877e0c3285353caf77b2540afc4ff0d36f6824bc514092baabff6f2
     small_sha256: 7dca0bbfc4356c1990805ba85f365005906624fdeb7f98a962d9c281fb5e57a0
-  - page: 12
-    scan: holder_link
+  - page: 12 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: cb8babfc7501c10f35b9e91239e17c830ff44b46d5a682653b8d3486e35fb8d2
+    page_sha256: 0236a46f939f656b1757b8b3513e6fbb86352817a90b9703a46521154fdf902e
+    small_sha256: 4ad34ddc10f0af1d4c061a850474b4a69e1d504bf0cb5bc3fa9e861676bced64
   - page: 13 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: 5afc0f4a44499b22adb887aff96c8fc9dd21087355e749473ed6f05f39b786cf
     page_sha256: d5d21b654b8b837914ceee8cfebd2c640bfbc73175b3762e22bf9a9d5afe0ef9
     small_sha256: 652f9ea1ff43b4cdfb2d6f565361b7ba4b7b936017a253fa13e69e6dddc29c28
-  - page: 14
-    scan: holder_link
+  - page: 14 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: dbc90c6a26a053d9d41f1032bdfb25d533a09b5cd50fd83d6be1035aca1435b7
+    page_sha256: e0a5c1afca78640f38fcef7681f5fbaa71654b80cec2efbabca2fbcb40b665d9
+    small_sha256: 6c35e17f4772ae53ef239f6a3abcc566c6ffa5e54ccfbd8878eea01cc58071eb
   - page: 15 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: 9fad8b43f6459e7d0ccdbff4474b30f47a995e9001e9e834a7a7a60a75be1d8d
     page_sha256: cf7db0eabec26127b9debf3644969e35c9e9849f64f4f2b96b4ecfa5384d98ac
     small_sha256: a80645032edb893f690e7b67d90b3559ea65118f29f325052e67f4e0ae36cb26
-  - page: 16
-    scan: holder_link
-  - page: 17
-    scan: holder_link
-  - page: 18
-    scan: holder_link
-  - page: 19
-    scan: holder_link
+  - page: 16 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: fc327a5cd4db720965d5968c69f01b3b198756e752b12f28d9027f7ff87ef818
+    page_sha256: f5934594b4cf4cd47b85545334fd811d3f10ec6f1b6af33521277620065e29a3
+    small_sha256: 55890dc7e69c06ecb157e0f5bb8744a5a0e37822208a0b308466fe02f2dcac8e
+  - page: 17 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 6f197238050dd65fe513e037bcbc12a8968ac3d6ccb66eb6533858a24966bf22
+    page_sha256: 038a45c7a343c898ceed5d7cb98537782ca6c9678f05a432865f6dcd1adbfb6a
+    small_sha256: 6b3040ae92dac6f9308a5d0599253035394fef85d570245d64c3058e83a2c768
+  - page: 18 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: d2d6ce42fb3137bc35e3fa782d7a670b008672de034173ead7e09dfe96afc279
+    page_sha256: b0dc1734255b1eb2c18a4b07e47855aec1a66b716459360d67e23a678cec4501
+    small_sha256: 9e92820beb5c59c7643fba5aa330fc78c409d1beb8496f5eab8052596d72effc
+  - page: 19 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: e62b562e5c09b4048cf6ff5ba12fedf5c06c6dbd5f87d9625664ec65293ffb34
+    page_sha256: 3abaff5539aabd85d5ed0dd066ac4eae291570a61c9857af3d9a77e6a2e0e6f6
+    small_sha256: 422bb0f5a54bae3ea9cb16773706d4a5a064593e59e03e3e98e03a4065024d2e
   - page: 20 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: 04726b2cf796a796713830b522057e016db8a7cd1d5401d8aa7d786704fb4341
     page_sha256: 1991f5ecd8680b10cc9ffaf1dc6ddfceed7cfdd8b0f78b5ca4b3d7b9e78d53d8
@@ -79,20 +97,30 @@ pages:
     sha256: 593c0b07d33e2936b8487293717e733c131074e80d69a18cb717c9fdfd7ae8d7
     page_sha256: 0f1b8543d58a3260f109d40fbfe2f4189b49ec41e96622fa0a02412672599e70
     small_sha256: 9dbf374191255adc99f67df5fd8520cb079aade44da677abcc91e30988e641cb
-  - page: 24
-    scan: holder_link
-  - page: 25
-    scan: holder_link
-  - page: 26
-    scan: holder_link
+  - page: 24 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 5b4c817cfa47b9ec690de632de8b6ae0bcd10cd5ca3a80bb2793410e424b32be
+    page_sha256: 9082765b3c3376082d645c15f0e68d9ca9f14bdc423130698a1541c5a2023d9e
+    small_sha256: 1136272299caa5564854c8fe17a47241eca1c0199e46ce25a338a5972f316039
+  - page: 25 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: e3ac30a977a9bfeb0f92454720aff1dc317fdc197c6f9443b1ec2a8e5be902d4
+    page_sha256: f787788de389484b12c9315baa9353f35862810a6b8e891ea39adf7e00b61052
+    small_sha256: c4af393c41eae1c0a835ae19375ec37c51a617e362e6f1caecf9a76ee222aa37
+  - page: 26 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 827be9ac48f62e5ea93f5b48b5c0bd47ab3432d2f70ef513aa78f56e89db9a33
+    page_sha256: 01ee146f1ee088610e4f188dc9e3dc36bf4fccd6316acb2ad7550c5bf9a6bbf0
+    small_sha256: 3358aaa9ee9830c470769bc67fc0b3fbb8072505b8cf229cbf7de1d7a8cb60e5
   - page: 27 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: 46a50d7c620418355bb75044549f35f94d7c8ab2859ca90096cd5810db268251
     page_sha256: 79cb3fd275c5d21b1289a3574000d172b3d15f51210abafb5edcbad3249b3e69
     small_sha256: 086a872f07105dcc585381008ae1d7f10b956f5dbbcc0118653da832dfd7dcac
-  - page: 28
-    scan: holder_link
-  - page: 29
-    scan: holder_link
+  - page: 28 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 7ca85c0db65c595dfdd98251e2c983f6890721d13f505f6cebd18a26772a7be1
+    page_sha256: 8982d463039a9183923871eaeb11f5d88c9e6105abc2a4864e2c7a002b4a889d
+    small_sha256: f80b4d61c437adbc7a33c4935ac7cdd9f8c3e5e839c59e9f3a21b395128250b8
+  - page: 29 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: ec7dd8ec9253d2df215fa4d78d916e5645c3dea48b149bda71c0c22e2ce29581
+    page_sha256: 5a8f08e3720326cd115d6a610d408550358bcff9a23c4cbff01f3441807f0f96
+    small_sha256: 9fa1a9bf329c4a39d102eee94214a53cdcee1fc2ca5db3695997ae02f736efa3
   - page: 30 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: 3fbd63dffc2c3385ace136ecb1bd84f42e940d1f79798908f401945524c2e72e
     page_sha256: a02ce114f2696201802856070510fea00fc5f01056634c527aa07a2d8010ab42
@@ -105,12 +133,18 @@ pages:
     sha256: 7a46331ccf5c64e6ef3a7f8785bbe314ecfcc41481d80dd7a3c55cce5e9a08fc
     page_sha256: d3422b45513e76f8f64b8cebd5649787c84a8a824c06f9a2d2652232ade41440
     small_sha256: 4c2e4cd2e3fdb6430d467f24a2ffcdadf6abc97669660efa47bd126ecb13a2ff
-  - page: 33
-    scan: holder_link
-  - page: 34
-    scan: holder_link
-  - page: 35
-    scan: holder_link
+  - page: 33 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: be3b1650e00879c87f13638c43bcea542c26201834a275a32eb4cdd7b916aacf
+    page_sha256: b179438e92a73249435f5e2c3b2bacd5e701c34ab53f2d950a91374b677614f1
+    small_sha256: 13c9845b7993b27d638a8502d3f8dadd88d4d4ed961db5d53dbb71dc82b6b532
+  - page: 34 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: a629ec7844e1e0b67bfa7237028b621b97bb24e282da4dc124c8f9884039487f
+    page_sha256: 3e71b168b5fd3d8bfdb03734bc0fb7160f51d68ba802f4141208f4823843a3e2
+    small_sha256: 5ff19c3051a9d53197a10647467b3a8b7c958eaf137edd71359407a9bd47a94b
+  - page: 35 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
+    sha256: 57ecfa954063cae74492b84de8174f25341eb769006ccf7435b8c02cf474c9db
+    page_sha256: e8aeaf1c44fb79572f2e7da215277582f79365ef2103eaf7835cd1bd180ebd84
+    small_sha256: 5d90ae3fa677e087bc9c395ddda0eb059e13721492d55eacff40554f4cb4dc69
   - page: 36 # rendered by pdftoppm 26.06.0 at 300 dpi: jbig2 image
     sha256: 3b4631642d29208ab2d91132607411a19c8cca7458f9418e60f8c82d1668e132
     page_sha256: 741cefab35610dd8934ffc1addabe770b784f392122ada86577470e78a9ea384
