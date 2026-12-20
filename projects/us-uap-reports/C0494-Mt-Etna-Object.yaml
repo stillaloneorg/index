@@ -1,0 +1,27 @@
+file: C0494-Mt-Etna-Object
+holder_url: https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Mt-Etna-Object.pdf
+file_sha256: c8687f79c77eab201987a254b7c4a4a30e9d9a076b67f1d08256664a2c81fb8f
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 71830fea9d57e614163dab38a07bbea006224cf812741a3b2f7229aa58bcfced
+    page_sha256: 28325f5df3912f13d172200e328bb2721a3ccf67fb6d387533fd23de603bb1d5
+    small_sha256: 0fa2d7c01247d981983f93c87be8239130cf95cc57cf4d39dfd5a1b7762eb53b
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: a13ca66ae9ee4cfc57d8fd344caaeb6040341c83df45220ceec34a345bf2bacb
+    page_sha256: e659c88a42ca516f37647a45db1aca44c77510c6a184a61f13d2c05104df5140
+    small_sha256: 12d67b97e37ee2774ca2138f8dfdcf7b2db443bb0f4b9a6470cd6630415c49e5
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 2551fd8089abe2acc70fc75e550d44fd1fb27f88d13519ece3a98fc5c8542eff
+    page_sha256: f2c49759e030d3f12ccb3ad29f11058903670b7455d03f548b5e87d0b9b97ef3
+    small_sha256: c0532caa1871c9a79ff4370293f1164a58f7dcc8840e68738db018e86cbf5b37
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 6d1021ea8d8bd89430a9fd2eb79bcde49416bb9ed86d755a58acd0d1f04d5712
+    page_sha256: d243fb1fa75f876ce89064102a09060a178f4b94f2b884997411fb0264b3ff6a
+    small_sha256: bcfa10a6b2582caee2e9249492e0938bc4cd8dca47cec428b066e10543af380d
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 457df4bcced1dfafac4cfd215973538c91efa2cfeaed419799ca90910df6f98a
+    page_sha256: 9b8230685ac7ede82b70113b4ce9fdbdf107db0760e82050dd9f0bd396c6b366
+    small_sha256: e2b8b974ff80464d3fe9d460333262e6167f9b434da19611afe0b45c18fef8f5

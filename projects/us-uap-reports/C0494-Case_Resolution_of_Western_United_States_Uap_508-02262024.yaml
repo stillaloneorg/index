@@ -1,0 +1,15 @@
+file: C0494-Case_Resolution_of_Western_United_States_Uap_508-02262024
+holder_url: https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Western_United_States_Uap_508-02262024.pdf
+file_sha256: 846e51c849837276d8580cc2d2b683f015addc68f10994530b28f1be070b2f0a
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 0b0cf1eda9a32f5cd2f2ee2490b348489abd3e1fa88dc73d2acd81139a0c1fa5
+    page_sha256: 16df2361b20501ee998a91dcd14219f5101a333e6b35fe42b73dab8530e9270f
+    small_sha256: fa445145c2d65f1fdf895d49787db9e7b942c028e6fdce392f8f2492a933f5ed
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: e3fba39b24861f9963ac52aba3dbc7257028035e3b83b0b788febf7e4fe980ef
+    page_sha256: a0e2ab9ad219c3fb710efdda94f88d2676ce50e7ce02dce144aeabba22871104
+    small_sha256: e4b03e4ecf4bb172ca3a3ec414f4c18516e825f4c45856a744ebf43008f98d10

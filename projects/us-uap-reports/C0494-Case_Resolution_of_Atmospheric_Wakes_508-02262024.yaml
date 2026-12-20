@@ -1,0 +1,15 @@
+file: C0494-Case_Resolution_of_Atmospheric_Wakes_508-02262024
+holder_url: https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Atmospheric_Wakes_508-02262024.pdf
+file_sha256: 24320e786e18b25811639845e8db905bae68f9bd8d53e04a3ef3713c324d86df
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 2701321deceb15e0c2b41a1f440fd867cea22dba13f576c7d94ac2b87f292438
+    page_sha256: 2b5d2029740be82b55a90a5b99e78f267221d2d63206fc140f192a1c9871da7d
+    small_sha256: 6aeaa8bb038147e360098e0a696d087c2ff2302bc42c925a27f4e92a32dc0e1a
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 4be9075a893a263fca03b9b8348c019aead6843c5123047c420dadc0193ba5e7
+    page_sha256: ea891fb71b9522cf410c4d4939f20f01868b4d4b63c0bf1a2d81882d0b645e58
+    small_sha256: 084dabec989f24e31faaea1c07b81fc7d72d1e4df9bed978fa1767147a8423ad
