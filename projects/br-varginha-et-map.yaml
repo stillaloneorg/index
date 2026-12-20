@@ -1,0 +1,31 @@
+# The city tourism office hosts a single illustrated route sheet.
+# Source: Varginha · Secretaria Municipal de Turismo e Comércio. 1 tourist map (2024), 1
+# gross page. Queue IDs 228. Direct URLs in inventories/br-varginha-et-map.tsv.
+# https://turismo.varginha.mg.gov.br/mapa-caso-et-de-varginha/
+# Link by file ID and PDF page: 228 (1).
+# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
+# isolated names or titles). Check original works and compilation rights under art. 7,
+# title protection under art. 10 and permission under art. 29. See
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# Privacy: Lei 12.527/2011, art. 31.
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+# Review: Link p. 1. Index isolated place names and location facts in fresh wording.
+# Exclude cartography, artwork and route design absent a grant covering them.
+# Publish all cleared text and clean scans. For mixed pages, publish the separable
+# official text or record facts independently and use scan: holder_link. Exclude press,
+# private letters, third-party publications and personal contact data. Mask private IDs
+# and signatures. Preserve redactions. Hold only pages with no releasable body.
+# Credit: Varginha · Secretaria Municipal de Turismo e Comércio, tourist map (2024),
+# document number or title, date and page. Transcription or factual entry by Still
+# Alone.
+# Inventory: 1 row, 1 page, 0 held, 1 linked.
+id: br-varginha-et-map
+kind: collection
+title: "Varginha ET tourism route map"
+holder: "Varginha · Secretaria Municipal de Turismo e Comércio"
+language: pt
+translation: true
+unit: page
+unit_total: 1
+holder_units: "1 tourist map (2024)"
+famous_cases: []
