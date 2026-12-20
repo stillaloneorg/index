@@ -1,0 +1,31 @@
+# C0444 · T-X24-04. Discontinuous years, 1967–2023. Count each
+# https://old.hessdalen.org/observasjoner/ year once. Paired English versions
+# at https://old.hessdalen.org/observations/ are comparison copies.
+# Rights: Norway, Åndsverkloven §§2–3, 5, 7, 14 and 24.
+# https://www.lovnorge.no/dokument/NL/lov/2018-06-15-40
+# Project Hessdalen claims copyright. Private observer narratives and edits
+# have no identified publication grant. Bulk extraction can also implicate
+# database rights where the qualifying investment and term apply.
+# Hold those texts and facsimiles. Omit private contacts and hidden HTML.
+# Publish individually cleared accounts, official extracts and independent
+# factual descriptions where supported. Check images separately under §23.
+# Credit: Project Hessdalen, register year, date of observation and URL.
+# Preserve permitted bylines and identify translations without exposing contacts.
+# Inventory totals — 42 files, 42 pages, 42 held, 0 publish.
+id: no-hessdalen-observations
+kind: collection
+title: Hessdalen annual observation registers
+holder: Project Hessdalen
+language: nb
+translation: true
+unit: page
+unit_total: 42
+holder_units: 42 Norwegian annual HTML registers
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

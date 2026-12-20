@@ -1,0 +1,36 @@
+# Astronomical Society of Southern Africa (ASSA), Natal Midlands Centre,
+# 1991–1999 minute book. Catalogue C0716, T-X35-1. ASSA hosts the PDF.
+# UCT Special Collections holds the originals for ASSA under BC1506.
+# https://assa.saao.ac.za/sections/history/assa-archive/assa_archive-natal_midlands/
+# The 186 units are the indexed minimum in fetch.tsv, pending a PDF count.
+# The track found UFO references on PDF pp. 38, 79, 102, 104 and 106.
+# Rights: South African Copyright Act 98 of 1978, ss 1, 2, 6(a), 21(1).
+# https://www.wipo.int/wipolex/en/legislation/details/4067
+# These are private society records. Authors or their successors may control
+# reproduction of minutes, reports and letters. The ASSA listing offers
+# downloads but gives no public republication licence for text or scans.
+# Hold pp. 1-186 on that basis. Release any separable official text under
+# s 12(8)(a) and any material covered by documented permission. On mixed
+# pages publish cleared text and link to the holder for the original.
+# Omit private correspondence, press, third-party publications and personal
+# contact details. Retain factual references and page locators.
+# Credit: ASSA, Natal Midlands Centre, minute book 1991–1999, meeting date
+# and PDF page. Originals at University of Cape Town, BC1506. PDF via ASSA.
+# Inventory totals — 1 file, 186 pages, 186 held, 0 publish.
+id: za-assa-natal-midlands
+kind: collection
+title: Natal Midlands Centre minute book (1991–1999)
+holder: University of Cape Town Libraries, Special Collections
+language: en
+translation: false
+unit: page
+unit_total: 186
+holder_units: One digitised ASSA minute book (at least 186 pages)
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

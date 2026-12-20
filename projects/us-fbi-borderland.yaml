@@ -1,0 +1,46 @@
+# FBI records on Borderland Sciences Research Associates.
+# FBI public releases via The Black Vault. Source rows 44, T242 in fetch.tsv.
+# Individual PDF URLs are in the inventory.
+# https://documents.theblackvault.com/documents/fbifiles/paranormal/boderlandsciences-fbi1.pdf
+# https://www.theblackvault.com/documentarchive/fbi-files-the-paranormal-collection/
+# T242 has 36 physical pages including the mirror cover. Preserve the
+# source URL spelling. Hold the incoming letter (6), BSRA literature,
+# order form and circulars (17–27, 29–36). Publish the FBI memo on p. 28.
+# Keep replies on pp. 2 and 4 without the private mailing blocks.
+# Locate Meade Layne and saucer references.
+# Rights checked 2026-12-19. Under 17 USC §§101 and 105(a), works prepared by US
+# federal employees in their official duties are public domain in the US.
+# Publish their released text and faithful scans, including FBI letters and
+# deletion sheets. FOIA disclosure grants no rights in outside contributions.
+# https://www.copyright.gov/title17/92chap1.html#101
+# https://www.copyright.gov/title17/92chap1.html#105
+# https://www.usa.gov/government-copyright
+# Keep release redactions. Hold press, private letters, third-party
+# publications, publisher covers and personal contact data. Check photographs
+# and other inserts for separate grounds. Where only part is restricted, omit
+# that part, publish the federal text and use scan: holder_link. Hold a whole
+# page only when no publishable material remains.
+# Publisher covers identified at T242 p. 1.
+# Linked correspondence contains addressee details. Omit private contact blocks
+# and retain the official text.
+# Credit: originating agency, record title, date, serial and page. Federal
+# Bureau of Investigation records via The Black Vault. Cite NARA and DOCID for
+# transferred records. Transcription by Still Alone.
+# Inventory totals — 1 file, 36 pages, 21 held, 15 outside hold (2 linked).
+id: us-fbi-borderland
+kind: collection
+title: "FBI records on Borderland Sciences Research Associates"
+holder: Federal Bureau of Investigation
+language: en
+translation: false
+unit: page
+unit_total: 36
+holder_units: "1 PDF of FBI records via The Black Vault"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

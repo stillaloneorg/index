@@ -1,0 +1,51 @@
+# Naval Air Systems Command (NAVAIR), FOIA records on custody, review
+# and public release of FLIR1, Gimbal and GoFast. No video files.
+# Sources checked 2026-12-19. NAVAIR lists eight 2020-012022 emails
+# (62 pages) and five 2020-006828 AFOSI emails (18 pages) at
+# https://www.navair.navy.mil/foia/documents?page=1 and
+# https://www.navair.navy.mil/foia/documents respectively.
+# The Black Vault hosts the two NAVAIR responses and enclosures at
+# https://documents2.theblackvault.com/documents/navy/DON-NAVY-2020-006828.pdf
+# https://documents2.theblackvault.com/documents/navy/2020-007231.pdf
+# Gross PDF extent 140. Keep the first package's decision (1-3) and
+# deduplicate 5-22 against the five agency files. Keep the second
+# decision (1-3) and its four email threads (5-38). 120 track candidates.
+# Rights: official-duty work of federal officers and employees is public
+# domain in the US under 17 USC 101 and 105(a). Check transferred rights
+# and the narrow scholarly-work exception in 105(b)-(d) where applicable.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.usa.gov/government-copyright
+# Publish released official text and faithful scans with masks intact.
+# FOIA gives no licence to republish private submissions, press, contractor
+# material or host artwork. Hold p. 4 of each mirror PDF (host insert).
+# Also hold 2020-007231 p. 16 (private contact block only).
+# On mixed pages publish the federal part, omit private quotations and
+# personal contacts and use scan: holder_link for the unedited image.
+# Linked pages in 2020-012022 are Email 1 p. 3, Email 2 p. 9 and
+# Email 3 p. 11 (individual addresses). For 2020-006828 link 1-2.
+# For 2020-007231 link 1, 3 and 15 (request text or direct contacts).
+# Review forwarded messages individually. Three whole-page holds and
+# eight linked pages leave 119 candidates including linked text after
+# removing the 18 repeated pages. Reconcile against the local copies.
+# Credit: US Naval Air Systems Command, originating office, case, email
+# number or decision, date and page. Copies via NAVAIR and The Black Vault.
+# Transcription by Still Alone.
+# Inventory totals — 15 files, 140 pages, 3 held, 137 publish.
+id: us-navair-uap-videos
+kind: collection
+title: NAVAIR records on the custody and release of three UAP videos
+holder: Naval Air Systems Command
+language: en
+translation: false
+unit: page
+unit_total: 140
+holder_units: 13 NAVAIR email PDFs and two FOIA packages across three cases
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

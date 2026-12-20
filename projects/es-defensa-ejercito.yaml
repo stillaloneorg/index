@@ -1,0 +1,47 @@
+# Pending acquisition of three unchanged article extracts. Blank fetch
+# URLs. Full issues below are finding aids, never nine-page inputs.
+# Provisional map (printed → issue PDF → extract), from indexed issue text:
+# 226 (Nov 1958), Electrogravitación, 54–55 → 55–56 → 1–2.
+# https://publicaciones.defensa.gob.es/media/downloadable/files/links/r/e/revista_ejercito_226.pdf
+# 324 (Jan 1967), La vida extraterrestre y la leyenda de los platillos
+# volantes, 48–50 → 49–51 → 1–3.
+# https://publicaciones.defensa.gob.es/media/downloadable/files/links/r/e/revista_ejercito_324.pdf
+# 356 (Sep 1969), Platillos volantes… ¿pero de dónde?, 15–18 → 16–19 → 1–4.
+# https://publicaciones.defensa.gob.es/media/downloadable/files/links/r/e/revista_ejercito_356.pdf
+# Verify each physical leaf against the printed folio before extraction.
+# Nine is the planned extract extent only. No issue count is asserted.
+# Rights: the BVD listings below mark the digital copies CC BY-NC-ND 4.0.
+# Sections 2-3 permit noncommercial sharing of unchanged material in whole
+# or part with attribution and notices. Technical format changes are allowed.
+# Do not share translations or adapted material under this licence.
+# https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es
+# Hold rule: hold the press pages from the publisher PDFs while the exact
+# BVD edition and noncommercial use remain unconfirmed. Release matching
+# licensed originals unchanged when both tests pass. Check outside credits
+# and withhold private correspondence, contacts and unlicensed inserts.
+# Publish separable public acts independently under TRLPI art. 13.
+# https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a13
+# 226: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/publicaciones/verNumero.do?idNumero=43536
+# 324: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/publicaciones/listar_numeros.do?busq_anyo=1967&busq_dia=&busq_idPublicacion=82&busq_mes=1&campoOrden=fechaPublicacion&descendente=false
+# 356: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/publicaciones/verNumero.do?idNumero=43681
+# Credit: byline and any original publication or translator, Ejército, issue,
+# date, printed page and Ministerio de Defensa. Include the BVD item, licence
+# and source links, retain notices and identify any technical changes.
+# Inventory totals — 3 files, 9 planned extract pages, 9 held, 0 publish, 0 linked.
+id: es-defensa-ejercito
+kind: collection
+title: "Flying saucers in Ejército (1958–1969)"
+holder: "Ministerio de Defensa — Publicaciones de Defensa"
+language: es
+translation: false
+unit: page
+unit_total: 9
+holder_units: "Three pending extracts from three issues, nine planned pages"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

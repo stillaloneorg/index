@@ -1,0 +1,53 @@
+# C0516. AARO UAP Records and Information Papers, 2024–26. Ten PDFs
+# from the RealUFO mirror of https://www.aaro.mil/UAP-Records/
+# https://www.aaro.mil/UAP-Records/-1/
+# Includes both parts of the DHS KONA BLUE release, two ORNL analyses
+# paired with AARO supplements, three explanatory papers and a workshop
+# report. The NPS journal linked on the same page has its own inventory.
+# One further PDF from AARO, Information for UAP Analysis (25 January 2024).
+# https://www.aaro.mil/Portals/136/PDFs/Information_for_UAP_Analysis-20240125.pdf
+# Credit DVIDS 960331 for the public-domain Al Taqaddum still in that sheet.
+# https://www.dvidshub.net/video/960331/al-taqaddum-object
+# Rights: official-duty US federal text and imagery are US public domain
+# under 17 USC 101 and 105(a). Sections 103(b) and 106 preserve separate
+# rights in contributions. Keep original redactions and omit any surviving
+# personal contact data. Hold private letters, press and private proposals.
+# https://www.copyright.gov/title17/92chap1.html#105
+# https://www.usa.gov/government-copyright
+# Publish the DHS, Senate and agency records, including agency accounts
+# of proposed work. Check authorship at enclosure boundaries. Workshop
+# 26-P-0344 names AARO as PDF author. Retain its synthesis, hold the
+# FSU/AUI invitation on PDF pp. 12–13 and check the other appendices.
+# On the flaring paper pp. 2, 4–5 and 16, publish federal text and link
+# scans for external figures 1, 4, 5(a), 6 and 16. Retain AARO photographs.
+# Parallax p. 1 credits Pexels. Keep the photo in context under
+# https://www.pexels.com/license/
+# ORNL wrote both synopses under contract. Its nonassertion notice covers
+# documents from its servers. No matching ORNL-hosted copies established:
+# https://www.ornl.gov/security-privacy-notice/
+# Hold contractor prose and plates pending reuse evidence. Release title
+# facts and bibliographic data only on linked pages (37 CFR 202.1(a)):
+# https://www.law.cornell.edu/cfr/text/37/202.1
+# Credit: authoring agency, title, date, PDF page, via AARO and RealUFO.
+# For ORNL use “Courtesy of Oak Ridge National Laboratory, U.S. Dept. of Energy.”
+# Credit Still Alone for transcription. Display the non-endorsement notice
+# for defense imagery at https://dowcio.war.gov/PublicUseNotice/
+# Inventory totals — 11 files, 128 pages, 19 held, 109 publish.
+id: us-aaro-information-papers
+kind: collection
+title: AARO information papers and KONA BLUE release
+holder: All-domain Anomaly Resolution Office
+language: en
+translation: false
+unit: page
+unit_total: 128
+holder_units: 2 KONA BLUE documents, 4 specimen papers, 4 information papers and 1 workshop report
+famous_cases:
+  - KONA BLUE
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

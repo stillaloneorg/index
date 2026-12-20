@@ -1,0 +1,43 @@
+# Greater Manchester Police (C0227). Searches, cost refusals, referrals and
+# incident records. The referral 011240 and the underlying decision 011073 are
+# separate letters. The table in 26/016404/H starts on p. 4 of 17.
+# Source
+# https://www.gmp.police.uk/SysSiteAssets/foi-media/greater-manchester/disclosure-2026/march/foi-26.016404.h-ufos.pdf
+# Individual release URLs are in the inventory.
+# Rights under the force Publication Scheme, “Copyright and using police
+# information”
+# https://www.gmp.police.uk/foi-ai/af/accessing-information/publication-scheme/
+# The scheme includes FOI disclosures. It permits accurate, non-misleading
+# reproduction of force copyright material in any medium for non-commercial use
+# with source and copyright acknowledgement. The logo requires prior
+# permission. See also the site terms
+# https://www.gmp.police.uk/hyg/terms-conditions/
+# For non-commercial publication, show clean force pages. On mixed pages
+# publish the cleared force text with scan: holder_link. Omit logos, requester
+# prose, press, private letters, other third-party material and personal
+# contact data. Preserve redactions. Hold only pages with no releasable
+# content.
+# All seven first pages reproduce requests. The requester text continues on p.
+# 2 of 014269 and 016404. Retain official framing and decisions. Preserve the
+# search caveats and remove identifying contact details from log entries.
+# Credit: © Greater Manchester Police, FOI reference, response date, page and
+# original URL. Reproduced under the force Publication Scheme for
+# non-commercial use.
+# Inventory totals — 7 files, 28 pages, 0 held, 28 publish.
+id: gb-gmp-foi
+kind: collection
+title: Greater Manchester Police UFO and UAP disclosures, 2023–2026
+holder: Greater Manchester Police
+language: en
+translation: false
+unit: page
+unit_total: 28
+holder_units: 7 FOI response PDFs
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

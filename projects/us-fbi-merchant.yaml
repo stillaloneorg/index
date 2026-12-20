@@ -1,0 +1,43 @@
+# Madeline Gwynn Merchant and New Mexico flying disc correspondence.
+# FBI public releases via Internet Archive. Source rows 8, T18 in fetch.tsv.
+# Individual PDF URLs are in the inventory.
+# https://archive.org/details/MadelineMerchant
+# Draft count of 16 pages including processing and held leaves. Use the NARA
+# issue. Compare the 1949 FBI memo with C0529 and check differences in
+# excisions. Separate incoming letters from federal replies.
+# Rights checked 2026-12-19. Under 17 USC §§101 and 105(a), works prepared by US
+# federal employees in their official duties are public domain in the US.
+# Publish their released text and faithful scans, including FBI letters and
+# deletion sheets. FOIA disclosure grants no rights in outside contributions.
+# https://www.copyright.gov/title17/92chap1.html#101
+# https://www.copyright.gov/title17/92chap1.html#105
+# https://www.usa.gov/government-copyright
+# Keep release redactions. Hold press, private letters, third-party
+# publications, publisher covers and personal contact data. Check photographs
+# and other inserts for separate grounds. Where only part is restricted, omit
+# that part, publish the federal text and use scan: holder_link. Hold a whole
+# page only when no publishable material remains.
+# T18 pp. 14–15 are the private questionnaire of 17 November 1947,
+# including its return address. Keep the enclosure marker on p. 13 and
+# the official record on p. 16.
+# Credit: originating agency, record title, date, serial and page. Federal
+# Bureau of Investigation records via Internet Archive. Cite NARA and DOCID for
+# transferred records. Transcription by Still Alone.
+# Inventory totals — 1 file, 16 pages, 2 held, 14 outside hold (0 linked).
+id: us-fbi-merchant
+kind: collection
+title: "Madeline Gwynn Merchant and New Mexico flying disc correspondence"
+holder: Federal Bureau of Investigation
+language: en
+translation: false
+unit: page
+unit_total: 16
+holder_units: "1 PDF of FBI records via Internet Archive"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,40 @@
+# Australian Transport Safety Bureau, Aviation Occurrence Statistics 2005 to
+# 2014, AR-2015-082, final report of 23 December 2015. Source (104 PDF pages)
+# https://www.atsb.gov.au/sites/default/files/media/5743306/AR-2015-082%20FINAL.pdf#page=32
+# Subject pointer: PDF p. 32 (printed p. 26), the charter operations entry on
+# DHC-8 near Perth. This is a separate synopsis of AO-2014-052. Cross-link
+# the indexed investigation. Exclude the bulletin reprint AB-2014-064.
+# Rights: the report's own notice on PDF p. 2 grants CC BY 3.0 Australia
+# for ATSB content, including reproduction and adaptation with attribution.
+# https://creativecommons.org/licenses/by/3.0/au/legalcode (clauses 3 and 4)
+# https://www.atsb.gov.au/copyright-statement defers to specific notices.
+# Exclude the Coat of Arms, ATSB logo, other contributors' material, press,
+# private letters and personal contact details. Preserve copyright, licence
+# and disclaimer notices. Link the source and licence and identify changes.
+# Publish all licensed ATSB material. Perth is an index pointer only.
+# On linked pages publish cleared text with scan: holder_link. Omit marks
+# on the covers and separately credited photographs or graphics, including
+# the Queensland Police image for AO-2014-161 on PDF 32. Keep the agency's
+# other narratives and ATSB's own photographs, including PDF 58 and 63.
+# Credit: Source: Australian Transport Safety Bureau, Aviation Occurrence
+# Statistics 2005 to 2014, AR-2015-082, cited page, © Commonwealth of
+# Australia 2015. CC BY 3.0 Australia. Identify omissions and transcription
+# by Still Alone. Cite printed p. 26 for Perth.
+# Inventory totals — 1 file, 104 pages, 0 held, 104 publish, 23 linked.
+id: au-atsb-occurrences
+kind: collection
+title: Perth DHC-8 encounter in Australian aviation occurrence statistics
+holder: Australian Transport Safety Bureau
+language: en
+translation: false
+unit: page
+unit_total: 104
+holder_units: 1 statistical report (104 PDF pages, one relevant entry on PDF page 32)
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

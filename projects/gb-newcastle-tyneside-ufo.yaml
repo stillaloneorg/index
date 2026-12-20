@@ -1,0 +1,37 @@
+# Newcastle City Library, Local Studies Special Collections (C0240). The
+# library digitised society material including newspaper cuttings, photographs
+# and UFOLOG sheets. The 77 album images count as one unit each regardless of
+# the number of physical sheets or clippings shown.
+# Source
+# https://www.flickr.com/photos/newcastlelibraries/albums/72177720323554503/
+# Individual release URLs are in the inventory.
+# Rights: all 77 album entries carry Flickr licence 0 (All Rights Reserved).
+# The library is the custodian. No grant for the underlying private works was
+# identified.
+# https://www.flickr.com/services/api/flickr.photos.licenses.getAvailable.html
+# https://www.gov.uk/copyright/overview
+# https://www.legislation.gov.uk/ukpga/1988/48/section/16
+# Hold p. 1 of each JPEG for text and image. Publish catalogue facts and links. Release
+# individual works or separable parts as soon as permission, public domain
+# status or other safe grounds are established. Omit personal contact data.
+# Credit: Creator or newspaper, title and date where known, Tyneside UFO
+# Society collection, Newcastle City Library, Local Studies Special
+# Collections, Flickr photo ID and item link.
+# Inventory totals — 77 files, 77 pages, 77 held, 0 publish.
+id: gb-newcastle-tyneside-ufo
+kind: collection
+title: Tyneside UFO Society collection at Newcastle City Library
+holder: Newcastle City Library, Local Studies Special Collections
+language: en
+translation: false
+unit: page
+unit_total: 77
+holder_units: 77 public Flickr display JPEGs
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

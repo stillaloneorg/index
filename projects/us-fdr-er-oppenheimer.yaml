@@ -1,0 +1,45 @@
+# C0530. Anna Eleanor Roosevelt Papers, General Correspondence, 1945–1952. NARA
+# object 503146265 contains the letter of May 19, 1950 and a draft reply. Compare
+# C0556, Library of Congress, Oppenheimer Papers, box 62.
+# 1 PDF, 2 PDF pages including holds and any repeated material. Counts from X27
+# fetch.tsv.
+# Source: NARA, Franklin D. Roosevelt Presidential Library.
+# https://catalog.archives.gov/id/503146257 — Oppenheimer_ER.pdf
+# https://www.archives.gov/research/topics/uaps/presidential-libraries
+# https://blogs.loc.gov/manuscripts/2024/05/of-note-eleanor-roosevelt-alien-investigator/
+# Rights: Under 17 USC §§101 and 105(a), official-duty work by US federal officers
+# and employees is in the US public domain. Under §§106 and 202, custody alone
+# gives no right to reproduce private work.
+# https://www.copyright.gov/title17/92chap1.html
+# https://www.copyright.gov/title17/92chap2.html
+# The exchange concerns a personal inquiry. Neither the Institute for Advanced
+# Study letter nor the draft shows federal-duty authorship. NARA flags possible
+# copyright. The Library of Congress documents the exchange but supplies no reuse
+# grant for this pair.
+# Hold rule: Hold both private texts and scans. Release each independently if a
+# grant or public-domain basis is established. Keep the catalogue reference
+# available.
+# Keep release redactions. Withhold personal contact details. Where separable,
+# publish cleared text only and link to the holder for the scan. Publish both text
+# and scan for every clear in-scope page.
+# Credit: Anna Eleanor Roosevelt Papers, General Correspondence, Franklin D.
+# Roosevelt Presidential Library, NARA. Cite creator, date, NAID and PDF page.
+# Transcription by Still Alone.
+# Inventory totals — 1 file, 2 pages, 2 held, 0 publish.
+id: us-fdr-er-oppenheimer
+kind: collection
+title: "Eleanor Roosevelt and J. Robert Oppenheimer on flying disks (1950)"
+holder: Franklin D. Roosevelt Presidential Library
+language: en
+translation: false
+unit: page
+unit_total: 2
+holder_units: "One letter and a draft response in a single PDF"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
