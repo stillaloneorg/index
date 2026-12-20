@@ -1,0 +1,14 @@
+file: morgan-gregor.pdf
+holder_url: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594837947688-FAA%20%5BGregor%5D%20Response.2020-005892_Redacted_Reduced.pdf#page=329
+file_sha256: 42071597f9a1e6f5d0d94975894def75cf9f2fab4f95e1f334aa025487b9cc66
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 43cf82952437044406fa1fbe987c7bc064156cae8f9ca0a29d50c749d04155c6
+    page_sha256: 6f2cc3c9a261e3f6aba1d524acda13baba8960e75bb14adcd6954c1f9fddb657
+    small_sha256: 6b8badd39afa0a34637eb72d3472988a61d231fdf657f6e8dbce58cf733c2616
+  - page: 2
+    text: held
+    scan: none

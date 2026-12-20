@@ -1,0 +1,23 @@
+file: elwell-2.pdf
+holder_url: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594225130310-Elwell%202nd%20interim%20-%20Resp_2020-006224%20Prod%202%2020200622_Redacted.pdf#page=8
+file_sha256: dbeec8e3b9611d0e3a8d3ad5379333616903717359112a8765bfb4ad5b061077
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: ab8526b9ef498d75e4ba0d9583fd02da695bef697a36e97896c92452e7ee311c
+    page_sha256: dcb98f3401264ad670135e54c8bb432348d796b3f369fa87281c22fb20362cc4
+    small_sha256: 79a2fd93c6c9e4d49ea1b1ee93c074c4b1277244ee5a8acf528b5e29d8764e1d
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ed4778d3f91b51a824d2f792e61ebb1a88e6eb7b19232629c4b8e899227a085f
+    page_sha256: 94f9afbf308ca7bb50a6b61ca9c424267573faf2b5a3b5c828f76f39a9adabb7
+    small_sha256: 0e568401a077a9c770cad7bf54091215d85b4c6a2906f960bd9bf22c3f1d7fe5
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: a393b715edea80675607599098941e658ce4879a2f99d2b17c2fe9c9ec252ec5
+    page_sha256: e71cb725499628d39f9641c7cb232bbb9ff13412a1fd2d0118ff5ba61948fee9
+    small_sha256: 5067bf660545916cbbb9908bba8e40993dd9fa13cdc6b4d3fb315f35a62f377b
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 27c3cd959f147fb6b7e3ae763c47095e7c462576e7f5031c874416cd773995eb
+    page_sha256: 4cf333bb2ab99a98eafb58bb4bc6d051caf4743dfe2e0bdef184d57bcbe2f4a6
+    small_sha256: 04e58dbafe97aa3a0ea4e8f99203cf4895c6d165cf7cedab18bf61ee5c574849

@@ -1,0 +1,23 @@
+file: dawes-dc20-0016.pdf
+holder_url: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594221402114-Bumberger%20Second%20Release%202_Redacted%20Reduced.pdf#page=258
+file_sha256: fee2bc33ed7d41ac4ad71ee67d9afd3c91fb7ec253cd3088a391119e5e31b768
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: ded8a036e5c1338d00c03f5781372ab298d8cad9565a74e5dfc1ac82c012e03e
+    page_sha256: ba23ca5086434fcc3d04cf645a3650501e8fe9b1f9875e0479edf031bb9b9121
+    small_sha256: 94697bac8e26a78b629e931a4411900db878b103ca2363092b7056b183c23143
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 19158122ac2205807c61655f94700b165d0dcd124d6f951bba037e100071408d
+    page_sha256: c5001d35da7947742c41b8f92af1b9d999412df41d02fa8647f52c79fb54d606
+    small_sha256: 10351969bb6c0b03f2c53af9f345a67d998702016015274d053333637abbbee3
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: f8594fb823ed7fd11c47cd8aec6b9595995cc9067b23f5c7d20fa1d47344fa8f
+    page_sha256: 80a58ea8a36351cda64dd2a3d6567e96f3b7caa7e4f3b0b624aafab3786115e5
+    small_sha256: a6fc48d2577de747d811786d9d18c0789abc0e69a3df7094a310792ade9a4fd4
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5e656a3ca058b1c314aece3aefd645b1ba90fc4cd0f62ce03a4dc3f04188ee6a
+    page_sha256: cc48eec00a6c431dca40cbeee9cba87e50effc2b49c6e289fda86e287331a9b0
+    small_sha256: 32ff09d19f122369be81163f4e9a8724a34b88dc38e38cfb38e870692b3e9bc2
