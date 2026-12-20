@@ -1,0 +1,11 @@
+file: fau-129
+holder_url: https://fau.mil.uy/api/noticias/129
+file_sha256: a49d18ea3bc85bb8e5e2d69ee48e2c3718347c44ce5bcc5eb9cabde0e2ef9412
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 061bd5745c5ab7649507211ff5a5154e13c232419aeaf6e026bd376e220d111d
+    page_sha256: 3eaba2ca64ad9e52e1456b1f2cdf1d654117c28bb0107a39627adfb13a2c6860
+    small_sha256: 2b61a80adb1645a0dcd777ccb1de709afa14379548db3e593603e47f77e54e5b

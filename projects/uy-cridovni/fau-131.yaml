@@ -1,0 +1,11 @@
+file: fau-131
+holder_url: https://fau.mil.uy/api/noticias/131
+file_sha256: 22c93eb1d95dca2d0dee3861fa66c0fc0e84df9654c82061c702f9111cba0262
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 766d85027db955137906b7858b51ffa36116e536168d23add641406d5f5fec5b
+    page_sha256: 3512de3e6bb94b8f9c0014f0e66aae00c941c5d9e2a9f81ac36cfa4f60243537
+    small_sha256: dfb44ba4620a1a4fcf7d987d178736e0a51fe1a4c1076a1050e0cce24361a2ee

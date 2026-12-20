@@ -1,0 +1,11 @@
+file: fau-242
+holder_url: https://fau.mil.uy/api/noticias/242
+file_sha256: 96fbef0f16e361ccdf9c4a07be7c559e36759f1d3c2351fcd442ac242e882292
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 413cf43845866b00fcda3019572e8f0975bdd97c48888794e6c08f98390702ef
+    page_sha256: 52a1b6036154a3797f5e361dc46b8fd8998b64d97cfa6b7cafaec7a008a050fd
+    small_sha256: a565ebd910182130cfbbf9a4b5d42447f4a7a14573500ae5335e68481527a365
