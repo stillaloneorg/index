@@ -1,0 +1,19 @@
+file: C0706-05073
+holder_url: https://documentos.diputados.gub.uy/docs/L50/Oficio/05073.pdf
+file_sha256: a292b7477647075e4e7d1953571b44f8654a83706df5f9b71e4508a375f85724
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: e7b55891bfdce961b42605c29abcc6d73b2d68f84975d05d79628b891b1b8903
+    page_sha256: 2bc6d8e46e2dd02fbc25ba4071b50a44d4195c9e74ce0f93d2c0fe0300b5e420
+    small_sha256: 2cbe1b855c8698bc73f57a1d9afd6ba80cd77b1b934f8c8c8e1f8e4464481bc5
+  - page: 2
+    sha256: 0e10907fdbc762160c4c6f5d8659357e334f159677a65cdf9efd259f56b42ab5
+    page_sha256: 18b53cf0624753baa84303dcaad32ca4e5c6daef011026242e64b052688336d8
+    small_sha256: b5eeaa9a27482706875649f374f5ab916ebeb0fa7c39592c04712c45049aab4c
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 73be24c35dd416170c9566f0b3bb1d8d42896bd4cd94515570e35d42fb11ee3c
+    page_sha256: 385220f45e3bcf62a4d4591c8db5514625beb1516abde9b44f04eb3a8175e3f6
+    small_sha256: 9bef8a9892557b10d9cc588fbbc2439ddd62a6544881959ec69f18db1a9b068b

@@ -1,0 +1,15 @@
+file: C0706-05582
+holder_url: https://documentos.diputados.gub.uy/docs/L50/Original/05582.pdf
+file_sha256: b5ad72822a22fb5c29859664d8a07e85cfd701c76e9a2dcf460dd66c162bc89e
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 5bf8d06b710fd002c3b943bb3e3de0739bdc8a336b7b6b84bf1d2d6eed061ca9
+    page_sha256: 58eac2eccfdf4dc92cc1151305b33e2622328ad525eed03c7013ac6c3761a360
+    small_sha256: 59ab02f0f0a5a34c6d871d6927e642eee332a76c6880219bee7369738c2a5938
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 2deaa93f36aafe9c485fd8194521afdb04f6280d6e471ce68339966e03efa760
+    page_sha256: 3492fc4c35112ce8ee3708fb9608a302a0d1b64f4ec9d285b3912e1a08c30cc7
+    small_sha256: 990b73eb608a924e531459df28618de2b81c16b117b40f006efc4d71e87c855b

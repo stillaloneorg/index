@@ -1,0 +1,11 @@
+file: fau-194
+holder_url: https://fau.mil.uy/api/noticias/194
+file_sha256: f396dbcc4fcefcceacdc699210332ad0b05e949f62ca4599ce725bb4128ce501
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 4055a645c359c693f03304cd34e05541e25b11b8244a89c3826b48ce2102a4ad
+    page_sha256: e60309f779cec4ca2f5603c751d3f6b42d2397399f82203e3e97c734f79dd6dc
+    small_sha256: 138337d2084cf116a647e9230539985fb407c6be941ecc4a044f3297474dbbe3
