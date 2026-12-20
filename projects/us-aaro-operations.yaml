@@ -1,0 +1,41 @@
+# OSD transition to AOIMSG, executive council and implementation records. The
+# Black Vault mirrors 22-F-1366 and the earlier 22-F-0224 production
+# (documents 1, 2, 3, 5 and 10).
+# https://www.theblackvault.com/documentarchive/department-of-defense-releases-aoimsg-related-documents/
+# https://www.theblackvault.com/documentarchive/dod-refuses-to-release-key-documents-on-ufo-office-cites-national-security-interest/
+# 22-F-1366 has 50 pages and 22-F-0224 has 30. In both, hold the Black
+# Vault sheet on p. 3 and link p. 1, omitting the requester block while
+# publishing the agency response.
+# Rights: In the US, publish official-duty work of federal officers and
+# employees under 17 U.S.C. §§ 101 and 105(a), subject to § 105(b)–(d).
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://uscode.house.gov/us/usc/t17/s105/
+# Publish official decisions, memoranda, coordination records and annexes as
+# released. Exclude mirror artwork and any contractor or requester text
+# lacking permission. Count no withheld originals. Keep each disclosure state
+# separate.
+# Keep release redactions. Omit personal contacts, press, private letters
+# and unlicensed outside material. Publish cleared text and scans. On mixed
+# pages publish the cleared text with scan: holder_link where needed.
+# Hold only pages with no publishable content.
+# Credit: OUSD(I&S) and originating offices, FOIA number, document number,
+# date and page, via The Black Vault.
+# Inventory totals — 2 files, 80 pages, 2 held, 78 publish.
+# Linked scans included in the publish count — 2.
+id: us-aaro-operations
+kind: collection
+title: Establishing the Airborne Object Identification and Management Synchronization Group
+holder: Office of the Under Secretary of Defense for Intelligence and Security
+language: en
+translation: false
+unit: page
+unit_total: 80
+holder_units: Two FOIA productions on the establishment of AOIMSG
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

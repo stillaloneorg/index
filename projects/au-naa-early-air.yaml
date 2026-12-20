@@ -1,0 +1,58 @@
+# National Archives of Australia (NAA), early investigations of unidentified
+# aircraft, signals and lights. Draft for the C0019 research track, 2026-12-19.
+# Naval Intelligence, MP1049/1, 1918/066 (404476), 1,113 images reported
+# by Brett Holman. His Airminded crops are finding aids within this file.
+# https://airminded.org/2018/03/21/post-blogging-the-1918-mystery-aeroplanes-introduction/
+# Air Board, A705, 56/3/2, Darwin, 19 pages in the Project 1947 page list.
+# https://www.project1947.com/kbcat/kbpre47.htm#:~:text=56%2F3%2F2
+# Port Kembla, MP367/1, 512/3/200 (355679), 14 pages per Keith Basterfield.
+# https://ufos-scientificresearch.blogspot.com/2013/03/seeing-light.html
+# All three rows pending acquisition. File names are intake targets.
+# RecordSearch finding aids only, in addition to the Darwin list above:
+# https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=404476
+# https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=355679
+# The 1,113 / 19 / 14 positions are descriptive estimates. On receipt
+# recount the originals and remap all eleven holds and the mixed telegram
+# by content before import. Catalogue entries do not supply file URLs.
+# Rights under C8a in Australia, checked 2026-12-19. Copyright Act 1968
+# (Cth), ss 176(2), 179 and 180. Check Crown authorship and any agreement.
+# The term runs 50 years from the end of the year made. Publish scans and
+# text of released, verified Commonwealth works made through 1975. The same
+# term covers verified State Crown works, including official police reports.
+# https://www.legislation.gov.au/C1968A00063/2026-04-02/2026-04-02/text/original/epub/OEBPS/document_1/document_1.html
+# https://www.naa.gov.au/help-your-research/using-collection/copyright
+# Hold private letters, press, third-party publications, personal contact
+# data and material lacking a reuse basis. Preserve official redactions.
+# Separate civilian originals from government reports of witness evidence.
+# In 404476 hold private correspondence at 33, 109-110, 202, 218-219 and
+# 871, and The Age clipping at 838. Publish the censor's telegram at 212
+# with scan: holder_link and omit the submitted news story. Keep the
+# official assessments at 108, 217 and 870. In A705 hold press on 17-19.
+# Check the address within the statement on 236-237 of 404476. Remove
+# contact details from text and images. Keep cleared surrounding material.
+# These 11 holds and one linked scan use archival page numbers. Match
+# each page before import. Exclude modern commentary and illustrations.
+# https://airminded.org/2018/04/30/tuesday-30-april-1918/
+# https://airminded.org/2018/06/03/monday-3-june-1918/
+# https://airminded.org/2018/04/23/tuesday-23-april-1918/
+# Credit the originating office, document, date and page. Cite the archive
+# as "National Archives of Australia: MP1049/1, 1918/066" or the matching
+# series and control. Add the item ID, finding aid and Still Alone transcription.
+# Inventory totals — 3 files, 1,146 estimated pages, 11 held, 1,135 publish, 1 linked.
+id: au-naa-early-air
+kind: collection
+title: Australian investigations of mystery aircraft and lights, 1917–1940
+holder: National Archives of Australia
+language: en
+translation: false
+unit: page
+unit_total: 1146
+holder_units: 3 NAA files on naval intelligence, Darwin aircraft and Port Kembla lights
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,43 @@
+# Northamptonshire Police (C0244). The February 1266-25 release includes an
+# April 2020 incident. The June 10701-25 release lists four records. Count one
+# HTML page per response despite overlapping search periods.
+# Source
+# https://www.northants.police.uk/foi-ai/northamptonshire-police/disclosure-logs/2025/february/foi-1266-25-uap-and-ufo-reports/
+# Individual release URLs are in the inventory.
+# Rights under the force Publication Scheme, “Copyright and using police
+# information”
+# https://www.northants.police.uk/foi-ai/af/accessing-information/publication-scheme/
+# The scheme includes FOI disclosures. It permits accurate, non-misleading
+# reproduction of force copyright material in any medium for non-commercial use
+# with source and copyright acknowledgement. The logo requires prior
+# permission. See also the site terms
+# https://www.northants.police.uk/hyg/terms-conditions/
+# For non-commercial publication, show clean force pages. On mixed pages
+# publish the cleared force text with scan: holder_link. Omit logos, requester
+# prose, press, private letters, other third-party material and personal
+# contact data. Preserve redactions. Hold only pages with no releasable
+# content.
+# Link both HTML originals and publish the official answers with their search
+# limits and data caveats. Omit private request examples and site graphics.
+# Screen narrative, time and location together for personal identifiers.
+# Credit: © Northamptonshire Police, FOI reference, response date, page and
+# original URL. Reproduced under the force Publication Scheme for
+# non-commercial use.
+# Inventory totals — 2 files, 2 pages, 0 held, 2 publish.
+id: gb-northamptonshire-foi
+kind: collection
+title: Northamptonshire Police UFO incident disclosures, 2025
+holder: Northamptonshire Police
+language: en
+translation: false
+unit: page
+unit_total: 2
+holder_units: 2 inline FOI replies
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

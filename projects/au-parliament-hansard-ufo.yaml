@@ -1,0 +1,55 @@
+# C0027. House of Representatives and Senate Hansard, 1952–1996.
+# Fourteen questions and replies in 12 sitting files after excluding
+# Downer (1953, A705 159/2/304, barcode 3332403) and Stokes (1968,
+# A703 554/1/30 part 2 folio 10, barcode 12055824). Both exchanges
+# appear in the NAA files mapped to au-naa-ufo. See plan.md for copies.
+# Source: Parliament of Australia, ParlInfo, via Tim Sherratt's harvest
+# https://github.com/wragge/hansard-xml/tree/884e8bc6ce80e83b27336b1468951738b283ac60
+# https://www.project1947.com/kbcat/kb_uasgov.htm#ausfed
+# Count only the 16 cited print pages in plan.md, including four identified
+# from the SGML PAGE tags. The XML files cover entire days and supply no scans.
+# Extract question and reply together. Count both Q836 and Q837 on p7044
+# once, and retain the continuation of Q835 on p7487. Confirm the end
+# of the 1963 reply on pp794–795 against print.
+# Rights checked 2026-12-19. Copyright Act 1968 (Cth) ss 176–180
+# https://www.legislation.gov.au/C1968A00063/2026-04-02/2026-04-02/text/original/epub/OEBPS/document_1/document_1.html
+# https://www.naa.gov.au/help-your-research/using-collection/copyright
+# Publish the original official 1952–65 text. The Australian Crown term
+# of 50 years after the creation year has expired for these reports.
+# Separate any later editorial additions and third-party passages.
+# https://www.aph.gov.au/Help/Disclaimer_Privacy_Copyright#c
+# https://github.com/wragge/hansard-xml/blob/884e8bc6ce80e83b27336b1468951738b283ac60/README.md
+# https://www.ifla.org/wp-content/uploads/2019/05/assets/services-for-parliaments/newsletters/july-2010.pdf#page=11
+# https://www.openaustralia.org.au/api/
+# https://creativecommons.org/licenses/by-nc-nd/3.0/au/legalcode
+# The Parliamentary Librarian documented adoption of CC BY-NC-ND 3.0.
+# OpenAustralia identifies the same licence for Hansard. The XML harvest
+# confirms BY-NC-ND. The current Parliament notice returned HTTP 403.
+# Publish the four later pages as complete, unchanged Q&A blocks under
+# the applicable noncommercial terms. Check the licence notice, scope
+# and noncommercial use at ingest. Keep credit, source, licence link and
+# notices. Make only technical format changes. If coverage fails for a
+# block, list its reference alone until cleared. No scans accompany XML.
+# Hold unlicensed adaptation, private correspondence, press, other third-party
+# text and personal contact details. Keep cleared exchanges available.
+# Credit: Commonwealth of Australia, Parliament of Australia website, Hansard,
+# chamber, sitting date, speaker, question number where given, print page,
+# original ParlInfo link and XML via Tim Sherratt. Retain source notices.
+# Inventory totals — 12 files, 16 pages, 0 held, 16 publish.
+id: au-parliament-hansard-ufo
+kind: collection
+title: Australian parliamentary questions and answers on unidentified flying objects
+holder: Parliament of Australia
+language: en
+translation: false
+unit: page
+unit_total: 16
+holder_units: 14 questions in 12 daily Hansard XML or SGML files
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

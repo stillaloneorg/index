@@ -1,0 +1,36 @@
+# Solar and Terrestrial Physics quarterly review, 8 April 2011. Select PDF p.
+# 31 only of 50. The slide describes a claim concerning imagery dated 8 June
+# 1995. NOAA gives no official determination.
+# https://www.ngdc.noaa.gov/stp/space-weather/online-publications/stp_division/stp_quarterlies/fy11-2q-stp/STP%20PMR_2QFY11_Final.pdf#page=31
+# Rights: US federal employees’ official-duty work is in the US public
+# domain under 17 USC §§101 and 105(a). See the statute and reuse guidance.
+# https://www.copyright.gov/title17/92chap1.html#101
+# https://www.copyright.gov/title17/92chap1.html#105
+# https://www.usa.gov/government-copyright
+# NOAA distinguishes agency work from outside contributions.
+# https://library.noaa.gov/blogs/news-research-highlights/question-of-the-quarter-noaacopyright
+# Publish the agency slide text. Link the scan pending attribution of the
+# reproduced, marked image from the Wisconsin archive. Show it if confirmed
+# federal or licensed. Omit any unlicensed contribution, private
+# correspondence, press or personal contact information. Other slides are
+# outside scope.
+# Credit: NOAA/NESDIS, National Geophysical Data Center, STP Division, FY2011
+# Q2 review, slide 31. Preserve the observer and archive attribution.
+# Inventory totals — 1 file, 50 pages, 0 held, 50 publish.
+id: us-noaa-stp-goes
+kind: collection
+title: A reported anomaly in historical GOES-8 imagery
+holder: NOAA, National Geophysical Data Center
+language: en
+translation: false
+unit: page
+unit_total: 50
+holder_units: 1 quarterly review PDF with 1 selected slide
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

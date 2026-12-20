@@ -1,0 +1,38 @@
+# Jersey Freedom of Information office, C0404, T-X22-6. Two disclosures,
+# each a single unpaginated JSON record with HTML fields via OpenData.je.
+# https://opendata.je/docs/endpoints/foi-requests/
+# States of Jersey, 21 January 2016, 593, questions 6/6a and joint answer 5-6.
+# https://www.gov.je/Government/FreedomOfInformation/pages/foi.aspx?ReportID=593
+# Government of Jersey, 1 July 2022, 5694, sightings and pilot reporting.
+# https://www.gov.je/Government/FreedomOfInformation/pages/foi.aspx?ReportID=5694
+# Rights: https://www.gov.je/pages/terms.aspx (Copyright, Images, Linking)
+# allows accurate, non-misleading research reproduction and requires source
+# and copyright credit when republishing. Use only attributed government
+# answer passages for research. No general redistribution licence established.
+# https://opendata.gov.je/about describes the government data portal. Do
+# not apply its OGL-J to this independent API's copies of the disclosure log.
+# Publish the findings and citations on both records. Use scan: holder_link
+# to the gov.je pages, without framing. No facsimiles. Omit requestText,
+# quoted private submissions, third-party publications, personal contacts,
+# logos and images. Preserve redactions. Keep verbatim answers out of any
+# unrestricted redistribution until that use is covered. No whole-page holds.
+# Credit: States of Jersey copyright, named author above, FOI office, report
+# ID, title, date and gov.je URL. Data via OpenData.je. Excerpts identified.
+# Inventory totals — 2 files, 2 pages, 0 held, 2 publish.
+id: je-foi-uap
+kind: collection
+title: Jersey FOI responses on UFO reports and pilot reporting
+holder: Government of Jersey, Freedom of Information office
+language: en
+translation: false
+unit: page
+unit_total: 2
+holder_units: Two disclosure log entries with one text unit each
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

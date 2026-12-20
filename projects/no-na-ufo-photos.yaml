@@ -1,0 +1,57 @@
+# Billedbladet NÅ, AV/RA-PA-0797/U (Foto), Nasjonalarkivet (Riksarkivet).
+# Two private press assignments. One public IIIF image per page. Fetch ID
+# suffixes below follow fetch.tsv and the one-based Digitalarkivet canvases.
+# 1–63 | Finn Norstrøm, Mosjøen, flyvende tallerkner, 15 September 1954.
+# Ua/L0036/0555, all 63 in manifest order, including the JP2 numbering gap.
+# https://nye.digitalarkivet.no/api/media-file/image/presentation/manifest/281744.json
+# 64–73 | Bjørn Fjørtoft, Norske UFO-loger, 1958. Ud/L0011, positions
+# 1834–1837, 1839, 1841–1843 and 1855–1856 only.
+# https://nye.digitalarkivet.no/api/media-file/image/presentation/manifest/241412.json
+# 74 | Same photographer and story, Ud/L0011/2307, 8 May 1958, position 1.
+# https://nye.digitalarkivet.no/api/media-file/image/presentation/manifest/282073.json
+#
+# Rights checked 2026-12-19 against each annotation's Norwegian terms.
+# For 1–63 and 74 the holder says "falt i det fri" and allows copying,
+# changes and sharing. This records the holder's assessment of expiry.
+# For 64–73 the holder grants CC BY 4.0. Sections 2 and 3 allow sharing
+# and adaptation with attribution. Portrait and privacy rights are separate.
+# https://creativecommons.org/licenses/by/4.0/legalcode.en
+# Norwegian Copyright Act §§11, 23 and 104 govern the respective terms for
+# photographic works and images, and the rights of people depicted. Public
+# custody alone does not make these photographs official documents (§14).
+# https://lovdata.no/dokument/NL/lov/2018-06-15-40
+#
+# Publish all 74 as a photographic supplement outside the transcription
+# queue. No personal contact data identified. Under §104 distinguish
+# scenery and incidental figures (1, 5, 14–20, 24–29, 36–37, 43–44,
+# 50–51, 54–55, 63, 67) from individual subjects (2–4, 6–13, 21–23,
+# 30–35, 38–42, 45–49, 52–53, 56–62, 64–66, 68–74). Keep the former
+# in scene context. For recognizable principal subjects without consent,
+# a documented exception or an expired portrait term, obscure identifying
+# features in the public copy and state the change. Avoid identifying
+# children in the playground views (24–26).
+# Credit each image to the photographer above, Billedbladet NÅ and
+# Nasjonalarkivet, with title, date, reference and original link
+# https://goto.digitalarkivet.no/{uuid} using the UUID from the JPEG URL.
+# For 64–73 include https://creativecommons.org/licenses/by/4.0/ (CC BY 4.0),
+# retain supplied notices and history. Mark unchanged copies "Unmodified".
+# On edited copies describe each change, including any masking or cropping.
+# Inventory totals — 74 files, 74 pages, 0 held, 74 publish.
+# Linked scans included in the publish count — 0.
+id: no-na-ufo-photos
+kind: collection
+title: Billedbladet NÅ photographs of Mosjøen and Norwegian UFO groups (1954 and 1958)
+holder: Nasjonalarkivet
+language: "no"
+translation: true
+unit: page
+unit_total: 74
+holder_units: 74 photographs from two Billedbladet NÅ assignments in three Digitalarkivet manifests
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

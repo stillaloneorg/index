@@ -1,0 +1,42 @@
+# Source: Kansas-Alcoy, chapter VIII, Los OVNIS (2001). The inventory links
+# the archived Ikaros extract. The parent book has 113 pages, ISBN 84-7823-796-8.
+# Bibliodef: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/bibliodef/en/consulta/registro.do?control=BMDB20232524877
+# Eight PDF leaves including three preliminary pages.
+# Rights: the catalogue describes an authored book. No reproduction grant
+# appears there. TRLPI art. 17 applies to the chapter's narrative and images.
+# https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a17
+# Hold cover, imprint and contents (1–3). Use art. 13 for the following
+# formal duty reports submitted through EVA-5, as acts of the unit.
+# Link mixed scans 4–7. Transcribe only the original reports, excluding
+# all book prose, edited quotations, headers, photos and page furniture.
+# 4 (print 104) — Captain Vitoria's report on the 21 May 1981 watch.
+# 5 (105) — use the signed guard report to the squadron. Omit the
+# edited testimony. Page 8 repeats that manuscript alone. Publish the
+# standalone duty report once and cross-reference the second appearance.
+# 6 (106) — separate reports by the duty officer and team chief on the
+# 27 July 1975 observations. Exclude the radar photograph and commentary.
+# 7 (107) — the controller's signed October 1975 interference report.
+# Preserve classification markings. Omit private contact details.
+# https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a13
+# Credit: Vicente Jorge Sanchís Rico and Carlos Gosálbez Payá, Kansas-Alcoy,
+# Ministerio de Defensa, Secretaría General Técnica, 2001, chapter VIII,
+# printed page, issuing unit for inserts and archive URL.
+# Inventory totals — 1 file, 8 pages, 3 held, 5 publish.
+# Linked scans included in the publish count — 4.
+id: es-ea-eva5
+kind: collection
+title: "Aitana radar station sightings in Kansas-Alcoy (EVA-5)"
+holder: "Ministerio de Defensa — Ejército del Aire y del Espacio — EVA-5"
+language: es
+translation: false
+unit: page
+unit_total: 8
+holder_units: "One eight-page extract including the cover, imprint and contents"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,33 @@
+# C0444 · T-X24-05. Four Norwegian HTML pieces and one PDF from
+# https://old.hessdalen.org/rapporter/index.shtml, two English reports from
+# https://old.hessdalen.org/reports/ and 30 observation and analysis pages
+# from the annual station galleries at https://old.hessdalen.org/station/2024/.
+# The 1984 parallel edition is excluded. One page per HTML body.
+# Rights: Norway, Åndsverkloven §§2–3, 5, 6, 14 and 23.
+# https://www.lovnorge.no/dokument/NL/lov/2018-06-15-40
+# The indexes and station reports bear a Project Hessdalen notice.
+# These are authored scientific and travel accounts, with no identified
+# reuse grant. Translation or public university affiliation alone supplies none.
+# Hold protected text, illustrations and personal details. Release cleared
+# material and separable official records. Link out for excluded images
+# when the surrounding text can run. Do not ingest embedded stills twice.
+# Credit: report author, title, date, station or publisher, page and URL
+# via Project Hessdalen. Identify translation and image credits separately.
+# Inventory totals — 37 files, 52 pages, 52 held, 0 publish.
+id: no-hessdalen-reports
+kind: collection
+title: Project Hessdalen articles and station observation reports
+holder: Project Hessdalen
+language: mul
+translation: true
+unit: page
+unit_total: 52
+holder_units: 36 HTML reports and one 16-page PDF
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,43 @@
+# Informe bruto, five loose sheets associated with Operação Prato.
+# The publisher describes an anonymous private transfer, four typescripts
+# and a drawing. Handwritten ownership marks connect the copies to an
+# I COMAR participant. Neither the issuing service nor the date is certain.
+# https://operacaoprato.com/novidades/documento-inedito-comprova-militares-investigavam-luzes-e-ataques-antes-da-operacao-prato
+# https://operacaoprato.com/documentos_oficiais/INFORME%20BRUTO%20-%20www.operacaoprato.com.pdf
+# Compare C0045, especially 4º Distrito Naval, Informe 045 (23 November
+# 1977), annex D. Credit only distinct leaves or substantive annotations.
+#
+# Rights: Lei 9.610/1998 art. 8 IV excludes the text of official acts.
+# The privately circulated typescripts on pp. 1–4 lack issuing authority,
+# act number and evidence of official release. Hold pending identification
+# or permission. The drawing on p. 5 needs its own basis under arts. 7 VIII–IX
+# and 29 I, IX. The publisher's branding and private notes are separate works
+# to assess. A website posting alone supplies no reproduction licence.
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# As each official passage is established, publish it without private
+# additions. Link the source for mixed scans. Screen witnesses, health
+# information and personal contacts in both layers under the archive policy
+# and Lei 12.527/2011 art. 31:
+# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art31
+# Credit: Operação Prato (operacaoprato.com), Informe bruto, sheet number,
+# private source as described by the publisher. Attribute an agency only
+# where supported by a matching record.
+# Inventory totals — 1 file, 5 pages, 5 held, 0 publish.
+id: br-fab-prato
+kind: collection
+title: Operação Prato — annotated Informe bruto sheets
+holder: Operação Prato (operacaoprato.com)
+language: pt
+translation: true
+unit: page
+unit_total: 5
+holder_units: 4 typescript sheets and 1 drawing in a single PDF
+famous_cases:
+  - Operação Prato
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

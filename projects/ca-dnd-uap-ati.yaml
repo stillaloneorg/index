@@ -1,0 +1,48 @@
+# C0091, T-X06-2 through T-X06-4. Three Canadian department-wide or command
+# record searches. The names describe the requests, not the findings.
+# A-2024-01251, Military Personnel Command, Immaculate Constellation, 1,835 pages
+# https://search.open.canada.ca/ati/record/dnd-mdn,2026,6,A-2024-01251
+# A-2023-01307, UAP and recovered material, 716 pages
+# https://search.open.canada.ca/ati/record/dnd-mdn,2025,3,A-2023-01307
+# A-2023-01298, objects 23 and 20, February 2023, 335 pages
+# https://search.open.canada.ca/ati/record/dnd-mdn,2024,9,A-2023-01298
+# Counts are mirror leaves from fetch.tsv. Keep the original PDF for each.
+# Compare with ca-dnd-op-uap23 and ca-dnd-cirvis before assigning new pages.
+#
+# Rights: Crown copyright and disclosure are separate under Canada's Copyright Act
+# https://laws-lois.justice.gc.ca/eng/acts/C-42/section-12.html and
+# https://laws-lois.justice.gc.ca/eng/acts/C-42/section-32.1.html (2).
+# The ATI release identifies provenance. Reproduction relies on the terms below.
+# https://www.canada.ca/en/department-national-defence/corporate/intellectual-property/crown-copyright.html
+# DND/CAF allows accurate, unchanged public noncommercial copies in whole
+# or part, subject to its exemptions, lawful use and no preferential treatment.
+# Publish qualifying official records, including withholding notices, as released.
+# Keep redactions. Obtain permission for adaptations or new translations.
+# Hold press, private letters, third-party publications, personal data and
+# unlicensed imagery. Check joint NORAD material for the originating author.
+# A-2024-01251 PDF p. 1324 contains a bylined Cold Lake radar clipping
+# from The Journal. Check the page boundary against the scan.
+# Link scans with excluded badges, identifiable persons lacking a release or
+# personal contacts. Retain exact, separable official passages on mixed pages.
+# Review the provisional OCR contact matches against the actual scans.
+# Credit: full title and authoring organization, request ID, date and PDF page.
+# Copy of an official DND/CAF work via Internet Archive. Still Alone has no
+# affiliation with or endorsement from DND/CAF. Transcription by Still Alone.
+# Inventory totals — 3 files, 2,886 pages, 1 held, 2,885 publish.
+id: ca-dnd-uap-ati
+kind: collection
+title: National Defence searches for unidentified objects and recovered materials
+holder: Department of National Defence
+language: en
+translation: false
+unit: page
+unit_total: 2886
+holder_units: 3 ATI release PDFs via Internet Archive
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

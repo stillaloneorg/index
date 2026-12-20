@@ -1,0 +1,68 @@
+# National Archives of Australia (NAA), flight operations and air contact
+# records for comparison with sighting reports. C0019 draft, 2026-12-19.
+# B441, 70/2919 parts 5 and 6 (15667896, 15667897), via Grant Lavac.
+# Both public PDFs opened remotely. Part 5 has 211 pages and part 6 has
+# 289. Counts agree with the release index. Part 6 is outside fetch.tsv.
+# https://www.theunexplainedrundown.com/data/documents.json
+# https://drive.google.com/file/d/1LkU2F8ZfSn4gM-IbDKO75j59kP3Ha2wN/view
+# https://drive.google.com/file/d/17vGuziThXKwzuju9JGN5M5dvfylFXLEZ/view
+# A6456, R190/017 (7909162) and R120/163 (418955), 393 and 69 pages.
+# E1327, 5/3/Air part 1 (7061045), 31 pages in the partial Darwin release.
+# https://ufos-scientificresearch.blogspot.com/2014/06/project-hibal-two-previously-unreleased.html
+# https://ufos-scientificresearch.blogspot.com/2013/02/raaf-base-darwins-uap-files.html
+# Catalogue references for lines 3, 5 and 6 in order
+# https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=7909162
+# https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=418955
+# https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=7061045
+# The three RecordSearch PDF requests returned HTTP 403. The extents
+# above are Basterfield's counts. No physical ranges verified for these
+# three items. Locate the Melbourne Sun cutting of 13 April 1961 in
+# 7909162 before importing that file and omit the press material.
+# Four images via Keith Basterfield stand in for parts of two more items.
+# A1838, 694/7/23 part 2 (1756838), two images of Supply teletype
+# RAYX 038 to Treasury and one table of proposed special launches.
+# B441, 70/2919 part 4 (12172162), the Mildura schedule on image 50.
+# https://ufos-scientificresearch.blogspot.com/2014/04/westall-read-original-documentation.html
+# https://threedollarkit.weebly.com/westall-hibal.html
+# https://ufos-scientificresearch.blogspot.com/2017/10/westall-document-located-which-shows.html
+# Rights under C8a in Australia, checked 2026-12-19. Copyright Act 1968
+# (Cth), ss 176(2), 179 and 180. Check Crown authorship and agreements.
+# Copyright expires 50 years after the end of the year made. Publish both
+# scan and text of released, verified Commonwealth works made through 1975.
+# Check the work itself, especially later Darwin inserts and US enclosures.
+# https://www.legislation.gov.au/C1968A00063/2026-04-02/2026-04-02/text/original/epub/OEBPS/document_1/document_1.html
+# https://www.naa.gov.au/help-your-research/using-collection/copyright
+# Hold press, private letters, third-party publications, personal contact
+# data and material without a reuse basis. Keep official redactions. On
+# mixed pages publish cleared text with scan: holder_link. In B441 omit
+# press from part 5 pages 86-87 and 110-111 and part 6 pages 270-273.
+# Keep the official correspondence and marginal notes. Mask incidental
+# newsprint at the edges of part 6 pages 269 and 274. In part 5 hold the
+# University of Melbourne letter at 161 and publish the reply at 160.
+# Publish the 1966 Supply teletype and the Bureau's Mildura schedule.
+# For the unsigned table from 1756838, link the image and record only
+# independent facts until the issuing office and date are verified.
+# Provisional ranges cover one held page and nine linked scans.
+# Credit originating office, document, date and page, National Archives of
+# Australia, series, control and ID, and Lavac or Basterfield for the copy
+# where applicable. Transcription by Still Alone.
+# Inventory totals — 9 files, 997 pages, 1 held, 996 publish.
+# Includes 493 provisional pages from the three catalogue entries.
+# Linked scans included in the publish count — 9.
+id: au-naa-flight-context
+kind: collection
+title: Australian balloon operations and RAAF Darwin air contacts
+holder: National Archives of Australia
+language: en
+translation: false
+unit: page
+unit_total: 997
+holder_units: 5 file releases including partial Darwin coverage and 4 image extracts from 2 further items
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

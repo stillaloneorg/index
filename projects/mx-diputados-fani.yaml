@@ -1,0 +1,38 @@
+# C0424. Cámara de Diputados, daily programme for 12 September 2023.
+# Page 2 lists the hearing on fenómenos anómalos no identificados (FANI).
+# Keep all three pages of the day's schedule. No transcript or November
+# programme is included. Original and raw Internet Archive capture:
+# https://portalhcd.diputados.gob.mx/PortalWeb/DireccionEvento/2021/8542fe5b-706c-40e5-b40f-2e135cdf0fce.pdf
+# https://web.archive.org/web/20231115235324id_/https://portalhcd.diputados.gob.mx/PortalWeb/DireccionEvento/2021/8542fe5b-706c-40e5-b40f-2e135cdf0fce.pdf
+# Rights: Mexico, Ley Federal del Derecho de Autor (LFDA), art. 14(VIII, X),
+# https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf#page=5
+# The Chamber's official administrative schedule falls under VIII. Dates,
+# times and other ordinary facts also fall under X. Preserve official wording,
+# claim no exclusive edition and label any English translation as unofficial.
+# Publish faithful text and show scans of the official schedule throughout.
+# Check separately for independent artwork, commentary or inserted material
+# under arts. 14(VIII) and 27 (https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf#page=7).
+# Hold only uncleared material, including press, private letters, third-party
+# publications and personal contact data. On mixed pages publish the cleared
+# text with marked omissions and use scan: holder_link for an uncleared image.
+# Credit: Cámara de Diputados del H. Congreso de la Unión, Programa de
+# actividades, 12 September 2023, PDF page, via Internet Archive (15 November
+# 2023 capture). Transcription and unofficial translation by Still Alone.
+# Inventory totals — 1 file, 3 pages, 0 held, 3 publish.
+id: mx-diputados-fani
+kind: collection
+title: Mexican Chamber of Deputies programme for the September 2023 FANI hearing
+holder: Cámara de Diputados del H. Congreso de la Unión
+language: es
+translation: true
+unit: page
+unit_total: 3
+holder_units: One daily programme dated 12 September 2023 (1 PDF)
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,44 @@
+# Cumbria Constabulary, catalogue C0220. 4 FOI response PDFs (11 pages). Source
+# URLs in the inventory, including
+# https://www.cumbria.police.uk/SysSiteAssets/foi-media/cumbria/foi/2025/june/foi-566_25-ufo_alien-reports.pdf
+# Page counts in fetch.tsv match the four indexed PDFs in order (3, 3, 2, 3).
+# FOI 304/25 and 566/25 give incident descriptions, including possible drones in
+# 304/25. The example in the 566/25 request is separate from the single
+# Barrow-in-Furness result on p. 2. FOI 455/25 combines terms. FOI 1164/25 has a
+# separate UFO column for January–March of each year. Excludes 123/25, already
+# fetched.
+# Rights (checked 19 December 2026). The force expressly includes FOI
+# disclosures in its Publication Scheme. Its specific copyright terms permit
+# accurate, non-misleading, noncommercial reproduction of force-owned material
+# in any medium with source and copyright credit.
+# https://www.cumbria.police.uk/foi-ai/af/accessing-information/publication-scheme/
+# General terms for material outside that grant
+# https://www.cumbria.police.uk/hyg/terms-conditions/
+# Link p. 1 of each PDF for the embedded private request. Publish the force
+# reply there and on the continuation pages. In 304/25 check the first-person
+# passage separately from police summaries. Institutional contact channels are
+# public.
+# Hold private correspondence, press, third-party publications and personal
+# contacts only where present. Preserve redactions. Exclude the force logo
+# absent permission. Use a holder link for a mixed original and publish all
+# separable official text. Show clean pages.
+# Credit: © Cumbria Constabulary, disclosure reference, date, source URL and
+# page where numbered. Transcription by Still Alone.
+# Inventory totals — 4 files, 11 pages, 0 held, 11 publish.
+id: gb-cumbria-foi
+kind: collection
+title: Cumbria UFO and alien reports in police disclosures, 2025
+holder: Cumbria Constabulary
+language: en
+translation: false
+unit: page
+unit_total: 11
+holder_units: 4 FOI response PDFs (11 pages)
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

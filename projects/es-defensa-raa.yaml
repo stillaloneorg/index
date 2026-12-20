@@ -1,0 +1,49 @@
+# Publicaciones de Defensa issue PDFs, matched to BVD by title, author,
+# issue and printed pagination. Count only selected pages in each row.
+# 342 (May 1969), José María Fernández Arín, La radioelectricidad en el
+# espacio, p. 387 (PDF viewer 39). The author paraphrases an Air Ministry
+# communiqué. Link the scan and reproduce unchanged author passages
+# separately from the EFE wire copy. Do not present this as the original act.
+# 615 (Aug–Sep 1992), Ángel Bastida Freijedo, Los ovnis y el Ejército
+# del Aire, pp. 655–659 (selection 1–5), and José Antonio Martínez Cabeza,
+# Ovnis del más acá, pp. 712–718 (selection 6–12).
+# 701 (Mar 2001), Vicente-Juan Ballester Olmos, ¡Identificados! Los OVNIS
+# de Canarias fueron misiles Poseidón, pp. 200–207 (selection 1–8).
+# Rights: the BVD listings below mark the digital copies CC BY-NC-ND 4.0.
+# Sections 2-3 permit noncommercial sharing of unchanged material in whole
+# or part with attribution and notices. Technical format changes are allowed.
+# Do not share translations or adapted material under this licence.
+# https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es
+# For qualifying noncommercial use release the matched BVD selections
+# unchanged with attribution. Use the licensed issue as the reproduction
+# source. Publisher URLs locate the selections. Do not extend the licence
+# to separate wire copy, borrowed artwork or independently protected
+# inserts. Retain credits and notices. On mixed pages use unchanged
+# licensed excerpts and link the scan. Omit private contacts and letters.
+# Publish separable public acts independently under TRLPI art. 13.
+# https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a13
+# 1969 index, p. 1: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/i18n/catalogo_imagenes/grupo.do?path=171212#page=1
+# 342, BVD May listing: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/publicaciones/listar_numeros.do?busq_anyo=1969&busq_infoArticulos=true&busq_mes=5&campoOrden=fechaPublicacion&descendente=false&forma=
+# 615: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/publicaciones/verNumero.do?idNumero=45394
+# 701: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/publicaciones/verNumero.do?idNumero=45522
+# Credit: byline, article title, Revista de Aeronáutica y Astronáutica,
+# issue, date, printed page and Ministerio de Defensa. Link BVD, source and
+# licence. Retain notices, name image creators and record technical changes.
+# Inventory totals — 3 files, 21 selected pages, 0 held, 21 outside hold (1 linked).
+id: es-defensa-raa
+kind: collection
+title: "UFO reports and analysis in Revista de Aeronáutica y Astronáutica"
+holder: "Ministerio de Defensa — Publicaciones de Defensa"
+language: es
+translation: false
+unit: page
+unit_total: 21
+holder_units: "Four article selections from three issues, 21 pages"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

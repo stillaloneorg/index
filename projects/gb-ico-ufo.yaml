@@ -1,0 +1,37 @@
+# Information Commissioner's Office (C0231). FS50225113 and FS50354196 concern
+# the Ministry of Defence. IC-145737-T1N8 concerns a witness in DEFE 24/1940 at
+# The National Archives. IC-475428-T1X8 concerns BBC Reporting Scotland
+# footage. All four notices are in English.
+# Source
+# https://ico.org.uk/media2/migrated/decision-notices/4021198/ic-145737-t1n8.pdf
+# Individual release URLs are in the inventory.
+# Rights: ICO text is licensed under OGL v3 unless marked otherwise. The ICO
+# gives no image licence and restricts logo use.
+# https://ico.org.uk/global/copyright-and-re-use-of-materials
+# https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+# Publish the licensed decision text on all 43 pages with scan: holder_link
+# under this text grant. Preserve redactions. Omit personal data, private
+# submissions, press and third-party extracts outside the grant. Hold only if
+# nothing publishable remains. Show any facsimile confirmed to contain only
+# cleared material. Link the licence in each attribution.
+# Credit: Information Commission’s Office, [name and date of publication],
+# licensed under the Open Government Licence. Include the notice reference,
+# page and URL.
+# Inventory totals — 4 files, 43 pages, 0 held, 43 publish.
+id: gb-ico-ufo
+kind: collection
+title: Information Commissioner decisions on UFO records, 2010–2026
+holder: Information Commissioner's Office
+language: en
+translation: false
+unit: page
+unit_total: 43
+holder_units: 4 FOI decision notice PDFs
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

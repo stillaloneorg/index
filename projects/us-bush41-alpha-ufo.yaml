@@ -1,0 +1,44 @@
+# C0533. White House Office of Records Management, Alpha Files. Carol Buzzetta’s
+# 1991 letter, White House routing and CIA correspondence.
+# 1 PDF, 6 PDF pages including holds and any repeated material. Counts from X27
+# fetch.tsv.
+# Source: NARA, George H.W. Bush Presidential Library and Museum.
+# https://catalog.archives.gov/id/518251555 —
+# 41-bpr-whorm-alpha-buzzetta-280646_518251555.pdf
+# https://www.archives.gov/research/topics/uaps/presidential-libraries
+# https://www.bush41library.gov/digital-research-room/frequently-asked-questions
+# Rights: Under 17 USC §§101 and 105(a), official-duty work by US federal officers
+# and employees is in the US public domain. Under §§106 and 202, custody alone
+# gives no right to reproduce private work.
+# https://www.copyright.gov/title17/92chap1.html
+# https://www.copyright.gov/title17/92chap2.html
+# The library distinguishes government duties from unpublished private work. NARA
+# marks use unrestricted. Apply that access designation separately from
+# authorship.
+# Hold rule: Hold the incoming private letter on p. 5. Publish the federal
+# response and handling records. Omit the private mailing address from the
+# referral on p. 4 and CIA letter on p. 6.
+# Keep release redactions. Withhold personal contact details. Where separable,
+# publish cleared text only and link to the holder for the scan. Publish both text
+# and scan for every clear in-scope page.
+# Credit: George H.W. Bush Presidential Records, WHORM, Alpha Files, Buzzetta,
+# George Bush Presidential Library, NARA. Cite creator, date, NAID and PDF page.
+# Transcription by Still Alone.
+# Inventory totals — 1 file, 6 pages, 1 held, 5 publish.
+id: us-bush41-alpha-ufo
+kind: collection
+title: "UFO correspondence addressed to Barbara Bush"
+holder: George H.W. Bush Presidential Library and Museum
+language: en
+translation: false
+unit: page
+unit_total: 6
+holder_units: "One WHORM Alpha Files case, Buzzetta"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

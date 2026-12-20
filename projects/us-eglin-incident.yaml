@@ -1,0 +1,39 @@
+# Air Force investigative records released in 2024 via The Black Vault.
+# Distinguish the underlying records from AARO’s separate seven-page resolution.
+# 1 PDF, 23 provisional pages from fetch.tsv. Confirm physical pagination and
+# ranges on intake.
+# Source and reference links
+# https://www.theblackvault.com/documentarchive/air-force-releases-details-about-2023-uap-sighting-first-brought-to-light-by-congressman-matt-gaetz/
+# Rights: US federal officers’ and employees’ official-duty works are in the US
+# public domain under 17 U.S.C. §§101 and 105(a), subject to the statutory
+# exceptions. FOIA release alone does not establish authorship.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.usa.gov/government-copyright
+# Publish official OSI responses, reports, imagery and duty-created drawings.
+# Confirm who drew PDF 3. Omit private witness contributions and personal
+# identifiers only where present. Retain agency redactions.
+# Hold rule: Show cleared text and scans. Keep released redactions. Omit private
+# letters, press, unlicensed outside work, mirror artwork and personal contact
+# data. On mixed pages publish cleared text with scan: holder_link. Hold a whole
+# page only if nothing publishable remains.
+# Credit: US Air Force Office of Special Investigations, Eglin incident release,
+# report date and page, via The Black Vault. Transcription by Still Alone.
+# Inventory totals — 1 file, 23 pages, 0 held, 23 publish.
+id: us-eglin-incident
+kind: collection
+title: "Eglin Air Force Base encounter, 2023"
+holder: "Air Force Office of Special Investigations"
+language: en
+translation: false
+unit: page
+unit_total: 23
+holder_units: "one incident release including OSI correspondence, reports and a sketch"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

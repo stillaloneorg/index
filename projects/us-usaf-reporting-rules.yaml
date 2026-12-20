@@ -1,0 +1,39 @@
+# Air Force reporting rules via The Black Vault. The 2008 instruction contains UFO
+# provisions. The 2011 successor and change matrix document the revision.
+# Physical counts 7 + 111 + 41 + 20 include both 2011 host covers.
+# The instruction and matrix start on their respective PDF p. 2.
+# Source and reference links
+# https://www.theblackvault.com/documentarchive/ufo-reporting-procedures-regulations/
+# Rights: US federal officers’ and employees’ official-duty works are in the US
+# public domain under 17 U.S.C. §§101 and 105(a), subject to the statutory
+# exceptions. FOIA release alone does not establish authorship.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# https://www.usa.gov/government-copyright
+# Publish Air Force regulations, federal forms and official changes. Hold the
+# mirror leaf on PDF 2 of 508197 and PDF 1 of each 2011 file. Screen external
+# comments in the matrix individually.
+# Hold rule: Show cleared text and scans. Keep released redactions. Omit private
+# letters, press, unlicensed outside work, mirror artwork and personal contact
+# data. On mixed pages publish cleared text with scan: holder_link. Hold a whole
+# page only if nothing publishable remains.
+# Credit: US Air Force, issuing command, regulation or instruction, edition,
+# paragraph and page, via The Black Vault. Transcription by Still Alone.
+# Inventory totals — 4 files, 179 pages, 3 held, 176 publish, 0 linked.
+id: us-usaf-reporting-rules
+kind: collection
+title: "Air Force UFO and operational reporting instructions"
+holder: "Department of the Air Force"
+language: en
+translation: false
+unit: page
+unit_total: 179
+holder_units: "Alaskan Air Command Regulation 200-5, two AFI 10-206 editions and one change matrix"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
