@@ -1,0 +1,47 @@
+# Drew Pearson personal papers, NAID 568057, C0559 under C0554. The LBJ
+# Library lists these four open UFO folders together in NARA's UAP guide.
+# https://www.archives.gov/research/topics/uaps/presidential-libraries#lyndon-johnson
+# https://lbj-discoverlbj-live.s3.amazonaws.com/2025-12/ftl-pp-pearsond-20251205.pdf
+# F 71/6 (383108132), G 60/16 (383108136), G 642 [1]/10 (383108137)
+# and G 714/8 (383108139). Original PDF pagination, including held pages.
+# SKIP 383108132 p.31, object 452042356, already in C0600. Keep p.32
+# numbered 32. Four PDFs contain 179 pages, 178 incremental.
+# Rights (US). All four NARA records flag possible copyright. For donated
+# papers, hold private correspondence, news copy, drafts, clippings,
+# third-party publications and private photos unless separately cleared.
+# https://www.law.cornell.edu/cfr/text/36/1254.62
+# https://www.copyright.gov/title17/92chap1.html#106
+# Show 383108136 pp.9–10. The release on the reverse identifies official
+# US Coast Guard photograph 5554, Salem Air Station, 16 July 1952. Both
+# the photograph and release are official-duty works under §§101, 105(a).
+# https://lbj-discoverlbj-live.s3.amazonaws.com/2025-08/577110-pp-pearsond-g-b60-f16.pdf#page=10
+# https://www.copyright.gov/title17/92chap1.html#105
+# Show 383108132 pp.55–56, The Slipstream, January 1923, printed pp.6–7.
+# The maximum 95-year US term ended in 2018 under §§304–305.
+# https://lbj-discoverlbj-live.s3.amazonaws.com/2025-08/575926-pp-pearsond-f-b071-f06.pdf#page=56
+# https://www.copyright.gov/title17/92chap3.html#304
+# Show simple marks, titles, factual labels and unmarked backs identified
+# in plan.md. On linked pages keep only nonpersonal form or label text.
+# Omit images, artwork, private writing and contact details. Keep redactions.
+# https://www.copyright.gov/circs/circ33.pdf
+# Credit Drew Pearson papers, series, box, folder, LBJ Presidential Library,
+# NARA, NAID and page. For photo 5554 credit U.S. Coast Guard official photo,
+# Shell R. Alpert. Credit The Slipstream by issue. Transcription by Still Alone.
+# Inventory totals — 4 files, 179 pages, 159 held, 20 publish.
+id: us-lbj-pearson-ufo
+kind: collection
+title: Flying saucers and UFOs in the papers of Drew Pearson (1950–1969)
+holder: Lyndon B. Johnson Presidential Library (National Archives and Records Administration)
+language: en
+translation: false
+unit: page
+unit_total: 179
+holder_units: 4 folders in 4 PDFs including 1 page already indexed in C0600
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

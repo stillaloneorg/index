@@ -1,0 +1,44 @@
+# North Yorkshire Police (C0243). February 1025-2024/25, June 0198-2025/26 and
+# September 0433-2025/26 each occupy one HTML page. June refers to February
+# under section 21 and adds a search. September includes a UFO row in a broader
+# crime table.
+# Source
+# https://www.northyorkshire.police.uk/foi-ai/north-yorkshire-police/foi-disclosure-2021-22/february-2025/foi-1025-202425-ufo-sightings/
+# Individual release URLs are in the inventory.
+# Rights under the force Publication Scheme, “Copyright and using police
+# information”
+# https://www.northyorkshire.police.uk/foi-ai/af/accessing-information/publication-scheme/
+# The scheme includes FOI disclosures. It permits accurate, non-misleading
+# reproduction of force copyright material in any medium for non-commercial use
+# with source and copyright acknowledgement. The logo requires prior
+# permission. See also the site terms
+# https://www.northyorkshire.police.uk/hyg/terms-conditions/
+# For non-commercial publication, show clean force pages. On mixed pages
+# publish the cleared force text with scan: holder_link. Omit logos, requester
+# prose, press, private letters, other third-party material and personal
+# contact data. Preserve redactions. Hold only pages with no releasable
+# content.
+# Use the official answer and tables with a link to each original HTML page.
+# Omit the requester’s text and site graphics. Keep the nil results, the
+# cross-reference and the section 40 suppression of detailed breakdowns.
+# Credit: © North Yorkshire Police, FOI reference, response date, page and
+# original URL. Reproduced under the force Publication Scheme for
+# non-commercial use.
+# Inventory totals — 3 files, 3 pages, 0 held, 3 publish.
+id: gb-north-yorkshire-foi
+kind: collection
+title: North Yorkshire Police UFO searches and keyword counts, 2025
+holder: North Yorkshire Police
+language: en
+translation: false
+unit: page
+unit_total: 3
+holder_units: 3 inline FOI replies
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

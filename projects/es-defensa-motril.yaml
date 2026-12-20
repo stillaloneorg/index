@@ -1,0 +1,39 @@
+# Source: José Miguel Peregrina Reyes and Juan Martínez Ferrer,
+# De W-9 Motril a EVA n.º 9, 1955–2023. Ministerio de Defensa, April 2024.
+# Expediente ovni de Motril. Online NIPO 083-24-134-7, BVD BMDB20240260125.
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?control=BMDB20240260125
+# https://cpage.mpr.gob.es/publicacion/de-w-9-motril-a-e-v-a-num-9-1955-2023-2024-083241347-0000/
+# Selector: fetch the 162-page official CPage PDF, take physical 111–114
+# inclusive (one-based). Local 1–4 = printed 111–114. Stop before
+# Relaciones con la sociedad. Do not ingest the whole book.
+# Rights: BVD expressly licenses this digital edition under CC BY-NC-ND
+# 4.0. Match by title, both authors, year and online NIPO on PDF 4.
+# Keep the general written-permission notice on 4 with the copyright
+# and licence notices. Use only the specific BVD grant, noncommercially.
+# https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es
+# Share the four pages unchanged, with no translation, edits or crops.
+# The Ministry's own communiqué (112) and the authors' composite (113)
+# are part of these pages. No separate restrictions identified. Do not
+# extract or credit BVD 38287/38290 again, or import the journal article
+# cited in note 49. Exclude outside works and private contact data.
+# Credit: José Miguel Peregrina Reyes and Juan Martínez Ferrer, title above,
+# © Autores y editor, 2024, Ministerio de Defensa, NIPO 083-24-134-7,
+# printed pp. 111–114, BVD and CPage links, CC BY-NC-ND 4.0, unchanged.
+# Inventory totals — 1 file, 4 pages, 0 held, 0 linked, 4 publish.
+id: es-defensa-motril
+kind: collection
+title: "The Motril UFO file in the EVA-9 station history"
+holder: "Ministerio de Defensa — Publicaciones de Defensa"
+language: es
+translation: false
+unit: page
+unit_total: 4
+holder_units: "Four pages selected from a 162-page digital edition"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

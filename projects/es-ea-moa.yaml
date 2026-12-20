@@ -1,0 +1,50 @@
+# Source: MOA search correspondence and enclosures identified by
+# Vicente-Juan Ballester Olmos, Documentos oficiales online IV, pp. 6–8,
+# 12–14 and 22. The essay and its overlays are excluded. These are six
+# selections from the named military files, not the entire appendix.
+# https://www.academia.edu/12717306/El_Mando_Operativo_Aereo_busca_casos_perdidos
+# Inventory URLs deliver page-separated Spanish source text via
+# Declassified UAP. Start at the named HTML anchor and take exactly
+# 'pages' consecutive Spanish page blocks. Preserve BVD page numbers.
+# Exclude site summaries, English translations and viewer furniture.
+# 38028 p. 3: San Pablo report 650910. 38323 pp. 4–9: MACAN NOV92,
+# request 1254-C and related returns. 40219 pp. 4–9: GRUCEMAC NOV92,
+# request 1255-C, reply and control log extracts.
+# 38290 pp. 4–12: MACEN and scramble reports (Bis). 38312 pp. 4–8:
+# 707-C and EVA-5. 38130 pp. 4–12: 708-C and MACAN JUL94.
+# Rights: BVD digital records under CC BY 4.0. Official acts under
+# TRLPI art. 13. Use scan: holder_link for BVD scans.
+# Publish official text only.
+# Omit private lists and outside prose, including press claims in the
+# case lists. Keep dates, case identifiers and official instructions.
+# Exclude private contacts. Preserve declassification and source notes.
+# https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a13
+# https://creativecommons.org/licenses/by/4.0/
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=38028
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=38323
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=40219
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=38290
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=38312
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=38130
+# Credit: Fuente: Biblioteca Central del Ejército del Aire y del Espacio /
+# Biblioteca Virtual de Defensa. Give issuing unit, date, file, original
+# page, BVD and mirror URLs, CC BY 4.0 and any transcription changes.
+# Count each BVD folio once, including across the Motril history.
+# Inventory totals — 6 files, 36 pages, 0 held, 36 linked, 36 publish.
+id: es-ea-moa
+kind: collection
+title: "Search for missing sighting reports by Mando Operativo Aéreo (1992–1994)"
+holder: "Ministerio de Defensa — Ejército del Aire y del Espacio — Mando Operativo Aéreo"
+language: es
+translation: true
+unit: page
+unit_total: 36
+holder_units: "Six selections from original military files, 36 pages"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

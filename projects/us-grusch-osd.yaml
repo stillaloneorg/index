@@ -1,0 +1,41 @@
+# Alexandria Division, Grusch v. Department of Defense, 1:26-cv-00607, 2026.
+# FOIA 25-FP-0002. Public RECAP copies via CourtListener, docket 72351349.
+# Filing guide dated 28 November 2026.
+# https://www.courtlistener.com/docket/72351349/
+# https://ufopedia.fyi/raw/reports/grusch-v-dod-foia-case-filings-2026/
+# 21 PDFs, 57 provisional pages including any held material. See plan.md for
+# count sources and comparisons.
+# Rights: In the US, publish official-duty work of federal officers and
+# employees under 17 U.S.C. §§ 101 and 105(a), subject to § 105(b)–(d).
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://uscode.house.gov/us/usc/t17/s105/
+# Publish judicial orders and entries, DOJ filings, agency letters and
+# declarations. In joint reports publish separable government contributions
+# and procedural facts. Exclude private submissions and unlicensed private
+# passages. Filing or a federal docket stamp alone supplies no license. Keep
+# proposed orders distinct from signed rulings. Omit personal contacts and
+# signature images on mixed pages.
+# Keep release redactions. Omit personal contacts, press, private letters
+# and unlicensed outside material. Publish cleared text and scans. On mixed
+# pages publish the cleared text with scan: holder_link where needed.
+# Hold only pages with no publishable content.
+# Credit: EDVA, case and ECF number, filer or issuing office, date and PDF
+# page, via CourtListener RECAP.
+# Inventory totals — 21 files, 57 pages, 0 held, 57 publish.
+id: us-grusch-osd
+kind: collection
+title: Grusch v. Department of Defense, FOIA litigation records
+holder: United States District Court for the Eastern District of Virginia
+language: en
+translation: false
+unit: page
+unit_total: 57
+holder_units: 21 RECAP filings and exhibits in case 1:26-cv-00607
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
