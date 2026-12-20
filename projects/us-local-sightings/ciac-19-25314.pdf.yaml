@@ -1,0 +1,22 @@
+file: ciac-19-25314.pdf
+holder_url: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594221066668-Bumberger%20Second%20Release%201_Redacted.pdf#page=73
+file_sha256: 083fc0a28e1ea5c6a2a2201b6b2d14ae79541fef4bee67bb14f80b1450fc016b
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 9f82efb4057e6ac80d12c60fb6bd15a3ae22ee4d3f592b975cf84f57156c7aad
+    page_sha256: 77ef60daeeb3f490d357efd49e6c6dddda6cd53d9d92ca5bb3875c38d97ebab3
+    small_sha256: 9ab354aafca2817710f4aa6aff702d8643586b2038ebabae9ee0500506adc0c9
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: 0f661a1111d26dad303cf64cabe169df8ff2d346e1bf2e0464815af8a9ff6713
+    page_sha256: 9bdabf2eee19db7c961ee1d4baf2fdbb9eb2c6cdf1d1a6235293fad25ae20083
+    small_sha256: f8377e993f31b40441a6880a16c94e0f6de1f501dfdf7dc5e6f9ea24c440f257
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 401b931d4e1a4eef5c6b23b73eefe5f5f1023d9330f86228c02e3652d0b36b3d
+    page_sha256: 1a511db76a723c0abda2c7d12b3115076d98a60f3e6fe760c39fb907de97303d
+    small_sha256: b379df6d3d46be16326aac198e5cbdb409de73dc5e5ffe3c50c8b9bb1dbb2359

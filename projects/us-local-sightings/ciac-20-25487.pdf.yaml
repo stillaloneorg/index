@@ -1,0 +1,46 @@
+file: ciac-20-25487.pdf
+holder_url: https://www.twz.com/wp-content/uploads/content-b/message-editor/1594745422471-Bumberger%20Third%20Release_Redacted%20%287-6-20%29.pdf#page=20
+file_sha256: 42bd3a3063d294a450535c4b857cbca397faa946235c85f68689bad601533985
+page_count: 11
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 8aa64e618ee64cfc970b98e75f91a3603d85128e93561c82dbb3a5aa5e2f7624
+    page_sha256: 93f079e5809afa6a7b3aa154874ee013625907fd69b135ec4c6c0813f69e526b
+    small_sha256: 811d1031f126b9c99d1799afc9ab0bc5e80543ba8a45187cccf7d11d441ccf7e
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: f23ecb90620062e7c73325a6c3f5b91336128b0b2840b2e47b5440d8007c1641
+    page_sha256: 566f678911473f9e9f8c445512468e65783dc012ba43b4feaf63c09902391321
+    small_sha256: b437895b367d63404c18ca0453d6993ae800d9b02dfa49d0f440f4a20fb5e120
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 022e2b25d2a16eae23402192b8dd835c3ad8d1c570f64ddc59c7d7a987affc46
+    page_sha256: a49373a9f0e726382c2e42cd6df3a54a3829518920cd9842a0b788098482d711
+    small_sha256: cf4829d897a96d10322c5a544b522bfb9bc2335f04611ca4501d2b3ab3a1079b
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5b3176d9c4b57a65069fa650812058758ac6ecaea91468223dfb8238eb854206
+    page_sha256: af9e571bfb4cc3d049b3113b6cd11a70deaa34d76356efd8d1df880bb92234ec
+    small_sha256: 8cb804cea72dbefdc5df0bab05df044acb60d65726ea506d5621b6e1be0998e8
+  - page: 5
+    text: held
+    scan: none
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 1b20ea031f78a849b11c859ebdf85645b1468590c688cbae0fda39d09ba4876f
+    page_sha256: c106038e05aeb2e38ac724335c382aeefd98c50e5ec48e9fab4dade7b913bdf8
+    small_sha256: 159a6961afbf7f25ee7c6b977f71c4624a693fb0b53ab26e8d9c1da6b947c492
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    text: held
+    scan: none
+  - page: 11 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 000ff9d220c697e38673fac02c7b0e1ffab7aad1cfcc2dc74bd9b432c595cd11
+    page_sha256: 5d9260ac766c3aced75b488c19d8701b45e42d2ad5069a5b205b4ce6dbeb5cff
+    small_sha256: 771cd8ab4da08a72ef5a30f0f35fcac6dfd70c9c350ff392321f9a212e39cca1
