@@ -1,0 +1,11 @@
+file: C0621-2025-10_NOAA-NWS_Record_1
+holder_url: https://www.noaa.gov/sites/default/files/2025-10/NOAA-NWS_Record_1.pdf
+file_sha256: 5400a8a41486236bfcbe8be35d6d0f5cbdb35d3436daef2523ddfa2622ea664e
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: b3fb3f85957b9f58cd1f2a1fccc3492e80e1a70bd258b189eec8f4901de391aa
+    page_sha256: 74a677156fbb849be3d6d8d04ff384e77ab3bc7d155da7514ea526e85a089b5b
+    small_sha256: b8ce3d7a393f5d0826c7c9f29bd55c2823d9c9e4c41f4b6c03dae76aeaa58e6c

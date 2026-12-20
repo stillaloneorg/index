@@ -1,0 +1,25 @@
+file: C0513-Doc_5_-_Pantex_Unidentified_Object_Incident_Rpt__Sep_2__2015__7_pgs.
+holder_url: https://www.energy.gov/sites/default/files/2026-08/Doc%205%20-%20Pantex%20Unidentified%20Object%20Incident%20Rpt%2C%20Sep%202%2C%202015%2C%207%20pgs..pdf
+file_sha256: 47f672f6cb2e265310038b29a7215c1b91672e0f6a70a0c1a90c9f6205292db6
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: 413c7c51fe27273802c9bc6ce948f99681bac75fadd61f187767c9da756e13ad
+    page_sha256: f0034f2facdc3bb68dd77c36427db6a3678e4cff06f8237658069da52a3f3af8
+    small_sha256: 56e1fd29c642886be0c6115b5522e0d8f44dd72cafdd184360b8851a5e283ec7
+  - page: 2
+    scan: holder_link
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link

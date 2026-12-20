@@ -1,0 +1,23 @@
+file: C0621-2025-10_NOAA-NWS_Record_6-Redacted
+holder_url: https://www.noaa.gov/sites/default/files/2025-10/NOAA-NWS_Record_6-Redacted.pdf
+file_sha256: f58974a75d6be90e23370e956fec6010c7eb8979c98bf095aeef844e3d0f3e67
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: eb6e3a554eb793a6524dd432cdcb0683d8a58fc4583d5a3b92d47ff5533aa6b5
+    page_sha256: 47fd542e3f3a132f78ff7f8978c525da9d31c05c47facd2e157ef7452971f3df
+    small_sha256: 543c8a127d6cc90fefa6a16f27eda8c0f7ac3edcf2521475e494147beae8337d
+  - page: 2
+    sha256: 4c1c19515e83e0e320956c3380ac6e2189d23386ba1d84b290c0e14361062d55
+    page_sha256: f9e8e3cecc27a51635960964d5825683a2fa38db7bf44c7a3df99acc367e6fca
+    small_sha256: 1057bb39c512b9e40b95d7360c1908a3debe6d28ce06a8a30b2dc3dcaba1033c
+  - page: 3
+    sha256: 9221f72e111bbe9d48ac4a0d9827e4e283ffc2657e140ee2471fa2e1151e0328
+    page_sha256: 207f7968183ec4c8d082b901a9bc9bc28b45fb03bc264f2dac243f121aa70091
+    small_sha256: 667bc8361a7d74728a22c2b289c109726b6de5c2875cc06a5fafd7469bd25614
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 2ad6e0aa07c8dc1e6e8171f33d0650899a4b740c8b27fa297b43b584863334c2
+    page_sha256: 401499a45966fc2e15f93eac985091e00ebdfaf46f47b8ca0e58d9cc177b08dc
+    small_sha256: f5da9d33427812d76d5ae2a3aedc5762ce25dc66890023c3ebf7085284bfd085

@@ -1,0 +1,25 @@
+file: C0513-5_-__UCNI__NNSA-2015-009581_-_COR-NPO-20_SS-992015-642025
+holder_url: https://www.energy.gov/sites/default/files/2026-09/5%20-%20%28UCNI%29%20NNSA-2015-009581%20-%20COR-NPO-20%20SS-992015-642025.pdf
+file_sha256: 8667366048da32bf7bb54f4c8ff59969463b69f05a103e515350938d8123a7cf
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 0604f7228d9d32db9c3b20bf858dfc259d80229c8d3c348dd18c26dd0996e7cd
+    page_sha256: f620efde0fd90565f71917d880fe62eea26fba760769b60c48a30900c173d12e
+    small_sha256: 0337e5b96b7985497d58a7a3cafbe6f83e39fb008228dc8806534903ff57dc62
+  - page: 2
+    scan: holder_link
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
