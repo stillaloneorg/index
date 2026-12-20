@@ -1,0 +1,35 @@
+file: C0494-Case_Resolution_of_Eglin_UAP_2_508_
+holder_url: https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf
+file_sha256: 221e1454bd9235966ffb746dbf281eacc1650f38217bb550904286438dfb8885
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: 611eb3e66dbf1d399777a741eb8eb2cc4ab1d7bb6769dc0fd0b1053676ff3f21
+    page_sha256: 7a5cc10dcb72588af63b94dc2dac03efaef5d4f2c84a462b18e094556e7b6074
+    small_sha256: 4021e1ead4180ff5f567bd028fd794814db0601725f4b0abacb2b78f37d548ed
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 6171e49500bdbc15c627041a0f393e3b9fcc757e4fe6fc389774b2cd2a1e122c
+    page_sha256: a729956cb908fc431a312558d1e7aaabe1aea9068bf6e08bebb254400dd6ba78
+    small_sha256: 109cb72db88aeafec7752e4e1c41b4a7cb18337cc79b08d6f587d0ab199ab7c7
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 8be9b099d831bb2e529e5e5390228647c8c2ab38531e11c6aa1fc941d82b5cc0
+    page_sha256: a5e46cfed1a6bdf99a9d95afe4be94510c08a0a382d4788bb892703dc276af92
+    small_sha256: 06dd924609643885beff78ffa09f1abaa9ebe62c2fce1c5afc2a6d3fe508ab2b
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: ac4457373dfc39e01e1dc8362aa1fbe19b17330cd07af11cbd5f891ae7f757ad
+    page_sha256: f7e71cbb164aa6c3ad35f9a1447ab1c7ecaaba6df3766e04d6e719079a38a73e
+    small_sha256: ad2ef660d212d311e73ac6b75bdce00322882aa8476350cff5ab7675f5d7b1d2
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: f0c6e8e46848c10ea305e247a5bd7e214b493cc89df036c44939b7681c2b735e
+    page_sha256: a52eb7c307b2da5f9d4db39f8b8d0d3c6b6f5e01279741bd797457ec1675f2ae
+    small_sha256: 8a71a389ee4c2387d6fbe686e4450777643183ab33b964109c239e6b049901c0
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: b04ed80aa97bda04b63faa6ca56c6e0df3b456e35ebfd930ae35ce12bee6308d
+    page_sha256: 8e28863753bf248c98a5eb9f2212377c6040521b01f33313a725b66790435e8d
+    small_sha256: 6d39dffaccabebc08f36110d0af0483b532a5c1fd099fc81b343e626eaf14080
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: c7d7bd48cec35d643c9a51c461cd59e54aadf30144a92e84518d05b996f8818a
+    page_sha256: 8f5d3d078d6ec40f5eba288a966e6569c5623131e5d367533017a07961241762
+    small_sha256: 835a820982d7c5ad4b8ad7200f916a621b19fe9890cfc81831b55162f9ba623f
