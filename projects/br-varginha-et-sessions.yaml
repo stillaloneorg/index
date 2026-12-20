@@ -30,3 +30,10 @@ unit: page
 unit_total: 291
 holder_units: "18 sets of minutes, 1 agenda and 17 reports from 18 sittings"
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

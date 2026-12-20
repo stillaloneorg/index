@@ -32,3 +32,10 @@ unit: page
 unit_total: 25
 holder_units: 2 case files, 2 draft replies, 1 correction and 5 procedural PDFs
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -61,3 +61,10 @@ holder_units: 11 PDFs covering two case releases, associated correspondence and 
 famous_cases:
   - Rendlesham Forest (1980)
   - Cosford (1993)
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

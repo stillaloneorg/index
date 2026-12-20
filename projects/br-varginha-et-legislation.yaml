@@ -34,3 +34,10 @@ unit: page
 unit_total: 148
 holder_units: "33 legislative filings, laws and publication copies"
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

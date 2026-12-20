@@ -29,3 +29,10 @@ unit: page
 unit_total: 11
 holder_units: "2 CODEPAC meeting records"
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

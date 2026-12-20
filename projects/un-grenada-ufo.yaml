@@ -41,3 +41,10 @@ unit: page
 unit_total: 327
 holder_units: "44 individual PDFs and 10 single-page decision extracts"
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

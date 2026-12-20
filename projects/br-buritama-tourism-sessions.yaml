@@ -27,3 +27,10 @@ unit: page
 unit_total: 34
 holder_units: "7 session records for PLC 7/2023"
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

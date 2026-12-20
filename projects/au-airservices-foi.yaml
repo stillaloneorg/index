@@ -30,3 +30,10 @@ unit: page
 unit_total: 1
 holder_units: One FOI schedule (Attachment B, PNG)
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -29,3 +29,10 @@ unit: page
 unit_total: 6
 holder_units: "2 statistical summaries of 3 pages each"
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -30,3 +30,10 @@ unit: page
 unit_total: 300
 holder_units: 2 BfDI activity reports issued as Bundestag printed papers
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -30,3 +30,10 @@ unit: page
 unit_total: 8
 holder_units: "1 issue of Jornal da Câmara, no. 17 (2021)"
 famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
