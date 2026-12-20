@@ -1,0 +1,15 @@
+file: BR_DFANBSB_ARX_0_0_0292_d0001de0001
+holder_url: https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0292/BR_DFANBSB_ARX_0_0_0292_d0001de0001.pdf
+file_sha256: 460c8d3ef49a07bf0a960ff98fba57142ef0eb7f5691e007285d6dbda9404dce
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: c9442124cda19c7949b4f547ebc24f56e59c765b67cdb7c9d6ee2d4a8712f345
+    page_sha256: b0a25a6b0eff38ed780efbfdf0bbcb54aac8156dbf7736d07132b6e280727760
+    small_sha256: 06f6d735ba442a5f4a10b3fc9d2ba636b689555b67be82548d0595244ef88be6
+  - page: 2 # rendered by pdftoppm 26.11.0 at 300 dpi: image does not cover its page
+    sha256: e31a07e8bb4884898182c800e924298b4bf018e1dcc8a3f8f27422935268d5e7
+    page_sha256: ed8715d169ddc11e46df60ecd4cfa0dfdf13f1913944003e4ba80866123a2882
+    small_sha256: 5a05b3f9eb15a784a29a4465c0bfa4d0b9161a9646cadb3093ada0f044b50c82
