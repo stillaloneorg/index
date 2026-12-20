@@ -1,0 +1,23 @@
+file: C0513-FOIA_24-00120-LB_FRL_Redacted
+holder_url: https://www.energy.gov/sites/default/files/2026-09/FOIA%2024-00120-LB%20FRL_Redacted.pdf
+file_sha256: 675de130cc7efb8bfaeaf0298daf6400605c80df75833d9a04a3f529457be254
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 73080453df1a40add6c92979a67fde0060da1e5033a1f00588cb42a87c849292
+    page_sha256: 869fc08e22913bc048f6a15bc0197e05b2383769450c11adb874a06e93066a1f
+    small_sha256: f835ae9697ef30f0c3088de51e2301dccd7aea77c08940fcf8e4ec298ffc5a09
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 972e004df968f08606a57cbf983c79ae0a0749dfc38867362073b2fabc2e2275
+    page_sha256: 5efe084f643defe1dd6280c1bea2ab4e3fdc695785593c49353ecd58b65d6244
+    small_sha256: 02d4789702f90942b2843948a854293c3147ce023b099332761b763c636a5f2b
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 363c817234165c34d84a0149dc31866b503092b309c42578c850bbf57c62678d
+    page_sha256: 35e52f61064cddabc4986c43a94fd1d528fc396306e16be9da69e5a3e16d56fc
+    small_sha256: 239e8b8866cae98a2d8e1453e9928e003733f7c1646dac9e1f0912f7b785954a
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 1af0526c1701d1cd1b545f1621acc07788b7db044743a1633a4d97cf708ba13a
+    page_sha256: 5f14290e67e779c9d8e2afded7e4a5e1921721a3c789828c44fd345a16bd7a95
+    small_sha256: 4fc92f091d60eb25ed11152daade3154e52bea287c8314b462810919a16c3381

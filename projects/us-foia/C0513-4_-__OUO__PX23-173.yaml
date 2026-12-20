@@ -1,0 +1,25 @@
+file: C0513-4_-__OUO__PX23-173
+holder_url: https://www.energy.gov/sites/default/files/2026-09/4%20-%20%28OUO%29%20PX23-173.pdf
+file_sha256: e82cf3bb5c01fb1c0ff2c5581123c7fdd6fe048dbbfd6c3b0f8fa2b91ef5fd1b
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 293964ff8545a8048c44f6a3be03b31a93d76ae64e4a51b784c172d6222a1046
+    page_sha256: 01e0f2ebb9426fae0518135c9f60d4b55a9ab548010e9455bdb33b1d1816ad24
+    small_sha256: e42f2b215be2dc41599641d9040c565959947db7818bfe1ae9deaf2d36802de9
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 0540ed40e315cf36bcf1a06f8e4f09b89ec2fbdb32262b51f45ab6c288485816
+    page_sha256: 51ab2fcebf74d085c9b68d9273781e45a11acea53e164ce0aed0141ec9b55a60
+    small_sha256: 0b482f62723311449b8598629e8e03570a00c5253af49df8b01218d5a6523306
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 5008187a2432021ab0bd4be23c92e5a9343422cb237e867ca16d30831d787b01
+    page_sha256: 893b9e1401276bb8f62000a93f005e60308cc4145af52ce22e13afdb93dcfbdd
+    small_sha256: 1fe226f8c69e2d6fc40561b7ce83e4c0d3976b615c8cdd5c72ddccc9e9f8f5c5
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: e55f857b6a6e8dfb65fa46ef1e57c940925f907bb132417999aa0b0338a9ee0b
+    page_sha256: c976556891828c5d849615712ac9eea29c43a3ad314873e0b94a6180ee5106a9
+    small_sha256: 42722651bb36159fa63157537512e6581f0b80fe9a3b82bc7655d655b2c71985

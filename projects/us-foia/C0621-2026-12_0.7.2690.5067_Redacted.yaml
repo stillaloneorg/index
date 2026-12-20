@@ -1,0 +1,29 @@
+file: C0621-2026-12_0.7.2690.5067_Redacted
+holder_url: https://www.noaa.gov/sites/default/files/2026-12/0.7.2690.5067_Redacted.pdf
+file_sha256: b95cc7a098d96516d8ed1e1cfeaff043824cf9fa9717961596100aed3fdcdf00
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 3b50e0a264f33e3de70210c266d90d1d5e28ab7bdbe63ff3dd99d81895ec8d3f
+    page_sha256: 85bb4cfd77bc3a6fcb4f0b47a9cc9e109a76264e8c68f03dfe0cd536c7faca10
+    small_sha256: 17552b523eaffa5a50e065b810d11d7b72673aa1674089c6ff6602ded57b719f
+  - page: 2
+    sha256: 36130cad23c740bf42af442415a98d4739ff24551507336f596679ead2cfc7ba
+    page_sha256: 34e9bd4f7dd820e51c78b0b81878b9221b48610a869dc65dcf635a2f390edcd8
+    small_sha256: a30c19bbd9e89f5f8f028114bd99c81f2cd33aa9fe21ccb0af8f27d7236eb00f
+  - page: 3
+    sha256: 75bd58ae17dcf68e9b5aed5eb3432239e1f402d75e01152f5b2597e0f814a44d
+    page_sha256: 559314a0ee4d91bfe4e7e0e5d6fc9c6c0a7ef3fc9050cdc85e75b1003edcb80b
+    small_sha256: 1d122cb10752454f0899c21e32007e20e1e5a45af96e7f8e9f0f12ce88bcd70b
+  - page: 4
+    scan: holder_link
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 0228ca1b99c142bd270988e8ac1cead736e0e54f688d1dd6d6718d4e830206ae
+    page_sha256: 7690ff681a66857ce98fd5d68a44f2881e41247a0a036a2715789ce3c1d512fc
+    small_sha256: 00488857a7d1ed1c0aa4ae8d6d7cf6789d6df3b636e77617addde97fd96670fc
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 9b55fefea802a11e41fef241018e65a226e43dafa4b6bcbccc4f4283117d5234
+    page_sha256: 4948056346a8516fadf34c4cb50f8b056c7b56092693c5b1fb42a7341c149b18
+    small_sha256: b27cfcd21fa41f181a646f17e2282ccf8b5003514ef639d5b8b78d5b46b50387
