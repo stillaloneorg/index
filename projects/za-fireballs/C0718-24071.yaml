@@ -1,0 +1,23 @@
+file: C0718-24071
+holder_url: https://sajs.co.za/article/download/21600/24071
+file_sha256: e9a2e0234d28787ff3d7c50c30c176ec0eaea2bcdab6651339fd1b4d7194981a
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3
+    scan: holder_link
+  - page: 4
+    scan: holder_link
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
+    sha256: c4990e41a7668cf8df6f351f949b8a89d3091485b3dbaa48b93b3f3b5b1fdc7d
+    page_sha256: c7d3bdfc027ea7f44fac78e4438bac67a739321267ae48259d0b88f445736050
+    small_sha256: ab70411e904a6a2c8f5b299b5fad21042ab799deafa4cba807d7702c608f2cf4
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: facc2056d2aed526799385cc47ab48e1d3b9f100be79875c4ed0a3916dc0323e
+    page_sha256: f3f8b81a205e23490c80e46f2835e04af23709bca6ceb45c881e2f2582de4a35
+    small_sha256: c7001f6cde0afa8ff2b67b5f1d37615f674b508ba759723996f7740198c8fa95
