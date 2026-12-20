@@ -1,0 +1,29 @@
+file: C0713-5417
+holder_url: https://sajs.co.za/article/download/3880/5417
+file_sha256: a972a44facf110ec963f55783a609ce55ee73ed201a8759a488c43bc5c9c7290
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: cc2287129d5432ac0f787950a94823157d209ddb2f5483fa49e825a8357fe6da
+    page_sha256: 2ffb1e381b6b9483eef9221be85cbf7ada90cc28ba8830682682f7db6ab8fb26
+    small_sha256: bc45960ab84c984ab54fa7113112ac1749b8339904afcadf70928077729134ec
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
+    sha256: 4fbe216f45274f9bde74cf5570259c09628a6fc9f9d8b6d9636351fc3021acb3
+    page_sha256: 5b61202e5bc6bcd5f1bd1228a595f2d87ab1991d426390a20eadcb0fa591e28a
+    small_sha256: a1cca6864dd9975437c445f1216eda1c95f24e98f3b5379adb944017961c5cc3
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
+    sha256: 505ff0d58f164b4b2600fc04a1b1582b6d6185bfd4c20b6bd777b3a6495f70e3
+    page_sha256: 951d2eae86ea80afde9431d3aa16447778d34c1b4b016ab3e36b2cf75d607a3f
+    small_sha256: 7e250177426958ee83f718aefe35f905674888665ff1b9297bbfa22b95d58564
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 6a3e21c28b80e677d210ddd144ca346aeca14616184a30f1dc0cb29e4bc34ce0
+    page_sha256: 2c9d8eb94dd369e64aca1a177f16b9d7a0b40ba56132458f40a5ebdd229ca007
+    small_sha256: e55910f808d1c78b2565eb5ff21f848db9658b0e5bc3768435f351eb9625a660
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 290e0cb847622b7fc351ae35b400a0166ce71c9a416f2b993545250a96d40f55
+    page_sha256: 2e9abdeb2bcdae9aad771481501531326e58b500f862a9c534867ded57de70c5
+    small_sha256: 1d00d3477915476beb9dddee8929a278bdf2621ab0b288bf0d8b713e6276bef6
