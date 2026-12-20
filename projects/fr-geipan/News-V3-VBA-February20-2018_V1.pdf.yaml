@@ -1,0 +1,39 @@
+file: News-V3-VBA-February20-2018_V1.pdf
+holder_url: https://www.cnes-geipan.fr/sites/default/files/News-V3-VBA-February20-2018_V1.pdf
+file_sha256: 5275935c56bb189c237205ddbb3d33bcd1c72ca40a86ae0020057a67d2fb1336
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: e40d5423f6ddd357ef6f914b784f63b9a1ec020a1601d1720c031bc7c136a8ad
+    page_sha256: a6142a95ea115b6df9a3e2a7ef175ddc53c3e76807a887a41e65d8b51e49e1d1
+    small_sha256: 035296216d3e510aba066b664da9d3b6608090486d400429ae17a6ae62c7e19a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 64c1fa1c2f2ef10aa26f28e15c7fa5ebd114e4d71110a7cf67b7776087ce322d
+    page_sha256: 6d6a61e4db541fe736f0bea425d9a33308a21192e33aa27935ea39f20c54c236
+    small_sha256: 758f237934c064be10483617445026baacdd427c3547a61d023bf267b0d0cf11
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: 4bd74069617b4f910e18df3e6e691edd6a9e2e1a6eff35d67ab182d8c00f296d
+    page_sha256: 5c991eaa084604fe8119dcb151c6a9ea97d58378a960c43600b6154d02bb167f
+    small_sha256: 15870cfbe6a2879115dc18da43631a41cc43e65ee869861cf03e57644ada5804
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 6d0ed546a56730e4dd569fb50c9cd75905d1e20f0a95a7a0317b0ba0a2c4998d
+    page_sha256: 795145642da76ced80dc1a92f5f05ad8addcf34be4f33a80a92590e41cbf96e5
+    small_sha256: 0da3a787c09086ea77599d9e0cf10a5a3bc1638266d5bf63fc516716d4fa7935
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: 0d028b3cc178a9a6040de51f2f75ba8715762c45e365fe9fd1fb5d74cdf65079
+    page_sha256: e23462f19fdf421014a9629ef72db3f24822ece1f4298b638fd0d5b5de20e8d4
+    small_sha256: 9040d0fcb9572f7e4001adedd98899d63ea8821b3cbad6108eec70e18a78baef
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: 22a1603c3c84a2d1541e73541465724511d1ff8b1243a31e461b3c491d404f23
+    page_sha256: 93297cf24fbbe179d9da65b3cdb5c73cbfb19848de675f5243c3711eb78476be
+    small_sha256: 4a6711338b5abe641038206c7738b33163e73f92f22786f22a9715c2f56aaf1f
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: aab3d446bf5062ed9d7f4e4b953c27d3e27b4385e52d439afe367cb868308c08
+    page_sha256: a4a7165f4f4144d364f858836b1ef246b1649afb59d1c5cd406c667aa3feee51
+    small_sha256: 32aa34512b5c90d829124b23bf5fea0ef652155c33aa974c8ad295180bc560c5
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: f7ec7a8ec44ba00c41e09adc9dbf1790ee19dcb8ea8e8a3bf479b4910fadf4d8
+    page_sha256: 08e81fc802e37e24465ba9cc5b79f018f7899d957f0dcdd46a5c92d634073032
+    small_sha256: b8c478cb6786bf9cdedf7946939ae43509976009f93d611de0b4bb7b4ad20f31
