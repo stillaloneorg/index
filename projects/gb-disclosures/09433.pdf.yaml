@@ -1,0 +1,19 @@
+file: 09433.pdf
+holder_url: https://assets.publishing.service.gov.uk/media/5bfd475ee5274a0fcce060cd/09433.pdf
+file_sha256: 01aa526f213f5295c73505ab744bba9c174b45d307a61b5aa92dd8f15ffb96c4
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: b7abf13e7a147c6a6e1931b1dbac8ca17d1c5f6e000f4b7332ce09f20f3ed920
+    page_sha256: a18a0b350f59229d799497119a9f1875a6d5bb64915c75aef137d5b3dba70f55
+    small_sha256: 0277c267218e65b46d0496281445894ed0b656a54955e921fcfb34fdbd6d1ecb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: e325bfe53f5488615369c33818e1d0da7f098da853369d10c6a0e9bf22aed6be
+    page_sha256: 83104dd821c3755e37bb59f484f49eaebe0eea5da508bc70e7fab8f8ada21a24
+    small_sha256: 36a0a17ad5e3edc65124acf7b50b3893359f32d213a94f6b0e7e1c0f3f7fc27c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: b708a597772ce453f63736650b104910151e41d154953a75a4c0bf939acc06a4
+    page_sha256: e540520b4f45dd132db9926596a46177a456058cf571ebca6183d12c1112786b
+    small_sha256: 9446a70e6deb00af7f3b2861af3e116bd02288cbf2671fea0d80e86a4187cc49
