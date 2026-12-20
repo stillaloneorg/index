@@ -1,5 +1,7 @@
-# CIA UFO records, Stargate files and disclosure history. 187 inventory
-# entries, 1128 counted pages.
+# CIA UFO records, topical Star Gate files and disclosure history.
+# Existing 187 files (1,128 pages) plus 155 additions (1,132 pages) give
+# 342 files and 2,260 gross pages. Hold 722 and publish 1,538, including
+# 85 with cleared text only. Net additions await duplicate reconciliation.
 # Sources: Individual record URLs are in inventories/us-cia-ufo.tsv.
 # https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf
 # The CIA Electronic Reading Room records come via Internet Archive. Retain RDP
@@ -30,6 +32,8 @@
 # Credit: Central Intelligence Agency, originating office or author, record
 # title, identifier, date and page. Credit copies via Internet Archive where
 # applicable. Transcription by Still Alone.
+# Round 3 (19/12, D3-Y17) includes 28 topical CIA and three topical NSA
+# Star Gate records. The program has its own project, us-cia-stargate (C36a).
 id: us-cia-ufo
 kind: collection
 title: "CIA UFO records, Stargate files and disclosure history"
@@ -37,8 +41,8 @@ holder: "Central Intelligence Agency"
 language: "en"
 translation: false
 unit: page
-unit_total: 1128
-holder_units: "147 CREST files, 28 case files, 11 Stargate releases and one CSI article"
+unit_total: 2260
+holder_units: "187 existing files (147 CREST files, 28 case files, 11 Star Gate releases and one CSI article) plus 155 gross additions including 31 topical Star Gate records (342 files gross, net increase provisional)"
 famous_cases: []
 state: draft
 gate:

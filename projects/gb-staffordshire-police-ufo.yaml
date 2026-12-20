@@ -1,0 +1,37 @@
+# Staffordshire Police, catalogue C0262. Four disclosure letters from
+# the force's FOI log, 2023 and 2025. Individual force URLs in inventory.
+# FOI 15043 and 17844 concern incident searches. FOI 21675 is a cost
+# refusal and 21741 refines 21732 to request incident summaries. No data
+# attachments included. The 11 pages include provisional counts for
+# FOI 15043 (two) and 21741 (three).
+# Staffordshire Police is a separate holder outside MoD decision C37a.
+# The four direct holder links require manual retrieval after HTTP 403.
+# Rights checked 2026-12-19 in the Copyright and Links sections
+# https://www.staffordshire.police.uk/hyg/terms-conditions/
+# The force allows links but requires express permission for reuse unless
+# it designates the material for general use or a legal exception applies.
+# No general republication grant identified in the four published replies.
+# Hold full text and scans of all four letters pending a specific licence
+# or permission. Publish references, links and factual summaries now.
+# On clearance publish the covered police text, retain redactions and
+# omit private request wording, personal contact data and third-party
+# contributions without their own basis. Check scan permission separately.
+# Credit: Staffordshire Police, Central Disclosure Unit, FOI number, reply
+# date, page and original URL. Include permission terms on republication.
+id: gb-staffordshire-police-ufo
+kind: collection
+title: Staffordshire Police FOI replies on UFO incident records (2023–2025)
+holder: Staffordshire Police
+language: en
+translation: false
+unit: page
+unit_total: 11
+holder_units: Four published FOI response letters
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
