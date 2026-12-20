@@ -34,10 +34,16 @@
 #
 # Hold private letters, press cuttings, third-party publications and images
 # without reuse rights, personal contact data and non-record mirror covers.
-# Apply the last uk-holds.csv row per file and page. Hold decision=hold
-# or personal=y. Publish the remainder. The 8,289 held pages comprise 8,288
-# local pages and the exhibited private letter from AIR 2/17318. This leaves
-# 40,596 pages in the draft publication count. Files 249–259 have no CSV rows.
+# Start with the last uk-holds.csv decision per page (hold or personal=y).
+# Override the foreign-only hold on DEFE 24/1948/1 p. 7 (Black Vault).
+# Credit Lt Col Charles I. Halt, USAF, 81st Combat Support Group, 13 Jan 1981,
+# for the official memorandum under 17 USC §§101 and 105(a).
+# Hold DEFE 24/1985/1 pp. 115–120, 127 and 129–130. On p. 128 publish
+# only the handwritten MoD note and link the scan. Hold DEFE 24/1987/1
+# pp. 52–68. Publish the covering minutes. Hold the AIR 2/17318 exhibit.
+# Hold 8,314 pages (8,287 local, 26 press and journal pages, one exhibit).
+# Publish 40,571 pages including one with cleared text only.
+# Files 249–259 have no CSV rows.
 # Check covers and exclusions at import. Only the historical public copies
 # of DEFE 24/3152 and 3154 are in scope. See plan.md for the reference ledger,
 # outstanding catalogue leads, review coverage and version checks.
