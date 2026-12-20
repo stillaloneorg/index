@@ -1,0 +1,23 @@
+file: final-tranche-of-UFO-files-released.pdf
+holder_url: https://cdn.nationalarchives.gov.uk/documents/final-tranche-of-UFO-files-released.pdf
+file_sha256: 9569d66cfc6b8a01e39432d21b0448e3b63112af75ff8ba8ee3086cfbd9fa547
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 27bf0a00d1af87c72c1a3db10211786409f4a2baaaf762819ef2f471f3b89f31
+    page_sha256: 021a7e99f12d70b141ee5aa070cf4f31942a7eb099cbc742c3b23e31ebc2004c
+    small_sha256: 22937601254d274a87c4dbe1f81059985460b2bb65345a896c4f230861868ca4
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: 241a8dfc9cd34f52eff86b9ee8c0fdb6037bcda0a5e52fcd83dc5534aa9d9bf2
+    page_sha256: 18f581078782f9c14c5323d1f8e1352ffae60c94fe00ad9bd21f1d6d80d7d72e
+    small_sha256: 9d63aef96adfdd57befb2fb46830d82f4a2366f2726f8adc97eb9042d04b5014
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: 9ba467a4254961be764f8cae21dde8b1127cf2d01ec25006c13280eff9c8d350
+    page_sha256: 4f7c4e808d0107519d0e3910ed9d67bca36d8a719625748bce515ff0c5cb1336
+    small_sha256: 869a75922e58781472fd39b5a820e6edf655cf977ff242290703bc08fb6edcf5
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 37e10b2194206438b0a3632f91152aadbba017cd0cf0e492ca66d07bc65df0b1
+    page_sha256: 92645ce586af5d5f72245b9245f73d2d40b7bc906e3347f1f2865af03dcc3970
+    small_sha256: 34bfd05d4388ac08e0400674e95bd53511041cbcc631c6901e9d602bb50a8ece
