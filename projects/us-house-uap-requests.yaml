@@ -1,0 +1,23 @@
+# House task force requests for UAP records. Added 21 Dec 2026 from the almanac-lead intake (plan item 8,
+# COLL research/intake-21-12: intake-map.tsv and new-projects.tsv).
+# Rights: US federal government work, public domain in the US under 17 USC 105 for official-duty content. Exclude third-party material.
+# Notes: 
+# Rights settled (government records); approval for cutting under Fred P16a
+# follows once lists land (index check: new projects start as draft).
+id: us-house-uap-requests
+kind: collection
+title: "House task force requests for UAP records"
+holder: "US House of Representatives Committee on Oversight and Government Reform, Task Force on the Declassification of Federal Secrets"
+language: en
+translation: false
+unit: page
+unit_total: 4
+holder_units: "1 file fetched from the holder's site"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
