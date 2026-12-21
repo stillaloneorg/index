@@ -1,0 +1,23 @@
+# House hearings and exhibits on UFOs and UAP. Added 21 Dec 2026 from the almanac-lead intake (plan item 8,
+# COLL research/intake-21-12: intake-map.tsv and new-projects.tsv).
+# Rights: US official-duty text is public domain in the US. Hold private testimony, photographs and other third-party inserts for review.
+# Notes: C0676. Includes hearing prints, staff material and separate submissions. Replace truncated CHRG-90hhrg97818 before ingest. Its pages are excluded.
+# Approved for cutting under Fred's P16a (21 Dec 2026: government records,
+# rights settled); opening stays a separate step.
+id: us-house-uap-hearings
+kind: collection
+title: "House hearings and exhibits on UFOs and UAP"
+holder: "US House of Representatives / GPO"
+language: en
+translation: false
+unit: page
+unit_total: 219
+holder_units: "5 files fetched from the holder's site"
+famous_cases: []
+state: approved
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

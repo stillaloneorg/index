@@ -1,0 +1,23 @@
+# Ministry of Defence records appraisal and the UFO desk. Added 21 Dec 2026 from the almanac-lead intake (plan item 8,
+# COLL research/intake-21-12: intake-map.tsv and new-projects.tsv).
+# Rights: Crown copyright under Open Government Licence v3.0. Exclude logos, personal data and third-party material.
+# Notes: See PDF p. 20.
+# Approved for cutting under Fred's P16a (21 Dec 2026: government records,
+# rights settled); opening stays a separate step.
+id: gb-mod-records-appraisal
+kind: collection
+title: "Ministry of Defence records appraisal and the UFO desk"
+holder: "UK Ministry of Defence"
+language: en
+translation: false
+unit: page
+unit_total: 45
+holder_units: "1 file fetched from the holder's site"
+famous_cases: []
+state: approved
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
