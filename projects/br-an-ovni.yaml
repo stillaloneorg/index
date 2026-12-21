@@ -13,6 +13,12 @@
 # separate grounds for publication. List unresolved pages as text: held too.
 # Release held pages only through a reviewed list change.
 # Credit: Arquivo Nacional, fundo BR DFANBSB ARX, with each dossier's code.
+# Reuse confirmed by the Arquivo Nacional (SR-DF reply of 21 Dec 2026, relayed
+# by FOIA): reuse under the AN's "termo de utilização" (Lei 9.610/98), crediting
+# the Arquivo Nacional, the SIAN code and a link to the SIAN record. Operação
+# Prato is fully in SIAN; the ARX list follows the SIAN description.
+# Opened to readers 21 Dec 2026 under Fred's P15a, after the loader's opening
+# check (--ready) passed on production.
 id: br-an-ovni
 kind: collection
 title: Fundo OVNI da Aeronáutica (Arquivo Nacional, Brazil)
@@ -23,7 +29,7 @@ unit: page
 unit_total: 3566
 holder_units: 904 digitised dossiers in SIAN
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}
