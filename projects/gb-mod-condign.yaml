@@ -1,0 +1,34 @@
+# Project Condign: Defence Intelligence (DI55) report "Unidentified Aerial
+# Phenomena in the UK Air Defence Region", December 2000, Executive Summary
+# and Volumes 1–3. Released by the Ministry of Defence under the Freedom of
+# Information Act on 15 May 2006 and published on the MoD website.
+# Source: the MoD's 2006 PDFs, 11 files, mirrored at
+# https://archive.org/details/condign-vol-2-1-258 (the MoD pages survive only
+# in the UK Government Web Archive, which refuses automated fetches).
+# Each inventory row names its archive.org file; SHA-256 of each copy kept
+# with the download on Barney (downloads/condign-ia/SHA256SUMS).
+# Rights: Crown copyright; MoD FOI release published by the department.
+# Fred decided on 21/12/2026 (P2a) to load it as a draft project; the
+# reuse grant is to be confirmed before opening:
+# https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+# https://www.gov.uk/government/publications/ministry-of-defence-copyright-and-merchandising-information-and-documents/ministry-of-defence-copyright-licensing-information
+# Preserve the release's redactions. Credit: Ministry of Defence © Crown
+# Copyright 2000; released under FOI 2006. Transcription by Still Alone.
+# Inventory: 11 files, 442 pages.
+id: gb-mod-condign
+kind: collection
+title: Project Condign UAP report (Defence Intelligence, 2000)
+holder: Ministry of Defence (UK)
+language: en
+translation: false
+unit: page
+unit_total: 442
+holder_units: Executive Summary and Volumes 1–3 as released in 11 PDFs, 2006
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
