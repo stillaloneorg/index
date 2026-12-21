@@ -1,0 +1,33 @@
+# Library and Archives Canada, National Research Council (Herzberg Institute
+# of Astrophysics) "non-meteoric sighting" reports, microfilm reel T-1741,
+# 1,760 images, catalogue C0108. Digitised by Canadiana (CRKN):
+# https://heritage.canadiana.ca/view/oocihm.lac_reel_t1741 (IIIF manifest
+# https://heritage.canadiana.ca/iiif/oocihm.lac_reel_t1741/manifest).
+# Holder files are COLL's lossless PDFs of 100 reel images each, in reel order;
+# cutting groups the pages into reports.
+# Rights: LAC's published terms allow non-commercial reproduction without fee
+# or permission when the copy credits title, author and source URL and is not
+# revised or translated. Hence translation: false. CRKN says LAC grants
+# republication; FOIA asked LAC Copyright Services (21 Dec 2026) to confirm
+# reels T-1741 to T-1744 and whether an English translation of French pages is
+# allowed. CRKN offered to ask LAC to digitise T-1742 to T-1744.
+# Hold personal contact data of witnesses where it appears.
+# Credit: Library and Archives Canada, National Research Council of Canada
+# fonds, reel T-1741, image number, via Canadiana.
+id: ca-lac-nrc-sightings
+kind: collection
+title: "National Research Council non-meteoric sighting reports (LAC reel T-1741)"
+holder: "Library and Archives Canada"
+language: en
+translation: false
+unit: page
+unit_total: 1760
+holder_units: "One microfilm reel, 1,760 images, digitised by Canadiana"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
