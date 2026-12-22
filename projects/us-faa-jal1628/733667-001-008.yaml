@@ -5,10 +5,9 @@ page_count: 20
 scan: shown
 text: publish
 pages:
-  - page: 1 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
-    sha256: 5e1f41496cd709acfb0c8cbfd3287d434c415c3b272b68f2eb0f691282a8fe24
-    page_sha256: 5823b5ca30596c674ff3ffb2ce70abc1a9155a974a6cce21c1515e09204a153c
-    small_sha256: 7e4bb4675d33e33e5f87c0724f2f9ee8dddfcef8d937a49a2143f6a7089ee5c0
+  - page: 1
+    scan: none
+    text: held
   - page: 2
     sha256: b4e5e7c787b9aa24f4ca1cf2a28867b9e6144490aae509f8d236cb71008bef8c
     page_sha256: d7205db90c0eeb0e9e4064a904017933fab07d1aee983d3f4736c0dd4e003b56

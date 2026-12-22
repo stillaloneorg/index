@@ -9,7 +9,6 @@ pages:
     sha256: 3e92ba4351dba5009ded0075ce92944c5ddc2c1e8265f8a7d0e846e0fe2b5af0
     page_sha256: 70f294f01a9af67d61c4554351bd6fb85fb973aa33d99ec81a7b1c4ab43bb2b0
     small_sha256: 71954790641b6f5495fb367b1903eeaf6dbc7b8f978a1d471a2a63a444d5ff55
-  - page: 2 # rendered by pdftoppm 26.11.0 at 300 dpi: image does not cover its page
-    sha256: a530c8d5b84bd089f252d3dda827cee527878b5d4da9500e3f3333ca12f558d7
-    page_sha256: 8f93d02d2a21c6d951efe35834af80586f23ff1fdb6a515d0c6131b81d490ecb
-    small_sha256: 87eaa0b6e13622a5e976e07eb10937a4e4efd4b0ccd55249d546650791c71cac
+  - page: 2
+    scan: none
+    text: held

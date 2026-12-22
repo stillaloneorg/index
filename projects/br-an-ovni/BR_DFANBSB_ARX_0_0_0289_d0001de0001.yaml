@@ -10,6 +10,5 @@ pages:
     page_sha256: bc5789d2fd1ee57a55ec6c05a49c651a648b22b822299667d94d468542e2621e
     small_sha256: fc832a00de155d90d37914af9d390c98b6a4d152e37ce4e2be56f8ab8be94b6b
   - page: 2
-    sha256: e62e8ca32d0c05c1eee4ba4d7ac286342242cddbb6a4ef0a8ab268b1b1bf0ad9
-    page_sha256: 1da09ad2103263c90d3319f26ef9d4ac26c66a816101416babac8fe4d580225b
-    small_sha256: 8d8005a64f5819196bc4b4a7f9fd8b696e6eb30cc6b2e446d4c93591fa79fa67
+    scan: none
+    text: held

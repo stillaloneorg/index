@@ -191,6 +191,7 @@ pages:
     scan: holder_link
   - page: 85
     scan: holder_link
+    text: held
   - page: 86
     scan: holder_link
   - page: 87 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
@@ -229,6 +230,7 @@ pages:
     scan: holder_link
   - page: 101
     scan: holder_link
+    text: held
   - page: 102
     scan: holder_link
   - page: 103

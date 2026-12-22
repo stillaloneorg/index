@@ -6,10 +6,8 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    sha256: b83f735be045018d6912c9ce334c04c47b9097498e1763d15107f3cf304a5e30
-    page_sha256: 1f9b994d78ff83eaa9581f8e5a99c30941f9e6460fd1ea85c8e42df48969bf5c
-    small_sha256: 3f5ae5956972f7d1ed8be05c63a5e18a8a8a85e7d551910994342cd297b56ecb
+    scan: none
+    text: held
   - page: 2
-    sha256: 1644dcd98b00d0f71a0b26c5910c0e047d8ff7749d99145bed19686dc0e741b2
-    page_sha256: f814f7fb90e9cc6eaa4189bd210e0b91cb28eb54eee664fceba836211f53d5b9
-    small_sha256: e4593e4571f17abcf52286ba4fd402324a969ce93f198982f30af9a72d0131ad
+    scan: none
+    text: held

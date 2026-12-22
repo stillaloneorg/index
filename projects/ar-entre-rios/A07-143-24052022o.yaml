@@ -20,10 +20,9 @@ pages:
   - page: 5
     text: held
     scan: none
-  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
-    sha256: 1c9067ed9125513625b9b93153a6e9d284c6608a1978087c6ea0ba3e80530e35
-    page_sha256: 27f35eb72ec5b637d28614b3d35bd1da2cbc89ef8b7bd99d03eef278afc8e4a8
-    small_sha256: ad0961d170e06d5077bea17516fdfbe958c4b84ee384eb1d2cea3ce663089ee0
+  - page: 6
+    scan: none
+    text: held
   - page: 7
     text: held
     scan: none

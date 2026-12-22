@@ -235,6 +235,7 @@ pages:
     scan: none
   - page: 77
     scan: holder_link
+    text: held
   - page: 78
     text: held
     scan: none
