@@ -181,8 +181,10 @@ pages:
     scan: none
   - page: 59
     scan: holder_link
+    text: held
   - page: 60
     scan: holder_link
+    text: held
   - page: 61
     text: held
     scan: none

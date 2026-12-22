@@ -161,6 +161,7 @@ pages:
     scan: holder_link
   - page: 68
     scan: holder_link
+    text: held
   - page: 69
     scan: holder_link
   - page: 70 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
@@ -175,8 +176,10 @@ pages:
     scan: holder_link
   - page: 73
     scan: holder_link
+    text: held
   - page: 74
     scan: holder_link
+    text: held
   - page: 75
     scan: holder_link
   - page: 76 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
@@ -209,6 +212,7 @@ pages:
     scan: holder_link
   - page: 86
     scan: holder_link
+    text: held
   - page: 87
     scan: holder_link
   - page: 88 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
@@ -399,6 +403,7 @@ pages:
     scan: holder_link
   - page: 156
     scan: holder_link
+    text: held
   - page: 157 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: 8287fe9116d83fa11e34189e3c4a431ebab89081de23610bc51fe7e59f6ced17
     page_sha256: 4d69f1c996cb97c4264ae92da3579bb38f9bec74aa2c417a56b7360a694b8cdc

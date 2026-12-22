@@ -171,14 +171,12 @@ pages:
   - page: 55
     text: held
     scan: none
-  - page: 56 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
-    sha256: 7ee45d55966edf2b255142999487ad8fd41d26797c06d45f9f8c3663dcf0d3f9
-    page_sha256: ea39101a30beceb0f20db63bd8dbc3b47c65577340dbd57eb7c6622a3654c08d
-    small_sha256: da4856c8b94d67ad2b473e03f9cce889ccbd1b564bba989460722a0be2365258
-  - page: 57 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
-    sha256: 1e6b8b20de92cc51311127630bda309a1c728911edcfe845da52f6a81e4d89b2
-    page_sha256: 2e09dba4de889fb6d6826b905c3d431b8b1a2d2c088c117ecfc859b30b872c8e
-    small_sha256: e123bbacf6a2ccffbde92f274eec6d8d2be83593619aa7a969deb54cae3e46a6
+  - page: 56
+    scan: none
+    text: held
+  - page: 57
+    scan: none
+    text: held
   - page: 58
     text: held
     scan: none

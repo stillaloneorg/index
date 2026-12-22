@@ -15,9 +15,8 @@ pages:
     text: held
     scan: none
   - page: 4
-    sha256: d60ab1de57b5e8c10e4050fc197c17173bdbe079cf546ecd4a3bd0a0d1889d0e
-    page_sha256: 276345d6f75367b71b132f9d831f1ef1751d2214fd7fdb8dda4721bf358a1030
-    small_sha256: d8e6262f1eeabec564be08e47f4717b98380c92cb0a8d1d1479537885a088449
+    scan: none
+    text: held
   - page: 5
     text: held
     scan: none
@@ -130,6 +129,5 @@ pages:
     text: held
     scan: none
   - page: 42
-    sha256: eec55977eb884b11b3a3e6527cc310968ce224314fc0871c721ba1068968168c
-    page_sha256: 42b8a520ba4c1cbaac28547ab4d543ddd553d9002a942b8dad4f98a5e944aede
-    small_sha256: 9792417a2ad6f209d99ead6b3ce60db34e655f222aabbe1393d2c98b1de5fdbf
+    scan: none
+    text: held
