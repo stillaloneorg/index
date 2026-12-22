@@ -51,38 +51,51 @@ pages:
     scan: none
   - page: 13
     scan: holder_link
+    text: held
   - page: 14
     scan: holder_link
+    text: held
   - page: 15
     scan: holder_link
+    text: held
   - page: 16
     scan: holder_link
+    text: held
   - page: 17
     scan: holder_link
+    text: held
   - page: 18
     sha256: ac55dd529ec1cc4d5d43fa45d96ae9790deebe540418ced50051c938368a950b
     page_sha256: e2bc5abbc0af7f31388631682b4d01b6ec2adf529605144091e9e3ee6f8525d8
     small_sha256: 8bd00ab4a77bc0a047623db0a1a76c23ea85486f700fb52c86a37f4ea0defd50
   - page: 19
     scan: holder_link
+    text: held
   - page: 20
     scan: holder_link
+    text: held
   - page: 21
     scan: holder_link
+    text: held
   - page: 22
     scan: holder_link
+    text: held
   - page: 23
     scan: holder_link
+    text: held
   - page: 24
     scan: holder_link
+    text: held
   - page: 25
     sha256: af43dc31ff4521d4c8765bfe4a91a964ca152939032ac8b65ccf1f6ab621d5d6
     page_sha256: f7ea38e61c480feb6ec9ddfb48174f27477d01ba07202a26fcc82093684e15bc
     small_sha256: 5ea64eeab4d279edad2c630d41c26aa298d8336bdb6398906c5f53a23f6a630d
   - page: 26
     scan: holder_link
+    text: held
   - page: 27
     scan: holder_link
+    text: held
   - page: 28
     text: held
     scan: none
@@ -100,16 +113,22 @@ pages:
     small_sha256: 93f377ad9f6f6f3744a1ad39ec924de557e71fc83495606df7c5bc2b40772904
   - page: 32
     scan: holder_link
+    text: held
   - page: 33
     scan: holder_link
+    text: held
   - page: 34
     scan: holder_link
+    text: held
   - page: 35
     scan: holder_link
+    text: held
   - page: 36
     scan: holder_link
+    text: held
   - page: 37
     scan: holder_link
+    text: held
   - page: 38
     sha256: ca747dbbcf95579fdbcbd2b420b7d56e90baf0d85e6a9be18ba43a80635cae0b
     page_sha256: 2394641c6a3ced7235f46170e27febbd943fab29c5beec2a178bc3b70984eeff
@@ -120,22 +139,29 @@ pages:
     small_sha256: 8b1cd0f5c0f779ca32f23199d34691c5cdf619d97048949dd1ca86eb3490fe69
   - page: 40
     scan: holder_link
+    text: held
   - page: 41
     scan: holder_link
+    text: held
   - page: 42
     scan: holder_link
+    text: held
   - page: 43
     scan: holder_link
+    text: held
   - page: 44
     sha256: 8d263c6f43ce29addc9e69cb7ea48ca81f838d588f5fddc3aa1037549eb7f446
     page_sha256: 06a4b8d234b5a3ab68ae1eea52397332443ec684c707017c811e5f4efc82ecca
     small_sha256: 75ba09d48b30fed8665c64cd6f7aab25dc3dd96bfa40d347d35cb619b627c85d
   - page: 45
     scan: holder_link
+    text: held
   - page: 46
     scan: holder_link
+    text: held
   - page: 47
     scan: holder_link
+    text: held
   - page: 48
     sha256: eac5e5879a838c0e99e79720b774e0bbca35128dcc12f5c2dd7b675f98ad9ac4
     page_sha256: b60b5a61eaab73699397b381bc3acfc61b3ee9c9718042a8b1e317f6374becc1
@@ -150,6 +176,7 @@ pages:
     small_sha256: be900c8037ed059fb8263c9cfbc7ec1e4581244ac94207d041508cbb724003c5
   - page: 51
     scan: holder_link
+    text: held
   - page: 52
     sha256: c6ca0842fb825827c0ad279824d62a446484537aad9f8f546d0cb375735cc598
     page_sha256: 85dc30909be78776003767e46670079213629680fa6886a0ca3e69de7d93b074
@@ -160,6 +187,7 @@ pages:
     small_sha256: a088e7c428971f31967bcdd9cd7af5402394436f5b55b63b6215b24453f1b435
   - page: 54
     scan: holder_link
+    text: held
   - page: 55
     sha256: 5a88ced019f14500229028ad0797b2b8ab8c44fbea42b02c4da32541732d8243
     page_sha256: cf2908cae2cf112366cba49f4a4a6143ed28b09e366c966deb37e47082da26ff
@@ -186,34 +214,43 @@ pages:
     small_sha256: d5f2082ed3f26fdac74c21abc83f6b700361eea1d844d8f2525f0eefdc7be68f
   - page: 61
     scan: holder_link
+    text: held
   - page: 62
     scan: holder_link
+    text: held
   - page: 63
     sha256: df02093186cab9f1ed62e5cc9aa7e3faa9c65ecf2604b0a7d033711c81d6c4a7
     page_sha256: dad9a391275ee227473d64a2fd29b5e86938552aaf95ea4829032d9a099077b4
     small_sha256: c18dfd5eb4ad6210183edb580ce54ae7af6730c50f936562845ade905f9a53f7
   - page: 64
     scan: holder_link
+    text: held
   - page: 65
     sha256: 90c33c0b46fca6ce3ab293842acead3dfba8b00c9784977e298de8fffba386fc
     page_sha256: d2e385ecf64f926dc81f4f2ccb99a5e9bc8e5bfc37c4e16314c28834ba380756
     small_sha256: 6d950a14828573e3c1636f78dda62fdf1d9472f20b1c7b9cab467fb63c9067e9
   - page: 66
     scan: holder_link
+    text: held
   - page: 67
     scan: holder_link
+    text: held
   - page: 68
     scan: holder_link
+    text: held
   - page: 69
     sha256: 1af0742c09c8c926e7afb0f08524f274bf86aa8b955514296c18dc35204000a7
     page_sha256: f61c90c059f9067767602462eeb224624b8b904d6db3af3e2edae42fba32ea2e
     small_sha256: 38fcba67b8a69e277058e93ed9befa27d52423439df3f904159204049d2b139d
   - page: 70
     scan: holder_link
+    text: held
   - page: 71
     scan: holder_link
+    text: held
   - page: 72
     scan: holder_link
+    text: held
   - page: 73
     sha256: abaa5fa90b22e2053165e9503cd8bdb618e291b165742b88855989483d3f5b24
     page_sha256: d2d71c029a674013d208307a61e230dc1aa16f1cea6f97693f786e7b0397231e
@@ -224,22 +261,29 @@ pages:
     small_sha256: 3cfa9fd0e373d8ff6ee2538a7e9d73be387ab01ae2976f3b1bc633d9c0bf39a4
   - page: 75
     scan: holder_link
+    text: held
   - page: 76
     scan: holder_link
+    text: held
   - page: 77
     scan: holder_link
+    text: held
   - page: 78
     scan: holder_link
+    text: held
   - page: 79
     scan: holder_link
+    text: held
   - page: 80
     scan: holder_link
+    text: held
   - page: 81
     sha256: 8a49565e7bb6588f8af37b532ba21967064f14cfc308647aae3b8e845bd2476a
     page_sha256: d5b6373f7be61743ad2e973ce4adbe27a02febe11489fa460961d91e66f0655d
     small_sha256: 4b671d76a15270452641c8347e3f2b18440e38ae2588c88949c0730571e15a89
   - page: 82
     scan: holder_link
+    text: held
   - page: 83
     sha256: d0c00907d2666c86570cc9d889dbfe9675647e4db9ecddfe1d69b7b9386be2b8
     page_sha256: fe61d6d0498d0d5e18dad003de803002bc66ce9e07f67fc76f90bf5f008a9722
@@ -282,24 +326,30 @@ pages:
     small_sha256: 73f49f6051cb5220c9fc9017ac34c9d29190bec3604a76f3d9bf249d8945fab3
   - page: 93
     scan: holder_link
+    text: held
   - page: 94
     scan: holder_link
+    text: held
   - page: 95
     scan: holder_link
+    text: held
   - page: 96
     scan: holder_link
+    text: held
   - page: 97
     sha256: 04071957bb518a22c07d01ff5bede854d310adbdb6de6a196dab8e03b5e9268c
     page_sha256: 6e18f7f01dc29d5df7e428d2f7c68060695b6ef72b6769d96a18c2560364a0d7
     small_sha256: fd20c2057d4f90982854579996c1e88d714fa7b4652e932fbe1a5007b3247766
   - page: 98
     scan: holder_link
+    text: held
   - page: 99
     sha256: 123c2a9d98da5ce6a17c87819864338d32c91469fc6d8f1546f1aad09f519160
     page_sha256: e348a6de9c1c03b0436466b508209b9c05acb0799b461771ecd62ea44de9b737
     small_sha256: aca602198e7e5d7a35024a85c87bdbec67343671e4ec4ae44fd8c23916671ed1
   - page: 100
     scan: holder_link
+    text: held
   - page: 101
     sha256: d8225e5743926b3929a496f59768a1c7a4c14367c27ea036ee13103ecb4524cc
     page_sha256: 88ec1d83adba2e846ab75a881898fec840a0e3ba36851bde26c67e17197e5eb3
@@ -337,9 +387,8 @@ pages:
     page_sha256: 8aba606bfd389a79c1059b6c42cd198959ade7fba529e59f3c70201880b1bad4
     small_sha256: 301cfc97b25ae3173098aa92534408ff5f0abd5cca9eb5da533465fbf5682a87
   - page: 110
-    sha256: b94559c942906aa22f52437a4c07f9fc092d10b20df6c99be9fb79f954dfd3d5
-    page_sha256: 4f7b9ba0632630de57dbaedb8f0f8bd7812163505a6af81843549707502bfa18
-    small_sha256: 14439b83ea3d328b6590669ba2e328062edfe9ae102a628c03dd51eeaeae8f6c
+    scan: none
+    text: held
   - page: 111
     sha256: 8ad2dbf193e9ac0752e082d9a89306e7258568216174cbb8d50be7c698b5eece
     page_sha256: bf7cd2cc328842f63ade609498449af26ad73a4199265fa8b162399ff98435f2
@@ -353,9 +402,8 @@ pages:
     page_sha256: 28389e8d9c8ab7e283c7f03c02a365558442cfff8084b2cc65fa9009f3012f5b
     small_sha256: 11c3b0bd324c4c637b9b0dc371de70429f74b64d408a47e76e07376d90923170
   - page: 114
-    sha256: d3e268ae0a1c4102648fff9c0dcb6c85fddedd3c89fbd99ac756a068db674f1e
-    page_sha256: 6e5942f36608031d5369f6df2f9e94fc796ffbf98d37ea01bf2b8e217dc1a8c8
-    small_sha256: ed2a679ec6d97951f0e0ce8a9fe020f4c0741bb7142097d44fc6dba2d8365824
+    scan: none
+    text: held
   - page: 115
     sha256: 2b5c81ae7031618e41a76d7d0bebc1e40bd98530a2e97b3a68c2d60dc42cf2cc
     page_sha256: 39f918d8ca08cefa8c6e794588dfaad55a0e048739f63e73f0f7259e1db50249
@@ -366,8 +414,10 @@ pages:
     small_sha256: 0391fa4fedd5a0f6c7464ff4adb43d196ea86bd55691718c76c9310cabc44099
   - page: 117
     scan: holder_link
+    text: held
   - page: 118
     scan: holder_link
+    text: held
   - page: 119
     sha256: e2bfb839b3a48e68c41427bf4a9e688eeca0aada3194e70884521534f4d123fe
     page_sha256: a537abc1d90847f1bf310f80893525291a56307ebbf92dd160bdf41cdb1323f9
@@ -394,6 +444,7 @@ pages:
     small_sha256: a27b036bf00a7db09c60967d33f3a006d0ec915af3514404e93bc75862065433
   - page: 125
     scan: holder_link
+    text: held
   - page: 126
     text: held
     scan: none

@@ -11,6 +11,7 @@ pages:
     small_sha256: 0337e5b96b7985497d58a7a3cafbe6f83e39fb008228dc8806534903ff57dc62
   - page: 2
     scan: holder_link
+    text: held
   - page: 3
     text: held
     scan: none
@@ -19,7 +20,10 @@ pages:
     scan: none
   - page: 5
     scan: holder_link
+    text: held
   - page: 6
     scan: holder_link
+    text: held
   - page: 7
     scan: holder_link
+    text: held

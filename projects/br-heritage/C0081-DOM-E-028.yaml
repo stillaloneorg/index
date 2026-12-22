@@ -8,10 +8,9 @@ pages:
   - page: 1
     text: held
     scan: none
-  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
-    sha256: 81b2d73a5c6c67dd19d24141b3ada2d86ced245e054c76ff9e668c6d07184954
-    page_sha256: 3ab4f3e8d8d79371dfe8884faf25d0a36c905faa51ab50dc84aca77523e44459
-    small_sha256: 74c452edd5dc8a5a4823c000c5806509609eda616d9517590c0d892f8dd52c98
+  - page: 2
+    scan: none
+    text: held
   - page: 3
     text: held
     scan: none
