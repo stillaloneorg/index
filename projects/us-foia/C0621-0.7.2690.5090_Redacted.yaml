@@ -19,8 +19,10 @@ pages:
     small_sha256: 722993cadf7059893153a6c27a410765b6de3be05b31893292d6f95afafd0649
   - page: 4
     scan: holder_link
+    text: held
   - page: 5
     scan: holder_link
+    text: held
   - page: 6
     sha256: e4feee97ca33681009d8567566de42185b34ad186258a055c78a1e64749742b4
     page_sha256: 61aed90334a2e1472ce83919f52f4eda8b06c68145b865fa6c710d0ecc1279c0

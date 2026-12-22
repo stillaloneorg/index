@@ -11,13 +11,17 @@ pages:
     small_sha256: c3f72c645c969284bdfa5db555bc04228652a6e1fc49ecd232756d559ba0278c
   - page: 2
     scan: holder_link
+    text: held
   - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: 7602f9079aa00ca5d5d6ba1b863024910d43e301bdde6c5eec85eb9681fa88c0
     page_sha256: 5b3faa87a8be21f524ba8ecdcbc9f8c3485da24f3dd4902a66097380b1c6800c
     small_sha256: e4c487c4bf400c598765f5cb5ae1ab2fb2626337332453d1a839dda123f961da
   - page: 4
     scan: holder_link
+    text: held
   - page: 5
     scan: holder_link
+    text: held
   - page: 6
     scan: holder_link
+    text: held

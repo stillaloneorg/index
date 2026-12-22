@@ -13,6 +13,7 @@ pages:
     scan: none
   - page: 3
     scan: holder_link
+    text: held
   - page: 4
     text: held
     scan: none

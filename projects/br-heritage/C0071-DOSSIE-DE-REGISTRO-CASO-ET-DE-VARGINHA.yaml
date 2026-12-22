@@ -7,6 +7,7 @@ text: publish
 pages:
   - page: 1
     scan: holder_link
+    text: held
   - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: 585459613d0f07dbaa9458fd86d7fd13c7aee3cc248ecc90542439f9b5dab814
     page_sha256: eae149978d1cdc8b998b265df321463d254912a1b5f4f072b57f47e8ab68c862
@@ -137,12 +138,16 @@ pages:
     scan: none
   - page: 43
     scan: holder_link
+    text: held
   - page: 44
     scan: holder_link
+    text: held
   - page: 45
     scan: holder_link
+    text: held
   - page: 46
     scan: holder_link
+    text: held
   - page: 47
     text: held
     scan: none
@@ -161,18 +166,22 @@ pages:
     scan: none
   - page: 52
     scan: holder_link
+    text: held
   - page: 53
     scan: holder_link
+    text: held
   - page: 54
     text: held
     scan: none
   - page: 55
     scan: holder_link
+    text: held
   - page: 56
     text: held
     scan: none
   - page: 57
     scan: holder_link
+    text: held
   - page: 58
     text: held
     scan: none
@@ -187,12 +196,16 @@ pages:
     scan: none
   - page: 62
     scan: holder_link
+    text: held
   - page: 63
     scan: holder_link
+    text: held
   - page: 64
     scan: holder_link
+    text: held
   - page: 65
     scan: holder_link
+    text: held
   - page: 66
     text: held
     scan: none
@@ -237,18 +250,25 @@ pages:
     scan: none
   - page: 80
     scan: holder_link
+    text: held
   - page: 81
     scan: holder_link
+    text: held
   - page: 82
     scan: holder_link
+    text: held
   - page: 83
     scan: holder_link
+    text: held
   - page: 84
     scan: holder_link
+    text: held
   - page: 85
     scan: holder_link
+    text: held
   - page: 86
     scan: holder_link
+    text: held
   - page: 87
     text: held
     scan: none
@@ -265,6 +285,7 @@ pages:
     scan: none
   - page: 91
     scan: holder_link
+    text: held
   - page: 92
     text: held
     scan: none
@@ -273,27 +294,37 @@ pages:
     scan: none
   - page: 94
     scan: holder_link
+    text: held
   - page: 95
     scan: holder_link
+    text: held
   - page: 96
     scan: holder_link
+    text: held
   - page: 97
     scan: holder_link
+    text: held
   - page: 98
     scan: holder_link
+    text: held
   - page: 99
     scan: holder_link
+    text: held
   - page: 100
     scan: holder_link
+    text: held
   - page: 101
     text: held
     scan: none
   - page: 102
     scan: holder_link
+    text: held
   - page: 103
     scan: holder_link
+    text: held
   - page: 104
     scan: holder_link
+    text: held
   - page: 105 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: ff5809655e4b9bd01ca1ac5fcd035a77180d0545784c3f0d63fba05fa3eea025
     page_sha256: 0e27fb9a4bb1344d7214889478249f1b70ba9d97756218c1029ae5bde3be3d57
@@ -304,54 +335,76 @@ pages:
     small_sha256: c207bf4d8eca53d286617d0fe5476fbc623d5bfbe39c50ad21a1a47134afda38
   - page: 107
     scan: holder_link
+    text: held
   - page: 108
     scan: holder_link
+    text: held
   - page: 109
     scan: holder_link
+    text: held
   - page: 110
     scan: holder_link
+    text: held
   - page: 111
     scan: holder_link
+    text: held
   - page: 112
     scan: holder_link
+    text: held
   - page: 113
     text: held
     scan: none
   - page: 114
     scan: holder_link
+    text: held
   - page: 115
     scan: holder_link
+    text: held
   - page: 116
     scan: holder_link
+    text: held
   - page: 117
     scan: holder_link
+    text: held
   - page: 118
     scan: holder_link
+    text: held
   - page: 119
     scan: holder_link
+    text: held
   - page: 120
     scan: holder_link
+    text: held
   - page: 121
     scan: holder_link
+    text: held
   - page: 122
     scan: holder_link
+    text: held
   - page: 123
     scan: holder_link
+    text: held
   - page: 124
     scan: holder_link
+    text: held
   - page: 125
     scan: holder_link
+    text: held
   - page: 126
     scan: holder_link
+    text: held
   - page: 127
     scan: holder_link
+    text: held
   - page: 128
     scan: holder_link
+    text: held
   - page: 129
     text: held
     scan: none
   - page: 130
     scan: holder_link
+    text: held
   - page: 131
     text: held
     scan: none
@@ -360,21 +413,28 @@ pages:
     scan: none
   - page: 133
     scan: holder_link
+    text: held
   - page: 134
     scan: holder_link
+    text: held
   - page: 135
     scan: holder_link
+    text: held
   - page: 136
     scan: holder_link
+    text: held
   - page: 137
     scan: holder_link
+    text: held
   - page: 138
     scan: holder_link
+    text: held
   - page: 139
     text: held
     scan: none
   - page: 140
     scan: holder_link
+    text: held
   - page: 141
     text: held
     scan: none
@@ -386,6 +446,7 @@ pages:
     scan: none
   - page: 144
     scan: holder_link
+    text: held
   - page: 145
     text: held
     scan: none
@@ -394,86 +455,124 @@ pages:
     scan: none
   - page: 147
     scan: holder_link
+    text: held
   - page: 148
     scan: holder_link
+    text: held
   - page: 149
     scan: holder_link
+    text: held
   - page: 150
     scan: holder_link
+    text: held
   - page: 151
     scan: holder_link
+    text: held
   - page: 152
     scan: holder_link
+    text: held
   - page: 153
     scan: holder_link
+    text: held
   - page: 154
     scan: holder_link
+    text: held
   - page: 155
     scan: holder_link
+    text: held
   - page: 156
     scan: holder_link
+    text: held
   - page: 157
     scan: holder_link
+    text: held
   - page: 158
     scan: holder_link
+    text: held
   - page: 159
     scan: holder_link
+    text: held
   - page: 160
     scan: holder_link
+    text: held
   - page: 161
     scan: holder_link
+    text: held
   - page: 162
     scan: holder_link
+    text: held
   - page: 163
     scan: holder_link
+    text: held
   - page: 164
     scan: holder_link
+    text: held
   - page: 165
     scan: holder_link
+    text: held
   - page: 166
     scan: holder_link
+    text: held
   - page: 167
     scan: holder_link
+    text: held
   - page: 168
     scan: holder_link
+    text: held
   - page: 169
     scan: holder_link
+    text: held
   - page: 170
     scan: holder_link
+    text: held
   - page: 171
     text: held
     scan: none
   - page: 172
     scan: holder_link
+    text: held
   - page: 173
     scan: holder_link
+    text: held
   - page: 174
     scan: holder_link
+    text: held
   - page: 175
     scan: holder_link
+    text: held
   - page: 176
     scan: holder_link
+    text: held
   - page: 177
     scan: holder_link
+    text: held
   - page: 178
     scan: holder_link
+    text: held
   - page: 179
     text: held
     scan: none
   - page: 180
     scan: holder_link
+    text: held
   - page: 181
     scan: holder_link
+    text: held
   - page: 182
     scan: holder_link
+    text: held
   - page: 183
     scan: holder_link
+    text: held
   - page: 184
     scan: holder_link
+    text: held
   - page: 185
     scan: holder_link
+    text: held
   - page: 186
     scan: holder_link
+    text: held
   - page: 187
     text: held
     scan: none
@@ -491,33 +590,46 @@ pages:
     scan: none
   - page: 192
     scan: holder_link
+    text: held
   - page: 193
     scan: holder_link
+    text: held
   - page: 194
     scan: holder_link
+    text: held
   - page: 195
     scan: holder_link
+    text: held
   - page: 196
     scan: holder_link
+    text: held
   - page: 197
     scan: holder_link
+    text: held
   - page: 198
     text: held
     scan: none
   - page: 199
     scan: holder_link
+    text: held
   - page: 200
     scan: holder_link
+    text: held
   - page: 201
     scan: holder_link
+    text: held
   - page: 202
     scan: holder_link
+    text: held
   - page: 203
     scan: holder_link
+    text: held
   - page: 204
     scan: holder_link
+    text: held
   - page: 205
     scan: holder_link
+    text: held
   - page: 206
     text: held
     scan: none
@@ -526,6 +638,7 @@ pages:
     scan: none
   - page: 208
     scan: holder_link
+    text: held
   - page: 209
     text: held
     scan: none
@@ -599,6 +712,7 @@ pages:
     small_sha256: f0f05cadda6914c51de5fd7370817a92d81fb3f5cce0f5e7988ecd32ba7879c4
   - page: 231
     scan: holder_link
+    text: held
   - page: 232
     text: held
     scan: none
@@ -607,6 +721,7 @@ pages:
     scan: none
   - page: 234
     scan: holder_link
+    text: held
   - page: 235 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: 4095e5a80ff8fc6bc3f6ef581301804ff4a46ee1c1af38f8f630d1a2e30c2bdb
     page_sha256: a4ce5232e14ce69094c28327ce002cbaeb258cc54b225243dd82f26b8a9fc4df
@@ -886,42 +1001,61 @@ pages:
     scan: none
   - page: 322
     scan: holder_link
+    text: held
   - page: 323
     scan: holder_link
+    text: held
   - page: 324
     scan: holder_link
+    text: held
   - page: 325
     scan: holder_link
+    text: held
   - page: 326
     scan: holder_link
+    text: held
   - page: 327
     scan: holder_link
+    text: held
   - page: 328
     scan: holder_link
+    text: held
   - page: 329
     scan: holder_link
+    text: held
   - page: 330
     scan: holder_link
+    text: held
   - page: 331
     scan: holder_link
+    text: held
   - page: 332
     scan: holder_link
+    text: held
   - page: 333
     scan: holder_link
+    text: held
   - page: 334
     scan: holder_link
+    text: held
   - page: 335
     scan: holder_link
+    text: held
   - page: 336
     scan: holder_link
+    text: held
   - page: 337
     scan: holder_link
+    text: held
   - page: 338
     scan: holder_link
+    text: held
   - page: 339
     scan: holder_link
+    text: held
   - page: 340
     scan: holder_link
+    text: held
   - page: 341
     text: held
     scan: none
@@ -939,15 +1073,19 @@ pages:
     scan: none
   - page: 346
     scan: holder_link
+    text: held
   - page: 347
     text: held
     scan: none
   - page: 348
     scan: holder_link
+    text: held
   - page: 349
     scan: holder_link
+    text: held
   - page: 350
     scan: holder_link
+    text: held
   - page: 351
     text: held
     scan: none
@@ -962,8 +1100,10 @@ pages:
     scan: none
   - page: 355
     scan: holder_link
+    text: held
   - page: 356
     scan: holder_link
+    text: held
   - page: 357
     text: held
     scan: none
@@ -972,8 +1112,10 @@ pages:
     scan: none
   - page: 359
     scan: holder_link
+    text: held
   - page: 360
     scan: holder_link
+    text: held
   - page: 361
     text: held
     scan: none
@@ -982,6 +1124,7 @@ pages:
     scan: none
   - page: 363
     scan: holder_link
+    text: held
   - page: 364
     text: held
     scan: none

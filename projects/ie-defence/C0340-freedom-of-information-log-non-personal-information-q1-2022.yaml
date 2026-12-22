@@ -28,6 +28,7 @@ pages:
     scan: none
   - page: 8
     scan: holder_link
+    text: held
   - page: 9
     text: held
     scan: none

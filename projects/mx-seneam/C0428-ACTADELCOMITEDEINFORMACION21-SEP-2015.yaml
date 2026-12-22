@@ -14,8 +14,10 @@ pages:
     scan: none
   - page: 3
     scan: holder_link
+    text: held
   - page: 4
     scan: holder_link
+    text: held
   - page: 5
     sha256: 7e99c27991a6e1fa6c31908bedc18cef342e60126c8856a82549a514bc7d4af3
     page_sha256: ff1b1589dccca7451387099862624cb810f12cb1c3dcdd468e3d3b1b4941c983

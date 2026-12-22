@@ -7,6 +7,7 @@ text: publish
 pages:
   - page: 1
     scan: holder_link
+    text: held
   - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: a3067cc6cb1f1406456cd6de6bee5fbf18f1e3d84b8069d842c15a356db6498e
     page_sha256: 2c4ecd372212d9ea92b16da026fa7a07b7d31cc81efa24f0cde2d38690ebbeb6
@@ -17,12 +18,14 @@ pages:
     small_sha256: 88ff7f586bdcf3ea26019a31a14dcd017296da9ffc4088570b77e541ad400d2f
   - page: 4
     scan: holder_link
+    text: held
   - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: f3d16592287202443505ff20877f105f3cafc42b60ad416af00574b21474953e
     page_sha256: d0d10accb2ff77436d34765442ebe9fbb34ce15b565591ef57b9bfed2b975adc
     small_sha256: 76e64ab3dad536c5111b65658d6b70cdf2f3357d3dab22021f69873e386fcd54
   - page: 6
     scan: holder_link
+    text: held
   - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: image with a soft mask
     sha256: 4e67235013beb34c8cec43b7947eda5eb56456fff8b1576a5919c619977a7381
     page_sha256: d0eb2cdac5dc698e4e9a564faeef9ad8d2d5142babb86b21e98e9eb48bd51273
@@ -33,3 +36,4 @@ pages:
     small_sha256: 11313a38fd2be1d4af8caf658b45a556626d7203a6637e8bde8a6ef749423da6
   - page: 9
     scan: holder_link
+    text: held

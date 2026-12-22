@@ -14,10 +14,9 @@ pages:
   - page: 3
     text: held
     scan: none
-  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
-    sha256: 96454f2e72cb73a4781717949ee507ee6f80a004ad59658c90ae1e26056e0888
-    page_sha256: cb7c18cd847ae2a470016abf09d9c0f112fd02c09a221d14276f27c27e152884
-    small_sha256: 2b063d7b8656dafc989b209df18a100cb3605fcb4c88e2cfb609d2e1b8577f48
+  - page: 4
+    scan: none
+    text: held
   - page: 5
     text: held
     scan: none

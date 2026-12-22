@@ -22,15 +22,20 @@ pages:
     small_sha256: 6f556bb482874de9aa36da29fc46fbfb05261a270d5895edb50a809c03dcba35
   - page: 5
     scan: holder_link
+    text: held
   - page: 6
     scan: holder_link
+    text: held
   - page: 7
     scan: holder_link
+    text: held
   - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
     sha256: 9e70ed1c420043c15e984867d977f9fa63aa617688ddd09faefbaa589f30a7b9
     page_sha256: 57fe073571d4dd8a60508b7268f0e0d13fca7436a8f831241c44194c0e4c0ab2
     small_sha256: ddea044ace688d186b98387107ef4a9c2a1493db9b9b7cd0849b17f192b5263a
   - page: 9
     scan: holder_link
+    text: held
   - page: 10
     scan: holder_link
+    text: held

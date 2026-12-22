@@ -361,6 +361,7 @@ pages:
     scan: none
   - page: 119
     scan: holder_link
+    text: held
   - page: 120
     text: held
     scan: none

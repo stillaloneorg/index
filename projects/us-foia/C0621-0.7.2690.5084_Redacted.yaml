@@ -19,6 +19,7 @@ pages:
     small_sha256: 996214ec5bee480b665b4632d5b71b12e593df46eded46ed2f501ac180fe015e
   - page: 4
     scan: holder_link
+    text: held
   - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: 600ea18617ab393f408a6e2bd47698ec526c5c02344ef110220ba29c178a13cc
     page_sha256: 09a93ae14e686f032f4b4cd293fc8749d62f8c7c5cc4264bf5a97a83229a43d5

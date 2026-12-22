@@ -13,9 +13,8 @@ pages:
     text: held
     scan: none
   - page: 3
-    sha256: c90786fc98be6588f42b5408ec7633bcfc09bd6f237319ae0c34245a629f7ffc
-    page_sha256: 53204d3b45fb3f0dc1414f238dc2fbaa623a67dcac27752623c9518910ae0a05
-    small_sha256: d054d3fdef2b5abdc3a050fb508210c610ce84657aedf5bb0c47ace500da523d
+    scan: none
+    text: held
   - page: 4
     text: held
     scan: none

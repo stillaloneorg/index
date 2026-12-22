@@ -40,7 +40,6 @@ pages:
   - page: 10
     text: held
     scan: none
-  - page: 11 # rendered by pdftoppm 26.06.0 at 300 dpi: image does not cover its page
-    sha256: 000ff9d220c697e38673fac02c7b0e1ffab7aad1cfcc2dc74bd9b432c595cd11
-    page_sha256: 5d9260ac766c3aced75b488c19d8701b45e42d2ad5069a5b205b4ce6dbeb5cff
-    small_sha256: 771cd8ab4da08a72ef5a30f0f35fcac6dfd70c9c350ff392321f9a212e39cca1
+  - page: 11
+    scan: none
+    text: held

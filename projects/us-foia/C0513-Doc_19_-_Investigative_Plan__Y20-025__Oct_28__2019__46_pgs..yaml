@@ -53,24 +53,32 @@ pages:
     small_sha256: 5918c323deaf12c0ed346e5b4adfb0a61f83f1668da8902a4cc7f35999fd81b0
   - page: 13
     scan: holder_link
+    text: held
   - page: 14
     scan: holder_link
+    text: held
   - page: 15
     scan: holder_link
+    text: held
   - page: 16
     scan: holder_link
+    text: held
   - page: 17
     scan: holder_link
+    text: held
   - page: 18
     scan: holder_link
+    text: held
   - page: 19 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
     sha256: 3fb3381f930c14e60ea5018bdc847a569e93f79f2d473ba7a009f729dc37af1a
     page_sha256: dd030d015ddbc924c93a6915ff481be4a5dff312d9a6fc7146f9a4ab1bc3db4d
     small_sha256: a85d0a9252c2f36b49f5fa780d1216c04f86cd8a6d56f771f083231c6229016a
   - page: 20
     scan: holder_link
+    text: held
   - page: 21
     scan: holder_link
+    text: held
   - page: 22
     text: held
     scan: none
@@ -85,6 +93,7 @@ pages:
     scan: none
   - page: 26
     scan: holder_link
+    text: held
   - page: 27 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
     sha256: f4306283b9a5bd0b83601c96cbb85a260cbc3374294a9b4edb8232e0529a8850
     page_sha256: c0943671313c7eaaec9a6462420d85c6a368fb6a8c157d79deb71d19084f2f0c
@@ -95,14 +104,17 @@ pages:
     small_sha256: 01cfc3f7d35d3e95138bdf002f5daf44cc5b1a9e94d5968aa1244f1b7dab716f
   - page: 29
     scan: holder_link
+    text: held
   - page: 30
     scan: holder_link
+    text: held
   - page: 31 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
     sha256: ead51a722b0be8df9f8e84940660a851d0dd909cd030fed9935a031c36c713e0
     page_sha256: c88bdc835097e61872ba1ebcffc42ece8573d61cff6de1462048f25792e5cfe4
     small_sha256: 799b728146c669bd5cf107c498f9bd6e65f08d878786c43fc1a6c7e7065bed24
   - page: 32
     scan: holder_link
+    text: held
   - page: 33
     text: held
     scan: none
@@ -126,12 +138,16 @@ pages:
     scan: none
   - page: 40
     scan: holder_link
+    text: held
   - page: 41
     scan: holder_link
+    text: held
   - page: 42
     scan: holder_link
+    text: held
   - page: 43
     scan: holder_link
+    text: held
   - page: 44 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
     sha256: 15a096b954ba7e9a4d538bc1248445cf96298f9d8b351fc85653093eaedf2a07
     page_sha256: f41f913594afa4910f83086a055d651dd7f589c2ab57436b8466fdf771e8024f
