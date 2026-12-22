@@ -7,6 +7,7 @@ text: publish
 pages:
   - page: 1
     scan: holder_link
+    text: held
   - page: 2
     scan: holder_link
     text: held
@@ -36,6 +37,7 @@ pages:
     small_sha256: 2aeab28020c3ef73ad094039503a0277c4b30bd4ac0237fbb5705c42a0fe385f
   - page: 13
     scan: holder_link
+    text: held
   - page: 14
     scan: holder_link
   - page: 15

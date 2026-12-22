@@ -9,10 +9,9 @@ pages:
     sha256: 271511674734a193e8ffdcf8d86c7f52eebd39c6fed4408b0dacec123d80c943
     page_sha256: db06333f1f0a553f6d6566a73a5cc0578b4b7848601af150133172c0222762fc
     small_sha256: fb5d91f12672f32707977e78b310b9a8094968e266fd8529354f56eefb25ea5c
-  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
-    sha256: 735e5d5bf0751a8877e15bf73b49d03c2b73e3ff8d6545b64741aec7215ba7b5
-    page_sha256: ad568b6999860eb359c9202e6a69f70ef3505ba663ed06e46658858bd707f976
-    small_sha256: 8bbfd38d2caed0dea94d1dd0c1541c579ea26fea07ecef1fad72b3c35ef8c2ca
+  - page: 2
+    scan: none
+    text: held
   - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
     sha256: 8d530aa3fb45d8d0ace48c1af72a5c7f96dde383527aa28b8205631fb616371a
     page_sha256: edbc9506644cb9a67cc04781d656f975d5f25ccebbe063190645c1bbb2cac8f2
@@ -29,14 +28,12 @@ pages:
     sha256: 9ffebb65b7565c3d4d48654b417fb15ef2882ccd06855aabfe6ab3fdb3b0eac2
     page_sha256: e1a3890ce23bbb93f6ba03c40edd1fe84dc45868c8616af2f96e4d757c5dc866
     small_sha256: 45c7b98d000f68dd9d7c80d1cd5c4fb165afcccc552838ffdc9ec56b5f1fe7a4
-  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
-    sha256: 9a83fdbd64cad8c2ec0265af488a53c856ffa1f8e487539a090627c281c00c88
-    page_sha256: 434c718d9f68fdc3f7007d9e09c9a027179238258e00e5ecee5022f140e3685f
-    small_sha256: 9dc7524fe8b1a1ab1e2a595d316380b99d8529aa379b738999c5ff1dcb778e22
-  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
-    sha256: e9386a41a3242ab5036e844dd8948a24a29e0251dfcaf06f29d6705a1e1d454b
-    page_sha256: a9db860cb578772bef89a276a55a7b72c8a652dd2471320e6e81411eebee4e76
-    small_sha256: f4a846edda80eaf0f4d5837de824836bda1c06ab0a122d8f0516e6c3a1601ee8
+  - page: 7
+    scan: none
+    text: held
+  - page: 8
+    scan: none
+    text: held
   - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
     sha256: c965bbc5e654344fa486f1dd37a87c9db403ea63218057cad5688007387d65a4
     page_sha256: 2821b1033c2a55f56a983a8e558fed4e4a5446f6f8da669a5b4d5f740dd46cc2

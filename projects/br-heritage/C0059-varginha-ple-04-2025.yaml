@@ -126,13 +126,11 @@ pages:
     text: held
     scan: none
   - page: 40
-    sha256: f9a9ee50e63c2549d1d61fc6c96ba1e196aebdb24f96c3ba6c695902ad52108e
-    page_sha256: 82ccc5987c7d9848d7c1ac1565c5d76d7bbf454112ccee6627e93e6fc49880a3
-    small_sha256: 8519471bd2fad7f00efd65497f75c1621f783b999e82296f3ab39ed5eafdfc02
+    scan: none
+    text: held
   - page: 41
-    sha256: 22b5c0d12e6af8f86dc18bd9bfec5be604d0f05f147f32c587d6369ef2d36863
-    page_sha256: 7d814fed4d80796de4e269a2e32db352c1e8ffa7426d3ce737ad5f7a7b9312fe
-    small_sha256: a1d84dc9a64409ab5cceb9d7d1b0d8777018612c23f3578e2b9dc472aa5a7ead
+    scan: none
+    text: held
   - page: 42
     sha256: 350928476d89f9448481dc75b7aa84011972db3a12f9d2646b07a01239eed1f2
     page_sha256: 9536dc2b265651a57b3f9fd20e3841a903c9e6487a119b82c2eff329bebaf598

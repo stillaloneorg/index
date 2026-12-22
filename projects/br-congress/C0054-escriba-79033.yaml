@@ -32,10 +32,9 @@ pages:
   - page: 7
     scan: none
     text: held
-  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
-    sha256: a4e27c8d10ccb3d01891e0859d86925e63d0ccd802d88ed117e43311817973df
-    page_sha256: d24bc91f8000b5a425ddec5c94d92bd6ae7637d7f1b218f63c09124744598f6a
-    small_sha256: 0a87e4ae838140841bd40c93688dcdd2992ecdf740c2b371b8323a8598221dbf
+  - page: 8
+    scan: none
+    text: held
   - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: 6d2cc9f04b4aa13fd0e9236c7f1bf1d5c36c12ff8ae240ea730b419d34deed7b
     page_sha256: e1ef528148c6f37df04f4a8ec50bbe5938b48f5d5f11033c26e7bda9ab8b66e1
