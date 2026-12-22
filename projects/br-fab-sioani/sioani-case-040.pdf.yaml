@@ -1,0 +1,15 @@
+file: sioani-case-040.pdf
+holder_url: https://fenomenum.com.br/documentos/brasil/sioani/Caso%20SIOANI%20040.pdf
+file_sha256: 36f9fda6ce717306bcdc5ebb550e868dddc3b08b6056d33d9310d4fb7a554de0
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: extra visible drawing
+    sha256: fce73a2885ae2a9d8a40eb05eab484fb39a7cd0298c0472841fd8e1bcafbadaa
+    page_sha256: 5ed796bcaa31d8d7db589821afb4328834c70a384b17824c5c221c47dcedf1f7
+    small_sha256: 9a0792c05cd5cac5ea5eb49047259d665a58cce4210546103d2a3b6bd6aece82
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: a7c23037bf0f5b2141edd7b1e984a808268f34184d3129ff8693c726eaf6ccc2
+    page_sha256: 719589f770e4d8d94d676ba1c70e199fec3d76639d8e854348d996a44f3e2a47
+    small_sha256: b6915b3826d315a6490122c3ea9f3564e883d3a87722faa847cda960612eea62

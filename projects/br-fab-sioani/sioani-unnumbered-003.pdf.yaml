@@ -1,0 +1,23 @@
+file: sioani-unnumbered-003.pdf
+holder_url: https://fenomenum.com.br/documentos/brasil/sioani/Caso%20SIOANI%20Sem%20numero%20003.pdf
+file_sha256: 222035b2c2a683886c7ad21541e7525fe0d31e48dbf63c712abfcb1e7c652f91
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: extra visible drawing
+    sha256: eb9b254753f8d2a665ef12de1a86ed4d6357d0ccc0ae301f8ce298bd59301174
+    page_sha256: 80c6714821be2f89344e2b8e6b953a57ae97e1e858b3485317ea6a53fba81c63
+    small_sha256: 2c092e179efe9e4bed2f39a9e66ddbec2d2bb4c84c481f0ef71ace26d76a0aab
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 419b68c5b3b784ec7e8f6a4390e9c3d7a2e7bbf569fadfa52ee5dfd3bb9a4d33
+    page_sha256: e1f6e3c57b989797e1df9a1b7fb8b4574b55af9859e54a00e288ffbdddbd3a6f
+    small_sha256: d94cd303b23479377b6a32f6be5a0eb4a5809bf5c9821614dc09a49431232482
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 775b8b21485917e937a2672e6d71e2803297e8b61bc2f2c3c8f90718314b55e9
+    page_sha256: 594716d3853a8524440727a5b323e30e3c36999643da07b4dab93de9aee03bfa
+    small_sha256: 673947d52cbd8933d8fadce083913a069ba0004746c9a3169afc508332f1e09e
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 3639ecc581ba58e0910653010fae00901c0f1a990a697c7c3184d5aca1650bda
+    page_sha256: ddbb9a66c8ad65bfd34b9c523d45ded7dc3ad65a08a89a1d498d29489e90b513
+    small_sha256: 943bdbdd0ba618f325cf641f6becbc986c21ddc39dd8e4c5ffa53bcd7ec254b0
