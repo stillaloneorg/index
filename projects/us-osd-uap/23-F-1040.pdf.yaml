@@ -1,0 +1,20 @@
+file: 23-F-1040.pdf
+holder_url: https://documents2.theblackvault.com/documents/osd/23-F-1040.pdf
+file_sha256: e5529a1d8adb7f65bc94c07445d6098fb180451f9a078a18a8aa1ac6fe8c74a0
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: 05a6eafae6ab4a58600f0b42b4655309873437ff21d570365ff8e4f445395e9b
+    page_sha256: 5697d0ec2431cf52634f533f62fbbfceef394fe487a26c75c0942842da80fe1f
+    small_sha256: 70922d7dd800846bb7d002efeca777adbf7c7de4e0329ba12f4d0137bffac1cc
+  - page: 3
+    sha256: 62c9ec7680b0eb2752f9c339704b212e95031f2a08d58cb3126a1704494c156e
+    page_sha256: f666853bdce57736b311eb7d5c9213a1781a365b56b99a85c527202db3154589
+    small_sha256: 80be02963881810c7a03b2e0aaa184a84e9332e43dc4a9a6d65a78ade15dbf20
+  - page: 4
+    text: held
+    scan: none
