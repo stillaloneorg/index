@@ -1,0 +1,23 @@
+file: UAP-Request-Letter-FINAL.pdf
+holder_url: https://oversight.house.gov/wp-content/uploads/2026/03/UAP-Request-Letter-FINAL.pdf
+file_sha256: 556f9b0567b16acfef66048b64b68df616d6e9f38710af17f8cc7cab89d4c0ec
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: c9249045c3170c58952f2c135ffa856830d015c818b0c9b14ed4f43b68e6543c
+    page_sha256: 473b295b3411a367b61900f56525e8c5b76f6177bf9ad3e1a93c84b37c0eee49
+    small_sha256: 66b5efb930b14f0f76442ae740da2d25f16296bbd49107b5fa3cf2181ef34e7b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 332ae2054b204994e75f9f5f171fa08cea778b4c6f322894f9deb9e7ac4d6b1d
+    page_sha256: 4f801bee97d48fb2af94a406887eb1f030771093d9d51492d1a7e5a5865c0009
+    small_sha256: e49cc6a0924dd383909dad52bf2ff8dc20be27a43f2543f46fd3f3a14a769a96
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 232db74f76e43f7559d5004b9eab1ceb9f3b4afd5551461b2e44d7f4d31965dc
+    page_sha256: 53d43c0a755bf71fe8d20bd6460da2f58504808e3e0495b9424bfe92306fae85
+    small_sha256: 3c91b42541a9c6e317ce953300e41becbb58c14bd947002975242e7aa9a6cadd
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: 6e4363b569c00d2c14de6fe2bf1b406908a2aa522c23e6433269c4572fdc0a8a
+    page_sha256: 0e568bd4e51f491ca583d3c6bd4f2aabdee571287ef4c1aa68d0cf23e85250a3
+    small_sha256: 4658152089a9c7e500ded4f630427cb5bda1f8bcb4110c5d8bd0653360d66cf4
