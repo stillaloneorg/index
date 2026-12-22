@@ -1,0 +1,53 @@
+# Army Air Forces and Air Force sighting reports and messages, 1947–1954. 9
+# inventory entries, 41 counted pages.
+# Sources: Individual record URLs are in inventories/us-usaf-sighting-reports.tsv.
+# All copies come from Project 1947.
+# https://www.project1947.com/fig/
+# https://www.project1947.com/47cats/
+# Contents: Fifteenth Air Force memorandum on Manitou Springs, 2 July 1947. Japan
+# radar reports, August–October 1947, and an Air Defense Command digest of them.
+# Holloman AFB memorandum, 13 September 1950. OSI spot report on Los Alamos, 29 July
+# 1950. Kimpo report 52-139, June 1952. Langley and Norfolk teletype, 26 July 1952.
+# Ladd AFB CIRVIS message, 10 December 1952. 25th Air Division report IR-3-54 on
+# radar returns off Washington State, 22 June 1954.
+# Compare before ingest: the Holloman, Kimpo, Langley and Los Alamos files bear
+# Project Grudge or Blue Book marks and may repeat pages of us-bluebook or
+# us-nara-osi-ufo. They were not found under a matching title. The Ladd message
+# concerns the case in us-bluebook NAID 28951902, but is a different copy, with Army
+# distribution. The text of IR-3-54 is quoted in the FBI Seattle file in
+# us-nara-uap-items, pp. 31–33. Keep the masks
+# on the pilots' names.
+# The Air Defense Command file is a three-page extract with a later note in the margin.
+# Hold these pages.
+# 1947-05-19_US_CO_Manitou_Springs, p. 1: home addresses of three civilian witnesses.
+# af208890_1950, p. 4: a civilian witness's home address, left unmasked by the agency.
+# JAPAN-RADAR, pp. 11–12: report signed by a Philco company representative.
+# Section 105 does not by itself cover contractor work.
+# JAPAN-RADAR pp. 6–8 are held for airmen's service numbers. On p. 6 of the Kimpo file the
+# observer's statement is by a Royal Australian Air Force flight sergeant, taken
+# into the US report. Credit him as its author.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are in the public domain under 17 USC §§101 and 105(a). Release alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Credit: US Army Air Forces or US Air Force, originating unit, report number, date
+# and page. Copy via Project 1947. Transcription by Still Alone.
+# Inventory totals — 9 files, 41 pages, 7 held, 34 publish.
+id: us-usaf-sighting-reports
+kind: collection
+title: "Air Force sighting reports and messages, 1947–1954"
+holder: "Department of the Air Force"
+language: "en"
+translation: false
+unit: page
+unit_total: 41
+holder_units: "Nine reports, memoranda and messages from Air Force units"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

@@ -1,0 +1,37 @@
+# FBI Vault, "Roswell UFO" (C0524). 1 inventory entry, 1 counted page, none held.
+# Sources: Individual record URLs are in inventories/us-fbi-roswell.tsv.
+# https://vault.fbi.gov/Roswell%20UFO/Roswell%20UFO%20Part%2001%20(Final)/at_download/file
+# The Vault refuses scripted access (403), so the inventory uses the Internet
+# Archive capture of the same PDF, dated 2 February 2025.
+# Teletype from FBI Dallas to the Director and Cincinnati, 8 July 1947, on an
+# object reported recovered near Roswell. File stamp 62-83894, recorded 22 July 1947.
+# Another copy of this teletype is in us-pursue, 65_HS1-834228961_62-HQ-83894
+# Section 1, about PDF p. 70 (found by text search, not compared by eye). Link
+# the two records. Do not fill this copy's redactions from the other one.
+# us-fbi-vault names C0524 as a separate release that stays out of that project.
+# Rights: In the US, works by federal officers and employees produced on duty are
+# in the public domain under 17 USC §§101 and 105(a).
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# FBI site terms say its information "may be distributed or copied".
+# https://web.archive.org/web/20260605105132/https://www.fbi.gov/privacy-policy
+# Preserve the FBI's redactions and their exemption marks.
+# Credit: Federal Bureau of Investigation, FBI Vault, Roswell UFO. Copy via
+# Internet Archive. Transcription by Still Alone.
+id: us-fbi-roswell
+kind: collection
+title: "FBI teletype on the Roswell disc, July 1947"
+holder: "Federal Bureau of Investigation"
+language: "en"
+translation: false
+unit: page
+unit_total: 1
+holder_units: "One FBI Vault PDF of one page"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

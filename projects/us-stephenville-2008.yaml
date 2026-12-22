@@ -1,0 +1,57 @@
+# Stephenville lights, Texas, 8 January 2008: FAA response, FAA radar returns
+# and the Dyess AFB tower log. 42 inventory entries, 53 counted units (13 PDF
+# pages and 40 data files counted as one unit each).
+# Sources: Individual record URLs are in inventories/us-stephenville-2008.tsv.
+# https://www.theblackvault.com/documentarchive/ufo-case-stephenville-texas-january-08-2008/
+# The Black Vault received these records and hosts them. No FAA or Air Force
+# copy was found.
+# FAA FOIA 2009-003019, 26 March 2009, has a letter, internal emails of January
+# 2008, the Brownwood military airspace schedule and two pages of FAA order JO
+# 7400.8P. The letter says a CD-ROM of data from the Fort Worth Air Route
+# Traffic Control Center came with it, and the mirror page lists the 40 text
+# files as the contents of that CD.
+# Each text file is a tab-separated table of radar returns for one site and one
+# half hour, from 22:00 to 02:00 UTC on 8 and 9 January 2008 (16:00 to 20:00
+# local time). Sites: FTW Fort Worth, QAZ Azle, QOO Anson, QYS Rogers and RSG
+# Rock Springs. Columns: site, date, time, message type, range, azimuth,
+# altitude code (MC), beacon code (M3), latitude, longitude and RL. RL is not
+# explained in the files. The files run from 20,000 to 74,000 lines, about 1.73
+# million in all. Offer them as data downloads, not as transcribed pages. The
+# FAA readme on the CD warns that the recording computer's own clock could be
+# several minutes off, while the radar messages carry their own time stamps.
+# The Dyess log (AF IMT 3616 and position logs) covers 12:00 UTC on 8 January to
+# 07:00 UTC on 9 January. It records B-1 emergencies and no UFO report. Say so
+# in the description. One position log on p. 4 is dated 08 Jan 07 by hand. Keep
+# the date as written.
+# Do not state that any radar return is the object that witnesses reported.
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold the mirror banner, p. 1 of each PDF. Hold FAAStephenville.pdf p. 4, which
+# carries a private inquirer's message and email address. Pages 2, 3
+# and 5 show office telephone numbers of FAA staff on duty, released by the
+# agency. Preserve redactions.
+# Credit: Federal Aviation Administration, FOIA 2009-003019, record or file
+# name, date and page; for the tower log, Department of the Air Force, Dyess Air
+# Force Base. Copies via The Black Vault. Transcription by Still Alone.
+# Inventory totals — 42 files, 53 units, 3 held, 50 publish.
+id: us-stephenville-2008
+kind: collection
+title: "Stephenville lights, Texas, 2008: FAA response, radar data and Dyess tower log"
+holder: "Federal Aviation Administration, Department of the Air Force"
+language: "en"
+translation: false
+unit: page
+unit_total: 53
+holder_units: "One FAA response, 40 half-hour radar data files and one Air Force tower log"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

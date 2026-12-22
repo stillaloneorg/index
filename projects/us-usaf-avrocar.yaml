@@ -1,0 +1,44 @@
+# Avrocar (VZ-9AV) flight test plan, 15 July 1959. 1 inventory entry, 15 counted
+# pages.
+# Sources: https://documents.theblackvault.com/documents/ufos/AFD-070114-004.pdf
+# https://www.theblackvault.com/documentarchive/avrocar/
+# AFD-070114-004 looks like an Air Force website number, from the same series as
+# AFD-070114-006 in us-usaf-silver-bug. The National Museum of the US Air Force
+# site refuses scripted access (HTTP 403, 22 December 2026) and no archived copy
+# was found at the addresses tried.
+# The plan assigns ground, development, evaluation, wind tunnel and flight tests
+# among Avro, the Air Force Flight Test Center, Wright Air Development Center
+# and NASA. It concerns an identified aircraft, not a sighting. Appendix I,
+# listed in the contents, is absent from this copy. Say so in the description.
+# The document names no author. It assigns Avro its duties as the contractor and
+# gives Air Force offices the authority to approve and submit test plans, so Air
+# Force authorship is inferred (moderate confidence).
+# Rights: In the US, ordinary works by federal officers and employees produced
+# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
+# exceptions, authorship and separate rights in enclosures. Disclosure alone
+# grants no rights in third-party works.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# Hold the mirror banner, p. 1. No Avro notice, drawing or photograph was seen
+# on pp. 2–15. Compare us-nara-avro1794, where reports written by Avro are held.
+# Credit: Department of the Air Force, Avrocar (VZ-9AV) Flight Test Plan, 15
+# July 1959, AFD-070114-004, page. Copy via The Black Vault. Transcription by
+# Still Alone.
+# Inventory totals — 1 file, 15 pages, 1 held, 14 publish.
+id: us-usaf-avrocar
+kind: collection
+title: "Avrocar (VZ-9AV) flight test plan, 1959"
+holder: "Department of the Air Force"
+language: "en"
+translation: false
+unit: page
+unit_total: 15
+holder_units: "One typed test plan in one PDF"
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
