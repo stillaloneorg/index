@@ -1,0 +1,13 @@
+file: 001-F-1984-04226-C09000001.pdf
+holder_url: https://foia.state.gov/DOCUMENTS/FOIA_Micro_July2024_7/F-1984-04226/DOC_0C09000001/C09000001.pdf
+file_sha256: 8c4874d75e92d2f06cffe7c03a0ca1ec976c25065c2a63537bd16b2cbcdcc382
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 44af52a84016b7945606bfcf10b3c7a661639aa1e1cd4e3bf7279aea09ed3f3a
+    page_sha256: bcdcd15dfff2a6c570887c3f91081520e459b0ffb27854bac9139d5ce190f7e8
+    small_sha256: 21d6af39f21e1cfd79468ecf9b7c562e1aee08a7f92e2990550ff84988e5acff
