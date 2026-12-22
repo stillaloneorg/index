@@ -33,6 +33,7 @@ pages:
     small_sha256: 79f3472fc987c0afb96e4ef2e7f25f71a89b480aca5311caabc4c4fdb4c6a0c7
   - page: 13
     scan: holder_link
+    text: held
   - page: 14 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: e7f32a549486eba7a1f2dc078ae87319162e0bcdfc30e21429a30f679c50af82
     page_sha256: 1ab1d9875591239b8bcb44a77e348539b6b86e3ef5b6fe9095e35986161a0311

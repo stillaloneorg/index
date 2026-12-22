@@ -22,18 +22,15 @@ pages:
     sha256: 03ec4f9ded351f62ecf4acc3431f36855fad6b5a7f70a96c4597ca24177fff96
     page_sha256: 13c2ad7fb2f6dcec86a310484cb51924bde4d962436f71b969dced1a5164bc47
     small_sha256: 8cc4f1c0a7fe129aa36fa2e9f8a739ba2010eb07c611c3b936d1bae288afb80c
-  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: extra visible drawing
-    sha256: 2daa062952f489b4ebe96ea02a65bf4ceea9e80ca0ade34920217de6c6fe963c
-    page_sha256: 094fd6b9c8736ecb0ad74b8a17d8818b7e8bfce676557fe67cc011ddfd376077
-    small_sha256: e21a23bf02ab015e2de97d639da501f0cf0e0074a151c363c27a1b23f14bba55
-  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: extra visible drawing
-    sha256: 0daed0ca2b83d4ed0de7d6f3fc105f38a3860c11df828828cd68bb4afbcd848e
-    page_sha256: 65ef62b70a05ea6ac023391cedfb94c33b7f9928f58ef8a58fb60dc994eb0831
-    small_sha256: 8f37e4e5434c4c9fd7075e5a60d673b5fd21d1c6ce1e985742092167a167b460
-  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: extra visible drawing
-    sha256: d04927c67c6d55a92b666d55664288a41b4dd8643f7dd6b3d8b12665e3316575
-    page_sha256: 0b6a636e53d460b852f4f29829d5a75ea1b74581b16d4d21f9c40efe3b149dcf
-    small_sha256: ee5fb7b166b0a093443b718b7cc3754dfb03fbb23d12bff642e03280323f0ce1
+  - page: 6
+    scan: none
+    text: held
+  - page: 7
+    scan: none
+    text: held
+  - page: 8
+    scan: none
+    text: held
   - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: extra visible drawing
     sha256: cb3d14cf6320862415f7acf7c72b3022a51466573c0e9b11ef3697fdbd980263
     page_sha256: 14757648835cfae95efb01948c36fb7329f78fdf3d2376fddcc590eb6410f866
@@ -95,7 +92,6 @@ pages:
   - page: 24
     scan: none
     text: held
-  - page: 25 # rendered by pdftoppm 26.06.0 at 300 dpi: extra visible drawing
-    sha256: da4174d6b978c3420e53123bc9a4b76df09e715694e8ff029d90bef84a00ac3d
-    page_sha256: 46bfd9aeb7f90b201b9fd0d3179edc065d95a313d5a7908cd9319a69681c50a6
-    small_sha256: 5289a87def6150ffaf88de174b1934366a01bbaecdc7d53cb61deacbed28d692
+  - page: 25
+    scan: none
+    text: held

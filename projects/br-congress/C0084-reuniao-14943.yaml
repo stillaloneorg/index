@@ -50,10 +50,9 @@ pages:
   - page: 15
     text: held
     scan: none
-  - page: 16 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
-    sha256: a4535f04fc806556d8d82705c7192d6b0607b1322812eae465bac594c3e9df07
-    page_sha256: 3a8c4735861217effd9c4c614c345421e03f9ba2e97fe2c78bc5d0ac373e06f1
-    small_sha256: 36c0c4dab1bd8bdd532b1a57b7697807ec0e6f7cc2b222c929698571dcf50c15
+  - page: 16
+    scan: none
+    text: held
   - page: 17
     text: held
     scan: none
