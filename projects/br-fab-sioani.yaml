@@ -19,6 +19,8 @@
 # Credit: Força Aérea Brasileira, SIOANI, case or unnumbered file, date
 # and sheet, copy via Fenomenum. Cite the archive code wherever matched.
 # Row 1 p. 1: suppress private fields and retain the form. Keep the illustration holds, including rows 5 and 8. Route exact Fenomenum matches to ARX 8–57 in br-an-ovni once, retaining the better source and provenance for each.
+# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: br-fab-sioani
 kind: collection
 title: "Brazilian Air Force SIOANI case files (1968–1969)"
@@ -29,7 +31,7 @@ unit: page
 unit_total: 1324
 holder_units: "69 numbered cases and 10 unnumbered files via Fenomenum"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}

@@ -28,6 +28,8 @@
 # record title, identifier, date and page. Credit copies via The Black Vault
 # where applicable. Transcription by Still Alone.
 # Remove requester information on p. 1 of rows 1–6. Preserve the 23-F-1040 referral on p. 3 and the p. 1 linked selection.
+# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: us-osd-uap
 kind: collection
 title: "Pentagon public affairs, UAP briefing cards and the NASA referral"
@@ -38,7 +40,7 @@ unit: page
 unit_total: 1446
 holder_units: "Six public affairs packages and the OUSD(I&S) referral release"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}

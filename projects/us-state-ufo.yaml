@@ -27,6 +27,8 @@
 # Credit: United States Department of State, originating office or author,
 # record title, identifier, date and page. Transcription by Still Alone.
 # Row 143, F-1989-00841/C09000004: Separate the State routing sheet on 1 from the UN meeting records including A/SPC/32/PV.35 and the summary record on 39. Apply the [UN official-record policy](https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf) to eligible UN material and display only the UFO agenda passages.
+# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: us-state-ufo
 kind: collection
 title: "State Department UFO cables and microfilm case files"
@@ -37,7 +39,7 @@ unit: page
 unit_total: 456
 holder_units: "20 FOIADocs cables and 132 PDFs in five FOIA Micro cases"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}

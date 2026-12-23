@@ -4,6 +4,8 @@
 # Notes: C0676. Includes hearing prints, staff material and separate submissions. Replace truncated CHRG-90hhrg97818 before ingest. Its pages are excluded.
 # Rights settled (government records); approval for cutting under Fred P16a
 # follows once lists land (index check: new projects start as draft).
+# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: us-house-uap-hearings
 kind: collection
 title: "House hearings and exhibits on UFOs and UAP"
@@ -14,7 +16,7 @@ unit: page
 unit_total: 219
 holder_units: "5 files fetched from the holder's site"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}
