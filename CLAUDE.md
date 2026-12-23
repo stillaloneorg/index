@@ -7,7 +7,7 @@
 - @fredestante approves every proposal and personally merges changes to `main`.
 - Agents never merge here, with one exception: pull requests that only add new page lists to a collection (`draft`, `approved`, `open` or `paused`) are merged with `merge-lists` (`scripts/merge-lists.ts` in `stillaloneorg/site`), run by an agent on Fred's Mac under his own GitHub sign-in, after the check passes. Only Fred merges a project file, and changes to existing lists stay merged by hand.
 - Every change to `main` goes through a pull request. Never force-push to `main`.
-- Follow these merge rules while private. GitHub's free plan may not enforce them on private repositories. Enable the rules in settings when the repository becomes public.
+- GitHub's ruleset "Protect main" enforces the pull request and refuses force pushes. An outside contributor's workflow runs only after @fredestante approves it.
 
 ## Where things live
 
@@ -43,4 +43,4 @@ Propose the change and obtain approval from @fredestante before implementation. 
 
 ## State
 
-Private and being set up. Nothing has been published. A pull request check validates changes to the project registry. This repository has no application or deployment.
+Public. No document is published yet. A pull request check validates changes to the project registry. This repository has no application or deployment.
