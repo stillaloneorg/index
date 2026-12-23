@@ -24,6 +24,11 @@
 # other departments' files, are held until Fred widens the rule.
 # Credit: National Archives of Australia, with each file's series, control
 # symbol and barcode.
+# On 20 December 2026 Fred decided to publish the whole collection as the National
+# Archives released it (R6). The 1,407 pages held before that, and the files not yet
+# loaded, follow as they are loaded.
+# Opened to readers 23 Dec 2026 (Fred, P15a), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: au-naa-ufo
 kind: collection
 title: UFO files (National Archives of Australia)
@@ -34,7 +39,7 @@ unit: page
 unit_total: 10781
 holder_units: 80 digitised files in RecordSearch
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}
