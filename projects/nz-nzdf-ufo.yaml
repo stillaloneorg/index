@@ -1,0 +1,35 @@
+# The Royal New Zealand Air Force investigated lights and radar sightings off
+# the east coast of the South Island in December 1978. The cover describes
+# interviews, a 1978–1981 file and declassification in December 2010. The
+# restriction to 2051 concerns the original.
+# Source mirror returned HTTP 403. The supplied cover is the basis here.
+# https://www.ufoscans.com/raw/New%20Zealand%20UFO/
+# AIR-1080-6-897-Volume-1-1978-1981_text.pdf
+#
+# Rights: New Zealand's Copyright Act 1994, section 26, protects Crown works.
+# The Intellectual Property Office advises getting the issuing agency's
+# authority to copy them. A licence for this release was not found.
+# https://www.iponz.govt.nz/get-ip/copyright/crown-copyright/
+# No separate private work could be identified from the cover. Hold any
+# unlicensed private works or press reprints found in the volume.
+# Publish as released. Remove on request.
+# Credit: New Zealand Defence Force, AIR 1080/6/897, vol. 1, PDF page.
+# Inventory totals — 1 file, 206 pages, 0 held, 206 publish.
+id: nz-nzdf-ufo
+kind: collection
+title: Kaikōura lights, Air Force interviews and radar sightings (1978–1981)
+holder: Archives New Zealand / New Zealand Defence Force
+language: en
+translation: false
+unit: page
+unit_total: 206
+holder_units: One public release copy of AIR 1080/6/897, volume 1
+famous_cases:
+  - Kaikōura lights
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

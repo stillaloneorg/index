@@ -1,0 +1,36 @@
+# Reports of unmanned aircraft sightings from pilots, the public and law
+# enforcement. The supplied quarters cover October 2019 to December 2021 and
+# July 2023 to September 2026. The reports do not establish what was seen.
+# https://www.faa.gov/uas/resources/public_records/uas_sightings_report
+# The workbooks have no fixed pagination. The page total excludes them. Publish
+# all 22 workbooks and leave the page counts blank in the inventory.
+#
+# Rights: Under 17 USC 101 and 105(a), US copyright does not protect work
+# federal employees prepare as part of their official duties.
+# https://www.law.cornell.edu/uscode/text/17/101
+# https://www.law.cornell.edu/uscode/text/17/105
+# This covers FAA staff entries. It grants no rights in outside authors'
+# accounts. A licence for such accounts was not found.
+# No separate private work confirmed. Check authorship of first-person text in
+# FY2020 Q1, especially cells D94, D100 and D245.
+# Publish as released. Remove on request.
+# Credit: Federal Aviation Administration, Reported UAS Sightings, quarter and
+# row.
+# Inventory totals — 22 files, 0 pages, 0 held, 0 publish.
+id: us-faa-uas-sightings
+kind: collection
+title: FAA reports of drone sightings near airports, selected quarters (2019–2026)
+holder: Federal Aviation Administration
+language: en
+translation: false
+unit: page
+unit_total: 0
+holder_units: 22 quarterly Excel workbooks, one worksheet each
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0

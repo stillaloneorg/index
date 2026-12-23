@@ -1,0 +1,36 @@
+# The January 2023 Japanese and English editions of issue 51 cover the
+# institute in Iino. The 1 August district bulletin reports the release of the
+# annual analysis on 24 June. Translate the Japanese files only.
+# https://www.city.fukushima.fukushima.jp/material/files/group/3/
+# vol51english.pdf, yumetsusinno51.pdf and td202308-iino.pdf
+#
+# Rights: Japan's Copyright Act, article 32, allows fair quotation to the
+# extent justified. Paragraph 2 allows explanatory reprints of certain public
+# information in publications unless prohibited.
+# https://www.cric.or.jp/db/domestic/doc/Copyright_Act_Effective_20260521.pdf
+# Fukushima requires prior consent for reuse. A licence for full republication
+# was not found.
+# https://www.city.fukushima.fukushima.jp/soshiki/2/1001/6/445.html
+# No separate privately authored text identified. Check contributed photographs
+# separately.
+# Publish as released. Remove on request.
+# Credit: Fukushima City, issue 51 and Iino district bulletin, language, date
+# and PDF page.
+# Inventory totals — 3 files, 9 pages, 0 held, 9 publish.
+id: jp-fukushima-ufo
+kind: collection
+title: Fukushima City bulletins on Iino and its UFO research institute (2023)
+holder: Fukushima City, Public Relations Division and Iino branch
+language: ja
+translation: true
+unit: page
+unit_total: 9
+holder_units: Two Japanese bulletins and one English edition
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
