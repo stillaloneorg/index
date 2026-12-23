@@ -2,7 +2,7 @@
 
 This is the catalogue and project registry for stillalone.org. It connects entries about cases, people, places and dates to identifiable passages in the archive.
 
-The repository is private and being set up. Nothing has been published.
+The site reads its projects, collections and page lists from here every minute. No document is published yet.
 
 ## Project files
 
