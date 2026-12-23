@@ -9,12 +9,15 @@
 # with the download on Barney (downloads/condign-ia/SHA256SUMS).
 # Rights: Crown copyright; MoD FOI release published by the department.
 # Fred decided on 21/12/2026 (P2a) to load it as a draft project; the
-# reuse grant is to be confirmed before opening:
+# MoD's Crown copyright records are published under the Open Government
+# Licence, with credit:
 # https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 # https://www.gov.uk/government/publications/ministry-of-defence-copyright-and-merchandising-information-and-documents/ministry-of-defence-copyright-licensing-information
 # Preserve the release's redactions. Credit: Ministry of Defence © Crown
 # Copyright 2000; released under FOI 2006. Transcription by Still Alone.
 # Inventory: 11 files, 442 pages.
+# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: gb-mod-condign
 kind: collection
 title: Project Condign UAP report (Defence Intelligence, 2000)
@@ -25,7 +28,7 @@ unit: page
 unit_total: 442
 holder_units: Executive Summary and Volumes 1–3 as released in 11 PDFs, 2006
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}

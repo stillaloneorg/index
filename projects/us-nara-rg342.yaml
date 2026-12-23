@@ -38,6 +38,8 @@
 # where established, series and item NAIDs and frame number. Transcription by
 # Still Alone.
 # For [23129262-0425-004](https://catalog.archives.gov/id/333334717), show 2–14 as report correspondence with routing versos, excluding the generic cover. In the 95-sheet [community relations folder](https://catalog.archives.gov/id/47323287) select UFO correspondence and directly related enclosures only. Read repeated 342-B member names once by exact name, size and CRC.
+# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: us-nara-rg342
 kind: collection
 title: "Air Force UFO policy, public affairs, missile records and photographs (RG 342)"
@@ -48,7 +50,7 @@ unit: page
 unit_total: 277
 holder_units: "Five textual series and 70 image pairs from 342-B"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}

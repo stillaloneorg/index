@@ -1,8 +1,9 @@
 # Presidential Unsealing and Reporting System for UAP Encounters (PURSUE),
-# releases 01-08 (catalogue C0511, https://www.war.gov/UFO/). The US
-# Department of War released the tranches from May to November 2026. The
-# PDF inventory counts 338 files and 13,248 pages. Standalone images and
-# audiovisual files get no page list in this draft.
+# releases 01-09 (catalogue C0511, https://www.war.gov/UFO/). The US
+# Department of War released the tranches from May to December 2026. The
+# PDF inventory counts 338 files and 13,248 pages for releases 01-08, and
+# release 09 (11 December 2026) adds 78 files and 1,496 pages. Standalone
+# images and audiovisual files get no page list.
 # Rights (fact sheet settled 2026-11-29): records made by federal staff in
 # their official duties are works of the US Government, with no copyright
 # under 17 U.S.C. 105. The holder permits copying unless otherwise specified.
@@ -22,19 +23,19 @@
 # Source: the 338 PDFs were downloaded per file from the Internet Archive
 # item on 2026-12-11; page counts were measured from them with pdfinfo and
 # agree with the item's per-file page derivatives, and the download's
-# manifest records each file's SHA-256. unit_total counts all 13,248 pages,
+# manifest records each file's SHA-256. unit_total counts all 14,744 pages,
 # the 392 held pages included. Matching Release 01 mirror copies to the
 # holder's loose PDFs file by file remains [unverified], as does other
 # third-party material.
 id: us-pursue
 kind: collection
-title: PURSUE Releases 01-08 (US Department of War)
+title: PURSUE Releases 01-09 (US Department of War)
 holder: US Department of War
 language: en
 translation: false
 unit: page
-unit_total: 13248
-holder_units: 338 PDFs in 8 releases
+unit_total: 14744
+holder_units: 416 PDFs in 9 releases
 famous_cases: []
 state: open
 gate:

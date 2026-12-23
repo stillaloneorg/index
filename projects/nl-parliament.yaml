@@ -23,6 +23,8 @@
 # Credit: Eerste Kamer der Staten-Generaal, U181806. For 2026D48651
 # credit Tweede Kamer der Staten-Generaal and Ministerie van Defensie.
 # Mark Still Alone’s transcription and translation separately.
+# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
+# (--ready) passed on production. A removal contact applies.
 id: nl-parliament
 kind: collection
 title: Dutch Parliament on unknown drones and UFO files
@@ -33,7 +35,7 @@ unit: page
 unit_total: 55
 holder_units: 1 Senate decision, 1 Woo appendix file and 1 House letter
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}
