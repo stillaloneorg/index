@@ -6,8 +6,10 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    scan: none
-    text: held
+    sha256: 4138418249f14bdc1ff70c057d1ad92e67f62121e4106bd15d08b7a3d2b9e5a9
+    page_sha256: a7e25a0b25310f3eb5261f23e6894a258e51359e7c70bac46b1cebf2686f7b6f
+    small_sha256: 107c8d3ecbc91234d9415d9fed48c7699da1441c189dc8507dfbc0bab9508251
   - page: 2
-    scan: none
-    text: held
+    sha256: cafdf23f34adb29145e37a56766852ad6e5637856fec61d542d1dfdf3d2c59f7
+    page_sha256: a8b2905007bbf761f9bcf09c2c17af7184dfd3125d2278ab581e062216ccd0cc
+    small_sha256: 7f2df9c44e1464d1c91284a0b000d740516845754a0b787d74b36e3be416e818

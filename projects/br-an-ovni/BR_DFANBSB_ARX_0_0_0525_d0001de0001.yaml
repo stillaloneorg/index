@@ -5,9 +5,10 @@ page_count: 2
 scan: shown
 text: publish
 pages:
-  - page: 1
-    scan: none
-    text: held
+  - page: 1 # rendered by pdftoppm 26.11.0 at 300 dpi: image does not cover its page
+    sha256: 521f2d2527d8e4546e68cf1732d3b7528952a3b78a3ea4f4b6473f4edcd23786
+    page_sha256: 0e2bb5d118cf7f2508fb3873985a2a402e080dad15e299df6747a260c411ddc4
+    small_sha256: 915edea06b2dbeedbf74fe5a6f2c31e0fda45b17f669d25e3e6fba259c9f1ede
   - page: 2 # rendered by pdftoppm 26.11.0 at 300 dpi: image does not cover its page
     sha256: 5c572b8fbac687b3bfe1acc08172866b234567a388633221b1141da0bbfdb107
     page_sha256: 4dd26625d8c1544477961c7eae307722fc261ccb374a5e7290dad5644b93fa3d
