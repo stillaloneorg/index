@@ -1,0 +1,47 @@
+# Military Police Inquiry (IPM) no. 18/1997 on the Varginha case, Superior
+# Military Court of Brazil, filed as Autos Findos no. 908/1997. Two volumes,
+# 357 leaves, 365 PDF pages, 13 February to 19 June 1997. Catalogue C0087.
+# The Army's sergeants' school (EsSA) in Três Corações opened it after a book
+# named its soldiers in the alleged capture of a creature in Varginha on
+# 20 January 1996. It holds orders, sworn statements, vehicle records, press
+# cuttings gathered as evidence, the final report and the decision to close.
+# Source: https://arquimedes.stm.jus.br/index.php/inquerito-policial-militar-n-18-1997
+# Reference: BR DFSTM 002-001-001-ipm-18-1997. The court's file addresses carry
+# the SHA-256 of the files; both match the copies taken on 18 December 2026.
+#
+# Rights: Lei 9.610/1998 art. 8 IV leaves the texts of official acts and court
+# decisions outside copyright.
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# The court's catalogue says: "Sem restrição de acesso" and "Sem restrição de
+# reprodução, mediante autorização e compromisso de crédito". Fred decided to
+# publish as released (P48a, 23 December 2026), with a letter to the court for
+# its authorization and credit line. Press cuttings filed as evidence are
+# published as released (P38c). A removal contact applies.
+# Held for copyright (`scan: holder_link`, `text: held`), 144 pages: the
+# complete commercial book "Incidente em Varginha" by Vitório Pacaccini and
+# Maxs Portes (vol. 1 pp. 123-206, vol. 2 pp. 3-12) and two printouts of a
+# UFO group's website (vol. 1 pp. 76-108, vol. 2 pp. 78-94).
+# Held as promised to the court in writing (`scan: none`, `text: held`), 39 pages:
+# identifiable minors and medical details of identifiable people, mostly in the
+# press cuttings. Every other page was opened as an image on 23 December 2026.
+# Credit: Superior Tribunal Militar, Arquimedes, Inquérito Policial Militar
+# n. 18/1997 (Autos Findos n. 908/1997), volume and page.
+# Inventory totals — 2 files, 365 pages, 183 held, 182 publish.
+id: br-stm-varginha-inquiry
+kind: collection
+title: Varginha military inquiry, IPM 18/1997 (Superior Military Court of Brazil)
+holder: Superior Tribunal Militar
+language: pt
+translation: true
+unit: page
+unit_total: 365
+holder_units: 2 volumes, 357 leaves
+famous_cases:
+  - Varginha
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
