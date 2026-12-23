@@ -6,14 +6,17 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    scan: none
-    text: held
+    sha256: 0a4e1ec738b2b9e027567291175ff2e4774ecaa128c7ba0a06abb21a1d689bed
+    page_sha256: edc01ac041423acb7e63dbc94b66217e6b942c48732a8d6774d034b6daa9fdd2
+    small_sha256: 734626417e973877a90d3a7e77887174f2a6ca6064d9140957ba7a17d1d4f245
   - page: 2
-    scan: none
-    text: held
-  - page: 3
-    scan: none
-    text: held
+    sha256: 116da1fab42f38664c6601271a763ce9379a51a3d02e7d032c5970dbcb03e780
+    page_sha256: 2bf14d3351d66227cb2180e4fef90faaed8976d39ccc4a2850f456d2e86f2c46
+    small_sha256: 78bde18d3d9258d325b76c84e89b691aeac21d38003139e525b325003fc3948d
+  - page: 3 # rendered by pdftoppm 26.11.0 at 300 dpi: image does not cover its page
+    sha256: 10c4e4f12f0d33e509b1e4a27bc8fab0beb820ccefbc74a4beee694e4423482b
+    page_sha256: 6e299d289d4c1fceadd19068440958cc1a8f92f63a427a4a60a5fd7d810eb8fc
+    small_sha256: 9a21bdc07a12be178d1bb49211ede096d73279d8c33ef471021df631260e4c39
   - page: 4
     text: held
     scan: none
