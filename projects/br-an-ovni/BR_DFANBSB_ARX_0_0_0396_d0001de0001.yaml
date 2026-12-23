@@ -10,5 +10,6 @@ pages:
     page_sha256: fe1db8caab03dd0c23788ec34668d675ee9bd33a6186757d3233c617b5a5f94d
     small_sha256: adca71d20bafafc46a6fbb476e14b8d8710fd8d5c590f0b2ccf45fab9ce5b5b5
   - page: 2
-    scan: none
-    text: held
+    sha256: b4c11f0142a33b2c281cd77ecd77c71faa39c80a98917564ac934f44dac7514b
+    page_sha256: fb37033f4fbf1f873cd2b69bbba113d855ac3a0ac4ded60c2f790d87b9db5696
+    small_sha256: c08c548e9c8d70977c10141fe9a24df59b3f996c2a2e8956eeb1fba6b935c27e

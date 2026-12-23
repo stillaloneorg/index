@@ -9,13 +9,15 @@ pages:
     sha256: 619d5dd2c726d4a20e741371223202c688b857e271dfe419ecef405a4a61738d
     page_sha256: 4d33f7c217b42c1704b5fed72211e6c2ef9eb7625f4051ff419fa118dead97b1
     small_sha256: a2d99b161dcf7874c9b32a4dfbd1244cbb8ff6e9ef68e80310a4ac540402456d
-  - page: 2
-    scan: none
-    text: held
+  - page: 2 # rendered by pdftoppm 26.11.0 at 300 dpi: image does not cover its page
+    sha256: f7af11886e2683facaa7871e9bbacfd4c605eeba8bbdde3901956bafc0f2f374
+    page_sha256: 9b48effb31797b77c9ad28a4572c71292c69cb0ca99cd7715320eebef6bd0194
+    small_sha256: 25f6dfe0df8f97716596a4f005956b50f8410cce5a5f8c04e06f93825f22e507
   - page: 3 # rendered by pdftoppm 26.11.0 at 300 dpi: image does not cover its page
     sha256: 87859fe858317d5f64649e8e356a193a4838fb678651b2dd9c7ede8ec7c15918
     page_sha256: 7fea60c4143c6f053517a72f904a0f428a3f0dada84211e98d2901239bdf526e
     small_sha256: e1ee2cc43a26a03369e35b6b759e7ba0c093c5070c0d2a961ba405ee86541bd6
-  - page: 4
-    scan: none
-    text: held
+  - page: 4 # rendered by pdftoppm 26.11.0 at 300 dpi: extra visible drawing
+    sha256: 76abbaf4e48191660a0f62ce37e406dc06e54cafa492f4b20d2331495b2efa35
+    page_sha256: ab294ad63d0512c0eb430babe885abcbac3f06edda16f17672945524aa796ab8
+    small_sha256: 59c1b6849c135f80d05a3cf5e98c6f398c1ece86f0e110c94854225bab0ef780
