@@ -1,6 +1,6 @@
 file: C0396-RAPPORTO-INFORMATIVO-2023
 holder_url: https://ansv.it/wp-content/uploads/2024/05/RAPPORTO-INFORMATIVO-2023.pdf
-file_sha256: null
+file_sha256: 8b104fedd33954e2cd160821fa18313529f9e8363aeb8cb5d088b25438a187ef
 page_count: 130
 scan: shown
 text: publish
@@ -221,9 +221,10 @@ pages:
   - page: 72
     text: held
     scan: none
-  - page: 73
-    scan: holder_link
-    text: held
+  - page: 73 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2494b783aca883eb524362bf2f5b9b1f99579737c5ee191b4948f8b7057bd5db
+    page_sha256: 8d198638fe9cb9953451e4feea7488d17933f3f5c0ca2b7d5e6cc7000d6e7164
+    small_sha256: 6543f1ddabda559ae5b8c5b7132573947912f8d3979da2c00be051e112da49e8
   - page: 74
     text: held
     scan: none
