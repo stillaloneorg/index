@@ -1,13 +1,19 @@
 file: 2025-133-unidentified-flying-objectunidentified-aerial-phenomena.pdf
 holder_url: https://www.northwales.police.uk/SysSiteAssets/foi-media/north-wales/disclosure-2025/2025-133-unidentified-flying-objectunidentified-aerial-phenomena.pdf
-file_sha256: null
+file_sha256: 87ad30934b8460e0830e94618fe65c4f11d53d1416a65360954e961b1c8f02bd
 page_count: 3
 scan: shown
 text: publish
 pages:
-  - page: 1
-    scan: holder_link
-  - page: 2
-    scan: holder_link
-  - page: 3
-    scan: holder_link
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: dd9003d15fc7584b7364551634c162c1c84c64259c06ba3bb8ea93038ac966d1
+    page_sha256: f9cdafd965664a37fa44a408c3a82663f0eaf6c35e7d9321662da56333b6d20d
+    small_sha256: 7972391568466962428d1c3fcbb01d79f70481adcac8f92903c35b97d362ea48
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 13171c45a3795e0bef711f2ea98550fd5678945070fc35dece1e4a7e45d1dadb
+    page_sha256: e610ed6165e5816d59393a8fac593cb9e0c78befb93d43ad73cca1613e54b1c2
+    small_sha256: 73444399cebb7b358c5e701c21768ea8ece51e04fceb5dc97c55d23d18b70828
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 51b897c6cdc49cce45fdbe5b6e1f13203059a28f016f635b05e078babaea2483
+    page_sha256: 711f4547aa31738d6bcef6564a3e99c2fbfa3b6a5d190196f40b8118a16a4188
+    small_sha256: e6860375268bd65cdb25fdb5a5e428797952e809e6b62e368402e5c7574a1a67

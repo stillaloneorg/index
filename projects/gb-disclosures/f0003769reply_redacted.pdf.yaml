@@ -1,17 +1,27 @@
 file: f0003769reply_redacted.pdf
 holder_url: https://www.caa.co.uk/media/twab3tog/f0003769reply_redacted.pdf
-file_sha256: null
+file_sha256: 54eea1fe16629db31d80ff7bdd3a9b68e8a94eec496a281447b06c06f5e024fd
 page_count: 5
 scan: shown
 text: publish
 pages:
-  - page: 1
-    scan: holder_link
-  - page: 2
-    scan: holder_link
-  - page: 3
-    scan: holder_link
-  - page: 4
-    scan: holder_link
-  - page: 5
-    scan: holder_link
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: ae2c8d2c07a51e5a4973c18332169683e62102fc88a1842a33c37cb6e00c32ae
+    page_sha256: cf655fbfc63cdef6e2885489d72e530431ed3bc8c3c85033e8b3dbfbe8677d10
+    small_sha256: 9b0f5b583bd6b062aad0cbc839e7fa2912ad66b8c4c79fd3c6d3ccd918a31eb3
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2668c9cafe851476007a8dc06ba28c1c2a94e70818d4f0ea0ea0e02f529c596e
+    page_sha256: f43c673e439b8e279c218bb378731ea9266d043e28521ec8e7c5e674ba57ce49
+    small_sha256: 0e50412da60227eec9cdabc0ce189da965c64e9a7468abb5a1af9c505b262020
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 24702daf98f28fd6a8d8db8db6180faddbae3def04d7335140ed104098e822e1
+    page_sha256: 5d07a0f954b9af4dbc4e4fef628ccbdeb59ecaefc43123fc566d6661cefe9982
+    small_sha256: 97280fb543c88db1011ed8a5031a613509fd3840fd243224bacb7637055dc7e1
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 270c314c7739397576e79c71fc3622b94f3dabdef506219bfddc3c046c6e2659
+    page_sha256: 85f1fd146d4e2f4831ea851e6235b452aea9f9d35cf4296d82f7d5066edc0aca
+    small_sha256: 0cf789b04f808624a52311dd5e8dde39adf7c07e0fa9136226db7dbea4284e4d
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3500e8a9711963cc432ffd2291a9c995695f584cc0fd776410dc46a2b1b3c6bc
+    page_sha256: fc7994c9094569a593da54ca8c2d84a933200dbccf8a9dcd34f5dfbcd8e1f735
+    small_sha256: 590c413627dcee4a489301058bd20ae1bf5c67fd4e271ce7051163868c0a686c

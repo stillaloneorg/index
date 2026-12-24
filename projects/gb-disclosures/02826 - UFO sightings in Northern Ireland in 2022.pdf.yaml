@@ -1,11 +1,15 @@
 file: 02826 - UFO sightings in Northern Ireland in 2022.pdf
 holder_url: https://www.psni.police.uk/sites/default/files/2022-11/02826%20-%20UFO%20sightings%20in%20Northern%20Ireland%20in%202022.pdf
-file_sha256: null
+file_sha256: c3735bc2227b18ef9759b38d693a703267cd3d5de8b6fb797009d5b004e1f02c
 page_count: 2
 scan: shown
 text: publish
 pages:
-  - page: 1
-    scan: holder_link
-  - page: 2
-    scan: holder_link
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: ad72ca49164bd82b99d760b741dba6c2fb794a2bb1e8e827b7306523fa8b07fe
+    page_sha256: 62579f72a27853e08196d9284211c7cdde544fb4306b989833fc0f15afa4d3a9
+    small_sha256: b22a92501edd25c0fd3e3d0d627058b76776b2e0aef1611d8dff6a262294d5ba
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ccb0487be93a4e98dae17bc432415e532d52567437513261f83633c6ab96a7a4
+    page_sha256: a36acd1a2b0dc87d0ef76dceeda3b4734698d6bfa41a4b5baec953e871def4c0
+    small_sha256: 46cde237d1d3808221995699fc31b7a65394aa058803d9e418fdf169922799fd
