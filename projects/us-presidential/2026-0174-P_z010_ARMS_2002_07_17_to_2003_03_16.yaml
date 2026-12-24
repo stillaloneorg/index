@@ -1,14 +1,35 @@
 file: 2026-0174-P_z010_ARMS_2002_07_17_to_2003_03_16
 holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P%20PART%201.zip
-file_sha256: null
+file_sha256: fd6fe92cc9fc3a6fa06d13fdccfb02197b38dce67db1ef04e137959b42907134
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 3355777a8084194bc2548d94c0fdf1266c593ac62c74fa1ed058b9fd2e111b83
+    page_sha256: b7d02a56cc5ce20b2d8f15acbac48e5df660c47da18fa0af99a2e57652d04628
+    small_sha256: 9ac64ecb79a0e12012492227b54c45ad6546c11b363fe66f811d96c5f7b30b34
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: e2197f4f60c1f3718ce2dd5e43eda40bd25d45ccb582e3283e723d67b4c3b2c8
+    page_sha256: 7e8c1a8ad0debe9beefc5ef5acefd727ab3b07c0b7d6356b0d125262d4f2f20c
+    small_sha256: cb4265a3a80cc3f86e0d7c0bed0d42a6be7d94ce516b99afb974211076bc3251
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 9f3b84c2f4bc22bb81d28231c7bf261416dad91701d0fd59f476c1f7100b2f87
+    page_sha256: d5e5fad1c971f42962d279690db81dac86818fa8a4c9945c1a1611cbb7c58683
+    small_sha256: 2c25b1cad3c2c2dadbef5e999e149036a9dcec7adea07e28074a19816adfbe69
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: ffea9b2271b2608b4c1565dfd6c28d5f21d96dc2822c60d2022b64c27eff3f6e
+    page_sha256: 7468bf04158cde18788da5b4e1957b45309a2bd8ed4b4c0fedfae12aaca46e23
+    small_sha256: aa8f0224eb07d860d8d25edf10d2034ee3c3a3f82ecf9176791379d4df6ea16d
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 23a2acea00df58588d41e6ab545748e9d988e2a37237995a4038bab3baabe197
+    page_sha256: 72e6f828822eb8dfaa3c5ed166fce9d41075928ab3efffe4e2a2c55246221621
+    small_sha256: 136041d2702b1e4bbaf4ad8caeb2bbae3ac00a9cb01f5dbe24087114e99cda36
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 0bd8ceb50bb40d79663673ed563644e5d51a08deccd629fa44efc6c6736f5d6e
+    page_sha256: aab23c82fcd25916018646149f379135efa7dbb1ae9fc6a4b75d1d4c8bb2fffc
+    small_sha256: e66416a3eb95877a685b79bffd2154f57d19fecc1515155330b779d28b295bb5
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: b6df03fbe01f6618b1718c12fb3ebd3eb152c51ad6e66aade3e4bb8888f58fbf
+    page_sha256: 9b3b5c3028ac2f8a57daafc3bd4921ea7fe28335a1f2c0f82a627401454bbe1d
+    small_sha256: 00011a4e2ba78a398f9009f41cb2f326872bf8d32fc216894aca41e0674b397c
