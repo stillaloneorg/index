@@ -29,6 +29,10 @@
 # The fragment after the ZIP URL identifies the exact member. Verify its path,
 # size and CRC before assigning a local source.
 # Publish official transmittal [330781979](https://catalog.archives.gov/id/330781979), 45484701-001-007-0001.jpg, with its unclassified stamp intact. Apply holds only to identified private material. Declassification alone does not settle privacy.
+# Fred decided on 23 December 2026 to publish government files as the National
+# Archives released them, with removal on request (P45). This replaces the hold
+# rules above: all 7,994 pages are shown. Opened to readers 24 December 2026
+# (Fred, P54), after the opening check (--ready) passed on production.
 id: us-nara-osi-ufo
 kind: collection
 title: "Air Force Office of Special Investigations UFO files, 1948–1968"
@@ -39,7 +43,7 @@ unit: page
 unit_total: 7994
 holder_units: "57 OSI investigation folders in 7,994 JPEG scans"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}
