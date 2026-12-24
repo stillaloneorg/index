@@ -1,0 +1,29 @@
+# US Air Force UFO case files and intelligence reports, 1949-1966, RG 341.
+# 39 PDFs taken on 2026-12-24 from the National Archives Catalog: 31 under
+# https://catalog.archives.gov/id/18252386 and 8 under
+# https://catalog.archives.gov/id/7284008. 442 pages counted with pdfinfo.
+# They are separate scans from the Blue Book microfilm in us-bluebook.
+# Not included: one JPEG of a trip memorandum, NAID 595548.
+# Rights checked 2026-12-24. US federal works made in official duties are in the
+# US public domain under 17 USC sections 101 and 105(a).
+# https://www.law.cornell.edu/uscode/text/17/105
+# Pages are published as released, letters and clippings in the files included.
+# Anyone can ask for a removal.
+# Credit: US Air Force, National Archives, RG 341, with file name and page.
+id: us-nara-ufo-case-files
+kind: collection
+title: "US Air Force UFO case files and intelligence reports, 1949–1966"
+holder: National Archives and Records Administration
+language: en
+translation: false
+unit: page
+unit_total: 442
+holder_units: 39 PDF files in RG 341, catalog entries 18252386 and 7284008
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
