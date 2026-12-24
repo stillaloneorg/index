@@ -7,23 +7,18 @@ text: publish
 pages:
   - page: 1
     scan: holder_link
-    text: held
   - page: 2
     scan: holder_link
-    text: held
   - page: 3
     scan: holder_link
-    text: held
   - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: 54694c16388beb3d362f094c3bac17ad7aa788c3bf01f148adfa67411388847b
     page_sha256: a7b249159f3a58f21448e9a13f7207f4db2fa0159ae23008c3e6c9b7a6004aae
     small_sha256: 6dcc9d3c02ee2d2a6744750afa5232ced8739de9066813b981e3753cac3fa40c
   - page: 5
     scan: holder_link
-    text: held
   - page: 6
     scan: holder_link
-    text: held
   - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: 5ece509d321fc497e3a00b366c03a28b0414ecfb547cff6082c6df051c032af5
     page_sha256: 262fdd24b4a59b3d3828492d88aca8adfb22834f47a0827e330fad43bfbc38e3
@@ -42,7 +37,5 @@ pages:
     small_sha256: 0ab72696c66c2893b88915be3fb45b37472d1c9c4ac8d2319d2d3def1a471847
   - page: 11
     scan: holder_link
-    text: held
   - page: 12
     scan: holder_link
-    text: held

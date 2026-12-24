@@ -17,7 +17,6 @@ pages:
     scan: holder_link
   - page: 5
     scan: holder_link
-    text: held
   - page: 6
     scan: holder_link
   - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
