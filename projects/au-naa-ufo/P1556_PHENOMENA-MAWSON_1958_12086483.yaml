@@ -1,0 +1,23 @@
+file: P1556_PHENOMENA-MAWSON_1958_12086483
+holder_url: https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=12086483
+file_sha256: 2a728f62f579bce2d8c7d62788c962ac557a17f8404640bdea71a6405d818554
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: df585671de8cedf00fd5ee3a2f7c11e040c56c883af92c6dfbeef4e51b1a3c60
+    page_sha256: 3eb91f957022fbdbc9fc05440e78e57b6c6c6f5b8ab8d8dd77bcd124d8603949
+    small_sha256: 7790e92161c6c218cdd417713540596ba8928d663cc4b67a3554d5c2df6fcda5
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ca1e24b9c15d828487fccfa45a16b122b67e72450993f9d1f5c0dd0f7cfb9e60
+    page_sha256: 008d9a29d5159fd55b542e88fd6ec4585e5abfe9c7886789b14913484cdf2da5
+    small_sha256: f13bb2a916c2b35d729a9fa3c120c8d9daf5d772a6be7fee67ddebf989fd8ac5
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ca1fb1edba2c6b2b37e3ce5a3b44d653ff39eea9304d70fb9f9ae07a2abb289c
+    page_sha256: 7ea982c20f24ef6ce8866592faff2cb8e2aafc3438b75c3438e5afe47451c20f
+    small_sha256: 42a8b9c14ad784b212cac6ad7228c7dbf40e4c98e37f532219e586873fd1c08c
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b571a82d7ff8a86e2acf75b5962c2ce4766a36799e35f400c5a2e8ec69b3a368
+    page_sha256: f71fe9f0fb4111fff71ee70436c64464cc0bc372e0747d57f68efb39427a73c5
+    small_sha256: 16a0341ad80aa338548751d4fca7d69e697a781a2b63788b6820da4437cb174d
