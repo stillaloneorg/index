@@ -1,10 +1,19 @@
 file: "38297"
 holder_url: https://archive.org/download/SpanishUFOFiles/1980-11-20-21_avistamiento_en_canarias.pdf
-file_sha256: null
+file_sha256: 3e7c08c15fae8f1415e5a0018fcc3d6fb1465e51b30d6abd9b7d0c5d2a8b8730
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: cda08d98c017f2e3e04f6830a8d0ab0743360fb4db724cd08d2c65f812ffa77d
+    page_sha256: 5ec948cea77c1d7d1021978ddbd7b3a57917173b2112f87699bda4988cb6b79f
+    small_sha256: 021588b2c7ca21ec3302ee525098f0a20f7d74a838f2e8d97e52c39a6e4ee5eb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7bf10d207cbe6f222cab1d275927bee4c0e5bd531ce3e20a805cbcdbd37626a2
+    page_sha256: d6cefdb04a85f97ee13a69850a2fe05ab1d53f4fa5b8607e3738755afeafca48
+    small_sha256: edd48e21ea163b09c637434f2b7d88202e53f00e829c3eeed4b58da78022fe32
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3f0bf2d4990cd30507e40bde1d0ce75f8d3677ecfa3ec1045ee6568d00d6e2a1
+    page_sha256: 0885e69ed704e69665d5a112d7e3b766bfab60d8652c47afcb8a69a8449d0bb5
+    small_sha256: 6764e3eafbd29b764a0cbbe9df264ed005b62b245718eb09326daff87cc63d94
