@@ -1,6 +1,6 @@
 file: C0396-Rapporto-ANSV-2020
 holder_url: https://ansv.it/wp-content/uploads/2021/04/Rapporto-ANSV-2020.pdf
-file_sha256: null
+file_sha256: 7d051d7b09fa4d773f36848de44da9685dd9aaa9e9648a2db74511bd455a1979
 page_count: 166
 scan: shown
 text: publish
@@ -215,9 +215,10 @@ pages:
   - page: 70
     text: held
     scan: none
-  - page: 71
-    scan: holder_link
-    text: held
+  - page: 71 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: a815ab860cba728b8dcb1277e0d9c4093e8c7b4bd934e66aa14a08dc1e455e35
+    page_sha256: f05b2ca4bae289d2a358067b3d164f05209fd0326473dd6b5d52b8bb5c8655bb
+    small_sha256: 6c706dd6aba60d58adee6141cf03768acfddaac92a8e741bb64b7ab214c499de
   - page: 72
     text: held
     scan: none
