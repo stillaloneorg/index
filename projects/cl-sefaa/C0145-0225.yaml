@@ -9,10 +9,8 @@ pages:
     scan: holder_link
   - page: 2
     scan: holder_link
-    text: held
   - page: 3
     scan: holder_link
-    text: held
   - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: d53c2542774c248d821eb59ea28ee195f258ce20b95ee313d28b8da247dab594
     page_sha256: bc7de4d88998038c7a623dd7884d3acb8c7c3b30f62ec7f61bd6f9a17ffbbdd8

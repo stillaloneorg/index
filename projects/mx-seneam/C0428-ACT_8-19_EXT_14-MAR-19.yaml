@@ -7,10 +7,8 @@ text: publish
 pages:
   - page: 1
     scan: holder_link
-    text: held
   - page: 2
     scan: holder_link
-    text: held
   - page: 3
     sha256: 4c8a6f05cee92ed740196a66f8aeac8555f4dd8e095faefbb5512b35249380f0
     page_sha256: 9579999b3ab5f97b746e4d013c7f3bcbbe6f32666d09d118cf3171caf8f70e1b

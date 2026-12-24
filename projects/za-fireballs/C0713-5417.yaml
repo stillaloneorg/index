@@ -11,7 +11,6 @@ pages:
     small_sha256: bc45960ab84c984ab54fa7113112ac1749b8339904afcadf70928077729134ec
   - page: 2
     scan: holder_link
-    text: held
   - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
     sha256: 4fbe216f45274f9bde74cf5570259c09628a6fc9f9d8b6d9636351fc3021acb3
     page_sha256: 5b61202e5bc6bcd5f1bd1228a595f2d87ab1991d426390a20eadcb0fa591e28a

@@ -207,7 +207,6 @@ pages:
     small_sha256: c26146c49538abebb4f243aa371bc13a0aff348c95a069640053bc1a705a0787
   - page: 79
     scan: holder_link
-    text: held
   - page: 80
     scan: holder_link
   - page: 81 # rendered by pdftoppm 26.06.0 at 300 dpi: multiple embedded images
