@@ -1,0 +1,27 @@
+file: J63_5-51-AIR_1877393
+holder_url: https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=1877393
+file_sha256: 1965684d8a08aeb746fb492bd6ee1af8249f77be174b0f97af6103f226a80456
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: df585671de8cedf00fd5ee3a2f7c11e040c56c883af92c6dfbeef4e51b1a3c60
+    page_sha256: 3eb91f957022fbdbc9fc05440e78e57b6c6c6f5b8ab8d8dd77bcd124d8603949
+    small_sha256: 7790e92161c6c218cdd417713540596ba8928d663cc4b67a3554d5c2df6fcda5
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7ea087e87d535a2025046d693e8ba5db4abd62a8be7d3ea1e1239ff00ddcc164
+    page_sha256: ee47da9d28b1cfab4299a80bbe804e14ca0ba8a47709bb2bfc0634ce05679979
+    small_sha256: 10cb5c77d301825193805834fedbce3ceb03082170051222176117a09a6e1ec5
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6013b4e6ddd11bf4a097ff08d56ac47e02b091cc50cf978eb24f9c1405067151
+    page_sha256: e66cea54a94ee5814131c04820a528622cd8fec61e7122a9c4656b91a0714656
+    small_sha256: c9e8d94a5815719955192610176dd0ba9e2a965e3122e8a98d77354439ab58b5
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 41cf048f6b72ae140efadd67838d88215547557b8cbad381f34fb8c7da6e80cb
+    page_sha256: 2a346849e29f0bba9e93dbf98689537e73b9384e54057f66b17920c66bbb7647
+    small_sha256: 08ed3d58b6aece2f470cfc87fd439e632dd479324ebb86d45940178b550fda54
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 69e4a2d4e6ac2bfd8bac691fcfd45dc3e5899855c47304e8de57857426097ead
+    page_sha256: e372c87ee93a23ec2e3ac1269a34787aee401ea39fed2791b4326acbafd941c0
+    small_sha256: 3566a5df6337aba191f5c12c14f72edfc1ee3f09c3111d3a97301e70074376c2
