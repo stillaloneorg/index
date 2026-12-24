@@ -1,10 +1,19 @@
 file: "38028"
 holder_url: https://archive.org/download/SpanishUFOFiles/1965-09-10_avistamiento_en_sevilla_%28aeropuerto_de_san_pablo%29.pdf
-file_sha256: null
+file_sha256: db886d40ad48219954d35c6d49255aee654586627c779fd87323e5ca6b166788
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: eba6d3a684708e76224d40955c9f34e6e47821f1b62c347429dbd8f14c85e824
+    page_sha256: 422018c1286fc818b1e8e984f2b95944ef975ca352bafb4831d2967619412812
+    small_sha256: a7c49560263bea5e3f116003086c244a6c8be8b22d7c644444c855816446ef2a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: bc42394203456455ab298b71c740fc99cc9196aa9b50eeaa6658fc5783481bde
+    page_sha256: a5a9ca0815272f066d988a2e4558f2f54636308f85d0f733de36e11a44c89df9
+    small_sha256: 0012098f05d15ec611228b05351960f7e737a7a01fa853fddeb7b0e877ea8320
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1d21d26a45d9a3c7caeccd9fdad2c6306db57f858485669bab1413b01ff9baee
+    page_sha256: f7faebea08670ea5f40d22720d0dd4de39d7832cedd207a1aba4683cd72cc3d8
+    small_sha256: deede1db475d9ac7b1908b6370a0115d459dd620654db77b21539d9ffe773ebb
