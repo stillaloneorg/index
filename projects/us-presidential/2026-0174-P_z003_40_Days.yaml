@@ -1,9 +1,15 @@
 file: 2026-0174-P_z003_40_Days
 holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P%20PART%201.zip
-file_sha256: null
+file_sha256: 87c33041e2eefaeff34c4e5419a04a321cc4f108b8bf20eba483357c104cce42
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: db48c96990f7b7cfaa66ce8c2dd520900959382ee6925a55bab224d82eade485
+    page_sha256: a7a688ae2c3a4d9882d14b204edf90ffff021da534a9828413be8ae534bcc89d
+    small_sha256: 66019f952eabfe384ecb1d93b5c2313e1ceee2286495fccf606a290c886d654f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3f06d79d31eff8826fef27dffae7d4831fcfb61bdcc14daa60a8364201d68665
+    page_sha256: 4f435d63b78b10cccfa4d1e6b64a71adbe9e7db4d510f0ab4f5fc607f33fce6c
+    small_sha256: 37bbaaaf6e5bfa3edc6126b21420a680727848d648ff393b8be638c3a129a308

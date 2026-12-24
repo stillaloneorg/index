@@ -1,12 +1,27 @@
 file: 2026-0174-P_z073_Aerial_Phenomena_OA
 holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P%20PART%202.zip
-file_sha256: null
+file_sha256: 17c0476a7cf743f4cbe6ac016e77359262a33c3fd19488277aadf2bb259eb54a
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4ef7ceab729cbec5f96408826df6c732b5bdfc9c05fd459863f8fd1762a59ffe
+    page_sha256: 89d2ab949c4eb0ae375a6a916c46bcc46db3960dccbd841c7e52353ad009d7fb
+    small_sha256: a6ab78646d14f4e17e2d949c6f06aa0fdff215481af53552f5eba60c4b94905a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 289b35445999570999a24f4d5eb75fbed5a92feb73091a2cbfdc0eaa5a94dbb8
+    page_sha256: 0427a5997ad942ab3eefe2de73936d4c7a3c82b4a98f6aaa2fbdeba26ab2678b
+    small_sha256: 7587987d932efba3221affbd9b2d9fc2e08bbdd83ee7339ad8d73d74151a124c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9f5d66625a79e9924cae293fdf23bc46d9e82a93f0fc39dc11288c8f60510fe8
+    page_sha256: b55939ccfa5e5c306394b7687eb26f4abffbfb79eca6921cc1de7e6137304928
+    small_sha256: 91b398ea730109b55c1277b40ac5fe931e4f8630d86f05d1cd1878305fdd8449
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: bc1318cb9dd5aacf28c7c2c7f444ad23c11d7d36ae39103d343bad31e5470e93
+    page_sha256: dc99ca428de5c7330ad47f95a4ee76bdeae1fe35f891a5d00096772c8887fd9e
+    small_sha256: 50e161a91e72d5317a6aeda9990c6f17cd25faa187370f2ec56dbf696a703fbf
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 05ed220416be321d6b9e71131a185ea1a0efb7714681a7443e8cb960f22560be
+    page_sha256: 33add2f05bd398b35d50932ee31dbd067e3e3a8930178e60dd13cd1e7239d782
+    small_sha256: a31ac5c09de97de74a59da99f7c0e2bb7e17d668ec3e90cd6417f9aded6a8529
