@@ -1,11 +1,15 @@
 file: 01915 - Unidentified Flying Object (UFO) or Unidentified Aerial Phenomena.pdf
 holder_url: https://www.psni.police.uk/sites/default/files/2022-10/01915%20-%20Unidentified%20Flying%20Object%20%28UFO%29%20or%20Unidentified%20Aerial%20Phenomena.pdf
-file_sha256: null
+file_sha256: 39497f1cee2d2d9e17eb4261a5af9ec5b6da931bbc276095667c4cb66d52edfc
 page_count: 2
 scan: shown
 text: publish
 pages:
-  - page: 1
-    scan: holder_link
-  - page: 2
-    scan: holder_link
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 8c2f5c12dd7335b9337013b101acfc8700287bc7b6153939456b1017be00a00b
+    page_sha256: 517916f20d9279065a8f845be336c054f9b68074c8e547dd1d1f65a2f579c0de
+    small_sha256: 26471660befe2151db7dda232f055e24502965689464ec8a42daa1f235e14f07
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d148ac5e322f8c65b96d6e364ea18f6ca1d6b28de24800c8842b25d230fd2146
+    page_sha256: b6ef89587eb297bb8776f799a17f900b801ffbb2c873e17906fc8d5c6b496f7b
+    small_sha256: 4397bee29f4ab80d67805c571c14d3f674eff50632d0d7e4dfb79f3fe4f365f7

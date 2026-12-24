@@ -1,15 +1,23 @@
 file: foi-2024-822_ufo-sightings.pdf
 holder_url: https://www.wiltshire.police.uk/SysSiteAssets/foi-media/wiltshire/2024/09-september-2024/foi-2024-822_ufo-sightings.pdf
-file_sha256: null
+file_sha256: 3e86c1be63ab8a7d5be6d05a330eb318f5392700759e0af11813956cdc839434
 page_count: 4
 scan: shown
 text: publish
 pages:
-  - page: 1
-    scan: holder_link
-  - page: 2
-    scan: holder_link
-  - page: 3
-    scan: holder_link
-  - page: 4
-    scan: holder_link
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: f0347aad84b976699e755930cab4e4f8b8e22056907fb0bd5325dba25d817d44
+    page_sha256: c119004d591d2942420faea9e29b7412db5b3dd567697690e83308d89f8f1360
+    small_sha256: 836a05b9412e2322e46b2c3330289a0a2852818162f033e4fa51b3223dac7000
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: b22343d2b57aaea00d4ab145dae5b05fa555474ecbf1dc95771389ac9e9eb3f4
+    page_sha256: d642bdb09cd0fd09a8811a65c6e6ccbb5fb0c686a0fa13697e0e4e2e18097cfe
+    small_sha256: b2e5dbd82c587354f61d54be6691890be2eb270cd09beade40a8b80b36597807
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 91d61627b15e5760c2b7f8fffab31a7f13e5af9835d2eced27331bf8a4f04cc3
+    page_sha256: 7c93774239edbbab2468e54ded6628b2f5bd95c6173cf80d78a0a5ad45042e6d
+    small_sha256: c7e4a7ea297db6331cadce2fa28384f652b04bbcf2c40531c4ae3d40f4807e97
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 6e91c6c69475f8e49d99268e0fcdf9d0cf922072b51ecc87ccd9549d10f9a478
+    page_sha256: eb3a654e53c47daf17d7566b96a018a50e41d20bc4352c2207ffe605757978fe
+    small_sha256: 2cdca0efb8cb95aa0675d01bc2934c299e351e4fda3b35802269c76bfa3a4c5b
