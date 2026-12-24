@@ -28,7 +28,8 @@
 # n. 18/1997 (Autos Findos n. 908/1997), volume and page.
 # Inventory totals — 2 files, 365 pages, 183 held, 182 publish.
 # Approved for cutting 24 December 2026, after both page lists loaded to
-# production. It opens to readers only on Fred's decision.
+# production. Both volumes were cut again the same day, each held page as its own
+# document, and opened after the opening check passed: 331 documents, 182 pages to read.
 id: br-stm-varginha-inquiry
 kind: collection
 title: Varginha military inquiry, IPM 18/1997 (Superior Military Court of Brazil)
@@ -40,7 +41,7 @@ unit_total: 365
 holder_units: 2 volumes, 357 leaves
 famous_cases:
   - Varginha
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}
