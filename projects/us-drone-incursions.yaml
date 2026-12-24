@@ -1,0 +1,41 @@
+# US military, Coast Guard and nuclear regulator reports of drones and
+# unidentified aircraft over bases and nuclear plants, 2023-2025. 22 files, 578
+# pages counted with pdfinfo on 2026-12-24.
+# Most objects in these reports were identified as ordinary drones, or were
+# reported as drones. They are here because the same reports are cited in
+# discussions of unidentified aircraft. They are not reports of anything unknown
+# unless the page says so.
+# Contents: Defense Threat Reduction Agency PHALANX reports on the East Coast,
+# December 2024 (FOIA case 25-024, 350 pages); Langley Air Force Base witness
+# statements and incident report, December 2023 (2024-04562-F, 50); Coast Guard
+# Sector Delaware Bay logs, summaries and emails on New Jersey (2025-CGFO-01798,
+# 121); Plant 42 line reports and storyboards, August 2024 (28, taken out of two
+# PDF portfolios); Wright-Patterson incident report and two statements, December
+# 2024 (7); Nuclear Regulatory Commission releases FOIA-2026-000270 (17) and
+# FOIA-2026-000133 (5).
+# Copies: governmentattic.org for the DTRA file and liberationtimes.com for the
+# rest. The agencies released them under the Freedom of Information Act; look for
+# the agencies' own copies.
+# Rights checked 2026-12-24: US federal works made in official duties are in the
+# US public domain under 17 USC sections 101 and 105(a).
+# https://www.law.cornell.edu/uscode/text/17/105
+# Published as released, with the agencies' redactions. Anyone can ask for a
+# removal. Held: page 1 of the DTRA file, the cover page of the site that posted it.
+# Credit: the agency, its FOIA case number and page.
+id: us-drone-incursions
+kind: collection
+title: "Drone and unidentified aircraft reports over US bases and nuclear plants, 2023–2025"
+holder: US Department of Defense, Coast Guard and Nuclear Regulatory Commission
+language: en
+translation: false
+unit: page
+unit_total: 578
+holder_units: 22 PDF files from seven FOIA releases
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
