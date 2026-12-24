@@ -1,6 +1,6 @@
 file: C0415-MOS-ATM
 holder_url: https://lcaa.gov.lr/sites/default/files/documents/MOS-ATM.pdf
-file_sha256: null
+file_sha256: 86fae45c7404b8f4d8ba07d44123a2826181aec34561034c19055f4eaf789b6f
 page_count: 191
 scan: shown
 text: publish
@@ -497,9 +497,10 @@ pages:
   - page: 164
     text: held
     scan: none
-  - page: 165
-    scan: holder_link
-    text: held
+  - page: 165 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 97ff7cf5d0d621026e0fcbe1f20478ca2af6b956f7cf182c266762567d0beb46
+    page_sha256: f93b380bd95e83a4686a4124f4d18eba1b62902028fab0c888b8ba6cf6542815
+    small_sha256: 77d66ad557b223e240055a3e48b2c771321ce35d1784f4e290246e602f249204
   - page: 166
     text: held
     scan: none
