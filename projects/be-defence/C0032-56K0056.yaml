@@ -1,6 +1,6 @@
 file: C0032-56K0056
 holder_url: https://www.dekamer.be/QRVA/pdf/56/56K0056.pdf
-file_sha256: null
+file_sha256: 914250bd9f33f0b5ebd8516eba62b77a0c088c39a0cc369c843b0e54ea44fe98
 page_count: 550
 scan: shown
 text: publish
@@ -179,12 +179,14 @@ pages:
   - page: 58
     text: held
     scan: none
-  - page: 59
-    scan: holder_link
-    text: held
-  - page: 60
-    scan: holder_link
-    text: held
+  - page: 59 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c91ae399996c3ed23d463491605c063d544ba9900a7c349fff4788e76424207d
+    page_sha256: 5a17c2f51129d45300d3e795f4b750c27bad4ce4c350c24a43edfa06b1b92380
+    small_sha256: 8aa4f92c847a71118470642543bc53382d0e4ee99f3a519c0baa5972b0078d1b
+  - page: 60 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6d9557109105fdf6597706d50ef30523f82a302c4e0ca2fbad352e82ef6b9a18
+    page_sha256: 842049a32fb7e389d63e17246c304337ec2a60b1094323d5b54ede1e733de2c1
+    small_sha256: 74e8e34d344da75c7dc7b55c179b9926e8fcaad474eb8081fa89796764d06c57
   - page: 61
     text: held
     scan: none
