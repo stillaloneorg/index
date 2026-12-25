@@ -9,15 +9,15 @@ pages:
     scan: holder_link
   - page: 2
     scan: holder_link
-  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+  - page: 3 # rendered by pdftoppm 26.11.0 at 300 dpi: no embedded image
     sha256: 472b9dd9c2d509f833a45af4709ef6bc3632f4e8470e9c3417ffa9ecf376ed0e
     page_sha256: ce290bc719c458c60a5b081f721391b51e0daf3a3c474702cde10e20ac74ad8f
     small_sha256: 063ecd4cc011c9ee4eafbc183182697708a7612f7e0f44a72fee2f131b90984d
-  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+  - page: 4 # rendered by pdftoppm 26.11.0 at 300 dpi: no embedded image
     sha256: 7072b65d88ba583245a0f7f0125ebf008616a87a2594b6194aec33b732b616ee
     page_sha256: cf36220b11facf867e95a24b6876f5cb5d945ce230a6a7f3b869937718492cf0
     small_sha256: c797d4cbad904dc6c8551cb8b0fbf5fb7508dd29d9a4e74f646536299525cebb
-  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+  - page: 5 # rendered by pdftoppm 26.11.0 at 300 dpi: no embedded image
     sha256: 1b8c0971c88e5695c77794a6d880caf0fcfe03d500bb82b259bbaccab67e0075
     page_sha256: 5342a67ccb723da3e64426bd9f8e1e7ce43765c3e92402e25445244bb7d5f229
     small_sha256: b2cc042050b53e54ffebdcdee78e29b9df831a72f07387b85d83dbce7e4e674f
@@ -27,7 +27,7 @@ pages:
     scan: holder_link
   - page: 8
     scan: holder_link
-  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+  - page: 9 # rendered by pdftoppm 26.11.0 at 300 dpi: no embedded image
     sha256: 0c42e7000b7c73287abfaee221c7111115013b69a13f4afded39bb07b33983a1
     page_sha256: 50f0317cea43e8ace64373de02ec5d85c3d6f7419b18f2439d53edce79fd36f0
     small_sha256: 95662ef63a197522ab22395493332759785a5f7736f41dce2a5a6cf63645d0f3
@@ -36,11 +36,13 @@ pages:
   - page: 11
     scan: holder_link
   - page: 12
-    text: held
-    scan: none
+    sha256: 70e18fa4cd68a83ee96ebdbe564dce561349896057e7635a79c5eed61ac7d28c
+    page_sha256: 856f94c30e2b56384472f93132aeb6bd1204511cc9771c4949cff1f6b7459d32
+    small_sha256: 400f4594045ff19b68bbfa7d7149cf895517318f67db4dd4a0fc6e12bb44de01
   - page: 13
-    text: held
-    scan: none
+    sha256: 5aae729e3f0984e16cee32f020fd2930ff835e5b7d2b2d23cd7a88045997270b
+    page_sha256: 35aeaf3cca9897f6a3ad692aa8f29c58b33f7eb6778f7ea6cda692174ec9343a
+    small_sha256: 0a623298047156a14e79c4313752263fc0615c4184987bf0a4b523823773c69f
   - page: 14
     text: held
     scan: none
