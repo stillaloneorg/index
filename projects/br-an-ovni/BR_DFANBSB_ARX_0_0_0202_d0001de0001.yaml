@@ -1,6 +1,6 @@
 file: BR_DFANBSB_ARX_0_0_0202_d0001de0001
 holder_url: https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0202/BR_DFANBSB_ARX_0_0_0202_d0001de0001.pdf
-file_sha256: null
+file_sha256: 2290d76905de85e238333ead3b483b572cba3f52c8cf1d72572ad47283a8d335
 page_count: 9
 scan: shown
 text: publish
@@ -15,20 +15,26 @@ pages:
     text: held
     scan: none
   - page: 4
-    text: held
-    scan: none
+    sha256: ae9254725d480cca9dece0fd9f5aa70993d6d8930ebeceeef6e8c65cf3ba886a
+    page_sha256: a69c89f17d92866b7ab906f50d10e644d1ac5ca7e4cdf94661c091cf4cec200a
+    small_sha256: 3827d8d58fd88cd8d5e8cf51816ce50d2fae173430f720aea9e42a223d0c32f8
   - page: 5
-    text: held
-    scan: none
+    sha256: db571c16db3955e07035a368f66c02ed1e93607e59c4519412d1d9bddce0327b
+    page_sha256: ba2dd1f565f97ce484eacf33db1d45aa45b457260dd0fc88aa462e302015aa39
+    small_sha256: ec195bebd558c77777c867cb058988802dafd275e0a629bc2cbb8bb1709b6547
   - page: 6
-    text: held
-    scan: none
+    sha256: d3d8002c9a6b09201d97cd77a2cc80037297493bf7d460abd20eea8de3fbb0cd
+    page_sha256: 553789a97848631a94db9a5ee012cc403f4d2ed6f68616b4e4db3c8c82fa99e8
+    small_sha256: a0f435b63293696fce4967f7a18ccd06feb7247b0644a915ebc5530bd395450b
   - page: 7
-    text: held
-    scan: none
+    sha256: 32eb3a95ca14a78f00ecf933b55d48cf1c4034eec4ba3ee4be844cd18907611c
+    page_sha256: 4dd17777b3365790fcf311cb6ac33f315c6359d8f92d1dbb647837fee7a06e38
+    small_sha256: bf0105c00dd87675e6886c077e0c756d210cb1774cc6562d3cb4eaefb56c54df
   - page: 8
-    text: held
-    scan: none
+    sha256: 84fe8fc61006d6314aa459d35b94dd5753666b298a3e7f0e6e1b6eecb53ec5af
+    page_sha256: c2eea50d97069d75e1c1b395d35f2195cdaaf7f24d577839701df4c040cf1462
+    small_sha256: 83148e97ed12a723671217664503e97fe265be226dcaa823426ce13cf1953c6e
   - page: 9
-    text: held
-    scan: none
+    sha256: a211563c55f32d51587250fc4008f8ba6d91bd385f80b9151fcc8d5fa56adaf3
+    page_sha256: 43dcfd8c8bc09f98fd00fca767bf3ea874d7a37d114b899302f71a5d45723084
+    small_sha256: a66985f7dddca522f35bf3b7022948574113596b6e9a067c0851312765ff0e3c

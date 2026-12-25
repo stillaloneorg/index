@@ -120,11 +120,13 @@ pages:
     text: held
     scan: none
   - page: 39
-    text: held
-    scan: none
+    sha256: 8f9f15708c4e1b1e9f5bc9169d54a33dc430b5a0fc1492b0d49559d8d65bf57e
+    page_sha256: de06ac25b8e1d328f138962ba3044956613a7ca848f42fb89d06ce69ef9669d0
+    small_sha256: 652065a1e439516c72f7b9cd4816726eab527f8a6974d517542fcdee3e6af793
   - page: 40
-    text: held
-    scan: none
+    sha256: 987dee38a8eb6015a94057f120f902cc3d5e28c0a93ec05e9f668313f7914153
+    page_sha256: b78be16ac55431b5928bbac531a7ecfe7f9b33f3a76b1049cdef7e144829d43f
+    small_sha256: c72206da48a5581490952a4a0db66d413157e6c02190698cff2f3e9d9b94843d
   - page: 41
     text: held
     scan: none

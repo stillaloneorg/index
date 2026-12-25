@@ -1,6 +1,6 @@
 file: ufo_hypothesis
 holder_url: https://documents.theblackvault.com/documents/ufos/nsa/ufo_hypothesis.pdf
-file_sha256: null
+file_sha256: f2778834446cbcf6dcb86d7a1899eb199acc1c3234e3edfe95a7475ef115ac35
 page_count: 8
 scan: shown
 text: publish
@@ -8,24 +8,31 @@ pages:
   - page: 1
     text: held
     scan: none
-  - page: 2
-    text: held
-    scan: none
-  - page: 3
-    text: held
-    scan: none
-  - page: 4
-    text: held
-    scan: none
-  - page: 5
-    text: held
-    scan: none
-  - page: 6
-    text: held
-    scan: none
-  - page: 7
-    text: held
-    scan: none
-  - page: 8
-    text: held
-    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 09204515d4a25a95e0f99bc84e0ff10edf64d4d36b1de670ee6de82ebba922de
+    page_sha256: 5b0ba70c6a2f5062949ce8697db6dbdfe4211f62c0babe061c1bf3e8288a0372
+    small_sha256: 9fd4543263ad3e303e83961a8afe44072b03d7d9054ef36fd7510176d7405f57
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: adea5741439bde1c2fbb84f995cef431b6c22d99a2ec2c818112252cb3714e76
+    page_sha256: 0b1d35e6ae9b9c660cc2882331fabc2b9296a6fc5b3d272f91332c1928d71ea4
+    small_sha256: f76900fd57f9b70377237e968cd15d5b3d26a4e5b926d902061bde8376d468dc
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1a6226b3f20eb987fdb2226ef3f1540788b0798b3eccd342584c08296a0af23c
+    page_sha256: 60d31a555d3a82ed133acd7874116319d5453c95ca0ba9c57a7f2b3c998e0107
+    small_sha256: 72f8618b931284222a2232a58db05e6cb180a8b3152aa273dba0bf56ebebb080
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 978b48f5286d446e2f102969b487fcfad30d102ac8ed8c1091f60d90ef1c2097
+    page_sha256: 0f28d7a3e40204aaca95dc41e6c4916b0a86e34f2cf262d2b0ee513602b25f49
+    small_sha256: 8a4a4b468092671ef6c132823f3b893626e07126611b1fe97423ae9945483eaa
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 73c4b764199264abbe1e6a4cff1c9d5d6bf57a567def337139aaf811626ba450
+    page_sha256: 3564134cef26808386a17258afcd64f68644c347ffe0ef1139b7fe6eee7ce6bb
+    small_sha256: 1b8ef1676b37a86c188bfd773f83b3853f66f3e65962ece902ae24f3171dc126
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: eecf6d35be27ba2d304201d3eadc40f7f3893f53ce8bf988fbb161ec7d44369b
+    page_sha256: 02677f6be57f5585c1559753e6a3d7d7c98c01c4181e8a564df2d18942bab408
+    small_sha256: 51132ec57e30e310639fb08725af4e6d12096e9321d4ef2556c08bd19d071ea2
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9b66e149d4b1fe6738d56a018a437461d71b5cf1ddc262d8b42b8778d3335490
+    page_sha256: 60b2a6a41e62c1efc3ca99e9fa5b457eb2fc66d28ec549ad94318b552a8892dc
+    small_sha256: e07579481d085c5030b23c6231cdc2c5dbd7ef566ac28275fc51b0b6fe8048d2
