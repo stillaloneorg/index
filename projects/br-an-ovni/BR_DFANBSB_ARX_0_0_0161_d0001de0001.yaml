@@ -23,11 +23,13 @@ pages:
     text: held
     scan: none
   - page: 6
-    text: held
-    scan: none
+    sha256: c596388c9402007c0806110d315ab03a8e34300c30e67b586afcd0bf4f99bce9
+    page_sha256: adf2ced24f4a143acea40fb334ac4e763a4ed8a116f885cacc885424edc0c921
+    small_sha256: e080780b94f586393ab2daf0b219443c6cf294aa2068253eae2a8db7ef341d7d
   - page: 7
-    text: held
-    scan: none
+    sha256: 6f4f7c65081ce6c74e17dad1784eb7eaf076fa1b0090d4c79ceed8e94350e714
+    page_sha256: 04e7d576fe2f64c1553ead623e3cfc7b12e5a69adca374c71d76b3b024e7a6e7
+    small_sha256: 539bb8890d970e87192808dbfe3bb90904fbdd79425e7cc3ce82348fb4085163
   - page: 8
     text: held
     scan: none

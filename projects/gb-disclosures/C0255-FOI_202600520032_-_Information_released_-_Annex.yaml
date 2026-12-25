@@ -1,6 +1,6 @@
 file: C0255-FOI_202600520032_-_Information_released_-_Annex
 holder_url: https://www.gov.scot/binaries/content/documents/govscot/publications/foi-eir-release/2026/08-a/foi-202600520032/documents/foi-202600520032---information-released---annex/foi-202600520032---information-released---annex/govscot%3Adocument/FOI%2B202600520032%2B-%2BInformation%2Breleased%2B-%2BAnnex.pdf
-file_sha256: null
+file_sha256: 3b13d35763e8ac4a34398b954e51bc19b0ac06d0349effb544a21d6d87fe9865
 page_count: 3
 scan: shown
 text: publish
@@ -10,5 +10,6 @@ pages:
   - page: 2
     scan: holder_link
   - page: 3
-    text: held
-    scan: none
+    sha256: fd6bbe983ea2a387e2f96699173df58c0cc5f5add287a20244b8435d88ff65c6
+    page_sha256: 92699ee88c6e0408504fba1f7372f0150ddfbb458413ee1594ef6a1f432156b4
+    small_sha256: 66f77ad639ee6d7f56227b99769019ffa5240a2a7c0886940ea892598ef3dc4d

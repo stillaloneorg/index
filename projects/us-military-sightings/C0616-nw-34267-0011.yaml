@@ -1,10 +1,11 @@
 file: C0616-nw-34267-0011
 holder_url: https://declassification.blogs.archives.gov/wp-content/uploads/sites/16/2014/03/nw-34267-0011.pdf
-file_sha256: null
+file_sha256: eee5e517ca177eb87b6ed23f184c30fc83a0ebb9887fc100924b0a3d4187fb82
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    scan: holder_link
-    text: held
+    sha256: 668b0d283c9e0e721e948a6710d68076936b2f0e502f6e7d006c2830d9818eae
+    page_sha256: 117745c8df59825b8508d1bbe93851ce443d3c0b2e876c2b3204d58197746914
+    small_sha256: e12586bb9def7890c1945af28942c1289c59b9ca336d65291068f1b1ba1e4ac1
