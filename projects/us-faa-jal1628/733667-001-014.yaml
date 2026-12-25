@@ -6,11 +6,12 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    scan: none
-    text: held
-  - page: 2
     text: held
     scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 9117fa0ed27b6c82b01215fadc3cdbf09f412619c23b3e77af03c0400775ec48
+    page_sha256: c82ffb53887dad769e7cabc078e9a07aca225b84187d9e1b0851fff83e67e420
+    small_sha256: 99523ddb1ac04dd1a94f6340abe9085d87f9fa3e40b47e8e5437e33baad244d3
   - page: 3
     sha256: 73b6f09c0afcb2f72eccd4c98d354a7aabf1be98bf771a94020ed3b6cb2a9f38
     page_sha256: 1c0c96684d228a9db3854289bf7c67035a6d17559a2c0528eec98dd54d709f8d
