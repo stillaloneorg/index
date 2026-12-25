@@ -1,0 +1,36 @@
+# Irish parliamentary questions, a petition and a department's letter on
+# unidentified aerial phenomena, 2022 and 2026.
+# Nine files, 18 pages: written answers of the Dáil on seven days (1 June 2022;
+# 13 January, 4, 5, 12, 17 and 19 February 2026; 17 questions, 14 pages), one
+# page of the petitions committee's debate of 17 November 2022 on petition 42 of
+# 2022, and the Department of Transport's letter of 10 February 2026 on petition
+# P00091-25 (3 pages).
+# The search covered every question in the open data service from January 2012 to
+# December 2026 whose text names unidentified aerial phenomena, UFOs or
+# anomalous aerial observations.
+# The service publishes the written answers as text files. Their pages here are
+# printed from those files, with the wording unchanged and the address on top.
+# https://api.oireachtas.ie/
+# Rights: Oireachtas (Open Data) PSI Licence, which applies Creative Commons
+# Attribution 4.0.
+# https://www.oireachtas.ie/en/open-data/license/
+# https://creativecommons.org/licenses/by/4.0/
+# Credit: Houses of the Oireachtas, date and question number. Mark
+# translations and transcriptions as Still Alone's.
+id: ie-oireachtas-uap
+kind: collection
+title: Irish parliamentary questions on unidentified aerial phenomena
+holder: Houses of the Oireachtas
+language: en
+translation: false
+unit: page
+unit_total: 18
+holder_units: Seven sets of written answers, one committee debate page and one department letter
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
