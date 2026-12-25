@@ -16,6 +16,36 @@
 # 2026-12-11). Pages by federal staff are public domain; third-party inserts
 # (clippings, private photographs, broadcast scripts) are published as
 # released under decision 82. The unredacted series 595466 stays out.
+# Named cases, each with the catalogue records whose title or machine text holds
+# it. Named by place, not by witness.
+#   Mount Rainier (1947): 28929152
+#   Maury Island incident: 28929303
+#   Godman Field (1948): 28930469, 28930550
+#   Montgomery airliner (1948): 28931059
+#   Fargo (1948): 28931965
+#   Great Falls film (1950): 28938188
+#   Lubbock Lights (1951): 28939743
+#   Fort Monmouth (1951): 28939549, 28939862
+#   Washington, D.C. (1952): 28945857
+#   Chesapeake Bay airliner (1952): 28944268
+#   Tremonton film (1952): 28943362, 28943418
+#   Flatwoods (1952): 28950718
+#   West Palm Beach (1952): 28948541
+#   Kelly-Hopkinsville (1955): 28963358
+#   Lakenheath-Bentwaters (1956): 28966873
+#   Levelland (1957): 28972840
+#   RB-47 (1957): 28970538
+#   Trindade Island (1958): 28976748, 28976909
+#   Loch Raven Dam (1958): 28980858
+#   Pennsylvania airliner (1959): 28982097
+#   Boianai (1959): 28983630
+#   Red Bluff (1960): 28988281, 28988390
+#   White Mountains (1961): 28994660, 28994718
+#   Socorro (1964): 302532129
+#   Exeter (1965): 302543878
+#   Santa Ana photographs (1965): 302541154
+#   Portage County (1966): 302549714
+#   Minot (1968): 302580672
 id: us-bluebook
 kind: collection
 title: Project Blue Book (US National Archives, T1206)
@@ -25,7 +55,35 @@ translation: false
 unit: page
 unit_total: 128733
 holder_units: 10716 catalogue records
-famous_cases: []
+famous_cases:
+  - "Mount Rainier (1947)"
+  - "Maury Island incident"
+  - "Godman Field (1948)"
+  - "Montgomery airliner (1948)"
+  - "Fargo (1948)"
+  - "Great Falls film (1950)"
+  - "Lubbock Lights (1951)"
+  - "Fort Monmouth (1951)"
+  - "Washington, D.C. (1952)"
+  - "Chesapeake Bay airliner (1952)"
+  - "Tremonton film (1952)"
+  - "Flatwoods (1952)"
+  - "West Palm Beach (1952)"
+  - "Kelly-Hopkinsville (1955)"
+  - "Lakenheath-Bentwaters (1956)"
+  - "Levelland (1957)"
+  - "RB-47 (1957)"
+  - "Trindade Island (1958)"
+  - "Loch Raven Dam (1958)"
+  - "Pennsylvania airliner (1959)"
+  - "Boianai (1959)"
+  - "Red Bluff (1960)"
+  - "White Mountains (1961)"
+  - "Socorro (1964)"
+  - "Exeter (1965)"
+  - "Santa Ana photographs (1965)"
+  - "Portage County (1966)"
+  - "Minot (1968)"
 state: open
 gate:
   criteria: []
