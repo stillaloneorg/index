@@ -1,6 +1,8 @@
 # U.S. Congress through GPO (C0663, C0664, C0665), Congressional Research
 # Service via University of North Texas Libraries (C0690) and GAO (C0698).
-# Nine PDFs, 876 source pages including holds and 260 in scope. In C0663 crop to SA 797 (S2953–S2959, stop before SA 798), SA 2610 (S4943–S4950, PDF pp. 415–422) and SA 6344 (S3466–S3473, stop before SA 6345). Exclude the other 616 pages of the 2024 section.
+# 18 PDFs, 2,652 pages on 25 December 2026: the first nine (876 pages) and nine
+# more, with six printed hearings, a hearing exhibit and two Air Force volumes on
+# Roswell (1,776 pages). In C0663 crop to SA 797 (S2953–S2959, stop before SA 798), SA 2610 (S4943–S4950, PDF pp. 415–422) and SA 6344 (S3466–S3473, stop before SA 6345). Exclude the other 616 pages of the 2024 section.
 # https://www.govinfo.gov/app/details/CREC-2024-07-11
 # https://digital.library.unt.edu/ark:/67531/metadc992803/
 # https://digital.library.unt.edu/ark:/67531/metadc993849/
@@ -25,8 +27,8 @@ holder: U.S. Congress, GPO, Congressional Research Service via UNT Libraries, an
 language: en
 translation: false
 unit: page
-unit_total: 876
-holder_units: Three Senate amendments, two bills, one committee report, two CRS studies and one GAO report
+unit_total: 2652
+holder_units: 18 PDFs - three Senate amendments, two bills, one committee report, two CRS studies, one GAO report, six printed hearings, one hearing exhibit and two Air Force volumes on Roswell
 famous_cases: []
 state: open
 gate:

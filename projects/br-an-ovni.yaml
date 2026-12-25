@@ -3,7 +3,8 @@
 # COMDA, CINDACTA, EMAER, SNI and other public bodies), 3,566 pages counted.
 # Taken on 2026-12-18 from the Arquivo Nacional's own image server
 # (https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/), which
-# has no robots.txt; each file name keeps its SIAN dossier code.
+# has no robots.txt; each file name keeps its SIAN dossier code. On 25 December 2026
+# 17 dossiers (28 pages) were added: 921 dossiers, 3,594 pages.
 # Rights: Lei 9.610/98 art. 8 IV excludes the texts of official acts
 # (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm). We treat orders,
 # official findings and filed administrative records as such. Art. 8 III
@@ -26,8 +27,8 @@ holder: Arquivo Nacional
 language: pt
 translation: true
 unit: page
-unit_total: 3566
-holder_units: 904 digitised dossiers in SIAN
+unit_total: 3594
+holder_units: 921 digitised dossiers in SIAN
 famous_cases: []
 state: open
 gate:

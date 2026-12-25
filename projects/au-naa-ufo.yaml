@@ -6,6 +6,8 @@
 # (https://www.theblackvault.com/documentarchive/australian-ufo-documents/);
 # each file name keeps its NAA series, control symbol and item barcode.
 # RecordSearch answers automated requests with a bot check.
+# On 25 December 2026 the lists hold 100 files, 12,524 pages: 20 files more than on
+# 18 December. Each list names the page its file came from.
 # Rights (Fred, 2026-12-19, C8a): Commonwealth works made before 1 January
 # 1976 are out of copyright (Copyright Act 1968 as amended in 2019; NAA:
 # https://www.naa.gov.au/help-your-research/using-collection/copyright).
@@ -36,8 +38,8 @@ holder: National Archives of Australia
 language: en
 translation: false
 unit: page
-unit_total: 10781
-holder_units: 80 digitised files in RecordSearch
+unit_total: 12524
+holder_units: 100 digitised files in RecordSearch
 famous_cases: []
 state: open
 gate:
