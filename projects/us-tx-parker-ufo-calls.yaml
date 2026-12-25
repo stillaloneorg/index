@@ -8,6 +8,8 @@
 # Page 1 is held and must be a document of its own. The other 19 pages are shown as
 # the county released them.
 # Anyone can ask for a removal.
+# Opened to readers 25 Dec 2026 (Fred, P70b), after the loader's opening check
+# (--ready) passed on production and page 1 was cut as a document of its own.
 id: us-tx-parker-ufo-calls
 kind: collection
 title: "Parker County Sheriff's Office, UFO calls for service, 2016–2026"
@@ -18,7 +20,7 @@ unit: page
 unit_total: 20
 holder_units: 1 PDF file
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}
