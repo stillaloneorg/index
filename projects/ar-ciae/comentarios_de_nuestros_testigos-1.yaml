@@ -1,13 +1,15 @@
 file: comentarios_de_nuestros_testigos-1
 holder_url: https://www.argentina.gob.ar/sites/default/files/2018/11/comentarios_de_nuestros_testigos-1.pdf
-file_sha256: null
+file_sha256: 25afe6a9646d5e43aaeea106895509194daee6944b997a2c926f9404600acd72
 page_count: 2
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
-  - page: 2
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ad6c3698990c3eed665793bb709b36ecb564ab3594fa9dc278db62ebeff6cbc5
+    page_sha256: f0c77d94ae97dd390b367d1a90cc15a0adb2444a43fe31bd747ff1e98b0c47e1
+    small_sha256: e035df96f6ee924c60649111697a5e61bb4ce127afc3e00f17dd362447c0cff2
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4e531428326f60b9e945961cabd18ea32f1605e7f13cfc9118fb8580f57bf8ce
+    page_sha256: ef67d4de22704220e51b61d03431bd74f12af2902df0de92202a26387f46dab4
+    small_sha256: 22fdf5ee2f35c0adc087ec3e152dfdb48421c8c327c18f2f04b4c2a612c0c7df
