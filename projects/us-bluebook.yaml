@@ -3,6 +3,13 @@
 # files), 595175 (administrative files) and 23857152 (rolls 88-94), fetched from
 # the National Archives Catalogue. One page list per catalogue record, written in
 # batches of 199 records in the order of the fetch's page list.
+# Two more series of the same records, 7,392 pages in 1,019 catalogue records,
+# joined the lists on 19 December 2026: 23857158 (copies of the case files of the
+# 4602d Air Intelligence Service Squadron, 1954-1956; 1,014 records, 6,374 pages)
+# and 23857159 (case files on sightings, 1953-1960; 5 records, 1,018 pages).
+# Together: 136,125 pages in 11,735 records. The Catalogue marks series 23857158,
+# and each of the 1,002 of its records read on 25 December 2026, "Unrestricted"
+# for access and use; the 5 records of 23857159 are marked the same.
 # Rights (fact sheet settled 2026-11-28; decision 82; launch collection, 308.3):
 # federal records in the public domain; the Catalogue marks series 597821
 # "Unrestricted" for use and access. Fold3 made the scans in partnership with
@@ -53,8 +60,8 @@ holder: US National Archives
 language: en
 translation: false
 unit: page
-unit_total: 128733
-holder_units: 10716 catalogue records
+unit_total: 136125
+holder_units: 11735 catalogue records
 famous_cases:
   - "Mount Rainier (1947)"
   - "Maury Island incident"
