@@ -13,9 +13,10 @@ pages:
     sha256: d8f63cd5ebc6a3bd7f918beb9b72d92d1e9ee7a6f0cff9a6223ee67151e2a6b7
     page_sha256: daee96baad153ef2413ab3ca980064d1cae9867c2ce223b5745fb14884a60001
     small_sha256: 63e19087bf1f9c9a40bf06db407c558203dec1b9611a431d2f8c15d42aadd74b
-  - page: 3
-    scan: none
-    text: held
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: d0d136610c24ea24661f1621701045e9db5e355abe2b3962f81cc1d2b34589f9
+    page_sha256: f24375659c87aadc34dbc4783476939230abd3cfce55d116fd30df8e4557d14f
+    small_sha256: 662059e96ea64794534808370111e20f791972cd958f6d6cdf7946a647b0c2e7
   - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: 10958af20a5e4702f507a8324cd5b99a7108e8aaced4255c094c4dc5a219d52b
     page_sha256: 99049c660e7aec4e115409087d7c5e1b5350624d213db5873356f2425974ca53
@@ -32,12 +33,14 @@ pages:
     sha256: aa9b7e7466cb8585f5a8f45a129b6fe23c03439740f2cfa5e175b639c86199e4
     page_sha256: 62b79b6b62740a3b610a3ad6d46b59ad29a5289b6aedaa5f5899962e3434a645
     small_sha256: 2ba68dcc358a1080d3c5b79845045861c00539edcd32cb1cd96aec0629f6e8c5
-  - page: 8
-    scan: none
-    text: held
-  - page: 9
-    scan: none
-    text: held
+  - page: 8 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 2de53af32f2b5854019e73944085b0b178de3a7bbaa750c5d694f37ae824ae1d
+    page_sha256: db7171d54572199102506dd1bd1d6e7e0818d4ee59ce3707edade0194d00f93b
+    small_sha256: cf4ce08713bf76d7b57fc2327a12fb9bb22ffa0b853916fe705c6235dd0b6525
+  - page: 9 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 96866e7d1741adadc428d31d56d755c275df21b1da560ad10c25b201b3b11813
+    page_sha256: 7d439350464b7789ef1d3c7a648cf3d0bc96e7530bdd99b19cb9f608a96d89f6
+    small_sha256: 94fad765da958cb869a56b240ec2fdd1aca312386ca792c08fa30e7faa6c326c
   - page: 10 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
     sha256: aff481c330b6313090d7f336f4a8b24064bf83086756624653158e488b33e843
     page_sha256: 73a82a1a3e7791e2990c6503920776d498f42d7437ba4a18bcef094b32c43ba2

@@ -7,8 +7,9 @@ text: publish
 pages:
   - page: 1
     scan: holder_link
-  - page: 2
-    scan: none
-    text: held
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: no embedded image
+    sha256: 1106c1b9f5e024616cc6268c3f899a11b3dac3247a5dab41551f018cda101194
+    page_sha256: 7d9ece11214dd935fcb4b65e0c1a0252782494fa0a013f1cdded49da7adf1afe
+    small_sha256: 764324cfb4831b1a54f6982e534b45fe82d6fe7d9d37ac30ffde15810f7e59d5
   - page: 3
     scan: holder_link
