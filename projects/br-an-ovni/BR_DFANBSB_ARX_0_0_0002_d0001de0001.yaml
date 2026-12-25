@@ -1,40 +1,51 @@
 file: BR_DFANBSB_ARX_0_0_0002_d0001de0001
 holder_url: https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0002/BR_DFANBSB_ARX_0_0_0002_d0001de0001.pdf
-file_sha256: null
+file_sha256: af5d58bc0221486770260435be0d86fa1685c0dff7963de6b4dfe52d77509efd
 page_count: 11
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 6f00c9f8dbdc0333ceab336f6286db14e9965d0f795c5aec192a330646065aa6
+    page_sha256: ece5ad92e06c8bd35782477980809bbab1700a39cd77f6b0fca8d89de8d51b14
+    small_sha256: 76e65170f3d18f9313e5999e8123a6a1eea5f76e835c46ed9426d21bc4dbed87
   - page: 2
-    text: held
-    scan: none
+    sha256: 8adabe0e5ed992913d12720b3aa132d9d1abbeeb5ec29ba696eb1a7328f54844
+    page_sha256: adab9cda952abc373cd463a46a94e3adb3cdcacc5f878d1dd8036bfd53c6c29a
+    small_sha256: 3cd49b23a2ad92cacad69fea6f3d0a316648f257a215d183fd13342053e9ccdf
   - page: 3
-    text: held
-    scan: none
+    sha256: 439aee32b8ca8e805f4c710badd7a53200a83b01884ad76fa71730d3dc5a8f3c
+    page_sha256: aabe26bd78ba18a323bf9c76b180a58bdb4ecd506999b9587204e28c2cb2c523
+    small_sha256: dd327798a4348d74fd65e0004978d2f4dd7d3b072e7121504f437e38e0e36702
   - page: 4
-    text: held
-    scan: none
+    sha256: b126ffc137ab657ab35060093cdfa3d00f0fb11ff98f8b6b6d9bea5199a82138
+    page_sha256: 48c3bee662e9961918d08561457cb63085954733b3bee0b5ebf9b08799b3743e
+    small_sha256: 30b974eb1839769b33fb39e072b1a37bcfc3ee3b4de79eefd2e6f54dab0b90cb
   - page: 5
-    text: held
-    scan: none
+    sha256: 15b2fd041ff1c50e176e272ecfc7abc2bb7ceefe189571f78246f63a28c5fe15
+    page_sha256: dbe09d0098f608bd46245b6d37c5107fb755af6e4c2a5d42291ab84fdbffe118
+    small_sha256: 56c9b5590a91de2a5235e64a1e1cf59ff5b44823200d707b199f0ed6db1ce7b4
   - page: 6
-    text: held
-    scan: none
+    sha256: 8376236a0ad11a5e4aefae1d0732adba686311502ba63afcd2b2c0a5328af0e6
+    page_sha256: e9b635ce305ab0216f75bedaf4a933a45533c648efceeb94180c785e4e1a5e2c
+    small_sha256: 570de62bb1175b13a08c4cacbb47fe6b41f5df101389025b41ac6002103d3d96
   - page: 7
-    text: held
-    scan: none
+    sha256: 6a73490df519f5179752957744b303c54d3af4917309ae5d578521a03b3ed24f
+    page_sha256: b9cbb67d08f735fb609360c7a85b9ccb56fcd533586607ec9e8a41045588b83a
+    small_sha256: 3c3f128a4e861f9343685c7dad6fe9f69e7079351f42089848c93ada7e6e643b
   - page: 8
-    text: held
-    scan: none
-  - page: 9
-    text: held
-    scan: none
+    sha256: e184694290399dfc577f3dceb63ae76c0ca36db6f2aed2f741d2b51407597baf
+    page_sha256: 1e0e9848dd2bea0ad8e51ea7831043342c9cf7e9fa860f9e7af8916073cad55c
+    small_sha256: 1cf1fdfebff880f0ad0077a6426738dfb3994933e5bf5dca6ddcc0f2de3ef02a
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: ed3961a415cb7982e6aef848f78ac090d092c449183e3f842a280b8e3d091a6e
+    page_sha256: c19eba627ad758ef3f1d769754acba7612c04b362d2f285df3600d0c4c88d326
+    small_sha256: 158ebf9c18b56bd34133613cab86c8b37be0dc631045eb3c6d657423c11031e7
   - page: 10
-    text: held
-    scan: none
+    sha256: 7c93d8f14299fdfcde51b2ad5e819cfbe12cec40883e4bae856b147c39a50001
+    page_sha256: 217d51dbc5c851971d6a9160009dd0c72a6b3a4ef3e97ac9527c9721d33eaaba
+    small_sha256: bfa34df35e0216e8ff2b1793985913f0e67589d6fba498c11a48090cabb9440e
   - page: 11
-    text: held
-    scan: none
+    sha256: 8cc3d4fda9695ccbd8ec6d578aaeb6bc977e82979c4e7e6a2bd7ad194b3d5f79
+    page_sha256: 4642670ab97aa732b5df9ce60f67b55aa8b199a03b4c048a87718d6916ed6b5a
+    small_sha256: 90dfb71f7d08e982f7cbcdc8961d6e5f018c3aefc7f9e54b6f4525f6634f0cc4
