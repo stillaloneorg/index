@@ -2,8 +2,8 @@ file: ufo-video-transcript.pdf
 holder_url: https://cdn.nationalarchives.gov.uk/documents/ufo-video-transcript.pdf
 file_sha256: 3120b5be24e2c87cc9a6f4cdc1659049c2fca2b669e2211a6746493e8b18e0fb
 page_count: 3
-scan: shown
-text: publish
+scan: holder_link
+text: held
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
     sha256: 253d228cd3a8027de4db5a57dbb05755c495eac4fce472cbda050275c28ee234
