@@ -1,0 +1,31 @@
+# Objects people sent to Project Blue Book, series 23857160, RG 341.
+# The National Archives photographed 28 of them, with their labels, bags and
+# envelopes: 28 PDFs, 311 pages counted with pdfinfo on 2026-12-25.
+# https://catalog.archives.gov/id/23857160
+# The archive's own title for each object says what it was found to be, for
+# example a pipe cleaning anode, radar chaff or a signal flare.
+# All 311 pages were looked at on 2026-12-25. None shows press or a book.
+# Rights checked 2026-12-25. The archive marks each item "Unrestricted". US
+# federal works made in official duties are in the US public domain under
+# 17 USC sections 101 and 105(a).
+# https://www.law.cornell.edu/uscode/text/17/105
+# Pages are published as released. Anyone can ask for a removal.
+# Credit: US Air Force, Project Blue Book, National Archives, RG 341, with the
+# artifact number.
+id: us-bluebook-artifacts
+kind: collection
+title: "Project Blue Book artifacts: objects sent to the US Air Force"
+holder: National Archives and Records Administration
+language: en
+translation: false
+unit: page
+unit_total: 311
+holder_units: 28 PDF files, one for each photographed object, in RG 341, catalog entry 23857160
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
