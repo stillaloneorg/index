@@ -1,8 +1,11 @@
 file: r01-fbi-photo-b11
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/FBI-Photo-B11.pdf
-file_sha256: null
+file_sha256: aad2a8d88ab6e1dae78467b1b8d4226424ecf19ec3f67eb9e9fc56a0dd38bda9
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: cdb404c63b49c1c2abdb651ab431567195d32fdd48f1b203c3b26afd1bc442ed
+    page_sha256: d41d1566138f2a3dc09d3573c8a592fab423a34e1a5a836416101d41dc3434c1
+    small_sha256: aae29942751ee3e1b7578a54220db5a39898be341837c4ff958f5a3bdc404acc

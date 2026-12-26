@@ -1,9 +1,15 @@
 file: r01-dow-uap-d52
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D52-Email-Correspondance-NA-August-2024.pdf
-file_sha256: null
+file_sha256: 90570293e61c9b228e557b2e83f6e32821f5cf13879b0c5b83c1b8b58153f510
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4bd3087db840b0447e5df7608d2233699831dcb7d5fe7ac08e234f6c1fd25d6b
+    page_sha256: 310d12ac21ab41e6715a210b707afebaac5705a9b6fd6b2a4e1e831ea73903b9
+    small_sha256: b8b4f381c5c76c8bac28b9799b35e6cdd97d95b3943d8f87c4ad1673e9d045e4
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 78033f9f9f2c01173f2e063777ea6e25e939326ebd71a11ae0e30801cd7289ba
+    page_sha256: afdd84317ee8aae3a7e86c53d1aef3070a5c5517ddc1a46865a2bc0d6f9e34e1
+    small_sha256: 841b75a994e8224a7cae07798945a6ce1b2ccdaed1b10a6d8a6dcd89fcc52604

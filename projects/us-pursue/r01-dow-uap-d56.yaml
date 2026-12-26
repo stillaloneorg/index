@@ -1,8 +1,11 @@
 file: r01-dow-uap-d56
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D56-Range-Fouler-Debrief-Arabian-Sea-August-2020.pdf
-file_sha256: null
+file_sha256: 9127fb5a81efacf030df4dc6290d02bcdf4c8512cf1809b6eccfe6cf16a77f31
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4495058ab545aef5c3c0ccb476fcb82b668a194a1499cd4a6e66c0a1793764b2
+    page_sha256: 00efbbd1772296e3b06197d2fe5529fd2f5d05d27806b2d0e7bbef97ea3ba085
+    small_sha256: bbcdde417f198cda6f60ef9b8cf1f75d26b475130004656195fe7dd4b5e9e5f9

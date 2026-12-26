@@ -1,9 +1,15 @@
 file: r01-serial-4-redacted-redacted
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/Serial-4-Redacted_Redacted.pdf
-file_sha256: null
+file_sha256: 29ed0fb7cbe0be3c23965212bb83c58d3890a0de9253938ee4e9c9bb2349d5fe
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
+    sha256: 8053061e997bbb9048f792293b0ff2fe91ba9815c0eaab8f40942f60d658e923
+    page_sha256: 21e18f870e7fecd26c0e10f970866fe2facb44e54d42ad9fd80e656b46f28d8e
+    small_sha256: dc3727ccc6eea3a40415f4468e32366d52a389690361592f1f4188ef2a53d70a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c6c9981deeefe251a4bb447d9c9123d6f210c84c928c6bafbf38663935cdd100
+    page_sha256: 5eea2a0c8f15b52f58ca9a412f1b1d0e44ea73b0cb4a71268fe17f13e6cf9d48
+    small_sha256: 9a8058fb30316519a08ff43783253217637203d3f67ad6c82f32636470dee532

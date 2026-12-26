@@ -1,8 +1,11 @@
 file: r01-fbi-photo-b18
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/FBI-Photo-B18.pdf
-file_sha256: null
+file_sha256: 64c4b8d8df93af933cc16efc183c27a4262284d0dffe2ca5f6479a32fa536eb0
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 59701a1b70132a98948db16a1ee35465d30d19e81577626517849ceb33f33631
+    page_sha256: e58c12da20d1ad83335bb19f0abb6c44a9b13293f49f201fffa58094a5a8b3bf
+    small_sha256: d6db5ecaec7cfb6f64d4ff84db63902af79a6ae7fd2597276387cfc7e2e72472

@@ -1,9 +1,15 @@
 file: r01-serial-3-redacted
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/Serial-3_Redacted.pdf
-file_sha256: null
+file_sha256: abe02815d6331854374cee46db6b1f948f83d9115d2121ac86f5836fef1b65a0
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6ff1a85b1c88852033e6460cc21de177750d7490c430f32f3f706c56ac99f2a5
+    page_sha256: 6c21fb4378fe8a182b0ff2858ad8ef74e0bf4c61f2e0d312c260fe1ac9cd3f0e
+    small_sha256: 91b6a7833fb7e2a7ba6853be58833028979733dedf8c9baf195c5e15f6eaf1b2
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8b591107fd6e21d05df90a5bc2aa5ecc0b59742a0ddda56f6acf1f208ca5bcca
+    page_sha256: c12b8fa05df48e16d31587fe376c0981a13d616f66e68f3b3ef1bde42d34f3bb
+    small_sha256: 87102fcf83fb8f21291f3f654c2bd9ce562a3deb24ab323df7e21977c8caa385

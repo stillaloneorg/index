@@ -1,11 +1,23 @@
 file: r01-western-us-event-slides-5-08-2026
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/Western_US_Event_Slides_5.08.2026.pdf
-file_sha256: null
+file_sha256: 8565c159b82f50a6e9038987f0b71541aa38f07737a91b08af1a5cf224b6a2f3
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: acd16a0563a08ad882d3dc2e36160181b3d194da612d8279e826105d134d9289
+    page_sha256: b71d695fc81be5a35f39830e178e778420c3cf83f2bdb3de6f596b343598c948
+    small_sha256: 84d2ae2895260f12966e3fa3fd1c0eb284cf10bae442f85bd19e92d2b917b2cd
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 858780e747a2e31665909a371661e7401ff939835944fa5269ecef2e4a34da1e
+    page_sha256: fbadd4519ee0a439cc6f3e296e10e74a6067cf0c01a586b8e68525b48ea7dbc3
+    small_sha256: 6f713ab0277507495f0e85d87d70408a64879529f4874189e9ef15be57a543d9
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 634257163cdb23b15f32132751a951793685942be88eaacb9e86ea0b2c0d7bed
+    page_sha256: 3959078584b8c0479af41e8cfe2fc0c885d5273fd85423aed40954da15dd1f66
+    small_sha256: eb5a3ac07902dc280efefed5abe7bb46d40b7317592973912ece3b0fe5a9c1e5
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2ad697fc4701fa843b965804761ccbdbd985ea4fd77087f802ccdbafaa2b2c56
+    page_sha256: 0aeaa479c3da770b86fb120814f4d7085cc5d895ba25ee5fe6ae55c8efca4797
+    small_sha256: c9c8350c380d7ee111d88052305083cd33844e9efd1f47e712fbdd3369f4d89c

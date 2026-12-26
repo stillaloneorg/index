@@ -1,9 +1,15 @@
 file: r02-doe-uap-d001
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_02/DOE-UAP-D001_PANTEX_Image.pdf
-file_sha256: null
+file_sha256: 4c007724fa7325d211123c153e1ed3eb989635302a6d2cd8757319d7f69358de
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 513ae2156e2d1e31161f82e994e4749ff89ac7c6977bfb9358d60ce116970ff0
+    page_sha256: fbd28faf3ee90afe503a2979164d8a656adfb6e6348c1b2a5587b9bd1b2c8599
+    small_sha256: a6e55b79a25876a61d40ea7e7a812f2f162ffab4781fdae0d6dbf2e0c34f77ad
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 0440b58c9674ef3df7cb4dbaf311d52245ef8232b0617157d8c0f9baba8c65eb
+    page_sha256: 0e5aa6401beb61e38394a82c96fed39c907cd62be8411e31d705f099a97bbd81
+    small_sha256: c7daa3fc976cf5166381bbcf3d806cbd572c1fdfaf1bbdd70cac229b02bc7d1c

@@ -1,18 +1,51 @@
 file: r01-nasa-uap-d7
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/NASA-UAP-D7-Skylab-Technical-Crew-Debriefing-1973.pdf
-file_sha256: null
+file_sha256: 61f7e6594e7ab6959503214c73a2a591dc231a14ba92df8e36d0bb0a0fbd6691
 page_count: 11
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
-  - page: 11
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9dbb383f7357dab395f3591d45ecd43032cd0c1c46cf65b5eb9a586cef9a6450
+    page_sha256: d66da78b70938c1923d5e3d18712aa9c4059efbc61f2b4ff3c80108c98319dfe
+    small_sha256: 039e1694eb79bb027817578ef7ccdf59fdbfda1822f670e2040798d3a6689653
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: a781e7d271c8758508553114c081e32910faccdded557ddaa9a839aaeadf6eb3
+    page_sha256: 353f2e1f95c13954e9af835f48db9e130319d3a7d8fd8c884e6365f91feb92cd
+    small_sha256: d27a419a7a8f06368d8278167f288a6cc26bb122497724947696937fa97490ce
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4e2b4ffa9cfcef642d6f269c661945b3d3b15de46f4a6a8f9c9dd450a92a02a2
+    page_sha256: 262b46682829aee218a44a8fea1ebdc8a9f898a53b2e30bc093debd0bbbf092f
+    small_sha256: 57f4ae3f28417a39114363ad8bcda4f267f2845b690109861a90ae854ff497d3
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 59d07a768b6fec3468337c3a94c45c757179eb3d7fb23aa712f4705d818ca7c8
+    page_sha256: c38517c61208e6a0d78a4fe556cdc0e9cebff3b46bc4e2e334c5b53ca97af5ea
+    small_sha256: 99bd1fcbf77c6d136014da5a3a47f76b075db15254fda5fdaa7d0cf35f3776f9
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 866ad79af4f28c7d1e4008466a401ba83bdb2ae0194952a4ec172bd4ea57ac79
+    page_sha256: 90773eeeb9c28b7dcd05803d5268313e63f3aaa7b5f8f684595dec8af63f71f2
+    small_sha256: 8e4e24ace3e48da8a2fb6fa32e7fbe1d91000f07f605aaa044083701317d150c
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: a9e0e58c07759cc51913f4662053287cc0c58777045c023e53f079acaad64901
+    page_sha256: 888e1301e01e500c5f3a7503e8c3e470a174b8864e6da942be5936e46f2fa002
+    small_sha256: 0eaf68c0da91eba4c7d7f05df8c67af2492e6a04c47105203cff113130d36227
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 0ea46cfd9e5fd8b95ffbab3ade30e9f72267379670e238b1709361ff34ff6c40
+    page_sha256: 887cb081a7f2b3e3c718c9845b47ee1bc6c81dc49194adbba71b946069ee9aac
+    small_sha256: 29684a54b6b18a41efd0d04d37cbe46651234f1af74287a47382c7ac02d306d5
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: f5da3edcbfc8c0ca501f0cee98df7f79c08ae06b3755bc9f97579c9d2fdad990
+    page_sha256: e4f9047ca204c36d430cfb8a0ba70fd1e21ec38208b1e32b8b2d38ab14c2ea80
+    small_sha256: 7ed37d652a9da1960e5004fce1b081051b51fdea9f02ae1eaa7ae008c300fd6e
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 01f9a60aad125fc8a25c06f2980e6326781476bd0bdc2d4ac8f0aedde06e75fc
+    page_sha256: 547a00339ab9d1c433e0a0a583ed8d0ba842a2ebdfdfad49de59c18832ced950
+    small_sha256: 989f1b9c129c2c3d7aa4345d2670689f2a6886709b072a3d8a4ab17a955c3ccf
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4f98c82f6553615c85e20c6d784b4445847a16066ed00a6784b2c30ac2a5249d
+    page_sha256: ccfcd99f9f8eca005d46bf4c518abeb63835ddfc11226117df467cbffcbd0fd3
+    small_sha256: cd1f5d232c3c34a0825d5a690e7fd16f9f51bdfa4a60e131131151e23cade416
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 7302d2d9c2ae5b2a7183bf360f058cb33b3e58aceaf514297689a3c6573f7224
+    page_sha256: b45387f38aa56a8f45d5333d203084dc3426a76c9adda0c2755b62ebf31f99e8
+    small_sha256: f7c0db66b5bd2596fb9eef98c110a65c3f75401b6430f46da84706a0f6f39446

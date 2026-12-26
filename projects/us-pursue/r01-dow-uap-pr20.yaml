@@ -1,8 +1,11 @@
 file: r01-dow-uap-pr20
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-PR20.pdf
-file_sha256: null
+file_sha256: d6614ddb85556a5ad5476be15798b97f16fc3396e42ceffd993548d1e3201389
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: e1ff4dc6aa30ccd833427bb64b9abc1969b76eaaa4e44b57a63b0954098d0a09
+    page_sha256: 9d4866fbf5fa498c877b722f7c817e171e72af41a40010c4d0d47535ad34d375
+    small_sha256: f117fb99e5e6abff5f765598073fba2cb60c550af49427e5ee4e5d1f4f4662e6

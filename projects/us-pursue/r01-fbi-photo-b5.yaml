@@ -1,8 +1,11 @@
 file: r01-fbi-photo-b5
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/FBI-Photo-B5.pdf
-file_sha256: null
+file_sha256: 9048f6d63441caa23ca385c07340399b34a3c70cd9d21da4f79fd73da57aafac
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: 381c9977bde867f38bfab9fe638fb1c03fee4c336ccce599f53afb206536fb59
+    page_sha256: 6ce1fe8abb6deda7ca61849b689ca2025e38ed90fe2ff0e718ceac816fdfc1ad
+    small_sha256: ee75c92e0efe9d26941dba4a48a518a360ad192a80d9e1c21d7280e5bb32e77d
