@@ -1,0 +1,15 @@
+file: T-Y09-us-fbi-vault-9.pdf
+holder_url: https://drive.usercontent.google.com/download?id=16XvcTgpMA-mwVjX5HyMzpjNvSvKqiT-E&export=download
+file_sha256: 1e2c8528d8733ad48947bf5a6917eda7c04559026049f877601c8a19fd0d634e
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 5d4b04bb2487e5e5fe6b5e14247c5411a6a1c7bcfe39c4088fb9782d778c041a
+    page_sha256: 02fe0ead57b391d1a2ea32d19f8c1db3529996338c3eb32c07f5acef584957ea
+    small_sha256: 25f4305dfe329a3b9979f62fdb318a181cd7cc8982e4ad516a614c8dff3fa373
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 770ed1595d3ac56c8aca2a4b17aeaa4752b79c8f5d85361fb9ac900a20f160d4
+    page_sha256: 3227321bc2250d57b3c80de810dab7d68f33bbb345dc79c7d2d29dc402c4e332
+    small_sha256: 5df44b3c76905041001bd53d5b783de753ef5a30156ba5831033b7ee66ac7c4d
