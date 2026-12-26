@@ -1,0 +1,15 @@
+file: F39-h-asia-2-85.pdf
+holder_url: https://www.archives.go.jp/exhibition/jousetsu_08_09.html
+file_sha256: 343e3523b6ff2e9ecb54bd5e00ae27f62226543f773c8798ae44c9511d94cbd2
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: bc1aab79636b4167e8f7714cf1d021605d6c8ffe374d7e6b35fe9b68233995aa
+    page_sha256: 5db368f229d787cd0f7674581b975f90d559e66dfffd640be8d2ae05df9d604e
+    small_sha256: d15784bf22c0f7abb4829548e17282601bd3681ab05ad67a8650a77cea299855
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: b705d8cee9c7cd54d5873026dcb925d41376f32f28681780a3bc410adc235eba
+    page_sha256: a5a0081e43c57a6928b47155508a167bb9d06cd2510ed0d2b93689626aea65c8
+    small_sha256: 73565e16e20b5479f3c4a9b6e370f5e8697917451f61537f45a58a548bdea70c
