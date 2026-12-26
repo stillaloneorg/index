@@ -1,11 +1,23 @@
 file: r03-cia-uap-005
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-005-GERMAN_SCIENTISTS_%20ARTICLE_ON_FLYING_DISCS.pdf
-file_sha256: null
+file_sha256: 85e84eb491e2331aebecb0ea021eb64d67795dc4c25197ca293ddfcffc81dee9
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 58a1ffcf69801362bbcfec93fa7a8c69d98a72bad9a870881104bb3ac7233d1e
+    page_sha256: bd82d11f6dfa3fed5da10ff71e93a8df9bf6225ab93852279f2e014bac081f85
+    small_sha256: fa842e7ce5e80323cecf7e084ed761436f19ca2c6295a3ce360266fe5b44bae7
   - page: 2
+    sha256: 630957a1096e2a849ebb2ec10d291aed9e71762edd98b33c42009bf2f400b647
+    page_sha256: 54696b7b29a2a46753c09e50e7e2337e94cf035c7067d9264193db08cf0345da
+    small_sha256: 733c7ce67cdb85eed33f1d0b9df54ef556a6e7c9fc376314d25bee9f1408361c
   - page: 3
+    sha256: d21a2120d84eae679942f0cdd7ba2d7c7fb55c7051bdbd7001a0d93b1c1cdf36
+    page_sha256: fcd22cf1fe47dfc666677f75aaff852050b8f29b796863910a6471b24b53f13b
+    small_sha256: 524490816a0298df8ef753017680854c723351529e42c3b80fea5c64f88643b1
   - page: 4
+    sha256: 569f0e62e601dbc6fa8fd2db9038cd663c68475c571685973c92b5f1b616a6a8
+    page_sha256: d9a9abcf6a7ded3bfbd3b7efed75e7814e5803f6020c82445791bfd8b102cea4
+    small_sha256: 0122ae9e240111b601af729f35c6de73cac8a56fd5313216c36895498eca6d61

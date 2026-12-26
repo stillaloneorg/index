@@ -1,8 +1,11 @@
 file: r03-cia-uap-004
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-004-CASE_17708_CLOSED_AND_DR_LEON_DAVIDSON.pdf
-file_sha256: null
+file_sha256: 3e03f61e60ce007256731bcb7119d15829cee3d532b21336c7c06177c19414c8
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 45a17503ae0ac432ac3422ccfa95a5eb943a526f6c917b190c1b27445d8bcdb9
+    page_sha256: 9a11f20e1606d9e047369fdc635542927305dc2ba4c14e0ff63a1ff610cd0464
+    small_sha256: 23611736f31aff93fd7fe9669f73cb9c42c3285dc6ec9ee98e2f57292c672f8b

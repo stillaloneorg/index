@@ -1,9 +1,15 @@
 file: r02-odni-uap-d001
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_02/ODNI-UAP-D001_USPER_Narrative_Senior_USIC.pdf
-file_sha256: null
+file_sha256: bef126d8702b94e760041d065bf4d6611443815a0e1ea671809bfd64319dbffb
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: a7cd3a755316317116d18c3be1df98ea32e7831afcd27b911f5a3b70e16a7329
+    page_sha256: 328d2bae8987f4fdd5ee1c497061ccf3b77af9a5c57d18a8ba27ce3eb6ecf708
+    small_sha256: 1a038eaaaea8802a23b0f93f022326ac427659d156d0dd4e74caebe986567946
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 79cf41f017fe20765bb2b8b6bf120bd9f5edfd11b2925826b0aef576ee715b59
+    page_sha256: 7ba0b83c7f769cb78917b92f644ebfdbe0431bb17a6248a3fbf6f52857a2a08a
+    small_sha256: 653ffede710b049192d7671fdfcca20da3cce246738f9486e6b1578e6a6e68d0

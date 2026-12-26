@@ -1,8 +1,11 @@
 file: r03-cia-uap-013
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-013-Report_of_Unusual_Flying_Object_Sightings_and_Attendant_Scientific_Activity.pdf
-file_sha256: null
+file_sha256: 6004fb66d76ccf50c3f0729bd218efcd4485395e8491e88b1bf257fc2ea36733
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f3c04573ff6508ee5a8ec402af17367d91a63348b383dbcc4d81291ce00048c5
+    page_sha256: 4cc77e299e44574013e517fdd9e87410d28770c7cdc8978809c378e1b98a93a2
+    small_sha256: 75bf2b6c1512c37a7cfa986b639707275a39f350c0d5834b252335d6b6120dfc

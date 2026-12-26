@@ -1,10 +1,19 @@
 file: r03-cia-uap-007
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-007_Current_Status_of_Unidentified_Flying_Objects_UFO_Project.pdf
-file_sha256: null
+file_sha256: 855a0d73d1e9c0fc1b8999aee6fd4186f1539c1b7f7f3d60c4ed60ea35dd35f8
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c197fba2c88974276e4256df8a1d8b6e3879a4b8fe465340d37b51fbe3573b3f
+    page_sha256: a348f5709eaa24c1cdf8d2473b7a325e9de705b2cfc82bd28d8c11025b5cf7ed
+    small_sha256: e5477f96c7f0ba4392893f11ef9f938afe7d35483794f61e0bee2223cb8e89f2
   - page: 2
+    sha256: 2f018198c682f406cd634d4febbbbc7c5131b87d8761e06c0df3b1756e27d109
+    page_sha256: 77c0eee7ee741aef93ea3650b218e29ec04b7a1d08e39b1061313a20d8f615fb
+    small_sha256: 273bba776f8fca46f663952346508136f80ea94fdef53ba85c66bd685259aa7c
   - page: 3
+    sha256: 230b8c689c9b1f71b456f9518be9b01cc76adf7f85896733189e6626f7232ab1
+    page_sha256: 2495cb02afb68e08a2fcab02b69abbff226b72008ba17c797928a9accd406e8e
+    small_sha256: 6335cec0f3c633cf3c4e2de62e5009db7ec3907cdbbda3c2767dc9c83a5ff7c8
