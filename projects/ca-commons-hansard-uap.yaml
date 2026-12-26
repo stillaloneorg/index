@@ -2,7 +2,8 @@
 # return on 14 November 2022 (sitting 126, PDF page 54 in both editions).
 # On 16 September 2024, sitting 336 printed two UAP questions and the
 # government’s answers (Nos. 2800 and 2812, PDF pages 62 and 65).
-# The 4 files contain 524 pages, with 0 hidden and 524 shown.
+# Of 524 pages in 4 files, 22 are shown: the first pages, these pages and the
+# pages next to them. The other 502 cover other parliamentary business.
 # https://www.ourcommons.ca/documentviewer/en/44-1/house/sitting-126/hansard
 # https://www.ourcommons.ca/Content/House/441/Debates/336/HAN336-E.PDF
 # https://www.ourcommons.ca/Content/House/441/Debates/336/HAN336-F.PDF
@@ -21,7 +22,7 @@ language: mul
 translation: false
 unit: page
 unit_total: 524
-holder_units: "4 English and French Hansard files, 524 pages, 0 hidden, 524 shown"
+holder_units: "4 English and French Hansard files, 524 pages, 22 shown"
 famous_cases: []
 state: draft
 gate:

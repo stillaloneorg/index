@@ -1,7 +1,9 @@
 # These Canadian House of Commons records include committee testimony,
 # minutes and petitions in English and French. They show how Parliament
 # discussed UFOs, public safety, nuclear sites, air defence and Sky Canada.
-# The collection has 22 files and 550 pages, all shown.
+# Of 550 pages in 22 files, 297 are shown. The other 253 are parts of long
+# meetings that deal with other subjects. The meeting of 2023 on the objects
+# shot down over North America is shown whole.
 # https://www.ourcommons.ca/DocumentViewer/en/44-1/SECU/meeting-26/evidence
 # https://www.ourcommons.ca/documentviewer/en/44-1/NDDN/meeting-51/evidence
 # https://www.ourcommons.ca/documentviewer/en/45-1/SRSR/meeting-51/minutes
@@ -20,7 +22,7 @@ language: mul
 translation: false
 unit: page
 unit_total: 550
-holder_units: "22 files, 550 pages, 0 hidden, 550 shown"
+holder_units: "22 files, 550 pages, 297 shown"
 famous_cases: []
 state: draft
 gate:
