@@ -1,0 +1,27 @@
+file: T-Y18-us-congress-4.pdf
+holder_url: https://www.ufoscans.com/raw/USA%20-%20Congress/1958%20-%20McClelland%20congressional%20sub-committee.pdf
+file_sha256: ae7e092e24dd7de60fb6fc16e176771e3ef4efdf642cc04499b1cc713cf808f3
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: cf55b8fc63f7d8b961c9038a73df1841274e8ec7b4923ae844784c182518f600
+    page_sha256: 643d93be1b91a02db184254986721b6444d1a4d178e1b0dbbb9c0a698d087ec7
+    small_sha256: 27a6754b669b2ce3353ed652a209ffaf13d0cf8203cd34d9420c874f004273dd
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b762036f01d7b606734a774bf4bfe69e37642a797189d048b0b12a4ada951fd5
+    page_sha256: 870639d94de4fd3b5ca149abb542e55468a290faa6060c7766807c7ec0f0cb61
+    small_sha256: 12f0b0c0b80c060f6a9b205ed3ad6e4880074a4202a9072460af2c428ac9dc3f
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8c87721de559a07216be849d374afbbe9fdbe51aebfa331a40f2fe8a0f1aab27
+    page_sha256: 8975064b2c1a24ea49efb4fc0b919957e14673f91c72ac5c4127552122a9294a
+    small_sha256: 608a40aef0230ff3cc6421fb2a694edf1a8b172050bfe7b5cb66cba8ffff7048
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 526c36a91aae63d093ce1658097b63c3d424993125391d404979e2ef31c799e1
+    page_sha256: 0ed7a7ace46b416a6cb6d3b046df04c449a7dc8e411c8742743fdcd73a184b93
+    small_sha256: 25b32e7731228cde9ccb0f76194e6e4f1d3d9d83dc3a9f81031e67ea0a620922
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 205c0c7c89542a11b0287be9f7c0fb6b8c7700d965e95bee3da36762161c84e7
+    page_sha256: ca016c141a3a3799726182b09bb75cdf50a1be35869ee6fcbb9b13eb6ecb5ce5
+    small_sha256: 34b38703ce84423c3fd70d433d4c6843538557e8ae5c1d88559ec797bdfe4d4b
