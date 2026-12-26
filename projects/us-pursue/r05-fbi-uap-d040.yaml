@@ -1,9 +1,15 @@
 file: r05-fbi-uap-d040
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D040_FD-302_Multiple-Red-Lights_2026.pdf
-file_sha256: null
+file_sha256: 978ac7226c7ec06f4561c3986732183e3bf2aa4f07c03430daa9111a20eec77e
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 78881cc55f7795e7b4225a78e540354ccc751d3caf3a58bf5b7fceec049a8559
+    page_sha256: 761cd1b808d89dc7072c345c453ce2c29fe0b5d9233c97d911452ca6d53017b0
+    small_sha256: 030fa9c46802241e17a60d2df455ae3dfe010df8986d16a77bdbf596eae75a6b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 97047cf905386de4d43a83e74aadc98c673c8460e6dae211c2235e8b7010cfa7
+    page_sha256: 1c5ec9378f8ef693a9836d1efa8b4e381a1d96840a6813b2f8e1937da7f724de
+    small_sha256: 52b8184369a7a20a4a4f715ebd7c78fed2c60e53b147afdfa64d5d90dc110c89

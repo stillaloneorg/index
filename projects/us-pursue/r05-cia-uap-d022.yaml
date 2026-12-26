@@ -1,13 +1,31 @@
 file: r05-cia-uap-d022
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/CIA-UAP-D022_Unidentified-Flying-Object-Reported-near-Puerto-Rico_1965.pdf
-file_sha256: null
+file_sha256: 358b0d2e45ff0320f4e4ad689f0c918362d6c5d36be765d386018d279d835b01
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: de448626ad082efb4254a001a88f55559320419e626a14d2ebfe17a99b52dc63
+    page_sha256: 76eaf25540fdae1489c53020a58d2faabb6dde4abbdad5f74c8f22496f0c4d11
+    small_sha256: c03acf31d9e85dcc5f2070a7a17c4f6ad82255c1311e930a7933e16f3608a492
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8d499e91f74acf1fd2d0e937f370fdba46ebda2ff151b9632e35fc133693f9f6
+    page_sha256: c4d67843376092a067993aeae182ca4528f2265baeaa3871dd4fe2840f196819
+    small_sha256: c9d68e9f88b66e15f8e42a7a2b04cf41c357ac99f56ed51efea3ba1277b429c0
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: de82f129b254c36c98de8fd0dad6ded5431e4826a82ce1feccd209fa99af2d11
+    page_sha256: 87c22651be65b72813d521ffeedb3e5091019b644aa539a99df990d4e02c85d7
+    small_sha256: 9386aee4546fe63cbba0cb6f791414bb90a97baf18eff45dbda2ab67c77ae8eb
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 04df38f468c4aadb4d6157339bfea6ebc55752fc6e32e161dd47fdc556efdd04
+    page_sha256: 5a82401ace99906608c74d2d3a18dcea299236bfee62b88106d8ed7df42e8db2
+    small_sha256: 956bb50553a8c76cb5534f1a3eb2791e061627a514b8caa621830e372d62df42
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d3743ba7a7c49798b109b0d8ed00924c7d1961eb864b15860a1b60582c0b91be
+    page_sha256: 91d57fcc5d397d0d4fa869f31b6e536be013731a590ab0be0bdc66967d749cbb
+    small_sha256: 39e5c2a952d9244861a517db34f237f54414fcb83d8e0ed79f9f2d82980519d0
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 73044cbe93d9cba5b2efeab0cc3209454e50db57a51e3e7bc6f84b57a2332950
+    page_sha256: 6c48278bd15f360bb38cf8dca545c6a61601e65a538ea32ac654ee10c69b89a9
+    small_sha256: 4bc4d184f06c93d8b881052f9515ab7ef5e8e77f48f1c08eda946ad5cc356f60

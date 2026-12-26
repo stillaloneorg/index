@@ -1,10 +1,19 @@
 file: r05-fbi-uap-d030
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D030_FD-302_Large-Triangle-with-Red-Lights_2023.pdf
-file_sha256: null
+file_sha256: 1ac0068c5a4f77c1bb2029971fc5e768d84ea921e3ac3122701746e548b12f06
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: fa5f12be20980115dc97d74e71e15f8cad9a2ae244c9423bee52638019b80c6a
+    page_sha256: afce9b6f6f603f4accbae11481618affa9de7624b11f61191255b260944e72b8
+    small_sha256: 799e460e636229c19602b6975f9ec7a8cdb3aefdbd0710cf2f1a7e2db7dff794
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 64bcc73345ac1fcaa13fe3e0b3899383104d5cad9944393517a6bc6b122a8815
+    page_sha256: 705c400e4487b0cdc41fc1c197699e9cdfa8eddf759a48994d0e132a187815a9
+    small_sha256: c5583938891684ccff6ce43994d6c62776c984df9273fb18fec2326fcf9a3c77
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e617b38d0261944d75ed1b820cd77741c6703569e60d897bb003b87294d698af
+    page_sha256: 0ad9612c4e1a9f2f76e0eee262f29f595d52a48a92ef33206b4d40d06315fcf6
+    small_sha256: bd4b41f098e15d8301eff2a89214ddd6785a86a1690c26783122d54f38bae2a8

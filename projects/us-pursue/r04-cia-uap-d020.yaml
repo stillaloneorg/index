@@ -1,10 +1,19 @@
 file: r04-cia-uap-d020
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_04/CIA-UAP-D020_Memorandum-on-Unconventional-Aircraft-Sightings_1955.pdf
-file_sha256: null
+file_sha256: 973be877f06b55373da6c7a1022ca25345fdeb7864414fe4ae29d83ef963b7e9
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7b795182265a095d1cabad67e72d8ac1663dbf78933b81d477a61e3cf6708f7a
+    page_sha256: 14c77920489d61e147bd5b7945638104ee1e3bcd6d2c90160052525b6503ac03
+    small_sha256: d97d75b7004f8ff8a5adec03e40b7e813f0efa98b5f5206ea69998252db95a05
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 0ce72f8ead6065aa3c5d88434549d576eb5dd7606af7a8e5529ededc5871872d
+    page_sha256: b8da8e5098ae226ceada0d202db7aec510f26918791bccb3f840b3e029579fad
+    small_sha256: 109aea5c9b31b7b37ffe1d8790d39a43bfd7c3e35bab4f10e245b8c4a910a987
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d6236810d42999f730249d65c1f3e376250fb7ccd0649b13bc66c312b1d837c8
+    page_sha256: b411aae5702271fdd04d4852464fd11872fb8f6600d570f580b573c9196b2ac5
+    small_sha256: 7db9d493505b7d78033ae8730f5772d9f6257733e53212193d03a66939c89087

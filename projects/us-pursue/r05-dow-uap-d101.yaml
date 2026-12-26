@@ -1,14 +1,35 @@
 file: r05-dow-uap-d101
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/DOW-UAP-D101_IIR_Unresolved-UAP-Report-Gulf-of-Oman_2021.pdf
-file_sha256: null
+file_sha256: 926f4cf9a852d77bca34e8e7370c4a9da386610a6ba799e060de71c2339b0e92
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 5e93d1ff446ec9e0096519a087709a01775bd5a34d5c307ea510b1aefef0a021
+    page_sha256: 1fac3c8046cc6a868edf02710950834fcd5ff5e97a5dc5197ca79a0126c3b406
+    small_sha256: 1d9ce6de8b93d8e39973a19bf59878bad06bcd44ed303118099fd388d0f21c2b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b5c550232a6c553618d60b412da100582faedf412cd21055a43e30a68e2ffcd9
+    page_sha256: a7f8c9efa78ee5442deb13895111d2c452e2f3cbab4aaccd377ae55d11342323
+    small_sha256: 22992a170a58918a3aabe2bed1a86f5041aeb7c423ae89ebf05b8a85ee7a85af
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e707413a4caee3f13bfb75d20bd89b48b4274f6fe8bc403e7c0a3e5cf4bfcd58
+    page_sha256: 518ac7aaf81c8b2340de7b0515c475d432dfd21049307690e0018b5dcc74453d
+    small_sha256: 76d7ff17f026219901a3ef1b794b83709b6bf953fe119a3071f7b46540e83b87
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a432e6cee0c31c2a9eacd464e9ca0242df6550a14c202f5001f3a63ee832e64b
+    page_sha256: 3e6fbe7c5e0ba22ca99aa06c30238276f45ba3197d0c9af746d6cdac512acbe6
+    small_sha256: 24d4f89d2868f88c908db771cf7ee4b85b92ede4d2cd5a920a5afccb6f465562
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 74b888f6cff1f8deed89abfa09febed680aa6e51e18a6e0465a9104530771c3c
+    page_sha256: 109514f30bcaf2a6c564eddb12f8c3cd24149c0148f4d33dc652b27fe7b7697e
+    small_sha256: f0d89e092dd4ce6c5adfa663e793ca1c9946b8228e63aedb0399f51cc127ba4b
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f63db5dba509a4bc3fd8890a1f67ab2cb36a9c431fd34191701d53d63a6aea30
+    page_sha256: 5ab924682ed65eeb7bf07bffd6c250c6dcf11b4b14fff8e0073be0efcbceb08a
+    small_sha256: dda151c69e09bdc2569687ce8baa78e411a75aa4972390b11608b08b41d8347b
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a408413735a57d827d03a70083a1cc6522bd358f4fff38f3b9f9d926e7f78964
+    page_sha256: dd0c4263b9d32292422c2a316bfd15ad5b7f2d99ba0a7d6acf1d5efe71e7ae8e
+    small_sha256: 429609905af630ac5b2f17b071789271bb67a30c11b510df34a5cf6652b78af4

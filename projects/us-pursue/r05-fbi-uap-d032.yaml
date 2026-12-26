@@ -1,9 +1,15 @@
 file: r05-fbi-uap-d032
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D032_FD-302_Slow-moving-Objects_2026.pdf
-file_sha256: null
+file_sha256: 04684f8e8e0d9292e273b8e3152be6a22e195ce25f9c4a92b21c25b1813bd1e1
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 9db61517dabf49321d0e2323ab7349a08867313e69e8e6616d451d3c491a0ee6
+    page_sha256: 02b230d8e26a5ad51315a077db2b1ce2d5323246268c49dd0a53a7144a295755
+    small_sha256: 015f34e2837fbcf40d54882d90ae122f6e246b9d23ba71c33d62210cf5e2889f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: fe77dd10d4beec7fe653989849a6dcc47334d69517951b6cf03988b08b05a13b
+    page_sha256: 68498aa1b82c2e5df69d2f1892f8c31e769e3e6efe5593eb9df9d1c916c0611a
+    small_sha256: 64a40ba4d68d3210e9df9ecca2d46c835eb09dd9b995b743c043e25e545f359c

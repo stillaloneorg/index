@@ -1,10 +1,19 @@
 file: r05-fbi-uap-d039
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D039_Digital-Rendering-2_Multiple-Red-Lights_2026.pdf
-file_sha256: null
+file_sha256: 491d158803934b9c4e5de46ee51388cd9eff8a8aba2cf17dfcc9d957a8952ebd
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
-  - page: 3
+    sha256: 466cc23a159309f2c2c4a39719c268c3af61e1da66cd110d9c94c9459075d23a
+    page_sha256: e6f1e5073e8aef7d10f81e528907564d570bdaac567e2cd28356b709d4f2ccfc
+    small_sha256: 23f40e9b94673e6f2e18e95c7d83e422701b5ac196b2aa59854e61a13001796f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 132f63d95fe97328156832f51a6df290d5d9d01b20a3c919bbc7f2afbf096423
+    page_sha256: 668d63d19f0b89f73524290de6424f01ba9c2c0aa3f43983cb69f42960630442
+    small_sha256: e31ba5eada75f7fe041fe410dff9507e020805f9c8ba50f494f03cfeb232926a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 26678b406a49c5639210d0482dcb666a4e7ab0b390b77272e139092a6cab116a
+    page_sha256: 636505084a6342ed4c8c5a9776d77517e5486a8cd86f62b5160fdc424e33932d
+    small_sha256: a86466179420b4ac240f0ff8246d3f8301028e5d505abbb39ed56aacaa378dc6

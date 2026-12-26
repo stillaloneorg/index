@@ -1,10 +1,19 @@
 file: r05-fbi-uap-d026
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D026_FD-302_Dark-Translucent-Triangle_2023.pdf
-file_sha256: null
+file_sha256: a6eb053699dcf7c2fdfe2d37bd4be8ef980c58e3f5595c7bee41ab1f7450bfe0
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f102bbd9290201bf5956f20d2261ac61de0c7bb6794e1405d1af33e4b64bf0b8
+    page_sha256: 193e0c3a73d83aa3891886a732fbb8355a1fabf5a375c8e35427d2e17b8ebf1e
+    small_sha256: b173ac5480e4a0f9b379cf4b43a0ff997a5e9dce846a308bd2d936aaff51d7ed
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b0e9fae4a348d6fc68bc614d78bb6b74422ef0bcb50a2ae6e3aa558ea7cf9ea7
+    page_sha256: 6ea1fd08256aa2cccce90d6fb23606d573a754c2c52276b0cf51397b0658fd81
+    small_sha256: 948f6a1fd7ebb5069d5cf436d39c76075d859b4ef6a4b45b79b46c0c21b6f088
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8c2b954f6f11e2db6f6dbc2fe312faff10e38ddfd4ca6f04f968f8f78827132e
+    page_sha256: d4babde73d6740e2a1153c7cf3c1168db394d85c71481f95cfae24d361af119c
+    small_sha256: 1acfac0a5f09a0571bca9383d48d5d3b69f5d03eb37bc9d5ef1ade04dc7e7753
