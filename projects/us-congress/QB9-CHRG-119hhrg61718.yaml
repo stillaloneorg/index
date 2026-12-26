@@ -3,7 +3,7 @@ holder_url: https://www.govinfo.gov/content/pkg/CHRG-119hhrg61718/pdf/CHRG-119hh
 file_sha256: 080cb78ed17de9ceb5e6c0aec515cb3e5f2fba6c36c90c8eb10632bc2b038cf8
 page_count: 54
 scan: shown
-text: publish
+text: held # the same file is read in us-house-uap-hearings
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
     sha256: 85dec9b81befe08bcdd8a5b6c6a37d2bc3c5df039bc036fd45fc121ce129bca2
