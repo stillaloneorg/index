@@ -1,0 +1,26 @@
+file: T-Y20-us-nsa-ufo-14.pdf
+holder_url: https://www.theblackvault.com/casefiles/wp-content/uploads/2018/01/AATIP-IntellipediaDenials.pdf
+file_sha256: 81578b3fa972d66994f8cd2b863d53e11281b5429b3134a0e040fdbe507d1a69
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: b7aee39a95adcfad8d582ea762c601d216210388884f07ea22e420a46a0026d9
+    page_sha256: e28e7f02689225eb972ffb6ec2bedeb65052bbb9f5afd56fc4d75bb0b0535909
+    small_sha256: 10dcf36f8dc8522805dc2c6b6b63b666537af5b86ec0877de9467cee9c0403b6
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 4dba0dd827c3d39d3a48440f2b3d4d0d7edb82b72ec36682405b262ac7d676a3
+    page_sha256: 5f4ad68e78dd085e510bae86054999386f1a17c321bde05e3703da82ba08744a
+    small_sha256: 5100f8ff2692cf9cd6f6fa6d2d7f321bb4ba9bc1bfbff03e9ed3a03516bf7837
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 51cc526b69a1a834233bbcb732f327a85d0fff58fc4a04d04f7799ab04e41e78
+    page_sha256: 0a7d01af587fbac06bd8c40838c59775bca0195c97f7b332ad4642461ac6a9c9
+    small_sha256: 9c26ae028dc118d4b474bfd7649fd6c673d1851cc59ffd116b339ea77788ede6
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: a2a17dbe1b26860f28710fa78060a8baddced7cf55688d760f10613112e60dbc
+    page_sha256: c7a81ec9de3777044c5c5c010b39836344ff736ca02b1c095d9e32d3002e4df6
+    small_sha256: 6dd2b71d23c23038d730884784bd760aaf09ccf9740ed05d4f93abac07a21fac

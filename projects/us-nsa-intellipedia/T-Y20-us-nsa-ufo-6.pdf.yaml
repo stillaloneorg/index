@@ -1,0 +1,34 @@
+file: T-Y20-us-nsa-ufo-6.pdf
+holder_url: https://documents.theblackvault.com/documents/intellipedia/intellipedia-ufos-processingnotes.pdf
+file_sha256: 4e06f68174a4eaa83f211d713eef2c2a2eacc00e82f2d9472a36476421e55439
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 42dcdd2557d820ef1fd4f6343bb74b9fa947862054516f745d54c78f03da2447
+    page_sha256: 4516a7b09cf64200384d7fb6d53639376b4dc66ed535ac405e6affa3380e14d3
+    small_sha256: 5ba0131ae51eb0fdd962ef96b17418793ea08d8c8c91c03c23c33176f70883eb
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 1c086882aa8e69eb9e359a8cbaac939def822d44abdf306820451c4c0a106466
+    page_sha256: 97c8702c477ecb9cd4fdeceff97d5cc16daed8d2d0cc694b00bf7a8063913fe8
+    small_sha256: 4920814bb567f4ad480e947a129ec35459fe79b8a045b1c9386ea638f8abc288
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 9522f8d536cd96701c7bee9171d6816f35adc4b2a864aa9c3ae40bfcb1b76ba6
+    page_sha256: 917b7ac0e0fe105438774a8e0e05cf15b4c0b7b487820815037e521af55eedd6
+    small_sha256: a66babbeb34d92159487589d49c2cd0d7ea760fe1e7a29281a6b0782343291a3
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 1108bdc2bb38b707e197d7f1c22cf2e2748a29f6370133f5e4c24c64469adc3f
+    page_sha256: 1d60fec034db09ce69bd66f34e503e0ba92d23b1409bec4d1d75cf361892fb84
+    small_sha256: da1483caf1145f6849010b99adc3f8d6bc753b48cdf0128f44e179227768f052
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 8d4feb4119c73c545ea9df38a66436c092fe4c37463345ce46769632cf2db5e1
+    page_sha256: 5c96af691e1e2df00ecff0dfc5235a746e76f79c685af7b27b054c88ae059f41
+    small_sha256: 66da98f19bc3d3eb7cd2516e49ac8c88a3d4d0e5e81ddc62727335a92dab3b0a
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 2c0b3bfa0b62cb9a00d37f7302da630401e84aaf33e252297f114d2723fdc238
+    page_sha256: c26e7d3e0f30e82b5813b400baf31e4757d24660d59fda12a25603692288ee00
+    small_sha256: 481d54b6e9a7c851f179477eafe4acaea0716c5d89c77bfa955b536876e14d3a

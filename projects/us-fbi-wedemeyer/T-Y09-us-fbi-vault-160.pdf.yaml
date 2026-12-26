@@ -1,0 +1,15 @@
+file: T-Y09-us-fbi-vault-160.pdf
+holder_url: https://drive.usercontent.google.com/download?id=1tiNTw3EU_0tRLycqKnZm_2AqYKAxZ0Bc&export=download
+file_sha256: 4306d97e8dc0d74d86d8600b0cde03175412c13ea35846b146874c36417bd30f
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 2de1d3009d64188934e4a8de2d91b7f7c4d896304a416a5e26217294f7b471fe
+    page_sha256: 4634430242e4a7084e7ff92b73fea0698589a92e3d075e72b3eff39340fcf13f
+    small_sha256: 4bb09f0c144c827ebf639dfe5e4968fb613687127cd3aef1957279c2f8dda9be
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 59ea4080c784673d9a17789778d71d8731f3f6061aaccb5cd4af8d7ccefa5f99
+    page_sha256: a33bf5b37fd522eeb86c8d6ca0a156210f6621b94f9c2d6fcb771f8e1c5d6413
+    small_sha256: d7668c2667f924c65be5dd66f011405e0ccd6bced8d1d14134615f1cbed86407

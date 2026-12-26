@@ -1,0 +1,23 @@
+file: us-navy-uap-add-5.pdf
+holder_url: https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/document/%5Bfilename%5D/2020-012022_FINAL%20Email%205%20Redacted.pdf
+file_sha256: 9c4d2227f64cdbdb56178d99032fd044140e3cb255698278157907aabb868d30
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: aeac941fe47f49b5e3e148f9a41968fcc7ec910ebb6ae9fa12fdb7fc52d11bc1
+    page_sha256: 37655d5e3edf6a7b475f756f1a962db01a24b417200035e5ed8de253d91af082
+    small_sha256: 3ed5b11e0a173c22c09ad370636833dabf5251dba02c275c06085664946bfdcf
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 062b49e3f7a51ed9a3ce8e54026e68be1eae1e018487be1d0dbbb469e4e65f22
+    page_sha256: 1f0ae2e76f1cbb0853695cbce7973ab3059d498230e39cb27526a3687493caca
+    small_sha256: 9e8a73b1e707cc212a60ec8a4eee947be039b4990f6abcedbeca79b6c7d631e9
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 62b4fdf51aea294958879ce73251ed2c6f0e38c1e35d8b0af096c238afad697b
+    page_sha256: 8e2513093b134f88f166cdc626260a64d2a7c64942829d7c888a3956c6f52501
+    small_sha256: 170efbaa30bcba2675a72a27612a8414462fd56035b90c298917ebcac63d2923
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 355fe8b16c8abee1922bb10d24dee076f853bc19449c84a9e26840040794f5fc
+    page_sha256: 371d63e49b5725c9421f5228ae67d92a84df9974696b2a867aa5a84ea795cbb4
+    small_sha256: e3dcb90a9faabddc74e39e77ad964a94724867b154dd720ec390f2bf4bac27c8
