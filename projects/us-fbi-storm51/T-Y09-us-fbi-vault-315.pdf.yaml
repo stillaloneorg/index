@@ -1,0 +1,21 @@
+file: T-Y09-us-fbi-vault-315.pdf
+holder_url: https://drive.usercontent.google.com/download?id=1CJOpgdcTEPAJBvDkpAN421hoSbIMOWqh&export=download
+file_sha256: 01a140a6a79b5b4a3ebb3853dbef94ec50a2779fd1e1a58f74c61525e3d6469a
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 8b7a20b46e9cfec35edd15730b2df0a37cfdaf3253e62027d124ef00156f88af
+    page_sha256: 2c6721c2b820354ef4aeab34aa6057848851f958b1429eea3596c502db87615c
+    small_sha256: 73e3eda0302070b14d79b119a2aa53b381de1020229fc256bfbda4557809f8ff
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: ae4aba4bbd99c1bb0ad9b99db14a3a31d8ad6d78d648f355275509c5941f6f10
+    page_sha256: b1152fd25063c1ddb305864ddd80f370161f0ff2474a074ed0777023933e9a2b
+    small_sha256: fd680abc52918e23183291446bde76d39001f5362617e6746abdab37bdc45107
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: e6fe29313241197e3a716a298028a3861680d6d2f7d4e45691e152de72a76daf
+    page_sha256: 338b2026c8024acf99a91c2f9c4ca3642449006c8b35191de1382b1ac7e50c27
+    small_sha256: 5bb3332d19175e6ad8b61059faf97ccb28b88637131b58f427039c06682f70a1

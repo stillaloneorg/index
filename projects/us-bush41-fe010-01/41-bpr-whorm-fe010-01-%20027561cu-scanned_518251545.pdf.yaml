@@ -1,0 +1,23 @@
+file: 41-bpr-whorm-fe010-01-%20027561cu-scanned_518251545.pdf
+holder_url: https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-whorm/fe010-01_498170933/41-bpr-whorm-fe010-01-%20027561cu-scanned_518251545.pdf
+file_sha256: 77e2000bc109b6b5ceb0490b24b3e6e001a7576bcf302277152c5be53ada5856
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 7867e36ed0cf20cea52cf5d016e49631470971ad514e1c822df6aa87bacd14ae
+    page_sha256: ae4d91d529bc8b43080c910cb631001bf59b938450f2f4aad987a1a6394686ae
+    small_sha256: 142119cf6681912b03d1dcdb88c00264abdcc051815557f45c61985a165950e5
+  - page: 2
+    sha256: c382e3bd1885916a2749541a67bfddab2ff272cc089bb757eda65658886ddcd9
+    page_sha256: f486744d061be8e5c44f614b2a2b35d3bb942f81bf918ce1b5a5e78c0c018dee
+    small_sha256: 8c7d1e7896d3c1a139db44f38fe1826dd215adb5c087d33cfb3e13469d4c86b4
+  - page: 3
+    scan: holder_link
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none

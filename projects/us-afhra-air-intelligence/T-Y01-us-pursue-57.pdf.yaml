@@ -1,0 +1,38 @@
+file: T-Y01-us-pursue-57.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/2009-493F.pdf
+file_sha256: 56049d2c44c0edfb993841b3b4fc6c22ed2a3c8831a045b6fdebd82743e1696c
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: extra visible drawing
+    sha256: 67e5851bd5a5b10808d2de25cafe6e66ba9d93919bf89b86b44b67c8d628e285
+    page_sha256: 4b234f7c18769b8fe03e90184f16cfa0d7e2f548d92f504166eb69f250baea7f
+    small_sha256: 1018bace0cfeb39ed8d80b4b96bb309aeda116ac2429e7f174df2544a0db58bb
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 865ebe929160a8c6390deedc67a2744f4847dbd90fe44b4719a1efe076e8f7f5
+    page_sha256: f0283957cc44f9c36e03862d2dcd93892d1f1a45f5c88af80a7844fb73c100e5
+    small_sha256: 45d605bf302844708addc5c74b93526e2922b47181fbbad70b78605209aa4705
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 34770fb66d1c37586fe4c9f93ac37232f263349cb14ae5b4b561d7d6dc3d64cd
+    page_sha256: c52a76b1b00735af94f2ecbe9cb9e51b8c35b2759840829ed1131d13916abc1b
+    small_sha256: d029a94ac830483e3fdcfb0c154c543ff18d11c95405ad57c0bbf80685884428
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 215057bb487cadaef8a1109f839daafade5a793a51ac1b043a181d74df58db77
+    page_sha256: a262908aee7f71d25bf2fc4564da2b0d166566a97277a0882701dfba759cf688
+    small_sha256: f230e1cda6f5048c102a0b1354231ad4610a702c3bb3eaf4cce932b25b31a92b
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 28f46e1a52a7a4e8350c2a616ae8407f64d02d7095d256f87f1dce1fb0425ad5
+    page_sha256: d80fbf3fa7c14b163e5586dcaa1bc977fd3cc234181a21133aea73502725fa11
+    small_sha256: fa44d318615e7f08c907d3d6e5920a524760eabb7e023f10c9645a4d8db9b4d4
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: c6893117dae52953c732a388ecae2144ac9f0f2928ee8321970da8717c256828
+    page_sha256: 201a941736630a02df648b95be985370b7ad357e377c559c53ffe7127af33297
+    small_sha256: 5b41bb7e9e85672d36fad2ee7f6207b82c1ccbf893555b9da191f04a1e93517d
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 818d315c4784a914f48813b463865a87f15ef7e47d33b89299dd81ce91592a57
+    page_sha256: 1530eb5ddd5be9a17e44dd2740b321b54009291e83dd606e6a4c2f042700bc65
+    small_sha256: 1ec728d46f420a3541b5df2c28eafda4c3797fdab09f1b28b015b44e2ed8aa98

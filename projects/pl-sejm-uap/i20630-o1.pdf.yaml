@@ -1,0 +1,11 @@
+file: i20630-o1.pdf
+holder_url: https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTE2RR5M/i20630-o1.pdf
+file_sha256: e19beb531f4e5af556df7b198333b03bd75b15cccddcd5883d4e347f0ad22e35
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: fbdb7bd63338256cdaa540bf28493fedeb8ff4b245eec5aefab478929443c034
+    page_sha256: 811b93f6ae3cb9d51c8b07e6f11926e40f828abb067449a15d2c3c71fcb29a11
+    small_sha256: 71e96326ca2921dfb5e922b001c96f0e79fae0d18ca6123695efab39de467e09

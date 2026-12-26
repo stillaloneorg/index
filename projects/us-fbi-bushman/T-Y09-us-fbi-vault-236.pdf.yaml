@@ -1,0 +1,65 @@
+file: T-Y09-us-fbi-vault-236.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/paranormal/BoydBushman-1306337-0b.pdf
+file_sha256: 331687b3289acc5dc6ecf18e6d8a1f3e167780b3206f4ad61fc3b586e1ca2b11
+page_count: 15
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: 68b36c0dfa293d7786135d32fda7fdfabcbf0d0f0b2d84e706f760979fbc77dd
+    page_sha256: eb7d4bfd23d641e58f833d04220c3ba93d1c1832edde8371aa2d9365672ca6d4
+    small_sha256: 2bc42dabd28f48ff5b97b4bee394b8aac92c1b839c6b7fae3acb5017cab39073
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: e33ee27daff76c26b20436d5d23cceabecc015ddfe22bdb1dbcce56df9261d89
+    page_sha256: c45b2ccb1fb5e210f7c934d66370dcc2b825238067c0b3278b376bfcf62d885b
+    small_sha256: 0c24330bdf90b942f5b01497168e1dd957cfc279d268cc68e1617b7f69dc07d3
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 6f627fd790971c80987d47cd753c9c1725e0ed905a1941acdae09adebf217e48
+    page_sha256: ebf06f74419641361ba74d87b022bb173558930caf29885749183757c5de84d6
+    small_sha256: 81ceda1d07a7b72e0114dbc1c6f1e3c483a554b8bfe5a17050b362fa01d40459
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 277e527c67f4d0df3763bfd17759f70c1dc36a268d1b1aab15ceb260285c4dfb
+    page_sha256: 7bd0025a2479af942f96d3c7a0333ead26e355cd9ebf156b36297ad501dbccc9
+    small_sha256: aad7496ddab06238dae243f1be37e04f2f9af29774fa1aa52236af59bce72aee
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 709b59f8197a913825996668a1ef9c08e3ded7d1ea2f024f037e08f8474194c7
+    page_sha256: 42ba0f738e8714bc36532a1fd4775dcb0aaf94e3ca3f3efeb538e56f0dcdda55
+    small_sha256: 11d95fffb3f951bf23fbe70e9d415fce7a09cc7378333aa8bdae0a97a4bbf33b
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 3e339c260164592d44330916be7b609b6821ad7062ac35b88ced926ee683bdfa
+    page_sha256: be3706bfce86f08a8209ab310f41823bd7f2476de40b1c499c4f3bc51a82b7ba
+    small_sha256: e8e4e7d4d4f1f2591d852e3755c7c1d0904bf036364b4620c5f707ea8e583134
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 990d3db121f293037d57f7f388f2aa020f9c9737486fd81124f37ddfce4c16b5
+    page_sha256: 50c69050bd3be72955d565cea2182bd0434e91e11798d522bcfd7df03365d592
+    small_sha256: 087cd8c342ec21c63600096f6a11e5e072ec7ac108efab5f385b873d07672f28
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 23b42df5070e17ad4aa944f7805a7d5b6037a5b32cfbc40412532e5dd495c140
+    page_sha256: ffca54f81c6cf28642e76785d422ed5c599268f660ab748a8e48c7eda87ab913
+    small_sha256: ce71f97eb21e5ee3b48ef697e4ea91733465ed0c667612160f9630645fcb8d9a
+  - page: 10
+    text: held
+    scan: none
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: f327e21487ad8a29c5c843c2b00b87c17948bc3712a7f375783e7a1e4567231d
+    page_sha256: 1ffa814e85faa411127591fd4d11f7f5b0cadb9ca30e984af0456f6a04792e0b
+    small_sha256: bdc7a39e7cc684350ef61d9cab62c3f3a97efcf8764b63944632f9d2a88dfdff
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 5e48748f1e68fb9a2b0b7ca81b7ab145bb1e23667ae3da9a9d2a89640772f3b6
+    page_sha256: 0bfe7aaab368f4faec77c373fb5ce8877f739a28b404652830ceae9f49589d5d
+    small_sha256: 28ed0f71f6efd17de272abb5e8c25f5208fbaf98a77ab43766ea58b5139377be
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 3480e056d883885349e9209f8614a3bdd19c777346dafdc5b26fbc28969a3250
+    page_sha256: cfd83d269d7e1df01f1c619d3d417f0503a13595f1cd29085054ed0bc8490210
+    small_sha256: 330ad299098436fe89e7f68fe6a3cb9cb115b636363f48d786d0a81b5ccd5257
+  - page: 14 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 8e497b65e8f62c12251f163ae1f648b1e06ede2caa2434aea81b96325943d06e
+    page_sha256: 2272317abd5dc450c52de58e65651eefa0c5355927c9f7fef724642922fe0893
+    small_sha256: 339a19a1317efefe9e9e67e1ffd38327c148ac88a40b87c6d5e6484a7675da2f
+  - page: 15 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: d07e5c6710c1009bff59213391f90730d780fbe04866b598e6bd56d065410b5d
+    page_sha256: f8d30f87851ce047753f0660b9f8c0e3ba1e0f09c1c6551bb51a44e2ad3c0c4a
+    small_sha256: 5b098c3e44bed48e3e01e80f3da7aaa6663d5b6e82ce6297e88503fbb1d3c868

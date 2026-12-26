@@ -1,0 +1,52 @@
+file: T-Y09-us-fbi-vault-14.pdf
+holder_url: https://documents2.theblackvault.com/documents/fbifiles/stormarea51-fbi1.pdf
+file_sha256: b4be11708c786899bfb9ce24f8daf15fc6c891fce4b8802e5f7389afad6df181
+page_count: 12
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    sha256: e44f332b74124a3be8e2e073a1ace4de49b1f953977d3a3203914c18d8b6cb4c
+    page_sha256: 0b55231e0c1a4d1d1e774c5204bed9bb29f0a987e1bc5a7314f234fba55d7b84
+    small_sha256: 8bb1fe6a0eb4047214ba1679e929cf0c6d1748364297261f88fb9eee4fe56498
+  - page: 3
+    sha256: a3e6a0812a7e48ca953789bb5b7fe5c3e64812725209ab300df8906acbdc4ef4
+    page_sha256: a2257daf9f67dbb5853214f6b386bb5ca44be2a0a586348d0255bea22062ac8c
+    small_sha256: cbde9cfc43c057d33b0c1cafa4fe57bb67ae3d3b6d065966eaeba8df2f013557
+  - page: 4
+    sha256: 098978cda5ed6df3454371f844ba00667805602fe33fc97414da3941fdf9d42d
+    page_sha256: 54c04c45cf08c4a5660f245753164bb80ac06a6a0d4df5ea246731656037214b
+    small_sha256: b0e344748f97f24811ace673056a83f4e81edaf3b471712686d4059fdfe28c02
+  - page: 5
+    text: held
+    scan: none
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: f3bf0b02e512af0e84dd9f0cb29aac94a5d54c38a982a5102c51797f4133ae14
+    page_sha256: f55e4dde21a74e48f3fa25c6b37e6978b53d62fe2cd343e455d21a5c2a225ebe
+    small_sha256: db430284505152ca32aba6dffe0af32831d3051d32fd19a71cc53ba157a9c55e
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 467f13f2cdbca1819c11ab5417c01e152310fef373dd8aa79fcfdfce4f9feb59
+    page_sha256: b23ceb6390c0e7e08fd29e50157136bbaacdc8a37ee758487dd18b4ae25a9595
+    small_sha256: 617b13f49dcfab099601017b8c6f0e010a6e7fc8a881199a153b6f7b85ffb6b7
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 67a81e691b05b9ada36fcd22608b322330c18c7ac0b5c8254c695c559fe3e0f6
+    page_sha256: 1c50c6588cc51e89b86354781ff3dd788e2e79ad2b5d12593ca265066249381b
+    small_sha256: 4b625d833d147469bda6d82de34d03a4af2e120df91c0036efd126b96c9b81f9
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 6c3e257857570c6579dd93caf824d49e31baa8f8234f7a730a04815944963f37
+    page_sha256: cd94433465b0bf30448f680a3712136a81af8c9847af95a325f8e67a6528cad4
+    small_sha256: 1af0f9821df0efddc1863ce92324dd46dec07e56b9e90ffb62271340e4219440
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 30b0cfa181965ee23964eb0c0ac3160774e2b010dccd10c3e1ee1d836b84f177
+    page_sha256: 9a5b43c540951f9146c6b6e676ee4cba92a56af7313affbe029940c01e7f7e67
+    small_sha256: e9251fb80d9cffc85809580484357966f8209f95a5a3436bb0c67ded632f59a0
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: d887a868a3d67ce277f130b8a34f2bb4fd0f636e054b64574f9ec5a1562599a8
+    page_sha256: 4fc0cb067cf7d8ea6272a9d34891a5812688df123a23f04cbb5fb4ec2a2a6181
+    small_sha256: 9a044f37f41d7aba820940eeb71c28f42e9e7f8a86b2d36a4ed3356006ff9704
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 9162714a99bfec042115cf9d524fe56c7a267e57b1c7aef570c1d491252fc846
+    page_sha256: 683f41032af5b78bbbe10b2e5efc7231dd7340ecd4c9b806e3b968c3cbdbca3f
+    small_sha256: 7c551868baeec1b5cd349b3411e2394994c2a1e7e5756ce9dc2f25ae2dd15f9e

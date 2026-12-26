@@ -1,0 +1,15 @@
+file: 21-00156-LB-doc-03.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-08/Document%203%20-%20PFD%20Ops%20Report%20180319-2.pdf
+file_sha256: 0783e9914b9bfec02f7d276296b74262fbfa7d62417027fba6dfdfe032a7f65d
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: stencil outside the CCITT page rule
+    sha256: 1770cc7720e5901597adaae73066fb42235f8920fb3df70683e5d4b0ed92db2e
+    page_sha256: e54fa4262e9c97aa6bf7923e27039d7f27b4f856495188ee568a5410eb6e7ee8
+    small_sha256: 195641508f16d20eae857454a3c5e0786290e8a4676364e766b43468415860f4
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: stencil outside the CCITT page rule
+    sha256: 41f425d2795a60af0a9e23fbc2f4023799c7df17340cff9a23b6cbf24467c296
+    page_sha256: a2bcebbe6b88779ac2eea451dd2bc5c1c14b5251aee7c248895491a24697f9f6
+    small_sha256: fa4c7652349eca1ce0c25171c5b9257c4d2b6a2b1a2281b4187d4b1906b8f9b3

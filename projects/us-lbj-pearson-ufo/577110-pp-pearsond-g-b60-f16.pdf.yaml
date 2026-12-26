@@ -1,0 +1,49 @@
+file: 577110-pp-pearsond-g-b60-f16.pdf
+holder_url: https://lbj-discoverlbj-live.s3.amazonaws.com/2025-08/577110-pp-pearsond-g-b60-f16.pdf
+file_sha256: ea644d8f3339c594970386c4fad3b4cbed3262f1589a9565c6577ab36f0bfee9
+page_count: 14
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: a212206c1c2502f613ca64c72916e1e5634aa8bed61ba40629f6d489d4ce1760
+    page_sha256: 30ec5680737210b5513a10015119ddd948a61394dce212329201f7c47f8ac711
+    small_sha256: dadbd57f112deffe763417549d148f907d3cb4809ea074e2e621949d613d337c
+  - page: 7
+    text: held
+    scan: none
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 18fec6c31e18bfebcbc227a1b86a8a684afa47a4703a4dbd3478ed59f1ad485f
+    page_sha256: cb851f64fa7013a996de360ef242637a57367c35b61d1a85b741c8b0f8d5e42c
+    small_sha256: 6bd9657b8f0336d7c3e9752db7a4d291c2281a6239b258a945a8681ca21fb633
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 45eb5b65ef43c84f2c1be279ef7ca679e5e36c6c5c9cde89dcf69f20511b1079
+    page_sha256: 7ce8f6ee1c165584bcde76cd1019b0563ccbca00e801edcc2300c1057488e864
+    small_sha256: a1ffaac07588d7086ab03434fc1dc071cf694564e8854de29a6fcc0c2abf3b21
+  - page: 10
+    sha256: 4bb8e8d2c0a6d611344bcf358d7e2394a170efbd99131128f92b8b440827876c
+    page_sha256: 871b33a9ce9ce78fb71125bbc52bbeb94aa0a76f9faa6d776400026e118329a6
+    small_sha256: 70c0b7e1cbf289873f1b37dfc5fcbec3a414569a8c7daaafdce716b704800713
+  - page: 11
+    scan: holder_link
+  - page: 12
+    scan: holder_link
+  - page: 13
+    scan: holder_link
+  - page: 14
+    scan: holder_link

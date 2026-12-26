@@ -1,0 +1,44 @@
+file: T-Y09-us-fbi-vault-8.pdf
+holder_url: https://documents2.theblackvault.com/documents/fbifiles/galileoproject-fbi1.pdf
+file_sha256: 2df554cb68e02425fe6070811c3884d2a67b294a835b71bc60fe54d84adab2eb
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: ec1294c31e0c7663695d58b8bac9319e78f77f97c8e4c123f456f1be80d1c556
+    page_sha256: fc47ec78ebc7de535dcfbceb6a3af8bc1e0d24f9cd4c6fb58ae0ecf6233a3097
+    small_sha256: ba8a236e58429af81727d3d8e1d75df112bd2051043cd0b5c78865a9fc45cb15
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: bc007ad2a9366af3c4eaefea5523bd863f6b61dbed167da5bdb34899e5e5d933
+    page_sha256: 2810e821fd2359bea59b757d27a0fa692d52e52e0398a98193e383d95ebbe876
+    small_sha256: 914c335dbce4adc22c972c44cb0cb8af06cc82faab4ba7b34c7c39b6d6a5f5e2
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: d73abdf8faeb0485f888db23f58a4060b5ba058f6cff2bc7d56f5d7f3a46cac0
+    page_sha256: cd04f81d2a22c18b29260ff019e20beea43e8db776830ed79be7e1a2a3966884
+    small_sha256: 94f4289b5c32d0d160cea46e2caf4e10f4a18ff2a003aaed6acfa214cfcccc7b
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    sha256: d49bb17b59f05f273e9bbce41acf7aa06e70eacd7e41638406ffa6e7f7adcd1c
+    page_sha256: 23ce8bcedd156d3b5ec3a2b071e38721575273762d8f55db8d5bb9fb9f489a95
+    small_sha256: c57af3733937cd583684dda1cacc7003939eb83a48dffc2fb91a65624074c2de
+  - page: 7
+    sha256: 7428723927d80997c62ce207b52357c58d2530b34b1a3844bf5696df6bdbf8e4
+    page_sha256: 3f1b2732320aa7b94edd151f68b2f96bccd2502e03d86d601befbd93bb3435e4
+    small_sha256: b23138c86d0d68c414e4d6da479686bbbab3c93b08e50f773327e59efb1cec32
+  - page: 8
+    sha256: 2ac42b840509b5802dc507c73b2e1a56fb8685978900ffb7fb49d1ba50ad5101
+    page_sha256: c6203b967186aa1b9343dbf855089cf10139b70496a85bb7ee31a9f73d7a4bd3
+    small_sha256: fcdb73aa9251c8ac6e124c66f039b3b961479c9eac19827e2ca3194eaa4b8ee6
+  - page: 9
+    sha256: 1829c64be87d3debc3d237d95a687f4864073940f1b1ec1d67a6f2979617c6be
+    page_sha256: 5fd8d87009caa5555ef2057ca92df8f55f8670f4cb84ba28e83f9b7dacd721ff
+    small_sha256: 59d49e544cae75a6b7136e3bf5d5a0cdda1d9ff0c81458fbfb3750ae3a05f9d8
+  - page: 10
+    sha256: 16a4f1c4bfd158c3b831aff645bcabe5c8de16c69666ba4f8f145168b8efba3b
+    page_sha256: e24eecef9355eb84258b6033e4436a0dd7c532d039e0e5f97b5aa6bb0c93cd3f
+    small_sha256: 8e5256b8c2fec95d47af2d4f4c1ffc2ce036960d740c7cdaf2bc9d1964e4d846

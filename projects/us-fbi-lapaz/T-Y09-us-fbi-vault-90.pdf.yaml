@@ -1,0 +1,23 @@
+file: T-Y09-us-fbi-vault-90.pdf
+holder_url: https://archive.org/download/LincolnLaPaz/Lincoln%20LaPaz%20Part%2003.pdf
+file_sha256: 5b9ff52f482ce17a6788e8da93a34a396972ca0c578b5e2113b5a6aed4cc3292
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: 812736a3ffc719fb00f48e29381e5745f0385997c5fcfa043174f7a8624b0382
+    page_sha256: 5a71d7f6333b7ad604876305cefbe981c50bfe83277c076eb5728b4ac9f04084
+    small_sha256: 9a3d6326633bbaafffbf3e2b01ec225ff116552899eb1583204e77931be2ce2e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 32bf64bbb3af9eb68b6cf5a5de8ec7c0bb8c509f27db55bf985f0cc80edae64d
+    page_sha256: 418bb06035580175d08caf81ce9e70d5b6e28394224bbdfcfa808e0fa54da276
+    small_sha256: 9e4b8a6da8e72c894678baff137682e9274380fe41ec28e1cbb344941c7ba29b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 20959e9b99a2d449aac076eddb4db3836c261f0655adb01df15b6436902ef352
+    page_sha256: 829b2bc7a73e77ed42c6c23bcd07dba838802584ba73fcd911f5018fffadf848
+    small_sha256: 9bcd3cc5c6aa04288ec3d1064441db2035681f8ec6d9908ac6b8cdfedf1a56a9
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: e648fec751af0c0acfc0d557737a668e637184fd49fde3e09e8c7114a0ea1b02
+    page_sha256: f99ccdd7b79f071398e4d4a942ad60574aad172fc843b0eaba0300a5d938dc68
+    small_sha256: 99d253db5a0643fe0580fa46580e43d503356251184fde3fd191c1a208d9863e

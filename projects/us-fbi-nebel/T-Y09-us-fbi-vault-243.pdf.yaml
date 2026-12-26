@@ -1,0 +1,40 @@
+file: T-Y09-us-fbi-vault-243.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/paranormal/longjohnnebel.pdf
+file_sha256: def49ce7e003c5815327dade6ceab6ff27b255c37c63cb6ab761d13e94dbafe3
+page_count: 9
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: 016de648247eb3e1425b71c0d554f2c110db8db3be6f2e730846a27406c76e59
+    page_sha256: a71cbd1e41b2c8c021421e8c27bc60f9e92542a981d1f2f23944346daedbf2b2
+    small_sha256: 74728d8f34c5d01f9e3c16c5af914d38518b5367e511306151b70deb57ebe9a2
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 784f0f919314268ec5b6a031bdf52605c24ee55bada83392a97c312f68c8461a
+    page_sha256: 46dc1da7695f0b83aacf4b89f54c432613a33267d9ab4468c0ec128b049303a0
+    small_sha256: 7f2896f83e4f06aecaddb15e1a88368336a76dadb764a5126511f1beea47b615
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 2bec05fa9cab9aaa279052a4d92259b58d4e4ef49ae2f66e88dc0b290e2b9857
+    page_sha256: 3a8f2c9f1ca37f230368d141dcc3591c28ef4ce2e790112c9a4beb783b6870ab
+    small_sha256: 93ad795c96d7cc6df63e3f720e61ac7e154f16a938878485ce9b4102484cc7f2
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 14a27ecaad1504d0e01ff1489558893ccf37e59bd2b4a9ee3fc86f3ed8028f05
+    page_sha256: 9551b134e73d3de584a3e2fd27db326b01261a4f5e67731c5396e7f3f80a4352
+    small_sha256: d8ee5823e271eeb0064282fcbb0fad240c49b3591693d55e2de1a90a62ec1dd4
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 69a885b1706e6519503637ee1b2b33f9e1827cc6fca7e29a7623bf444dd62c5e
+    page_sha256: fb4fe5985c938420477141da429a3b09a92acecc37891424eda2a8007759b669
+    small_sha256: 15003f5287de5d5263dd4a531589926dfabd8433d2c0d1ed46445cb9fd323a27
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 5fadd21504227a1fa0b4a8584e0fa3f431053e9d35bd0f89d925014e99685dd8
+    page_sha256: 2d21df7851002722ec4fc09f32bd8dc72ce5cb469389fc2fdca44fe1998c46e1
+    small_sha256: 7c14f117ae02553a8e3480a0405a16bec90c43ebfa048a6c733b4ed2757a8c7b
+  - page: 8
+    scan: holder_link
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: b5cbb4e1fa672fe418d8dccf49fd7744a8abefac0f4952b7aee5fa34d46945d8
+    page_sha256: aa32912dadba4aa64094bd11d02d16d0a5cfa70b490dd8378556114b5c79d320
+    small_sha256: b611820a02fdbe8dea83c053278ee66a6719e6e6a9aaca9066f6850984f9a58c
