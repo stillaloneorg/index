@@ -1,40 +1,26 @@
-# NNSA responses and alternate releases of Pantex records. 14 inventory
-# entries, 39 counted pages.
-# Sources: Individual record URLs are in inventories/us-doe-nnsa-uap.tsv.
-# https://www.energy.gov/sites/default/files/2026-08/FOIA%2021-00156-LB%20Fairchild%20FRL_Redacted.pdf
+# National Nuclear Security Administration responses and enclosures document
+# reports concerning unidentified phenomena at Pantex and Los Alamos. Some
+# reports appear in several releases with different markings or redactions.
+# The selection includes only some of the enclosures listed for 21-00287-AG.
+# The 21 files contain 62 pages, with 58 shown and the 4 pages of document 8
+# in release 21-00287-AG withheld pending a reuse rights check.
 # https://www.energy.gov/sites/default/files/2026-08/FOIA%2021-00287-AG%20FRL_Redacted.pdf
-# https://www.energy.gov/sites/default/files/2026-08/FOIA%2022-00006-LB%20Rogan%20FRL_Redacted.pdf
-# DOE posted separate productions for 21-00156-LB, 21-00287-AG and 22-00006-LB.
-# The eleven enclosures cover five underlying records. Check PFD 180319-2 and
-# 190430-13 across all three, 191018-2 and 210401-1 across the last two and
-# A-83-001_2-1 against C0513.
-# Retain material differences in stamps or redactions. For matching renderings
-# retain one image with all request references. Hold contractor prose and
-# diagrams pending evidence of rights. Credit DOE and NNSA by request and
-# document number.
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
-# exceptions, authorship and separate rights in enclosures. Disclosure alone
-# grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://www.law.cornell.edu/uscode/text/17/105
-# Hold private letters, press, uncleared third-party material, personal
-# contacts and mirror inserts. Preserve redactions. Publish cleared text and
-# scans. On mixed pages omit restricted portions and link the scan only where
-# safe.
-# Credit: Department of Energy, National Nuclear Security Administration,
-# originating office or author, record title, identifier, date and page.
+# https://www.energy.gov/nnsa/foia-21-00287-ag-0
+# DOE says government information on its websites may be freely copied and
+# distributed. Contractor and other outside works may have separate rights.
+# https://www.energy.gov/web-policies
+# Credit: U.S. Department of Energy, National Nuclear Security Administration.
+# Records released under the Freedom of Information Act.
 # Transcription by Still Alone.
-# Row 9 (21-00287-AG doc 08): private letters on pp. 1–2 and 4 are held. Record routing facts from p. 3 and establish the employment status of the Los Alamos author before using the prose. For the PFD reports publish independent incident data. Cross-reference rows 2/8/11 (180319-2), 3/7/12 (190430-13), 6/13 (191018-2), and 5/14 (210401-1), retaining distinct release markings. Credit the contractor by actual role.
 id: us-doe-nnsa-uap
 kind: collection
-title: "NNSA responses and alternate releases of Pantex records"
+title: "UFO and UAP records from Pantex and Los Alamos"
 holder: "Department of Energy, National Nuclear Security Administration"
 language: "en"
 translation: false
 unit: page
-unit_total: 39
-holder_units: "Three final letters and eleven case-specific enclosures"
+unit_total: 62
+holder_units: "21 files, 62 pages, 58 shown, 4 hidden"
 famous_cases: []
 state: draft
 gate:

@@ -1,31 +1,24 @@
-# Dutch Ministry of Finance decision on a request for UFO and UAP records (C0436).
-# 1 inventory entry, 3 counted pages, none held.
-# Sources: Individual record URLs are in inventories/nl-minfin-ufo.tsv.
+# In its 22 March 2024 decision under the Dutch Open Government Act (Woo),
+# the Ministry of Finance says it searched its archives and network drives
+# and found no documents matching a request about UFOs and UAP.
+# The collection contains 1 file and 3 pages, all shown.
 # https://open.overheid.nl/documenten/906c8c91-9099-41a6-8607-f5d8829e5732/file
-# Decision 2024-0000203790 of 22 March 2024 under the Wet open overheid (Woo).
-# The ministry searched its archives and network drives and found no matching
-# documents. The file is the whole release: no inventory or annex goes with it.
-# The holder URL answers GET only (HEAD gives 404).
-# The requester is already blank in the released file. The addresses, mailboxes
-# and signatory shown are the ministry's own. Checked on all three pages.
-# nl-parliament covers the Dutch Senate and House and has a different holder.
-# Rights: Auteurswet art. 11, no copyright in decisions issued by public
-# authority. https://wetten.overheid.nl/BWBR0001886/
-# Central government site content is under Creative Commons zero unless marked.
+# Article 11 of the Dutch Copyright Act excludes official decisions from
+# copyright. The government's website applies CC0 to eligible text.
+# Separate rules apply to images and marked copyrighted material.
+# https://wetten.overheid.nl/BWBR0001886/
 # https://www.rijksoverheid.nl/service/copyright
-# The file sits on open.overheid.nl, whose own terms were not read.
-# Leave the ministry's logo out of any separate reuse.
 # Credit: Ministerie van Financiën, Besluit op Woo-verzoek, 22 maart 2024.
-# Transcription and translation by Still Alone.
+# Transcription and English translation by Still Alone.
 id: nl-minfin-ufo
 kind: collection
-title: "Dutch Ministry of Finance decision on UFO and UAP records"
+title: "Dutch Ministry of Finance finds no records matching UFO and UAP request"
 holder: "Ministerie van Financiën"
 language: "nl"
 translation: true
 unit: page
 unit_total: 3
-holder_units: "One three-page Woo decision"
+holder_units: "1 file, 3 pages"
 famous_cases: []
 state: draft
 gate:

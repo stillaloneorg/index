@@ -1,38 +1,27 @@
-# WHS procurement for AARO. The Black Vault mirrors FOIA 23-F-1114 on SANCORP
-# support. SAM opportunity SO030520250840 supplies the April 2025 draft
-# performance work statement and sources sought notice for case management
-# software.
+# Defense Department contracting records describe Sancorp's support for
+# the Pentagon's UFO office. A draft work statement and a notice seeking
+# suppliers show what the office wanted from software to manage its cases.
+# Of 136 pages in 3 files, 135 are shown and page 3 of release 23-F-1114
+# is hidden because it is a cover sheet added by The Black Vault.
 # https://www.theblackvault.com/documentarchive/dod-releases-contracts-with-sancorp-outlining-work-for-ufo-office-aaro/
 # https://sam.gov/opp/f58ef2bc419345999cb8cb483d97a838/view
-# 23-F-1114 has 117 pages. Hold the Black Vault sheet on p. 3. Link
-# p. 1 and omit the requester block from the federal response. The two
-# SAM attachments have 14 and 5 pages.
-# Rights: In the US, publish official-duty work of federal officers and
-# employees under 17 U.S.C. §§ 101 and 105(a), subject to § 105(b)–(d).
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://uscode.house.gov/us/usc/t17/s105/
-# Publish WHS decisions, federal contract terms, agency requirements and
-# solicitation text. Separate any vendor-authored exhibits, proprietary
-# submissions, personal signatures and mirror covers. A contractor named in a
-# federal form does not make the form a vendor work.
-# Keep release redactions. Omit personal contacts, press, private letters
-# and unlicensed outside material. Publish cleared text and scans. On mixed
-# pages publish the cleared text with scan: holder_link where needed.
-# Hold only pages with no publishable content.
-# Credit: Washington Headquarters Services, Acquisition Directorate, case or
-# opportunity number, instrument, date and page. FOIA copy via The Black
-# Vault, solicitation via SAM.gov.
-# Inventory totals — 3 files, 136 pages, 1 held, 135 publish.
-# Linked scans included in the publish count — 1.
+# U.S. federal official-duty works are generally public domain in the U.S.
+# SAM.gov says that anyone sharing data publicly should share only data
+# from public versions of its APIs.
+# https://sam.gov/about/terms-of-use
+# Credit: Washington Headquarters Services, Acquisition Directorate. FOIA
+# release 23-F-1114, copy via The Black Vault. Sources sought notice and draft
+# performance work statement, opportunity SO030520250840, via SAM.gov.
+# Transcription by Still Alone.
 id: us-aaro-procurement
 kind: collection
-title: WHS acquisitions for AARO support and case management
+title: "Contracts and case management software for the Pentagon’s UFO office"
 holder: Washington Headquarters Services, Acquisition Directorate
 language: en
 translation: false
 unit: page
 unit_total: 136
-holder_units: One FOIA package and two sources sought attachments
+holder_units: "3 files, 136 pages, 135 shown, 1 hidden"
 famous_cases: []
 state: draft
 gate:

@@ -1,33 +1,26 @@
-# Aeronautica Militare, RGS, blank OVNI reporting instrument.
+# This blank Italian Air Force form shows what information the Air Force
+# asks people to provide when reporting a UFO sighting.
+# All 5 pages in 1 file are covered by a description, with none hidden.
 # https://www.aeronautica.difesa.it/wp-content/uploads/2022/11/ModuloUFO.pdf
-# Link the five blank pages. Publish field purposes and reporting steps
-# in fresh wording. No witness data are present. Reserve the full wording,
-# layout and emblems for a grant covering those elements.
 # https://www.aeronautica.difesa.it/OVNI/
 # https://alienwatch.buzz/dossier/disclosure/italy
-# Rights: Law 633/1941 art. 5 excludes the text of official acts
-# https://www.wipo.int/wipolex/en/legislation/details/21564
-# CAD art. 52(2) provides for open reuse absent express licensing, with
-# exceptions including personal data. See AgID guidance on open data
-# https://www.agid.gov.it/sites/agid/files/2024-05/lg-open-data_v.1.0_1.pdf#page=86
-# The Ministry requires written consent for redistribution on its site
+# The Ministry of Defence permits noncommercial display, reformatting and
+# printing of material from its site and requires written consent for
+# redistribution. Its rule’s application to the Air Force site is unconfirmed,
+# so Still Alone links to the form and describes how to complete it.
 # https://www.difesa.it/info/copyright/33051.html
-# Its reach to these Air Force files and official-act status are unresolved.
-# No independent grant from the mirror.
-# Exclude third-party contributions, press, private letters and personal
-# contacts.
-# Credit: Aeronautica Militare, Stato Maggiore Aeronautica, RGS,
-# title, period, page and original URL, via Alien Watch. Label extracts.
-# Inventory: 1 row, 5 pages, 0 held, 5 linked.
+# Credit: Aeronautica Militare, Stato Maggiore Aeronautica, Reparto Generale
+# Sicurezza, blank UFO sighting report form, pp. 1–5. Copy via Alien Watch.
+# Summary by Still Alone.
 id: it-am-ovni-form
 kind: collection
-title: "Italian Air Force blank OVNI sighting report form"
+title: "Italian Air Force blank UFO sighting report form"
 holder: Aeronautica Militare
 language: it
 translation: true
 unit: page
 unit_total: 5
-holder_units: "1 blank reporting form"
+holder_units: "1 file, 5 pages, blank UFO sighting report form"
 famous_cases: []
 state: draft
 gate:

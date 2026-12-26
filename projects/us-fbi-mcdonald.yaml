@@ -1,31 +1,13 @@
-# FBI files on James E. McDonald.
-# FBI public releases via Internet Archive. Source rows 28, T108 in fetch.tsv.
-# Individual PDF URLs are in the inventory.
+# This FBI file on UFO researcher James E. McDonald includes a security
+# questionnaire and reports on political activity.
+# The file has 113 pages, of which 105 are shown and 8 are hidden because
+# they contain newspaper and wire-service articles (pp. 51–58).
+# The FBI report resumes on p. 59.
 # https://archive.org/details/JamesE.McDonald
-# 113 physical pages including processing and held leaves. Check Phoenix
-# 100-PX-6252 and C0682. Distinguish records about research from political
-# activity and check correspondence for personal contacts.
-# Rights checked 2026-12-19. Under 17 USC §§101 and 105(a), works prepared by US
-# federal employees in their official duties are public domain in the US.
-# Publish their released text and faithful scans, including FBI letters and
-# deletion sheets. FOIA disclosure grants no rights in outside contributions.
-# https://www.copyright.gov/title17/92chap1.html#101
-# https://www.copyright.gov/title17/92chap1.html#105
-# https://www.usa.gov/government-copyright
-# Keep release redactions. Hold press, private letters, third-party
-# publications, publisher covers and personal contact data. Check photographs
-# and other inserts for separate grounds. Where only part is restricted, omit
-# that part, publish the federal text and use scan: holder_link. Hold a whole
-# page only when no publishable material remains.
-# Hold both sets of press cuttings on pp. 51–58, including the adjacent
-# ACLU and missile-site articles and both copies on pp. 55–58. Retain
-# FBI serials, dates and release marks as metadata. The federal report
-# resumes on p. 59.
-# Credit: originating agency, record title, date, serial and page. Federal
-# Bureau of Investigation records via Internet Archive. Cite NARA and DOCID for
-# transferred records. Transcription by Still Alone.
-# Inventory totals — 1 file, 113 pages, 8 held, 105 publish.
-# Linked scans included in the publish count — 0.
+# U.S. federal government works are generally in the U.S. public domain.
+# https://vault.fbi.gov/copyright-policy-directive-1173d/copyright-policy-directive-1173d-final/at_download/file#page=4
+# Credit: Federal Bureau of Investigation. Digital copy via Internet Archive.
+# Transcription by Still Alone.
 id: us-fbi-mcdonald
 kind: collection
 title: "FBI files on James E. McDonald"
@@ -34,7 +16,7 @@ language: en
 translation: false
 unit: page
 unit_total: 113
-holder_units: "1 PDF of FBI records via Internet Archive"
+holder_units: "1 file, 113 pages, 8 hidden, 105 shown"
 famous_cases: []
 state: draft
 gate:

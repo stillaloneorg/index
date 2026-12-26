@@ -1,35 +1,25 @@
-# Agência Minas hosts the calendar listing the first international congress on the
-# Varginha case.
-# Source: Governo de Minas Gerais · Agência Minas. 1 second-half 2018 events calendar,
-# 207 gross pages. Queue IDs 233. Direct URLs in inventories/br-mg-ufology-calendar.tsv.
+# The 2018 Minas Gerais tourism calendar lists the First International
+# Ufology Congress on the Varginha Case, scheduled for 19–22 July at Theatro
+# Capitólio in Varginha. A festival in São Thomé das Letras also lists ufology
+# among its subjects. See PDF pp. 53 and 55 for the two listings.
+# The file has 207 pages, all shown.
 # https://www.agenciaminas.mg.gov.br/ckeditor_assets/attachments/4853/calend_irio_de_eventos_tur_stico_mg_2018_2_sem_periodo_eleitoral.pdf
-# Agency notice: https://www.agenciaminas.mg.gov.br/
-# Link by file ID and PDF page: 233 (53,55).
-# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
-# isolated names or titles). Check original works and compilation rights under art. 7,
-# title protection under art. 10 and permission under art. 29. See
-# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
-# Privacy: Lei 12.527/2011, art. 31.
-# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
-# Review: Link pp. 53 and 55. Retain event facts. Exclude promotional prose, personal
-# contacts and artwork. The agency site carries a rights reservation.
-# Publish all cleared text and clean scans. For mixed pages, publish the separable
-# official text or record facts independently and use scan: holder_link. Exclude press,
-# private letters, third-party publications and personal contact data. Mask private IDs
-# and signatures. Preserve redactions. Hold only pages with no releasable body.
-# Credit: Agência Minas, Minas Gerais tourism calendar, second half of 2018, event and
-# page. Check the imprint for the issuing office. Transcription or factual entry by
-# Still Alone.
-# Inventory: 1 row, 207 pages, 0 held, 2 linked.
+# Agência Minas permits nonprofit reuse with source credit. Reuse must preserve
+# the integrity of the information, respect third-party confidentiality and
+# retain the original photographer credits.
+# https://www.agenciaminas.mg.gov.br/aspectos-legais
+# Credit: Governo de Minas Gerais · Agência Minas, Calendário de Eventos
+# Turísticos de Minas Gerais, segundo semestre de 2018, PDF pp. 53 and 55.
+# Transcription and English translation by Still Alone.
 id: br-mg-ufology-calendar
 kind: collection
-title: "Minas Gerais tourism calendar and the Varginha ufology congress"
+title: "Varginha UFO congress in the 2018 Minas Gerais tourism calendar"
 holder: "Governo de Minas Gerais · Agência Minas"
 language: pt
 translation: true
 unit: page
 unit_total: 207
-holder_units: "1 second-half 2018 events calendar"
+holder_units: "1 tourism calendar file, 207 pages, 0 hidden, 207 shown"
 famous_cases: []
 state: draft
 gate:

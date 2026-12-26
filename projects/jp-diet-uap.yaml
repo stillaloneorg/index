@@ -1,31 +1,26 @@
-# T-LA-16, C0409. House of Representatives and House of Councillors.
-# Source: https://kokkai.ndl.go.jp/api.html
-# Each PDF is the printed start page of at least one selected speech.
-# Filenames retain issue ID and printed page. Inventory positions are
-# relative to each one-page PDF. Continuation pages are outside the count.
-# Rights: Copyright Act art. 40(1) permits reuse of public political
-# speeches and statements except when compiling works of one author.
-# Credit: the source and named speaker under art. 48.
+# Selected proceedings from both houses of Japan’s National Diet record
+# exchanges about UFOs and UAP and the parliamentary context around them.
+# The selection may omit later pages of an exchange.
+# All 64 pages in 51 files are shown, with none hidden.
+# https://kokkai.ndl.go.jp/api.html
+# Article 40 allows reuse of public political speeches and statements except
+# in collections of one author’s works. Article 48 requires attribution.
 # https://laws.e-gov.go.jp/law/345AC0000000048
-# NDL Help §10 distinguishes database rights and individual speaker rights
-# and expressly recognizes statutory exceptions.
+# The National Diet Library explains reuse of the records in section 10.
 # https://kokkai.ndl.go.jp/help.html
-# Publish qualifying debate across speakers. Check other statements,
-# submitted texts, quoted press, private letters and figures separately.
-# Omit unlicensed material and personal contact details. Show a scan when
-# the entire page is covered. Otherwise publish the qualifying passages
-# with scan: holder_link. Hold a sheet only if no content can be cleared.
-# Credit: speaker, chamber, committee, sitting number, date and printed
-# page, 国会会議録検索システム, National Diet Library and both houses, issue URL.
+# Credit: 国会会議録検索システム, National Diet Library, House of Representatives
+# and House of Councillors. The original records identify the speaker,
+# chamber, committee, sitting, date and printed page.
+# Transcription by Still Alone.
 id: jp-diet-uap
 kind: collection
-title: "UFO and UAP exchanges in the National Diet of Japan (1975–2024)"
+title: "UFO and UAP debates in Japan’s Parliament"
 holder: "National Diet Library, Japan"
 language: "ja"
 translation: false
 unit: page
-unit_total: 45
-holder_units: "45 single-page extracts from 32 sittings of both houses"
+unit_total: 64
+holder_units: "51 files, 64 selected pages from the proceedings of both houses of Japan’s National Diet"
 famous_cases: []
 state: draft
 gate:

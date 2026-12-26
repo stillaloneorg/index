@@ -1,36 +1,25 @@
-# UK Airprox reports involving unidentified objects. Retrieved 2026-12-19. 62
-# sources, 377 page units including 225 held. Publish 152 as edited text or
-# factual descriptions with scan: holder_link and 0 with scans. Held pages are
-# excluded from text, previews and search. Use the case pages in the inventory.
-# UK Airprox Board. Report 2013086 concerns an A320 near Heathrow. The 59 monthly
-# consolidated PDFs for 2020–2026 contribute 147 relevant pages out of 372. Page
-# numbers count physical leaves from one. Keep entire PDFs for provenance. The
-# 225 pages outside the case lists are out of scope, including legend-only matches.
-# The 16 added pages continue existing unknown-object rows before the next case
-# or legend. For example, 2025182 runs from October 2025 p. 3 through p. 5,
-# and 2024293 continues onto January 2025 p. 4. Retain only the relevant
-# portion of each row.
-# On the June 2026 HTML table index only 2026064, 2026073 and 2026084. On
-# September 2026 index only 2026123, 2026127, 2026129, 2026153 and 2026155. Ignore
-# unrelated rows on all mixed pages. Retain the Board's risk assessment as a fact.
-# The Board’s “unknown” classification leaves the origin unresolved.
-# CAA and Military Aviation Authority jointly reserve publication and database
-# rights. UKAB permits specified internal or personal aviation safety uses. Public
-# reproduction is outside that grant. While gb-2026-002 is pending, publish
-# original short case descriptions, link the holder page and omit scans, verbatim
-# narratives, maps and reproduced tables.
+# UK Airprox Board reports describe encounters between aircraft and objects
+# the Board classified as unknown, and record its assessment of the risk.
+# Of 377 pages across 62 files, 152 are covered by short descriptions and
+# links, and 225 are omitted because they concern other cases or are legends.
+# In the October 2025 report, case 2025182 runs from page 3 to page 5.
+# In the January 2025 report, case 2024293 continues from page 3 to page 4.
+# The Board permits direct links and limits copying to specified aviation
+# safety uses within an organisation or for personal use. This collection
+# uses descriptions in our own words and links to the source reports.
 # https://www.airproxboard.org.uk/learn-more-about-airprox/copyright/
-# Credit UK Airprox Board, CAA and MAA, with the meeting, report number, page and
-# source URL.
+# Credit: UK Airprox Board. Copyright and database rights © Civil Aviation
+# Authority and Military Aviation Authority.
+# Descriptions by Still Alone.
 id: gb-airprox
 kind: collection
-title: UK Airprox reports involving unidentified objects
+title: "UK aircraft near misses involving unidentified objects"
 holder: UK Airprox Board
 language: en
 translation: false
 unit: page
 unit_total: 377
-holder_units: 2 HTML pages, 60 PDFs
+holder_units: "62 files, 377 pages, 152 covered, 225 hidden"
 famous_cases: []
 state: draft
 gate:

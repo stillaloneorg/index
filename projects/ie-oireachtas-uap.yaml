@@ -1,31 +1,26 @@
-# Irish parliamentary questions, a petition and a department's letter on
-# unidentified aerial phenomena, 2022 and 2026.
-# Nine files, 18 pages: written answers of the Dáil on seven days (1 June 2022;
-# 13 January, 4, 5, 12, 17 and 19 February 2026; 17 questions, 14 pages), one
-# page of the petitions committee's debate of 17 November 2022 on petition 42 of
-# 2022, and the Department of Transport's letter of 10 February 2026 on petition
-# P00091-25 (3 pages).
-# The search covered every question in the open data service from January 2012 to
-# December 2026 whose text names unidentified aerial phenomena, UFOs or
-# anomalous aerial observations.
-# The service publishes the written answers as text files. Their pages here are
-# printed from those files, with the wording unchanged and the address on top.
+# Irish parliamentary written answers, a committee debate and a Department of
+# Transport letter show how Irish public bodies responded to questions and
+# petitions about unidentified aerial phenomena in 2022 and 2026.
+# All 18 pages in 9 files are shown, with none hidden.
+# The written answers are from 1 June 2022 and 13 January and 4, 5, 12, 17 and
+# 19 February 2026. Still Alone formatted them from Oireachtas XML records.
+# Page 5 of the committee record for 17 November 2022 covers petition 42 of 2022.
+# The collection includes that page for its discussion of the petition.
 # https://api.oireachtas.ie/
-# Rights: Oireachtas (Open Data) PSI Licence, which applies Creative Commons
-# Attribution 4.0.
+# The Oireachtas Open Data PSI Licence applies CC BY 4.0 to the open data.
 # https://www.oireachtas.ie/en/open-data/license/
 # https://creativecommons.org/licenses/by/4.0/
-# Credit: Houses of the Oireachtas, date and question number. Mark
-# translations and transcriptions as Still Alone's.
+# Credit: Houses of the Oireachtas and Department of Transport.
+# Transcription by Still Alone.
 id: ie-oireachtas-uap
 kind: collection
-title: Irish parliamentary questions on unidentified aerial phenomena
+title: "Irish parliamentary answers and petition records on UFOs"
 holder: Houses of the Oireachtas
 language: en
 translation: false
 unit: page
 unit_total: 18
-holder_units: Seven sets of written answers, one committee debate page and one department letter
+holder_units: "9 files, 18 pages: 14 pages of written answers, 1 committee page and a 3-page letter"
 famous_cases: []
 state: draft
 gate:

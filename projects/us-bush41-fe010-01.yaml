@@ -1,39 +1,21 @@
-# C0531 and the FE010-01 part of C0534. White House Office of Records Management,
-# Subject Files on Access to Records and Documents. Cases 027561CU (Azadehdel),
-# 225682CU (Banko), 299753CU (Graham) and 283734CU (Beauchamp), in inventory
-# order.
-# 4 PDFs, 51 PDF pages including holds and any repeated material. Counts from X27
-# fetch.tsv.
-# Source: NARA, George H.W. Bush Presidential Library and Museum.
-# https://catalog.archives.gov/id/518251545 —
-# 41-bpr-whorm-fe010-01-%20027561cu-scanned_518251545.pdf
-# https://catalog.archives.gov/id/518251547 —
-# 41-bpr-whorm-fe010-01%20225682cu-scanned_518251547.pdf
-# https://catalog.archives.gov/id/518251549 —
-# 41-bpr-whorm-fe010-01_299753cu_518251549.pdf
-# https://catalog.archives.gov/id/518251551 —
-# 41-bpr-whorm-subj-fe010-01-283734cu-scanned_518251551.pdf
+# These White House files show how the George H.W. Bush administration handled
+# requests for access to UFO records through tracking sheets, replies and
+# official enclosures.
+# Of 51 pages in 4 files, 31 are shown as released and 20 are hidden because
+# they were flagged as private correspondence, submissions or press material.
+# https://catalog.archives.gov/id/518251545
+# https://catalog.archives.gov/id/518251547
+# https://catalog.archives.gov/id/518251549
+# https://catalog.archives.gov/id/518251551
 # https://www.archives.gov/research/topics/uaps/presidential-libraries
+# The library says work produced as part of US federal employees' official
+# duties is free of copyright and advises getting permission to publish
+# unpublished writings covered by copyright.
 # https://www.bush41library.gov/digital-research-room/frequently-asked-questions
-# Rights: Under 17 USC §§101 and 105(a), official-duty work by US federal officers
-# and employees is in the US public domain. Under §§106 and 202, custody alone
-# gives no right to reproduce private work.
-# https://www.copyright.gov/title17/92chap1.html
-# https://www.copyright.gov/title17/92chap2.html
-# The library distinguishes government duties from unpublished private work. NARA
-# marks use unrestricted. Apply that access designation separately from
-# authorship.
-# Hold rule: Publish federal tracking sheets, responses and official enclosures,
-# including the executive order material in 299753CU. Omit address blocks from
-# linked replies. Hold private requests, law firm notes, the Operation Majority
-# submission and press inserts including Defense Daily and Aviation Week.
-# Keep release redactions. Withhold personal contact details. Where separable,
-# publish cleared text only and link to the holder for the scan. Publish both text
-# and scan for every clear in-scope page.
-# Credit: George H.W. Bush Presidential Records, WHORM, FE010-01, George Bush
-# Presidential Library, NARA. Include the case number. Cite creator, date, NAID
-# and PDF page. Transcription by Still Alone.
-# Inventory totals — 4 files, 51 pages, 20 held, 31 publish.
+# Credit: George H.W. Bush Presidential Records, White House Office of Records
+# Management, Subject Files on Access to Records and Documents, George H.W. Bush
+# Presidential Library and Museum, National Archives and Records Administration.
+# Transcription by Still Alone.
 id: us-bush41-fe010-01
 kind: collection
 title: "UFO records requests to the George H.W. Bush White House"
@@ -42,7 +24,7 @@ language: en
 translation: false
 unit: page
 unit_total: 51
-holder_units: "Four WHORM FE010-01 case files"
+holder_units: "4 PDF files, 51 pages, 31 shown and 20 hidden"
 famous_cases: []
 state: draft
 gate:

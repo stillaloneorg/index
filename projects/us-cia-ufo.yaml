@@ -1,48 +1,34 @@
-# CIA UFO records, topical Star Gate files and disclosure history.
-# Existing 187 files (1,128 pages) plus 155 additions (1,132 pages) give
-# 342 files and 2,260 gross pages. Hold 722 and publish 1,538, including
-# 85 with cleared text only. Net additions await duplicate reconciliation.
-# Sources: Individual record URLs are in inventories/us-cia-ufo.tsv.
-# https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf
-# The CIA Electronic Reading Room records come via Internet Archive. Retain RDP
-# and processing identifiers. Separate Bryant exhibits and private requests
-# from agency decisions. In 07083374 check the federal declaration on pp. 3–19.
-# In The UFO Evidence keep identifiable Air Force text apart from NICAP
-# material.
+# These records trace how the CIA studied UFO reports and released its files.
+# They include UFO-related Star Gate remote-viewing records and a history
+# written for the CIA's Center for the Study of Intelligence.
+# The collection has 900 files and 4,964 pages, with 4,306 shown and 658
+# hidden. Omissions include unlicensed outside material and inserts added
+# to source copies.
 # https://www.cia.gov/readingroom/
+# https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf
+# Some CIA records are available here as copies from Internet Archive.
 # https://archive.org/details/cia-collection
 # https://archive.org/details/ciareadingroom
-# https://www.cia.gov/site-policies/
-# For CIA-RDP96-00789R001400640001-6 verify the session notes and drawings on
-# pp. 1–21, protect participant identities and hold the personal account on p.
-# 22. Screen translated foreign sources and press excerpts separately.
-# Credit Gerald K. Haines and CIA’s Center for the Study of Intelligence for
-# the Studies in Intelligence article, vol. 40 no. 5. Review illustrations
-# independently. The article is a direct CIA posting.
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
-# exceptions, authorship and separate rights in enclosures. Disclosure alone
-# grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
+# Official US federal works are generally in the public domain.
 # https://www.law.cornell.edu/uscode/text/17/105
-# Hold private letters, press, uncleared third-party material, personal
-# contacts and mirror inserts. Preserve redactions. Publish cleared text and
-# scans. On mixed pages omit restricted portions and link the scan only where
-# safe.
-# Credit: Central Intelligence Agency, originating office or author, record
-# title, identifier, date and page. Credit copies via Internet Archive where
-# applicable. Transcription by Still Alone.
-# Round 3 (19/12, D3-Y17) includes 28 topical CIA and three topical NSA
-# Star Gate records. The program has its own project, us-cia-stargate (C36a).
+# The CIA allows reuse of material on its website unless copyright is marked.
+# Copies hosted elsewhere may contain separately copyrighted material.
+# https://www.cia.gov/site-policies/
+# Credit: Central Intelligence Agency, originating offices and credited
+# authors and photographers. Copies via Internet Archive where applicable.
+# Historical article: Gerald K. Haines, “CIA’s Role in the Study of UFOs,
+# 1947–90,” Studies in Intelligence, Center for the Study of Intelligence,
+# Central Intelligence Agency.
+# Transcription by Still Alone.
 id: us-cia-ufo
 kind: collection
-title: "CIA UFO records, Stargate files and disclosure history"
+title: "CIA records on UFOs, remote viewing and the release of government files"
 holder: "Central Intelligence Agency"
 language: "en"
 translation: false
 unit: page
-unit_total: 2260
-holder_units: "187 existing files (147 CREST files, 28 case files, 11 Star Gate releases and one CSI article) plus 155 gross additions including 31 topical Star Gate records (342 files gross, net increase provisional)"
+unit_total: 4964
+holder_units: "900 files, 4,964 pages, 658 hidden, 4,306 shown"
 famous_cases: []
 state: draft
 gate:

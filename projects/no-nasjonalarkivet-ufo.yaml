@@ -1,24 +1,19 @@
-# Norwegian military reports on flying objects and unknown rockets, 1916–1970.
-# 625 inventory entries, 625 counted pages.
-# Sources: Individual record URLs are in
-# inventories/no-nasjonalarkivet-ufo.tsv.
-# Kommanderende admiral, 1916, viewer 216589 images [1–280](https://media.digitalarkivet.no/view/216589/1). Luftforsvarsstaben,
-# 1954–70, viewer 216590 images [1–296](https://media.digitalarkivet.no/view/216590/1). Distriktskommando Trøndelag, 1946–48,
-# viewer 269325 images [1–49](https://media.digitalarkivet.no/view/269325/1). Include the identifying first images under the existing §14 test. Count each
-# viewer image once, including blanks and two-page openings.
+# Three Norwegian military commands recorded reports of flying objects and
+# unidentified rockets between 1916 and 1970.
+# The collection contains 3 files and 625 scanned pages, all shown.
+# The page count follows the viewer images, including covers, blank images
+# and scans of two facing pages.
+# Kommanderende admiral, 1916, images 1–280.
 # https://media.digitalarkivet.no/view/216589/1
+# Luftforsvarsstaben, 1954–1970, images 1–296.
 # https://media.digitalarkivet.no/view/216590/1
+# Distriktskommando Trøndelag, 1946–1948, images 1–49.
 # https://media.digitalarkivet.no/view/269325/1
-# Rights: Åndsverkloven §14 covers qualifying decisions, reports and statements
-# in the exercise of public authority. Check viewer terms, separate works,
-# foreign enclosures and term expiry individually.
+# Section 14 of Norway's Copyright Act excludes qualifying official records
+# from copyright. Separately authored works can carry their own rights.
 # https://lovdata.no/dokument/NL/lov/2018-06-15-40/§14
-# https://www.regjeringen.no/no/dokumenter/prop.-90-l-20232024/id3033740/?ch=4
-# Hold private witness mail, personal contacts, press and uncleared images or
-# charts. Preserve redactions. Publish separable official text and link mixed
-# scans.
-# Credit: Nasjonalarkivet, issuing command, series, Digitalarkivet viewer,
-# image number and permanent URN. Transcription by Still Alone.
+# Credit: Nasjonalarkivet, the issuing military commands and Digitalarkivet.
+# Transcription and English translation by Still Alone.
 id: no-nasjonalarkivet-ufo
 kind: collection
 title: "Norwegian military reports on flying objects and unknown rockets, 1916–1970"
@@ -27,7 +22,7 @@ language: "no"
 translation: true
 unit: page
 unit_total: 625
-holder_units: "625 Digitalarkivet images from three military commands"
+holder_units: "3 files, 625 pages counted as Digitalarkivet images"
 famous_cases: []
 state: draft
 gate:

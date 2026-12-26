@@ -1,38 +1,25 @@
-# FBI case records on Heaven’s Gate, 1997.
-# FBI public releases via Internet Archive. Source rows 25, T94–96 in fetch.tsv.
-# Individual PDF URLs are in the inventory.
+# These FBI case records concern Heaven’s Gate and provide context for the
+# group’s beliefs about UFOs and the Hale–Bopp comet. They include records
+# from 1997 and a laboratory report dated 15 November 1999.
+# The 3 files contain 382 pages, with 135 shown and 247 withheld because they
+# contain unlicensed press clippings, photographs or other outside works.
+# In the main case file, press clippings and photographs occur on pages
+# 77–282, 296–324, 329–332, 338–340 and 350–354.
+# The copies come from Internet Archive.
 # https://archive.org/details/HeavensGateFBI
-# T94 pp. 77–282, 296–324, 329–332, 338–340 and 350–354 are press
-# clippings and photographs. Omit those originals, including pp. 80 and
-# 100. Transcribe separable FBI annotations independently. Keep intervening
-# records, T95 and the T96 deletion sheet. Locate material on Hale–Bopp and
-# group beliefs. Check personal and medical details, family contacts, group
-# writings and images individually.
-# Rights checked 2026-12-19. Under 17 USC §§101 and 105(a), works prepared by US
-# federal employees in their official duties are public domain in the US.
-# Publish their released text and faithful scans, including FBI letters and
-# deletion sheets. FOIA disclosure grants no rights in outside contributions.
-# https://www.copyright.gov/title17/92chap1.html#101
-# https://www.copyright.gov/title17/92chap1.html#105
-# https://www.usa.gov/government-copyright
-# Keep release redactions. Hold press, private letters, third-party
-# publications, publisher covers and personal contact data. Check photographs
-# and other inserts for separate grounds. Where only part is restricted, omit
-# that part, publish the federal text and use scan: holder_link. Hold a whole
-# page only when no publishable material remains.
-# Credit: originating agency, record title, date, serial and page. Federal
-# Bureau of Investigation records via Internet Archive. Cite NARA and DOCID for
-# transferred records. Transcription by Still Alone.
-# Inventory totals — 3 files, 382 pages, 247 held, 135 outside hold (0 linked).
+# Official FBI work is in the U.S. public domain and may be reused freely.
+# https://vault.fbi.gov/copyright-policy-directive-1173d/copyright-policy-directive-1173d-final/at_download/file#page=6
+# Credit: Federal Bureau of Investigation. Copies via Internet Archive.
+# Transcription by Still Alone.
 id: us-fbi-heavensgate
 kind: collection
-title: "FBI case records on Heaven’s Gate, 1997"
+title: "FBI records on Heaven’s Gate, 1997–1999"
 holder: Federal Bureau of Investigation
 language: en
 translation: false
 unit: page
 unit_total: 382
-holder_units: "3 PDFs of FBI records via Internet Archive"
+holder_units: "3 files, 382 pages, 135 shown, 247 hidden"
 famous_cases: []
 state: draft
 gate:

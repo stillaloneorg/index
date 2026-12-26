@@ -1,31 +1,20 @@
-# C0522 additions outside the NARA topic list. Richard Ogden in GF-145-F (1) and
-# letters from William Winston Suther and W. Lloyd Trout in the Flying Saucers
-# alphabetical file. Compare PL-EISENHOWER before importing.
-# 3 PDFs, 12 PDF pages including holds and any repeated material. Counts from X27
-# fetch.tsv.
-# Source: NARA, Dwight D. Eisenhower Presidential Library.
-# https://catalog.archives.gov/id/493470219 — 593916_03.pdf
-# https://catalog.archives.gov/id/493469463 — 593951_03.pdf
-# https://catalog.archives.gov/id/493468608 — 593951_01.pdf
-# https://www.archives.gov/research/still-pictures/permissions
+# These White House files show how the Eisenhower administration handled a
+# letter about flying saucers, including the official reply and routing papers.
+# Of 12 pages in 3 files, 3 are shown and 9 pages of privately authored
+# correspondence are hidden.
+# The official papers are on pages 1–3 of the first file linked below.
+# The hidden pages are 4–10 of that file and page 1 of each of the next two.
+# https://catalog.archives.gov/id/493470219
+# https://catalog.archives.gov/id/493469463
+# https://catalog.archives.gov/id/493468608
 # https://www.eisenhowerlibrary.gov/sites/default/files/2020-11/UFOs%20and%20Flying%20Saucers.pdf
-# Rights: Under 17 USC §§101 and 105(a), official-duty work by US federal officers
-# and employees is in the US public domain. Under §§106 and 202, custody alone
-# gives no right to reproduce private work.
+# US federal official-duty works are in the US public domain.
 # https://www.copyright.gov/title17/92chap1.html
-# https://www.copyright.gov/title17/92chap2.html
-# NARA flags possible copyright. The Air Force and congressional handling of the
-# case has a federal basis independent of the incoming mail.
-# Hold rule: Release the Ogden official reply and routing material. Omit the
-# constituent address on p. 3. Hold the private submission on pp. 4–10 and the two
-# single-page letters. Preserve any separately readable official file notes.
-# Keep release redactions. Withhold personal contact details. Where separable,
-# publish cleared text only and link to the holder for the scan. Publish both text
-# and scan for every clear in-scope page.
+# The National Archives does not grant publication rights to records it holds.
+# https://www.archives.gov/research/still-pictures/permissions
 # Credit: White House Central Files, Eisenhower administration, Dwight D.
-# Eisenhower Presidential Library, NARA. Cite creator, date, NAID and PDF page.
+# Eisenhower Presidential Library, National Archives and Records Administration.
 # Transcription by Still Alone.
-# Inventory totals — 3 files, 12 pages, 9 held, 3 publish.
 id: us-eisenhower-whcf-ufo
 kind: collection
 title: "UFO correspondence in the Eisenhower White House Central Files"
@@ -34,7 +23,7 @@ language: en
 translation: false
 unit: page
 unit_total: 12
-holder_units: "One General Files case and two Alphabetical Files letters"
+holder_units: "3 files, 12 pages, 9 hidden, 3 shown"
 famous_cases: []
 state: draft
 gate:

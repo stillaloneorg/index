@@ -1,45 +1,33 @@
-# French sighting investigations, technical notes and research from GEPAN to
-# GEIPAN. 100 inventory entries, 5350 counted pages.
-# Sources: Individual record URLs are in inventories/fr-geipan.tsv.
-# Use the CNES files for the case records, technical notes, information notes,
-# methods, studies and 1983 proceedings. Only technical notes 7 and 8 (79/05
-# and 79/06) come via Internet Archive.
+# France’s GEPAN and GEIPAN investigated reports of unidentified aerial
+# phenomena. These case files, technical notes and studies show how they
+# collected evidence and assessed sightings.
+# Of 2,239 pages in 45 files, 2,091 are shown and 148 are withheld.
+# Exclusions include unlicensed outside work and material awaiting review.
+# CNES and GEIPAN are the official sources for the records.
 # https://www.geipan.fr/fr/cnes/export/cas
 # https://www.geipan.fr/fr/documentation-tab/7
 # https://www.geipan.fr/fr/documentation-tab/9
+# Some technical notes are copies from the Internet Archive.
 # https://archive.org/details/FrenchUFOFiles
-# Rights: GEIPAN’s private and educational terms do not establish permission
-# for public scans or OCR. Check eligibility of released public information
-# under CRPA L321-1, L321-2 and L322-1, including activity and third-party
-# exceptions. Preserve meaning, attribution and last update.
-# https://www.geipan.fr/fr/mentions_legales
+# Eligible public information may be reused under France’s CRPA, subject to
+# its exceptions and with the meaning, source and last update preserved.
 # https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032256665
 # https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032255220
-# Apply [CRPA L321-1 and L321-2](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032256665) to each qualifying public contribution with attribution and last update. [Site terms](https://www.geipan.fr/fr/mentions_legales) alone do not authorize republication. Check Gendarmerie reports separately from private
-# forms. Screen photographs, witness drawings, identifiers, press, Paris V
-# contributions, student work, Fleximage and Louange material. Keep redactions.
-# Link affected scans when only the text clears.
-# GEIPAN (reply to FOIA, 21 Dec 2026): every GEIPAN document is "© GEIPAN – CNES" and any use must carry that credit. Reuse permission is still open.
-# Fred P6a (21 Dec 2026): publish GEIPAN's own text under CRPA L321-1 with
-# the credit "© GEIPAN – CNES"; hold witness questionnaires, PVs, witness
-# drawings and photos, outside authors and personal data until GEIPAN grants
-# reuse (request sent 21 Dec). First release: 28 own-text files, 1,394 pages
-# (investigation reports, technical notes 59–74, steering committee report);
-# mixed files wait for page review. Classification: COLL research/geipan-p6a.
-# Credit: CNES / GEIPAN, issuing service or author, record or note, page, URL,
-# last update and mirror if used. Where required add “ce document est extrait
-# du site Internet GEIPAN. Informations protégées - Tous droits réservés ©
-# CNES” and publication year.
-# Rows 7–30: replace blanket holds with page-specific exclusions after review. Start with factual case headers on rows 7, 27 and 29 p. 1, linked where the image cannot clear. Publish separable official findings. Retain specific holds for private statements, protected figures and student prose, including Gonin (row 91). Apply the same test to technical notes 7–8 (rows 99–100, 51 and 143 pages). Rights depend on the contribution.
+# https://www.geipan.fr/fr/mentions_legales
+# Credit: © GEIPAN – CNES
+# Where required, the credit also includes the publication year and this notice:
+# ce document est extrait du site Internet GEIPAN. Informations protégées -
+# Tous droits réservés © CNES
+# Transcription and English translation by Still Alone.
 id: fr-geipan
 kind: collection
-title: "French sighting investigations, technical notes and research from GEPAN to GEIPAN"
+title: "French government investigations and research on UFOs"
 holder: "CNES – GEIPAN"
 language: "fr"
 translation: true
 unit: page
-unit_total: 5350
-holder_units: "45 case PDFs and 55 publications, methods papers, studies and proceedings"
+unit_total: 2239
+holder_units: "45 files, 2,239 pages, 2,091 shown, 148 hidden"
 famous_cases: []
 state: draft
 gate:

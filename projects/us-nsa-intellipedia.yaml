@@ -1,42 +1,29 @@
-# National Security Agency / Central Security Service (NSA/CSS) FOIA returns
-# on UFO-related Intellipedia searches, 2014–2019. Includes decisions,
-# processing notes, revision history, wiki extracts and no-records letters.
-# Eleven PDF packages via The Black Vault, 132 pages before exclusions.
-# Source listings and individual URLs in inventories/us-nsa-intellipedia.tsv
+# The National Security Agency released these records in response to Freedom
+# of Information Act requests about UFOs. They include search decisions,
+# processing notes and extracts from Intellipedia, a wiki used by the U.S.
+# intelligence community. The NSA explains how the wiki is written on page 4
+# of the PDF linked below.
+# Of 132 pages in 11 files, 113 are shown and 19 are hidden for copy-source
+# cover pages or outside material without reuse permission.
 # https://www.theblackvault.com/documentarchive/intellipedia-entries/
 # https://www.theblackvault.com/casefiles/to-the-stars-academy-of-arts-science-tom-delonge-and-the-secret-dod-ufo-research-program/
-# NSA explains collaborative authorship in case 101326A, 24 September 2018
 # https://documents.theblackvault.com/documents/intellipedia/intellipedia-mothership.pdf#page=4
-# US rights checked 2026-12-19. Under 17 USC §§101 and 105(a), official-duty
-# works of federal officers and employees are in the US public domain.
+# Official work by U.S. federal employees is in the U.S. public domain.
+# Material brought into the wiki from outside may have separate rights.
 # https://www.law.cornell.edu/uscode/text/17/101
 # https://www.law.cornell.edu/uscode/text/17/105
-# https://www.usa.gov/government-copyright
-# Publish released agency decisions, staff notes and identified federal
-# contributions with scans intact wherever clear. Preserve all redactions.
-# FOIA release establishes access. Check wiki authorship and imported text
-# and images separately for federal origin or another right to republish.
-# Hold mirror wrappers, private submissions, press, third-party publications
-# and personal contact details. Where material is separable, publish cleared
-# text, omit restricted portions and use scan: holder_link. Hold a whole
-# page only when no publishable content remains.
-# Dedupe after rights screening: credit decision 101326A only at T9
-# (line 6, pp. 4–6). Skip T10 (line 7) pp. 5–7 for duplicate credit.
-# Retain both distinct wiki extracts. Keep original extents and rights
-# ranges. Of the 117 publishable leaves, 114 earn separate credit.
-# Credit the originating agency or identified contributor, entry title and
-# revision, FOIA case, release date and PDF page. Released by NSA/CSS via
-# FOIA, copy via The Black Vault. Transcription by Still Alone.
-# Inventory totals — 11 files, 132 pages, 15 held, 12 linked, 117 publish.
+# Credit: National Security Agency/Central Security Service and the agencies
+# or contributors named in individual records. Copies via The Black Vault.
+# Transcription by Still Alone.
 id: us-nsa-intellipedia
 kind: collection
-title: NSA FOIA releases on UFO-related Intellipedia searches
+title: "NSA FOIA releases on UFO-related Intellipedia searches"
 holder: National Security Agency
 language: en
 translation: false
 unit: page
 unit_total: 132
-holder_units: 11 FOIA release PDFs covering 9 case numbers
+holder_units: "11 files, 132 pages (113 shown, 19 hidden)"
 famous_cases: []
 state: draft
 gate:

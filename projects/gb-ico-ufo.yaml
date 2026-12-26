@@ -1,32 +1,27 @@
-# Information Commissioner's Office (C0231). FS50225113 and FS50354196 concern
-# the Ministry of Defence. IC-145737-T1N8 concerns a witness in DEFE 24/1940 at
-# The National Archives. IC-475428-T1X8 concerns BBC Reporting Scotland
-# footage. All four notices are in English.
-# Source
-# https://ico.org.uk/media2/migrated/decision-notices/4021198/ic-145737-t1n8.pdf
-# Individual release URLs are in the inventory.
-# Rights: ICO text is licensed under OGL v3 unless marked otherwise. The ICO
-# gives no image licence and restricts logo use.
-# https://ico.org.uk/global/copyright-and-re-use-of-materials
+# The Information Commissioner’s Office decision concerns a request for
+# BBC Reporting Scotland footage. The collection also includes a First-tier
+# Tribunal judgment.
+# All 29 pages in 2 files are shown, with the original redactions preserved.
+# https://cy.ico.org.uk/media2/pu3huuoi/ic-475428-t1x8.pdf
+# https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/227/data.pdf
+# The Open Government Licence v3.0 covers ICO decision text unless marked
+# otherwise, excludes images and requires attribution for reuse.
+# https://ico.org.uk/global/copyright-and-re-use-of-materials/
 # https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
-# Publish the licensed decision text on all 43 pages with scan: holder_link
-# under this text grant. Preserve redactions. Omit personal data, private
-# submissions, press and third-party extracts outside the grant. Hold only if
-# nothing publishable remains. Show any facsimile confirmed to contain only
-# cleared material. Link the licence in each attribution.
-# Credit: Information Commission’s Office, [name and date of publication],
-# licensed under the Open Government Licence. Include the notice reference,
-# page and URL.
-# Inventory totals — 4 files, 43 pages, 0 held, 43 publish.
+# The tribunal judgment is subject to the Open Justice Licence.
+# https://caselaw.nationalarchives.gov.uk/open-justice-licence/version/2
+# Credit: Information Commissioner’s Office, decision notice IC-475428-T1X8.
+# First-tier Tribunal, [2026] UKFTT 227 (GRC), via The National Archives.
+# Transcription by Still Alone.
 id: gb-ico-ufo
 kind: collection
-title: Information Commissioner decisions on UFO records, 2010–2026
+title: "UK Information Commissioner’s decision and tribunal judgment on UFO records"
 holder: Information Commissioner's Office
 language: en
 translation: false
 unit: page
-unit_total: 43
-holder_units: 4 FOI decision notice PDFs
+unit_total: 29
+holder_units: "1 ICO decision notice and 1 tribunal judgment, 29 pages, all shown"
 famous_cases: []
 state: draft
 gate:

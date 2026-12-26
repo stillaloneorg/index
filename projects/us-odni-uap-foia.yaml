@@ -1,36 +1,28 @@
-# ODNI UAP assessment and press summary released under FOIA. 2 inventory
-# entries, 18 counted pages.
-# Sources: Individual record URLs are in inventories/us-odni-uap-foia.tsv.
+# The Office of the Director of National Intelligence released these two
+# records under the Freedom of Information Act. One is a 17-page release of
+# its preliminary assessment of unidentified aerial phenomena. The other is
+# a one-page agency summary of press allegations about a purported program
+# called Immaculate Constellation, with the Defense Department's denial.
+# All 18 pages across 2 files are shown, with 0 hidden.
 # https://archive.dni.gov/files/documents/FOIA/DF-2021-00275-Preliminary-Assessment-Unidentified-Aerial-Phenomena.pdf
 # https://archive.dni.gov/files/documents/FOIA/DF-2025-00021-Immaculate-Constellation-descrp-from-UNCLASS-Press-22-Oct-2024.pdf
-# DF-2021-00275 contains the 17-page assessment release. Keep this version
-# distinct from the nine-page public assessment in us-uap-reports.
-# DF-2025-00021 summarizes Immaculate Constellation allegations and includes a
-# Defense Department denial.
-# Preserve release stamps. Check separately credited press text and graphics
-# before showing the scans. Credit ODNI with each case number.
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
-# exceptions, authorship and separate rights in enclosures. Disclosure alone
-# grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://www.law.cornell.edu/uscode/text/17/105
-# Hold private letters, press, uncleared third-party material, personal
-# contacts and mirror inserts. Preserve redactions. Publish cleared text and
-# scans. On mixed pages omit restricted portions and link the scan only where
-# safe.
-# Credit: Office of the Director of National Intelligence, originating office
-# or author, record title, identifier, date and page. Transcription by Still
-# Alone.
+# Public-domain material created by ODNI may be copied and distributed
+# without its permission.
+# https://www.odni.gov/policies/
+# Credit: Office of the Director of National Intelligence, Preliminary
+# Assessment: Unidentified Aerial Phenomena, DF-2021-00275, pp. 1–17, and
+# Description of Alleged “IMMACULATE CONSTELLATION” Program, DF-2025-00021,
+# p. 1.
+# Transcription by Still Alone.
 id: us-odni-uap-foia
 kind: collection
-title: "ODNI UAP assessment and press summary released under FOIA"
+title: "ODNI UAP assessment and Immaculate Constellation allegations"
 holder: "Office of the Director of National Intelligence"
 language: "en"
 translation: false
 unit: page
 unit_total: 18
-holder_units: "One declassified assessment and one description of press claims"
+holder_units: "2 files, 18 pages (18 shown, 0 hidden)"
 famous_cases: []
 state: draft
 gate:
