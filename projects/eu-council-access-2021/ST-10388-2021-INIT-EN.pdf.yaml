@@ -1,0 +1,21 @@
+file: ST-10388-2021-INIT-EN.pdf
+holder_url: https://data.consilium.europa.eu/doc/document/ST-10388-2021-INIT/en/pdf
+file_sha256: 091f018794157f08a56092180fb5c0c548ba1582ff738dba9cd03d5ac4ea23cc
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 750c70a3a5e5c5277933ea43b7280d6554d8809ab48d0f305017d0a8b4a377c3
+    page_sha256: b2ebc544b68272c4502ef48cdb5cf7f56f10492918b84a07b236997b5d88b4ff
+    small_sha256: aad15706ad78aa4be524cbef11dd1eb0cf5d13935afa2223498c4bfb97c83e1d
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 65c8606ccd40dfef80a086f5240d66cc983f4960856c68976675e467da59da25
+    page_sha256: 352d1a1796ed8d5504b7ff67b2c9358dc9ef0ea3c7cda0c9ad378d620103cd08
+    small_sha256: 0ead1b9f9951cb3b0fd1e4411414a1556a132f832ec279873d3081bf70c5a822
+  - page: 4
+    text: held
+    scan: none

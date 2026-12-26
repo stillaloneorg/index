@@ -1,0 +1,13 @@
+file: CM-5235-2021-INIT-EN.pdf
+holder_url: https://data.consilium.europa.eu/doc/document/CM-5235-2021-INIT/en/pdf
+file_sha256: b02dbdbc591b8e9280d0353286f121571bb1b0153dabd809807c78863dd1127e
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4d7cd96bb5d21957fda53066892eb07e2b8f2441a2fb232814cb788b2bfc63e9
+    page_sha256: 40c2733578d4277d6f384fcbe053ab440f4788cffeb3524c65ba8d1b26c550a3
+    small_sha256: 473170fd303218daede11e3ff1697ff510d6b6bd06f7c22b23764cffe84f93bc

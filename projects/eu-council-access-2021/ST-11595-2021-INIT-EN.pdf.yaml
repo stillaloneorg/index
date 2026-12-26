@@ -1,0 +1,17 @@
+file: ST-11595-2021-INIT-EN.pdf
+holder_url: https://data.consilium.europa.eu/doc/document/ST-11595-2021-INIT/en/pdf
+file_sha256: 279b02f1a1d9ced52805a553bdfef518ef9ce8f71a6b01302a011129f9f14ec7
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 57b9c05c37b4934c157558121ccbc48c386eb310434cc2f169ee9396024b6cf4
+    page_sha256: a3e04b67e1b2fd15337dd91c20b5670366b000d52fd4cae361cb44df6df612b8
+    small_sha256: 4fb777eb053464f73b0cab77ae23222b06aec57fe1e40820aff91af7c3cc452b
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7d200ea92a90e464cad9edac6fd9e6b7e7ccf097fee1078ef3d63fd01a7b0569
+    page_sha256: 911b8c17f81263a8444a977ba229710887ca29eb417e9cefb87cb989c3ae2248
+    small_sha256: e37a25806d352393840b335bdfb7a7353d1798cdfab5a3a3c1ee812bc22a7b4e

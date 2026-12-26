@@ -1,0 +1,27 @@
+file: F39-h-asia-2-87.pdf
+holder_url: https://www.archives.go.jp/exhibition/digital/hyoryu/contents/12.html
+file_sha256: cb16f581467514e7c06723da285ccd5f63c0478b4d4c1911296d2b6f8fda90c4
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 080592b4661d00eb9829b80933522bf38ce33a3ca1f7594a9b833f54192bba9e
+    page_sha256: c4afbbfc8ce022f3c80198222eac49449a95774360075580b06ed95a44f11094
+    small_sha256: 79be5922d47a45ef8fff167ed433dbee2d651bfaba9c19f4e401423dfb471719
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 65861c3030e5f765045afcb9c721b66957f80b553b031d958a350b2695f5cb47
+    page_sha256: a36e8bf49d6224308ac22830f46da6d42f8fc8ee49c9e4e9a15b55cb433de0e6
+    small_sha256: 98a21efd5546272b199c5c7a525b6858ad971b326379322d09c453024f15a887
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 3c4c60f88c91a016d5fc793e45ae952726f9e09707d5edd7fbbe7cf00a9d20d1
+    page_sha256: 4626025e0aac360e72aa7169e5db45551c5e275bdbd62fdd3401390ba86e7905
+    small_sha256: 349c993464196a683a228984658bae5f8e7ad11a106abe8d3d05650ecce6e1a9
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 643e2a67de50b2a4d3207d6d5f0713b6be3005a5149d3c844da441aafb9ff5a1
+    page_sha256: ae753f710b6700410eaf6ee831d9c7d3f197467c863a7038e2df1ab5eb6faa9d
+    small_sha256: fb495e1c72b1d5414665bacb773835873d47972bd6412f128597f300236bc5fd
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 4cecdf9c3f763e4a809aea7a3d560f4f21b2aa5e43e5ef1b103c52abef34d82a
+    page_sha256: 45075b9c09ce80f7ccd4f8916d8b7797b64fe1c1d5992d33eaaa89357ac6e941
+    small_sha256: 945f931da7abff886559a2d2cfd8270bb0b84b47c86844bc7351a463b49a6664

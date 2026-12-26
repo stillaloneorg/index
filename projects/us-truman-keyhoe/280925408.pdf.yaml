@@ -1,0 +1,27 @@
+file: 280925408.pdf
+holder_url: https://catalog.archives.gov/id/280925408
+file_sha256: ba8f9d42b6692128cc300e14ffa5af703557d8c87638807de9a48d74a15d94a3
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: c5891ae05062c4f851446b1776a6b8480529f490d80e8124d6d6485e510f122f
+    page_sha256: 7748fc0f4181e9e9d7a6c6a74958d9aae006c4e1bc02a6343babd02d8b99e473
+    small_sha256: 87a7068aa657dcd923ee339d26bc27fde14032e8c4706dc04b6a0f820ccbbd30
+  - page: 2
+    sha256: 819e3b5be107139b830a195ff1c1834e70493ce87e9c025b0d0b7525f02d4d77
+    page_sha256: 2a022e825748948fd1d8a02309923c87c76a96216399ee5b468433313d8d68b6
+    small_sha256: c7019b4a2d5ae545dd9d94a0f47a8aeab97c7523b63b878c8ccc25c69a4bf4dd
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
