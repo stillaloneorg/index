@@ -1,11 +1,23 @@
 file: r08-dow-uap-d183
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf
-file_sha256: null
+file_sha256: f7dce86c6a5256b0d84a3e4444bd174f487a2cb7e690bb7ca710041179bda915
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: e52ce61e959ad069feb7fa2ca41974344c709c9222f48f95285948c5abc387f9
+    page_sha256: f1078f51c57607c6371dcf39cdee72a51fed90f4cc1d0c18e9d8fdf6de669d72
+    small_sha256: 83ce370a80bf146f375eda7e3564c164629b14247ca13ad4d55ed9785c111392
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 3318220d1c5f5e8b901f5c4b8fc4061fba0ed2220b16a77177bcd0333b15b42c
+    page_sha256: e9ae6a2ccca74211551672c658301c12064a840d2b4f099c44bb514ce25b45a7
+    small_sha256: 6903953b6d1e4ac585695d6525b311cb77a3a616c1a8fa55015d1b78bd5319f3
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 068677858cc4b1fb68c349dc6f3d38cf2eef8638bd063e25040fbe5419378ae3
+    page_sha256: 53803ee4fd972b001933ca8ab983682c1b5d314d244548d8f08ab935fae76c88
+    small_sha256: 4db1df651375a74ab520a898ff889c39debf943bf7ce5c3695764da523e5c7b1
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: adc00c076203d41603d7b9fa8cb845f65d2cad6f471dbefa3502a5c68b01c960
+    page_sha256: 8607475ea5960a0e1fd41b9cbaf93d37a8c4283508f4d15334406f691426265f
+    small_sha256: 29d8e6bc5b76a500ef296d2b1aaea60b707b6cc58de5c43f04c36c9e228c1075

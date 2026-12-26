@@ -1,13 +1,31 @@
 file: r08-dow-uap-d196
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D196-Air_Intelligence_Information_Report_Washington-1957.pdf
-file_sha256: null
+file_sha256: 689fc36c5b9497ac7940a9253134e37c626847bdf5bf864210109b8d616c7d8d
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e3acbf60ccfaa8ef5cbd4d2e6a532100922afc88014844784da25d3856135210
+    page_sha256: ff715e312a410c0d6bf90f0bfbd5afb63a5f7263e8f2adae1637db7ae6aa77de
+    small_sha256: 1320a0000549f2d73c929dea81193d81a152170e373036d5c884a60b6774a769
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6168526ec82e091b3c34f1f7ecbab5898c2a921421d909f0d62e9550d1763226
+    page_sha256: 306dfb6d42cb024d7ad3ca0e95029560a104f05eeda3564e5a0cb3568d03fa7c
+    small_sha256: f916a5bdfbedef4e951363eef13022b71f38ceec4b48e3c78cfeefc182580c86
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ed23da4babe1cfe4884a0d4efb3efc137d7282c6209124ead750a6db8ee1e9c2
+    page_sha256: 82f35025231c17b64716d977a020dc572f8bffddb759b68a4dddf735d863ac54
+    small_sha256: 7f013284a5ec025af68b9e514dcf0ec85fcd8f015f7d2a83097768d43604abe8
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7368aceb523f67c3651e57e721e63d37b6fb861eef0148e91ca213567cc703ef
+    page_sha256: 6200a9779770507b9308208aef8ac50e0640d29754317122c37f93e26f03eb57
+    small_sha256: 2830680df82692eff22100d1f6e9e955e3763b427cc75db4795fda54017b25c1
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4cb1b5833820e262b28bcc60ab8ee81c8165eb429725dfeed6d39d275b2b743f
+    page_sha256: 92bb8e67dc3681bac9881aa236806d95bb41e8e82973fd4a1334f519760a345f
+    small_sha256: 4991f2fd5bcdca23938a19ed863ffc35a750f10c383760e363ecf597ba1b28c6
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ea50a55c1704f4d90f293820e73bdbe3ed62873400522a14e2b8d0a9bf17611c
+    page_sha256: d5092245236fb1e80fd87cd6b58d596d3b02be4cc9a84859ed2dfc7df87e414a
+    small_sha256: ff51b0a321e2af2a7cfe8507163d6e237101705b10466052f83484f093d50a5c

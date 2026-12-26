@@ -1,17 +1,47 @@
 file: r08-dow-uap-d204
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D204-Air_Intelligence_Information_Report_Virginia-1957.pdf
-file_sha256: null
+file_sha256: ecbf02ef0e984c6f1d12621c261473d102f52d4aa8bf9bc08baf4bfeeb7e821e
 page_count: 10
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3b0695c6f639483d91a0416181859ef5c3902a5248371a346cb46ee76bd6bd4a
+    page_sha256: 9983ece61bf5d7218ea03638a102ae7c3d2fdcae548df76b513b442f761e684a
+    small_sha256: 53dc2c10d7ae4a8d17d761420e9d0c5e7acd6425d3480d62fdb15a54d2780681
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: cc0a51f7f56b15abf792e3cdd9d9293e7d5e4bed13505ee019eba2769211febd
+    page_sha256: 281e4b7218b34bebfd34b71e3ced10cf6a4973fec8460ee0e2aa395874215c15
+    small_sha256: 1c8edf0999b6ed6995f734a3da35cb65e9666ec4105e13e51621e65b6f794ac7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e9c4ea5830f23486cbe72c0d3614d7b0697adcb519835c18a78773bde2dd9fae
+    page_sha256: ed1bf5833fccc1179c8dfa177d710d0685e40bd866cdbd05fccfd25ffa1facc4
+    small_sha256: 8144424604168472ba0b72c1cc1a8ba34d0adfa6f8244cf8398a84c31f2a9bb3
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6d50d86c64bb56b754b2a53d462ad7b0f10d71a94e29c050d64ee7327e7ced36
+    page_sha256: 0a65460f0e003937d810fa3ce36c2abcb20c8d1d6601778d6002105935f82c02
+    small_sha256: 664a034264165ee4034b883995a7c3113bcccbf47f73502226a1007de7aa18c9
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 06cfaf3f2bb832a37c2b2a2fa9994ef3ba6ac6760831e99ad605246448c94296
+    page_sha256: b648ef292c5f1d8ceb152ad8e4e150bc6b5d287eff568c90f957740bc8b0d450
+    small_sha256: cb115375aa6035de35471096968e5a3c7df96f8cb6d85e79c12ba0080e598616
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 75f20b1eedef68682c87486b2746ec843c667641075544279dbf0128cc652991
+    page_sha256: 07a5a156bf917dc051be10ff8ba9cabd6d176b7b25d2ab39f30f4e4ffbbdd032
+    small_sha256: f94166924ce9ae34c7a4d1f76ea62b21dcbf2625639a008517f1bbe7ef3395f6
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4f199236551f6324ee3234b00c504acf01c69cfe01ba53e330afe25dc58f1229
+    page_sha256: e7ebff3993e2fe179f09c43ba0e3e8815c6022fdac49fec9cfb86cc71b504f4a
+    small_sha256: df9ceec35053a8fa266fc7513a1e94c9778eb1c3b8ff2e8e31201ec693c7e6ab
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d407f9a9b8ab128b59faceb21525ffef47fa271c197fd7176a9cdaa135f01a78
+    page_sha256: af53d1bbca4180acf0498df6185a8ea0c41186acc21d641c4d2f9a3f412496df
+    small_sha256: 0b47b0f3372d0a042840bab07d0ed0609decf629812e06e4eca5e346aa5e7484
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3f7644a96209f1b0fbdd7b3d66181526f41df54d38622a91da91304e38eb2819
+    page_sha256: dd73ac1289dcd4d5b98923fbe53dfc7c9a4fb4608bf95ae9be642106179f9bbe
+    small_sha256: 2f352f5f116ee6be150bf9fe78d54313d355f05aa60be978864674abda8c8f7f
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 11fbcca1392a318e01a68f3caa61d9546d3fcb170adaacfc91bf88fa6357d0d3
+    page_sha256: 2fe0f531f9130f7963e7a2d148a50339b1d06a79b651f3e9638e9ae8099ce3e4
+    small_sha256: f7813ef82f66db0e7374d15b1821fcd9904cccb5bc3c57bc08622298dd52753b

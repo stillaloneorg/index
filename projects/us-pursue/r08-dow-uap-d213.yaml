@@ -1,24 +1,75 @@
 file: r08-dow-uap-d213
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D213-Unresolved_UAP_Report_California-1949.pdf
-file_sha256: null
+file_sha256: c01f37b81070119cf91077888eff34b5f7c85ea717694422edb90a2306f8f76f
 page_count: 17
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
-  - page: 11
-  - page: 12
-  - page: 13
-  - page: 14
-  - page: 15
-  - page: 16
-  - page: 17
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6eb1806d85609ddc42ffcc2c31eaad126d72207a2823f40bd66e0f7ee972ec72
+    page_sha256: de92cbce92f83b8f38a435e42248471a2286e636b4e335bf4e5082cecfc2db81
+    small_sha256: 53aa700581ab1a4c09bf468831d07e5275b566bf7556ef85f57a8437000209a7
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 1956605fed64bb1a6b62cd51f0c01ba8296c074172d56c533e3e592fa9c9f059
+    page_sha256: 8e3b9eb3ecc0e3a319b8699cea04966b6ff22f0d2be4f0a789a7b3c28e7b66aa
+    small_sha256: 4d177a1012def31aa7590304e97ef80c06ef968e3ffcbeecc0ddee02adb27735
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: d63ca3d3fbd848b527f90d6717fc54dd78637ff3c56e45047fd4909d4a64a563
+    page_sha256: a5fbcfbfe96a66413fca2a98311ed51bfbd61b92bd9bf2f641e5a6e077f9541c
+    small_sha256: 2cf97b0467ddf3d9a090f83fb217c99bf1ef39d9fb5674fdd5d2750e27b4a18c
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 8d8236cbe035db5d56b2b32ffeea646d724c979adf00b4d3d3f7df8dde5430db
+    page_sha256: a0e106350b81f8c1a2eae07cf0fcb06d7884d60b7227a6238c103d887f45209e
+    small_sha256: cb6e18ed88b3e59911b9a4e2888f484a90e9f48928c5206cd812ebf52a09388b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: e84ce181fc75f93c19890c557b99c7cd390e5326c5ff5ba4ace1b5ddff1d82ff
+    page_sha256: 26bab39afc0d6967e0030338a109395f32cd8b99ae36a26c46505526f1d523fb
+    small_sha256: b48c86a743a6422404cab6c90baa202c4a20003bc8ff90e19cb643ab98433695
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 39a4de94f1044216604e2c7bc2cd3df74e8c87c8d38559e4015754dc4c9f7d8a
+    page_sha256: 80e08a10755f7c2aeed2427974f8ae5b874c7960e1c3a5cb32cff226873d2397
+    small_sha256: dac617627689645492028950271fc53648d6b94e9f00afcd5de28cd49bd9c82d
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 982909b1811ac9cc81e923e5d294608ff38334b5e1f147d33cd0c3fc1b118cd9
+    page_sha256: 58fd7e28fde532ac74f835981cf9ba825dcc300575adbd0a7646b539ff39933c
+    small_sha256: 806bda7a1c38cfedf7c5bb88e98a006dab9d13f7abee40acf3d48fe359aebf6f
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: b622f2b88ffff4cf53dee5e6a101e92238d3390e6d31ac15ed95489847eecda3
+    page_sha256: a32b2b6d0d9c093ced649c93e625a04f1ed5737e2b021ef9546fad2aa785ecc5
+    small_sha256: 1771b0c25e2e980606e7313e7f51f6996dd78f43fba0cf7020a3c826b0412b9e
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: e3136747bd146b6be9413470839f451d34f848d1b4d6f0bbe41514c327bd7f87
+    page_sha256: 316f94c25e971cd6e60caadecae82ecd9832a4a52765f19d0789f94bcc5cbcb8
+    small_sha256: 3ca128a9119144c97459b5e869578932d6e5502f40fd7e6293d845955e3b98fe
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 8f698f8af4de327e6ddd63466c8a147e5d4269a9a296ad87941a22e2c1511201
+    page_sha256: 65605b4922d06aa1dc29d90f1f80b6e14cf60c5ff3a19e49b12e00551ed91e50
+    small_sha256: f19fc0a0455028ebc8b66d395a00f776707b7dc1f9a8911bb6cc153823f99159
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: f82b2be8168009f6892a4d1699b9eb18f10041e0bc0c49344c80a38d0014a5bf
+    page_sha256: 5ee0a333eb5755418f542bd5b875e068c24f15ea6b8554360171f648e62a963a
+    small_sha256: ee7af2fae321faeb48c4790eea721efc33025c128935ad8f51e3c039f0ac4138
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: edd05c1be1ca9b0c45a689e2a593dd7f84b9f3cc7e116f21669d1a2044f994c5
+    page_sha256: e81cdc93581a0a362fb4b86dacc0c11d7952cdaee5aae5c7f2df593b4b194239
+    small_sha256: bf2bfe842290a750f0b55f8d88a1272e2958e0667a5db9ea26af78d45f88550b
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 961e787db05dbf786b97e55f04dd17e1158a388813fea2829d029cf8f571ccd6
+    page_sha256: 885cdb0f262259a1c3101641ceb8c95c415d6d865787b65b1b5b6b51421927aa
+    small_sha256: 6b2e55981f595f1289c047cc9f0557a81acb96360e87ac67d31fe5147e6277e1
+  - page: 14 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: bda0cc4fac63ac0dfd03edcd9c2b53a1362d00cd9f28191e88a847847375cdec
+    page_sha256: 608115fa51d4209f7e501ea1ff2a4a59bba9c00381e19e1d19e7e4db1b644c69
+    small_sha256: 230b05fd11743d2494e7ecb669c0c8a6557ef20d99e8922c9bece344964af8ad
+  - page: 15 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 87563b733c0e0897121d888c69ae9e2958c35a8bcd56b42347e43a4d36ca597b
+    page_sha256: 99fbc24d8d6df2dea8d6c7bb5775148446d66b40e1e26eec7c85ddef5c8aa398
+    small_sha256: 7e82105bd0af8694438aa870f9eeef9104464f8e9fd702e7677e3216a3c8025c
+  - page: 16 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 099bf435a465ed567884da9208b7cb248b0bc922045a6148b8f4329d39666407
+    page_sha256: 266b83b064e804ed06f45db914cc04933d382f229cec20b8d472a191291f1a56
+    small_sha256: d6e9deb7b47662a4c67903d042527924aa5c2480dffed1709a38d0e93c118ad9
+  - page: 17 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 4c22dfdc49972d2cdd20a32c3ed659870b15302c24c57b3a899a480969a99999
+    page_sha256: 45cde7b331483a110d10c1fb1c91777e9a71dc6fc434a4787129d07d4018b9db
+    small_sha256: 230621a67a877b22ca395e3d98a516b3aa4f004eaf2c3aa7a177884afc1882de

@@ -1,15 +1,39 @@
 file: r08-dow-uap-d188
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.pdf
-file_sha256: null
+file_sha256: 2ace705eb17fd8ba2c46020cc53b43ee2df16c14a8816e5a720002dae1e92320
 page_count: 8
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: b1cb542ffd008eb32d0381fac0ac7e7edbaad12097d31c7a4a14174a32ef87ba
+    page_sha256: 80b012b6e9855b96d03c484c5bfdab72b9eaaacb203df426706386e042aa01d0
+    small_sha256: a7de19ca983d97fbc8994f6b418cbdf53f3a8fa30e61725f891b535f260fde55
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 379dc25f2f24da2e737bdfeef4e7338bb93a81a8a988049767f779a684e010b3
+    page_sha256: 44c60bfd2fc508122b83ca1b857ae72f70b3c1080944c849e7cb4a6ed0f32218
+    small_sha256: 82d3f16d6b399b54f7e94d26cd84c06d34357f59d9753fc7587bcac23d829003
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 4e50b51832ca89e085bcef4574da3592fd82f46ebf114855d2e6224e0bd820bf
+    page_sha256: 6a619d4e841f7001bb0c79c9788ec13da50e52577f23b7516bc01b89f8203088
+    small_sha256: 81b4f4ed5ba3a89d89e3c319c095a5f6bdc808f3e8fd662575fd9232e73f76d2
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: d98d9d832c869e8afc305da3804d938714d00c28e77c7d491066fb4e8c22bfdb
+    page_sha256: e5768b778890ae51519fd1f4926019002b077422adc49d9e4ac6f5ecc36c875b
+    small_sha256: 9627044af38427177cacd0e6ec0d4c235ab1461b5dba4eeea243521058520f57
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: a0b1af683894601d1e2066e989fb8e07ae645d1e76b17abde8c26fbcf60ba858
+    page_sha256: eccebac205634a1c4d812ac071c1edc34ab90ea4c76d1f7c63e86e58c03a255e
+    small_sha256: 7d47cb8922fa686bddd3981bdaf03271101f44cd04717d8754b201d566554ec9
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 432dbb15661ce8dfbdd57e947855bc3f230355d903130a0f2a07f48803f732a8
+    page_sha256: 898c73ce1c80679deb37f593d2116bfdf3e42b44c730b9b39808b993d062a3d9
+    small_sha256: 81dcaeab782f832ea6b5034024be27b003b17fe32d6c69ef0374f68cfce4e920
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 2c4307a2abd05ffdb91018cd0b350f2f29de40ec292389a0f4394f0625fd9e08
+    page_sha256: 3860090080c506d9db965308f71074a0d152c8b4b0ce7f7e52cd40216256c858
+    small_sha256: fd199bc2bb26fed8676fe1c4081f8bc6da933f3e237ffac3b706b923102a324e
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 7144d75c95dca2398fd5c8052d0bd26a7fee5fc3ad6acbf39350adb8b939bd75
+    page_sha256: 035b3238dc044ab4cfb218266f9dc0ed69369224958f47abbefc161382b96dca
+    small_sha256: 8e3356026048d41fcaf8e212da1153f0c27d76ad3708b7ff63791d2fb3e3ab55

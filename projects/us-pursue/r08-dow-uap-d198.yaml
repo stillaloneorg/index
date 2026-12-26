@@ -1,11 +1,23 @@
 file: r08-dow-uap-d198
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D198-Air_Intelligence_Information_Report_Japan-1957.pdf
-file_sha256: null
+file_sha256: aa08a3d2c6af81767d9a01ee4b278b347932739caf1611c2425c03fe5ded4300
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: c1ecf5c906a8ee7d1d6401f697b3bfc3bb577cf87990293747bec3ca02da428f
+    page_sha256: 8b568b300855b9c524c49561ff5bcfd9deb6455da56e2eba07ba8da4a2e98d68
+    small_sha256: d46f0d002f2109ff9dc0462a582d6f5ea6a9582d204550c9a36c118d09b43665
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: d11d76c62347081df072a8c94c5c080a90ca2835b75876c93f6b5237abdb57cf
+    page_sha256: d54c540971f0f768f65e4fa3cd3c6c0016caeeac010ff8a5235bc88b15e6c77c
+    small_sha256: 01a6cc3bf429ba15d2966e20fc882a86abf8e1468c3b5e67b2906b7ad1723b7a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 8bd8d28e258f9063323b1e30a6b258d69184293cd6d0328809c82857bb26916e
+    page_sha256: 7c0002a092520d1076d12da833e6a63d04f9d72d897ced092a724e880bfc1298
+    small_sha256: d93fa8b96145b11074ce763bae6a5cb92f1bbacb47e8b9cd76e81564d9e5eb89
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 8a6e61fd5040a565b237fcb27db40550a6010a6511488acaf787d450590d2d0d
+    page_sha256: 8d5c77c3c6009d9998ad4c9fac9d43669883c95b9f0905d2614a2a5c4df1baf8
+    small_sha256: 827c355e3bcb1d2a3fea92318ceba829d50601770ecd0205b3ddbedec7c7fcce

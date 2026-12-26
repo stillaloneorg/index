@@ -1,10 +1,19 @@
 file: r08-dow-uap-d211
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D211_Unresolved_UAP_Report_California-1956.pdf
-file_sha256: null
+file_sha256: c0a300d594792a2b2cd136255f29f77ca6bfefd20d5c9ee22befaea9de1d9a4d
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: c1827a4db8cc61e2ac865eb09cd76ae24b9fa716c44c63ad2eb34514cb8317b2
+    page_sha256: d8c1f25fba2582afed80d47e2084044137ac4a1df175b425bd1f5b2ac615c65f
+    small_sha256: f943120c55061a7537a39cebef023dbae5b4ee9b8d0350a4c1b7ea6189b6686f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: a0d219857b67940223f166546a3d5a7ccb6c2816900dfb97c64089cc47dd8504
+    page_sha256: afdd64f87c80b0dc7034ea2c0fb7f1aa70024cf6ba6a1e3c1a98a8f6e1b46423
+    small_sha256: 8bf9ae2850e5298ba28b136fe9b4720f49627a3cd8bbaed770c007122829d1ff
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6d375ada980effb44f6537d17447ac989d148ae32f5cbd542dc5f15385ddfa0c
+    page_sha256: daf990e4175e2fb9ca50f79badae3f8b7335213b35d31e9aa67b051d4596557c
+    small_sha256: 7c27c624587686c5abe7fcbd6f62fe20a8d86a61f14ee37cc4b1a8501551fda3

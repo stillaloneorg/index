@@ -1,10 +1,19 @@
 file: r08-dow-uap-d199
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D199-Air_Intelligence_Information_Report_Iran-1957.pdf
-file_sha256: null
+file_sha256: 9a71cca06d58214853d74a106b36bfefc412750219266bd0521771391543e4f1
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
-  - page: 3
+    sha256: 60d3819e4068c7ae82438f4519b49fb3e80ea191130147b21885d052e7a8db46
+    page_sha256: 867eeec830dec20114903a29f801c066a5834fc88728de7bd618600117a4c9e7
+    small_sha256: 2af7e6db032a03ecfc0139d1877ba698536539192c8cd32f2a82ef010e350339
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7815e335e448b617f599be68fd141f28768bba7a73cc3eda4fb2b957e00b93dd
+    page_sha256: 358fb7aa3da57e32a62352c260a033595bc59d85fb72d81ad0bb39e379d23e91
+    small_sha256: e0d6f04b5810a4912e2f54676ebbec421d734e36b2b7904b4bd60daebe351d1d
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 0d2efbbcec11dc57301e96fbbcdc2e3bec187e5c278d6004d800c45e272a5028
+    page_sha256: d17d510f20745f02184ade6cf4ba6e19600b5b7b3729c282137d8e657d97d025
+    small_sha256: 9ae2ae365e824035b4ba25aa063350c372a184dcdbc5039d99dbed9f2f1d61a3

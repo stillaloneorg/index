@@ -1,15 +1,39 @@
 file: r08-dow-uap-d193
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D193-Air_Intelligence_Information_Report_New_Mexico-1957.pdf
-file_sha256: null
+file_sha256: 4a0bbbf4191db06f27ba87babe157dde21c67300ac239b639f81115303361fc3
 page_count: 8
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b06e8363c9c4d4883447997c46266625e975f9c87402b6032ba975a146408845
+    page_sha256: 97f9da3743bc13105d1901820cf5ca33e0b902c248378eb70f7de5b890f8c129
+    small_sha256: 89bef817969ad4ef3afe3c05726e45a5b6e102b06c0652c436f177783e9381d8
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3014402463f1cb374340f1566259ee7b1ce665c7d627ad7998b2efc0fd107205
+    page_sha256: e93d0b1a536950fe81b5bc819a8d3f03f076760d32030352ccac390ed1832e46
+    small_sha256: 6d4ed0ece1b550d4e50f8af3a774c9b2a09642536b0221654e2d4aa1fd1b9f7e
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c12affd84499861632ab1fb9e12b525c70ef3b08aa80990a67dcf129816080f2
+    page_sha256: db8fa34910960a4f983721f29f6edc29ed78ff99f24399fede5dd8f91c6d3e98
+    small_sha256: bc2c72e05c157ca784f8c0e1839436f017685ee75f16b57f4dcc6e99c0e5b1e2
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e98ea04d33d8bb50fdf1a4198c6151a5ea46f2cfbeb56c832c8ad3e86af2e0c9
+    page_sha256: 59001fbfdad6b9ed85ea4dcb95cbd37f665d045c99d579149d882a1ff17e35fc
+    small_sha256: f5853b436a9db3fda7ec1c7a772a48110beaa0cb4abdfb76d62b467338ea954f
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 023458464f8662bee9a1d39bbce84a8b1e80f1be654ce32e2b681e7ed5e0c485
+    page_sha256: f13ce513a59d38f2db633ac273a441344b6e7d5f08bff7e4140ca3041cf2938e
+    small_sha256: 82f2cf771073a5b1a218b8d4fbb0964479d9b0cf5b37ab90595138fa5ad06997
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b9fcc9d42ed7e7f22c54d50a58d355c92e8805a74f6c98865b1ce55f662883a3
+    page_sha256: 6a04f91f55fbd195104ca7136407acf9a6242053d7b123adf8a6545513ef5fa3
+    small_sha256: 30aaa3a20d64c6807c225c7aaa58e421227f6055461777dcb4a732d3a756bfb1
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f66581c483ea6b005dd46662a1696fde239bbd2242d3712e885e01fbce8fdddd
+    page_sha256: 975bd6058e471eb17250f4283dfe6d4ab369c4ea2e77c8ed1ba34a61d37e0677
+    small_sha256: f54f4648527e972395deb4104fc938df936bd06b9128af511c45062ce40027a4
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b6d9b4e35fc7149199e79290d8ad2af1045413b6ef9c376cc187e2373b395efe
+    page_sha256: bd7cee7753d22ce783579719f7f3a63a19117df2da9c1835cdcee9a48ae9f939
+    small_sha256: 54081307b8b3e578494b3f25ed7795e8ff7b5920269ab14d79931ab2e37a8e0e
