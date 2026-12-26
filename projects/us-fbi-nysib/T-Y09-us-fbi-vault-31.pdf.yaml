@@ -1,0 +1,23 @@
+file: T-Y09-us-fbi-vault-31.pdf
+holder_url: https://drive.usercontent.google.com/download?id=13X2moL8tYldB_5VMC6s2Yq31mofD81bQ&export=download
+file_sha256: 020332fd544db3f0e34b54a284ab0bd8469bd1764e64bdad5071dd329ea24e41
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: f22b36b65f49e556a7b273debceb8bc523c07797ae60d4f3814042f9df2a74a3
+    page_sha256: e56f1fee9da6349d0cab2e2fb66ff9a9fad49851525a0fca4b7bbbd07c5c9280
+    small_sha256: 0288d93fe99dfe60fa4e768e6cd8b6398bb14aeec752094081fd27439a59c31c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 8114bd17a3124516d6783d562e9af5b23039c72c50272b1cec996d277f7c37c6
+    page_sha256: a2419f660c16ab57b8420d64a91631fa46b92913aa8cb49040e7751a2c88ac7a
+    small_sha256: 20ef845a8ca7bf811951ba82a41724f4431588dc347a54f34a45528fe86adbb5
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 65ef51bf9e14b94965624a108d0e4bf79739f57debd846b054d8f4ee8657d464
+    page_sha256: b1152fd25063c1ddb305864ddd80f370161f0ff2474a074ed0777023933e9a2b
+    small_sha256: fd680abc52918e23183291446bde76d39001f5362617e6746abdab37bdc45107
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7762494248ecb59e660a96e4212332ea98716e4b5a36154c6e942df6322fe574
+    page_sha256: 338b2026c8024acf99a91c2f9c4ca3642449006c8b35191de1382b1ac7e50c27
+    small_sha256: 5bb3332d19175e6ad8b61059faf97ccb28b88637131b58f427039c06682f70a1
