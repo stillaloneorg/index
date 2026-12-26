@@ -1,7 +1,8 @@
 # Mexico's CONACYT published ENPECYT survey results in its reports on
 # science and technology from 2006 to 2018. One question measured public
 # belief that some reported UFOs were spacecraft from other civilizations.
-# All 2,589 pages in the 7 source files are shown, with none hidden.
+# Of 2,589 pages in 7 reports, 31 are shown: the first pages, this question
+# and the pages next to it. The other 2,558 cover other subjects.
 # https://sisnai.secihti.mx/acceso-abierto/informes-secihti/
 # SISNAI encourages reuse of publicly funded knowledge. Permission to
 # reproduce the reports in full has not been established.
@@ -22,7 +23,7 @@ language: es
 translation: true
 unit: page
 unit_total: 2589
-holder_units: "7 CONACYT report files, 2,589 source pages"
+holder_units: "7 CONACYT report files, 2,589 pages, 31 shown"
 famous_cases: []
 state: draft
 gate:

@@ -2,7 +2,8 @@
 # the Federal Ministry for Families and Youth. In chapter 10, pages 115–116
 # review television programmes on UFO sightings and alleged UFO technology.
 # The Austrian Parliament published the report as parliamentary paper III-71.
-# The single file is shown in full, with all 141 pages visible.
+# Of the 141 pages, 5 are shown: the first page, the UFO passage and the pages
+# next to it. The other 136 cover other subjects.
 # https://www.parlament.gv.at/dokument/XXVI/III/71/imfname_675715.pdf
 # Section 7(1) of Austria’s Copyright Act exempts official writings prepared
 # mainly for official use, such as this report, from copyright.
@@ -19,7 +20,7 @@ language: de
 translation: true
 unit: page
 unit_total: 141
-holder_units: "1 file, 141 pages, 141 shown, 0 hidden"
+holder_units: "1 report, 141 pages, 5 shown, 136 on other subjects hidden"
 famous_cases: []
 state: draft
 gate:

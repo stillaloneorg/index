@@ -1,0 +1,56 @@
+file: enpecyt2013_cuest
+holder_url: https://www.inegi.org.mx/contenidos/programas/enpecyt/2013/doc/enpecyt2013_cuest.pdf
+file_sha256: a4ff5c9ef167032998f4a97082185f136010372d06d89643fef2c4e5bfbb97b3
+page_count: 16
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    text: held
+    scan: none
+  - page: 11
+    text: held
+    scan: none
+  - page: 12
+    text: held
+    scan: none
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e4356c354543d55fd415b65c7a98679111d61742fa90bc40c4ae30376346cee9
+    page_sha256: 2b8d3b807d442982e11043854af91b2b3f3e30b7293388ef257c803f243507ab
+    small_sha256: fea670980455941fdedffb0ff1192efd82f29671ee7043201156e6b4f118091e
+  - page: 14
+    text: held
+    scan: none
+  - page: 15
+    text: held
+    scan: none
+  - page: 16
+    text: held
+    scan: none

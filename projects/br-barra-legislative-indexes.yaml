@@ -2,7 +2,8 @@
 # They help readers find original legislative records related to UFOs.
 # Relevant PDF pages, grouped by index: 127 / 75, 111, 129, 300, 307,
 # 366–367, 514, 1123 / 123 / 35, 87 / 11 / 12.
-# All 2,352 pages in 6 files are shown.
+# Of 2,352 pages in 6 files, 60 are shown: these pages, the first pages and
+# the pages next to them. The other 2,292 list other subjects.
 # https://www.barradogarcas.mt.leg.br/leis/projetos-de-lei/projetos-de-lei-legislativo/lista-de-projetos-de-lei-por-parlamentar-vereador/indice-de-projetos-legislativo.pdf/view
 # Under CC BY-SA 4.0, credit the council and share adaptations alike.
 # https://www.barradogarcas.mt.leg.br/transparencia/dados-abertos
@@ -17,7 +18,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 2352
-holder_units: "6 legislative indexes, 2,352 pages"
+holder_units: "6 legislative indexes, 2,352 pages, 60 shown"
 famous_cases: []
 state: draft
 gate:

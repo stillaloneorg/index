@@ -1,0 +1,15 @@
+file: A_SPC_33_L-20-E.pdf
+holder_url: https://digitallibrary.un.org/record/678474/files/A_SPC_33_L-20-E.pdf
+file_sha256: 6022760790e231b99042203d8a77d921b0ee2e00fd0594b83976c451e37e72cc
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: a89030f71446919e8936398bd0cd70cd0f73c284362a994648efe2037ae5ae6d
+    page_sha256: f8aba199c9c60a5907dfe0f2c19248f4c5045a2a2697592a9832440c18fca776
+    small_sha256: b960c5765b907c7847d6dd28ae589ec98b2e19e5b020afc3b20d75237bc7edb1
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: afaa76b41014a8e554199b9458155d7ab3e84a64671505d85a40259e25d5f658
+    page_sha256: 021a5a3c826eeb04afa51c1701d5aaf0bd28e9504af35a7045ab9f56fdd4a564
+    small_sha256: 9981e8a95470a344e3593ff982aec796c195535fbe6acfe810ae581823016006

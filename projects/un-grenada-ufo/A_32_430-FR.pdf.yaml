@@ -1,0 +1,27 @@
+file: A_32_430-FR.pdf
+holder_url: https://digitallibrary.un.org/record/655326/files/A_32_430-FR.pdf
+file_sha256: 384b84153e6aaa3c4ab90514e2652ebddd4dc9655dd13d3bf68cb9200e30a6d7
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 541e51d09c3263e8d3434e65061b89f1a19e8df323acbcb55b5212c727ec9aa6
+    page_sha256: e712e2fe258c7488e4085ed1b074eb7deb42c21dc2daa4705ebb5f5876153bdd
+    small_sha256: fd9b0d5e0bcd4d689e93c4c33f25ebe773e6ecae8d7ca77445b01d4b9b9157c5
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 474e46d8e89133ff7a08095427730db1568329bc9de94ec7cf90c0d8f9046169
+    page_sha256: 8d4ecc44768f2c3c810f3e1e5d0d203ead8903c6b7ee70cd6877212bf058ee31
+    small_sha256: 32c4617ec091e0ffcdaa5f02354b4b2a53feadd1fe7f93ecaf1ebbc172af47ed
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 8847bab7af177138590d5b4be84e81a08c06ae08047e69def79d4f1555ca2f37
+    page_sha256: 2f3baa4c0cc56693ae64f52c43c3b942974dbad0b26a077f65731f5b125333a2
+    small_sha256: a5ad430a85369756c26d3d601a74fae09096b6c10b8b97864d7c03fb99cbb16a
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 1d4b605c9b8e0b5698bf637be529d7ffdf838368fc5c3725f619e24f5bafc1bb
+    page_sha256: 4fd4be00c89db45be5c1705edf0b78dd54ed24f3204af2bc1ea7809505b1a3da
+    small_sha256: 10dce8caa42cb14ef417dd6ef5482d1d6c18701c2adea515949015a2c0588713
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 443a81bdafc0d8f51cba456e4b983201dbada3b03b70c9df653173d0955c90e1
+    page_sha256: 7fe82dcdf421e1092bc9902589ff690e3ad656a707b54b9c979cd983020499c5
+    small_sha256: 88589bfb9b7928a851bbcf5ac1c05bbf006df0309bcbfc0c7ad220ccc1a1f914
