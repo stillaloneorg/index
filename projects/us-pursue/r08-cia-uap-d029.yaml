@@ -1,9 +1,15 @@
 file: r08-cia-uap-d029
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/CIA-UAP-D029-Official_Diary_Entry_on_Flying_Saucers-1952.pdf
-file_sha256: null
+file_sha256: c16239abc63bf145befc043e768e6b63231dfe73b944ee64a0f2de498ff80c0f
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 6b3bbbedfc31a082209050c91df8e66656f5a11fd6870039ffa464f2c1d6425a
+    page_sha256: 45b699e8fa8478e2339e9c1c9bfa325c5bbb5f0133ffa4fe589c2c7043b81cb6
+    small_sha256: c742c2040855e178252125986b0b13480a249c7fd2c4c708a8a86089e105d5c2
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: be3bf20f11b54c8e2d447399ebf464417d6f925912957ca92f59d897b140f98b
+    page_sha256: f10df3f65ce400814a5831e2a6a573fe778d618cd2be495af2e5cb597fd650bb
+    small_sha256: e4dcf3605276a0eae671690b666fc4e0efe6fbf8f7af6888d12c635f17bcf087

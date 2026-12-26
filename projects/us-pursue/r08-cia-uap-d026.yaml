@@ -1,10 +1,19 @@
 file: r08-cia-uap-d026
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/CIA-UAP-D026-Summary_Assessment_of_Flying_Saucers-1952.pdf
-file_sha256: null
+file_sha256: 595957b4d0be80043217d2e2e1836a799fde708da8ee569a22fc23779590fa8f
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: e76f19eaddf3d81c0e4bc451ea2b0c5877b77c45f174807799fa4e4f85597715
+    page_sha256: 36ea9e1059273c9c455533b15058be36bd21c5b66187c2b02b164841ad61950e
+    small_sha256: 6fcb57111dcc7c532dda4b396efba1bbd7543e1d7d798e5fc63d4e9f379ff329
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: fb73daca31046234e898879672312b7f3ff1bee8f22b020e424089552b74d9d5
+    page_sha256: 8f46b106a3d6bf2af4ba2307738103fd35b2d562926fe35a6d261a97bc0d71de
+    small_sha256: 8b245cff4d84c939f1b3d5cd329a329277de87a6201d7ec5446ef28f4303706a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 388fecc4d73c0936e382f80b96732150ce9a63883557bee6ac30e0219b223369
+    page_sha256: 0421a3834404b52f182972efcfa9afedf2d297fc17cfe9b8d26023392abd7d99
+    small_sha256: 5de1b8fa21e8dcdd419bc7ccad7d2c0d111a275923577b057b7497bfa4de664d

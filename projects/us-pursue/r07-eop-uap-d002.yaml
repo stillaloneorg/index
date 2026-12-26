@@ -1,8 +1,11 @@
 file: r07-eop-uap-d002
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/EOP-UAP-D002-Memo_on_Interagency_Coordination_for_the_Recovery_of_Foreign_Materiel-May_1963.pdf
-file_sha256: null
+file_sha256: 11e232f70bf9544372420107c603bf86cd3ad5d58d09bd6e5e56d6479c068d45
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: afb7272f2ec540b0d9163320f6b97513f6b2a25f274e6db2d365aa426c842d30
+    page_sha256: fa0f17bd4ab9117216e59223585fc2eb1d848f69890f3b612b9f697aac6f099e
+    small_sha256: 3ebf7cb17bcb9a9330210b086f191bcc39e3d0916aabef368d992da05ee037fd

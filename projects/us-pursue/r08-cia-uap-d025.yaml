@@ -1,23 +1,71 @@
 file: r08-cia-uap-d025
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/CIA-UAP-D025-Proposal_to_Consider_Psychological_Warfare_Implications_of_UFO_Related_Issues-1952.pdf
-file_sha256: null
+file_sha256: 7c313718bcb8445fb17e84fbc79c5f8822cfea96b0cc15ccb07817b912462ca9
 page_count: 16
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
-  - page: 11
-  - page: 12
-  - page: 13
-  - page: 14
-  - page: 15
-  - page: 16
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 1dc1dfa87e51d2cada8ac8765db60d98f88caa31398b74277b72fde6c39b6f7a
+    page_sha256: 24c1c5c15cbd2aec477ad5616884fb92b2525f8114a05de3b16d9b02b18fd0be
+    small_sha256: 68c76cdff8612460ad81ab7746176ed3544808ce1a27c892dde455dc79f9a5e6
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 120c4315e4da5c67d5900ccbe24d25459cfd764691acdd13f0d71b556a0f0aab
+    page_sha256: 57886d4f5ef0da948540e7d7e63c4b9f256d1a169b5fb94a7e38ee9849b48285
+    small_sha256: e53c0265a6c9364ead039b36ec9971c716855d279ac7252438593de98d078a1b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 969a57214ba3588ab73f334f825f91f41593ddef22ca9b26847da5f3faa8711f
+    page_sha256: 4c38d0ebca8f2de6bba566b5fd3ee640d0f707271d14668a4d0bc982b2205aef
+    small_sha256: 5014a28285949a552763d184f321bdda47e6d2efec371d6d44f81e42d00f872b
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: cdf88629fb08d5e8bd674653877cc56ec9efb94a1e379d6386e485d65daaa2e7
+    page_sha256: 17092474e7a4b845c89a8f2323f108871414ae1d54019e574e271fcf2eb604b3
+    small_sha256: b03a6a63d8af4fc942f47fc10a458e7406be520ac5eee413e4afb47c11cb98bb
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4369c9238e039e372c8dcb965d42ba04c741b919f65a9950a702a2d8928f1b37
+    page_sha256: b8209c229e4fe9a1438f515ae391df48e6cbb833e5ccc0727ecc3c83531887f4
+    small_sha256: f664e29466564b1b29ebc856f216c5e59f4883f7e917fa129ea6c9435fab6a64
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: f44d3dde40eb21da93a6a57bfa322298f43ff91e2f7478fd116c64ae51bc40c9
+    page_sha256: ee7b5abcbae672fe566b4d3abd139db088a800ba8c15af8cb02fd07325ee8bb7
+    small_sha256: 6bd7c5085541247e0980222cec9a8dab2efa62bba773241f0dc57a08115a83f8
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: cb827470a89c4f60eaf08af96f98ee6e5b7a358f23bcf3989cc6bb7406ed0e04
+    page_sha256: 23bcea5d8bdf9b5f613c967c61b7261a6f4f854dcd4a78fe6678232b91465c86
+    small_sha256: 3167af8ad47c1dae7b22be835f77897f15b3e7c91664a743ac94ce6955009644
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 1b22c1787f6ebc96845e14d8d9522e4fb4be6f6f64e7a31c875efd009d9d0c29
+    page_sha256: 199b2dca674de5c69e10d5687b565bd9fb2bd44c14b5bbc649bce097b8a3c7ce
+    small_sha256: 5c411793642aa6759aa6a497ddcd1c8bd75969d786e67ff9bd51c8b887f87c54
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: f29e9da6b969c60f14efa9c9da7fc30703280e3004f6f0cbe9dd6a7fb75725c0
+    page_sha256: ea0145c303b2cb4e5d57ff16e9211968c0aca1f4fc35394f4739010d8bff3653
+    small_sha256: 550f1aca27ceab4b527b3f705b89b28191a3957d045687a96c13117358bb0aa7
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 5f171a0f0205ff34b20332498932e14ef1ddd04b062983a38d4f19a71c62121d
+    page_sha256: 503ff2995355a177a427ce03f82c3108fd461e4edffbcbee8d9b0128dc22bf8b
+    small_sha256: 922f180fa28a1918872cf5098eb390225bb4d3b8fbb3942ab82a507b235bdbe7
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: defc0372d625fa448b1a3692e34c663825835742e896307a3787bb9bc8bb25d6
+    page_sha256: f34c2c99bbb2e63d10f84faa3a4fe4e870cefb0a7fe5c2a5ea5971add6fc5aca
+    small_sha256: d7a6599c8f2cd88fea6ea002d2761cce195c3cace6ad7f843b11710a7808c56e
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 21a31dcaf11d4614de175e572dfb53af3c2008d8c2f0ac54a26e50d4ce387396
+    page_sha256: 50cecfbee7172f0abacf56c9c0a6767860e3f22ded42aa5c4b42fbdc83c0f2b4
+    small_sha256: 0713e8c5a00a8dfb4f665cc30b5294ad2a2354406c2d77e0ce99612f277b31c1
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 2f3fe5af74acb9da17b5414ab601be91b293223170e95ae43d033245de6485ac
+    page_sha256: 94ea16cd61fc97ca27138fd82132fc35016802a073f190edd3f05b846337f4a4
+    small_sha256: 924d9bfe5d136286a9e31e6d11e5a8e427371a0cc58f0354b3290184a920ca75
+  - page: 14 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 8ce8493879779e5886c8b258587bc05a0265c0861177d6380757ae38d548bb29
+    page_sha256: 4632ebbf330766cbfaf8d97e171dcc2678455c79cd6e8db5811e51ebd9f20f9e
+    small_sha256: 411adfba8684b59e6d9727906a7698318d5969d308c075fde82a3e05d0331988
+  - page: 15 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 185f9a9009b6e73d6155a6656ac85604a607fdd47c003efaba3b6c82240753c2
+    page_sha256: 249db6191d8ba0465b1568d6cca4bad7fa23806d12825b4b6da439221afe16e8
+    small_sha256: 953fda1d9e99a7f609cd47d3779de6cf19b4071b6953d9f5fcbafbb260b4ad6d
+  - page: 16 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 1c63dfdf4c8e20fc713c0e5864191308db8cdcf104525176dbc95618c05b9f87
+    page_sha256: f36aaf35cd4da46b5f62fae803f8d55d29003f11d71eef49cb83d3e71132bd48
+    small_sha256: ecc635932d0dc100f4122616101a60b389419808e362234d69c9181e899d7367

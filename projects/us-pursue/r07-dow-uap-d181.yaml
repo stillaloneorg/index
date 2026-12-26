@@ -1,10 +1,19 @@
 file: r07-dow-uap-d181
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/DOW-UAP-D181_Unresolved_UAP_Report_Catalina_Island-1949.pdf
-file_sha256: null
+file_sha256: ef776d6b24b64d878ff3c3d2637e87121bfc1dcc152092ab81fc0f3391be6515
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7210168c2c0a4c38875a2448e5cc534dd515b3322f456e6bb678add3723caea7
+    page_sha256: 327f0ae3634dfd4427002b01c40dd574662ec054e37421e4f77951d0bd975755
+    small_sha256: 2b3f4852a341ff9590ceb4313f3f4ac338e681643943c7ee9d6d3cea2b8f1cde
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 29a0eb36fdb03698a91d7f0b086868f953d94b6e552acad680af0233c9a84777
+    page_sha256: 484a63d2c5f1ae3b829d03657d42dc9bae36510dc802d6394ac8241146b9b347
+    small_sha256: bfc39d247877d63569f3e522adf4efd9ae62fd8e6e5f24a4ca808f147302a118
   - page: 3
+    sha256: 4d689d323da76c333fd771f93fc8d0654fcf42caf736eb312e1333f911006303
+    page_sha256: 8408c218aae6da7e3abf953c5cec92de1eeddafd095070bb4de77f5763646c3e
+    small_sha256: 59c64639e65ec8adf3e81c9f9bb9cedd1a4cb0f40f0cbd93526e17c160f429f2

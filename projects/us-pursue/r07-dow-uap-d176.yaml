@@ -1,10 +1,19 @@
 file: r07-dow-uap-d176
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/DOW-UAP-D176-Triangular_UAP_AARO_MFR_2026.pdf
-file_sha256: null
+file_sha256: 9c093e0985018e197b6c92c43d9c7a83455d4a2e7bc2365cc641774d32e48c31
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 0e57b4f26e15e64826c28f71515445a8a2daf2646153f4bb30c4db6184adec51
+    page_sha256: 688b24771ba6662d194bce1c88489126590275e7e2bfe5f8044fa5dd47324386
+    small_sha256: 192727e7c1a691011ccc05032be808b04f1c572ae139aed849b6937789cefc26
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 87465cf4ccb80aa007451d5242001003a1f32e36ef01b1c6f65fe7c5af7d7161
+    page_sha256: cac45ffbe98d12a5aa69a6638299387165d5271c4fbf94de0579adcbede30b44
+    small_sha256: bb2f59fda791284696efa68b81aa8e522f5cff57162492386d18193496f6ecfc
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 2da333dfb062d311ec71033ef15f494f7a38d7106b3049e5a67e595f15bdde4a
+    page_sha256: 3792226714efce40c9c487cb64f9b558b80149c3281f07fe083dbde1d22981eb
+    small_sha256: 2b0e78e3cdcba9944d16992487fab172b58ac3d46d1aae8d36683181ef20a4f4

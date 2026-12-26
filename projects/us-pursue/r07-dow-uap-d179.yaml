@@ -1,9 +1,15 @@
 file: r07-dow-uap-d179
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/DOW-UAP-D179_Unresolved_UAP_Report_Catalina_Island-1952.pdf
-file_sha256: null
+file_sha256: 51d174e00df3ac5b62c86bed61b7a22b487a39f777f081093ed1db83b614473f
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7dcae84dc8c6119bf35d31faf6962445058ccc3825534b59e076b27f46fd16d5
+    page_sha256: 4c2a1df6f19e342d2d25c612596a1299e069d3381fb4bdc0f67c6563148e57ae
+    small_sha256: ed400255b976f8790f46f9cf5f82791c123c72932bc1f3c7b25a66b9bcdc52c4
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d09d6db8c7b89350fd8bda6e979adfc3f47b5b1c0e432383670f507ea92df79c
+    page_sha256: de62d2dee0a6299d8fa100d909c57ce0457c7c8fda2214615b3270ef65a90cef
+    small_sha256: ea419822a66d763ebe999dcbe680fc0f46e54802b04a691cf5cd7f6219acdbdc
