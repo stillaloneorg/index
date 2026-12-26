@@ -1,12 +1,27 @@
 file: r07-dow-uap-d156
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/DOW-UAP-D156-Air_Intelligence_Information_Report_Guam-1956.pdf
-file_sha256: null
+file_sha256: 7ae61c0cb7793b05f4a51ff36a2c93f1b0e5d3d6c80abcdc8883138f549ecaf3
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 332581da2fc0366727eb17320971aeb90420225cddb6acde8c55f779957fc3dc
+    page_sha256: 17bd9c15f8f5e8a9a8d93c7bfebaec371069e806290e22a1eff904e5a3a2d468
+    small_sha256: 9ce04dc03d1f5f212b768420ecbe9259ea9cc8e1f9cce29a8532d284d4c8d4ab
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 5166a572b317e800785b1489b64a9b0d83672ed8838c29b2148b8430bb78e78d
+    page_sha256: dd2520e695cf167c9a52ca33cb6915dd16d0329fc6e337db5d69565311047b7a
+    small_sha256: 537eb2a92bb997a2aba7dbc7bfea90251bf82d42445636e24e7cde6d333c4c96
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 2fe87ec6e466044e44776ae3c77d9468461c038dc0351c3fc489a5e7e62a58c5
+    page_sha256: 67b9d5543b053501af98987783ddb2dd101ed914d4cfbdc8ef67ad293fa85788
+    small_sha256: e7f63c198702c9289dabd993bd1e8a97cf4d0a893205287c8f801b127451476b
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 256214bd5d9961256aac3ee2dc0858fb08f53691245f53821d639516b6b90c3b
+    page_sha256: ce2bc5a8e0022e91034ff2235c9b755d9fa4deea9bc449bc7798f5b7d2123c5c
+    small_sha256: 063fde65b768d9b5b1e63b0793da89dac7f789a048610eaaa9b1470c317c003e
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 595a1f2222688dc9c1cb6857cf1c1321fd5ec807fe2292def6df5ce7cf04d1e7
+    page_sha256: 8d67c9f9f8b974a986b849261d3cbfc4e0e0431c18d13e530af59a27308d37ee
+    small_sha256: 9c24eaa8978bbc4d28ec29eb0725f5178249e2474ec1a3fa4ed98d7b02c74b27

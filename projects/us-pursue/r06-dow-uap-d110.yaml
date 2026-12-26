@@ -1,11 +1,23 @@
 file: r06-dow-uap-d110
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-D110_AAWSAP-Statement-of-Objectives-July-18-2008.pdf
-file_sha256: null
+file_sha256: e4f6eff0ec5c6a35e5832d4ae881ddad68c148650df77d447064c7180fafe056
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: 85cf5a517abe9fed35ead3d7329e5a0f925dee47db225199e70b85a61bd25c32
+    page_sha256: 1a90375a1c17d08a4ea5a8e506c4fa1b07bd9c350e5c3a18ae7d6aa687ef3600
+    small_sha256: 8239b5c4377c0ef705425d38c9bea562496f5913b280a0c60929750588373e11
   - page: 2
+    sha256: 9a72f13547e0b35ba1d91f81fda08e46ba955aad10f1924581caf06e6460fcaa
+    page_sha256: fb9903a5d788d8a03e88032f820e43103f09ea1d8adcdf7d1ab31c4a44c44d30
+    small_sha256: 30884d3acb854b45053cbd0091499ff446d7841b08edae87e2f339436caebb0f
   - page: 3
+    sha256: 870e6ada2a9a4f279838e7ef2ada6003d39f2139bd8e071e118f260e93b2d320
+    page_sha256: 3928a877643ac30e76b696986d7a57bd9e6fe0fe5407c3855c1e3ca4b5ebf018
+    small_sha256: 87e5f9f47793219de404d1db4449c96420b2879657c17134b09baa666fe8b956
   - page: 4
+    sha256: c2668649e1d39509cc203204bb1b7c36a146f1fe2d54858c7b774a23e9e12668
+    page_sha256: 6bd5f388517bba56a109ef07154aec89cc5f2d01d596a0995c88ae210f6d58a9
+    small_sha256: 042ecaefb318b8f2ce7022a3a5bafaee84bf889f251d72a8ce1ffdfdd0e80a1c

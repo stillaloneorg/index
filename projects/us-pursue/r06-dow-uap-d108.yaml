@@ -1,15 +1,39 @@
 file: r06-dow-uap-d108
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-D108_Mission-Report-Middle-East-2025.pdf
-file_sha256: null
+file_sha256: 9ffec164725f15d4a1d75c680fceae367b6813119d183f52df33a91c23ee116c
 page_count: 8
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c9cdc7b9da825b5677ddc7dfb472d017c55ce904b3c2abe09d537052e7bd8c45
+    page_sha256: d4c1aa3c350bff3e914167559fbbf250a04d0ff71a32012f4ab6467c2a5b18c6
+    small_sha256: 426088729e45cc6d8568259fc25574d500d31043ffa45176f55697f1ff31b3ec
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: bd3e9d3be01da0ae4df6acd6e9e1768e53f3d66639159adb64ad7e1a9ceae2d3
+    page_sha256: 812ad565ca3eb1aaa00920c3d7d21e2694581c05e5faa8a48ba00a5f3b0d4028
+    small_sha256: 015dc8dabb5dd28d7aa4be6261e6b7bcb9705c5099ccbf680bc86cdaa99e9aa0
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 28da3ad4f34634fdabca1c1fcd7b0957c4a20b3a195a9f3b0ce9a197f69fcdca
+    page_sha256: 812d94bac7d490ebf1710afee5583ba7e128ae14bcc924a9c7f7660390f693b9
+    small_sha256: 437e88025718130f401a71ae538a767e8a322e48863c6d91c6d2720d0dd7cc35
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: eb0485b56c9c72cc2fe083c997087b33b0e7fa452ab0ce18a81c217fda8639ea
+    page_sha256: ca8df4e9681b61c8aef4ce175af24f6054b74c42ced216dec328d633a4725e24
+    small_sha256: ae97447c1837f595bc27f1c6947b4283eca249af37356d9b24608872647f9b17
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c2a31f2e8fe39d342488b81fd207520efc618ecd14e59ae99141498c768ca77b
+    page_sha256: 024246513650c2a0406dbae2225e3d47ee153d83c2fd6959ac94e2f932555489
+    small_sha256: 828ba190b3e14c3f206543859e342f7951d6d9952f72d4ddfc629a5b7c9f471a
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 951aae77b750f10812a44124aafbf2c43e6cdba919941e2fd9aa4574789ee09c
+    page_sha256: 07dbd1c4bbf6603a06870d88f16c51f03a232d4e312935337aa7b20e2731a00b
+    small_sha256: 1dc51400ade78867dccb74d920269f7e894d35f3ea93a6db27a36205d1f9d8a9
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 28b67002674ad729beb2d565dda42cd1e14aa28cd564ae1773f886ea04282a69
+    page_sha256: b19090ced218690508426d17ac97e0b72754451f278705218992df3565bdb3fd
+    small_sha256: ce769be135b11c8b4cca5151aab4b4d16868974c352d61d67aea56c28d903436
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 94b8d2b1a11acceda83ed18a837762afe7b06b756eb49e4e503d5f37e9e59af2
+    page_sha256: 5b90866e758e728e792d788b24ced2d52d60215e9b059b49eb4b173b46087c16
+    small_sha256: b930471ea67c31f4725bc3a03b4f67472741daa737fbc0eda1e938e022131716

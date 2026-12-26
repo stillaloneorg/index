@@ -1,10 +1,19 @@
 file: r07-dow-uap-d160
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/DOW-UAP-D160-Air_Intelligence_Information_Report_Morocco-1953.pdf
-file_sha256: null
+file_sha256: 788be6ef914b583a94b183ef2cc5e87a31400d7e68217e123045117f79641c52
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 5149cd35f1b7daf15b7ee6187b8e3fcf657ee81a504824d670f492538318c2a7
+    page_sha256: f536ac1cd9cd7bec1a2ba72f3758e0b384baeabcd3ec537ea02859d39eae220b
+    small_sha256: 1adcbdb40ade88c634274fb13d44cfd8093db06ede63f036a50fbadf7d84cd59
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 80472dfc28853565e3f9171e72f8edb118f7c14cc5a7a02716cfa3e07d9efd2d
+    page_sha256: 12cb9dfbf4649668b0eff91430f4f8b81ff62792463b51eff13967f63c34207a
+    small_sha256: 9d719342da56f72ba7b950a47e9039989e125aab737f983d9060b166886d1e66
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f0096823ba8aa81ebac7f505014f8fd5c388c377dc13771a8df33b45bc2a42de
+    page_sha256: 7798c69552cef5b6e3e5f0905ccb7891b8990fe358e17ce4ae2c9e578a1136c4
+    small_sha256: 32000b666af76c03011374cb1b97e5d0913d760286a11acd514aa53bbf8e6791

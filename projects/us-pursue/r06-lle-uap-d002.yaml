@@ -1,9 +1,15 @@
 file: r06-lle-uap-d002
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/LLE-UAP-D002_Transcript-of-an-Unresolved-UAP-Report-Colorado-October-2023.pdf
-file_sha256: null
+file_sha256: 07ab7c9a8dc590ddf2f97be9cdbaebfb9ea536e48ed11d4f2f7d550de011d029
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
+    sha256: 8a7e8d8c644c57e2891a7aed6edd3e4281d0c36f2d913b6b08612f20c8e9e50c
+    page_sha256: e17c507ed30a605fa6fc74dbec9fd4c16506b8f6ac530f86c4eebe138f9ef2f2
+    small_sha256: 4f4ee2a60c76169e6eacb033cf926133e457442bd69bc60a95bc2774019674cb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1fc75241da7141714658409c2b9fa3dc451621513cb64b6e8f76cd8819aa90b2
+    page_sha256: 05b9e421ad7dcbf143f8d83dc94750cd6f81cee24f380e7331b0788dba80a754
+    small_sha256: b3f5cf54a281401c4d8cdaeaf7cfbe2d075721d138b6fe0b7e274329cb38d1c3

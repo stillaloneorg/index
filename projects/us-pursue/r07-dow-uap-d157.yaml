@@ -1,12 +1,27 @@
 file: r07-dow-uap-d157
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/DOW-UAP-D157-Air-Intelligence_Information-Report-Italy-1953.pdf
-file_sha256: null
+file_sha256: 7bc569a26129217a43e068fee909baaaae4f7e88a0dc2509b08bafc9688bcd0f
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e54b70826bf9189f78ab03037a0278d433e7d5d82abd750bbe5027a6645b6b64
+    page_sha256: 45f07f42beaed7dd51b2ac003b3be30ea3453ffc96fbaeb401e1cded4f7b8929
+    small_sha256: 6cd3b6ff3bfab345b65b4cbb54b9998d0456e3b96b1453a4baeeba75b1d498c2
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d096e1d0f2a38f7fc2c6b3d0d30d386758a63bbdb0fbe7a130c55ccce65bfd93
+    page_sha256: 69caacd0419a63a699e97a374b51bfaa9d0869b7f13724599ffe052e17efc18e
+    small_sha256: abe6d4a7bafc5172c297f34268e2902fd14fcb9add16910870caf1bc3cd01c0b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 069b18b1bccdf34b77029846e12521ff69940ee509562e085b794dd23afaca26
+    page_sha256: 551529e585dde34cf66f9aa6d934a551fd308ad0ab6e09e925884ec37578bdec
+    small_sha256: 702de7b1a46cd8fcffa2d3e7eb289ec09471df5f6b0fd45cafd4a502f922503d
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 672c36db73308cce6ecd2fd52c0338d8f11f10f99ddd0e99202ea46309dd3314
+    page_sha256: af19e0c788e6ca1654d8a71acde96af5a17e5b22701c27e7bd66b3dccd508ad0
+    small_sha256: 599c7de3a3a3ed8b9d1ac5a306edb0dc62e0e8949c1b2b914e4e2d98ccc6ce87
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 059577b6f4432996410f20533d017df49dd8afe2bd8774aa047ab95bfc3bd403
+    page_sha256: 4a30ea90e586e229b546a97b3b085ee6adb63b0b0fd4c319f145b276c9423386
+    small_sha256: 44921a7b62a3ac1c3ede1a9f68dc68a0368e2eb34fa9035c8b025de36730e785
