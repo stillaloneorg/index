@@ -1,0 +1,23 @@
+file: Pedido-OVNIS.pdf
+holder_url: https://www.carlospazvivo.com/wp-content/uploads/2020/05/Pedido-OVNIS.pdf
+file_sha256: 0a096c8c768e54bad93a40155363eaf602d72ddf88167a9cdb6c77a6f32a7c21
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 09f0ffa1aa242b4b967cd0d0fa7254c4b4d717faf5b3090e0f4ff927e73b1a12
+    page_sha256: 97a508b228f93101b87959fe1a0a54252a7d6e2dc45c78733f73ea977b5f6dd6
+    small_sha256: bbc31f1bfb8b5068b97b8537abaf5a5bbdccfd286679e7eace1fb3d604aabb27
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6d16ad45427b7a468382bd060e5967c9e83269805c5798d447f68d14e0a67b24
+    page_sha256: 0768943c1f4570e52c6a2cdfc01774387a1dc2f540f04e9281b1540b63d22f66
+    small_sha256: 10243588ef9539d2733084abe0ee76963e1c31464892238b8d866dad3b372934
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ea9b80545fa3c58bdd3da331b6b8473f44e76fbad6c2e3a8a2a5a8ac9f143b7a
+    page_sha256: c249d77683141e3bfdd668c4fa24450696b35a69af7c8af6b162778c75561d74
+    small_sha256: 24423abb8d276d4f613e1a63a20ef90c3b8cb92e4acbb98968e1ba34b76cc554
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 96e9c1fb91adccfaaf856ee8b74c5e0113f30449cfb27bb659ab663d5c609140
+    page_sha256: 583ab5608862cf910f029310b71917ce181c861eb1dd6bff02776c5ddda71a7d
+    small_sha256: ea62de6a42862cf197bc399c888e96e439f1d8ef37c398489ab19f03a06aff70
