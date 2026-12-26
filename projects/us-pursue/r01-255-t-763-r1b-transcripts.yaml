@@ -1,11 +1,23 @@
 file: r01-255-t-763-r1b-transcripts
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/255_t_763_r1b_transcripts.pdf
-file_sha256: null
+file_sha256: 1fe6258aa15843c8b5fba5dfc7da7b1939113201ab6710a183209c942790a6e0
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 31aed40875a99beebd69f8549df0447521bac5e5fbe9d70e8afa1d248aeaa7d0
+    page_sha256: b1c64a9a5c7f39f7c9e14fbbae73573b7257d6c796b5657866eeb0e0e46e6bd6
+    small_sha256: bcc2640a60e487efde0362d6c6b409c8f682ac23f0b87f11c1e375ff7cf6477f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1db4ce848911902850c60bf0d98442e05018f08de33d56c8bb871c2c485de2eb
+    page_sha256: 26bc4e4e63c5f326bc326e07de33aded949e9486205e4d687deae30cf9d2d84a
+    small_sha256: c6b4bf5e03a2a37152fb8ecd533a141f96d2c83c20172370479b08c2f81cb4de
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 7fd376034079cf80ddf03bac22a5508f8eef8d1d0c074315984f287336002b11
+    page_sha256: 69db3f381437d777b6cc23f1f6fa9cbe1d099f513803c4a2fefc9065571b7d49
+    small_sha256: e058b262adc17124af391df5c415b58a45050171e73a2be054d4147ba882d4eb
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: abb0f19aca63c0c1a6eb295fe70b846f4c7f97ee2d5db4a6e65f4d2931f0648b
+    page_sha256: 1527e39d48dbaa1d82fdc41c5b161c2a070237900c44536ad1faeff8a0b58ce9
+    small_sha256: 33cec4a19cf541f662ffc1304b1365dff85fb850f24632f186d8889ada8d9aab

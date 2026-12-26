@@ -1,12 +1,27 @@
 file: r01-059uap00011
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/059UAP00011.pdf
-file_sha256: null
+file_sha256: 968c266f780e1f69abf1bca70aa0edcb094bc61c38d6743e01de335775af347c
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d4d908a3d972f55ed361543f8a9d0b95d55d866211fd62ec038448daf9540576
+    page_sha256: f3f2f40454152771a928322d2d63139482058337b6c68b4160cbde53b7bae627
+    small_sha256: 6bb900df02cb4507e9d935810fe7d1f33f3476a4fde2fd061bae92b545f3c0f7
   - page: 2
+    sha256: a0c58ba620e7174470e0241863aabdb4a530d8656ade97da8d00823945220062
+    page_sha256: d91a4dca474e8fa4812f2ac6ea0f058d9a99dba7062079489ed1e03f2717c1c0
+    small_sha256: 96949ee7fddcfa93448b96488be61a0436bf05df1e2c9aa3a232db1500165140
   - page: 3
+    sha256: 8b949788b39195925113c0ade9977cdbec5724e9fcf2d5c7236202fb9e35f9f3
+    page_sha256: 4ccb3cadd66a2fd4b40e3fb7be85e769fb13a8795ca6294beb64a8340c34a312
+    small_sha256: 05f705005553baf05afb724cb5cddc2ac9cfc5c8e89ce2855a2ad9bca34bc0bc
   - page: 4
+    sha256: 3ac744e7a123bfcc71d185253d923bfc16191cec5bc7f36c5c3d6d55a9c7afcf
+    page_sha256: 9cfb1e3cbb015b84d9f624e232c5499c9b481bc7fb153b9c694a026ba3fd5fbd
+    small_sha256: f217b7d3aa85eef62bfbdb12ea2c623129b5364ba7ff830d6f6397fded61df2f
   - page: 5
+    sha256: a99eda3fb45de1076183d3c9bec6d7c9e51c2f420479e77b4db80c563f68ec68
+    page_sha256: 4a0743992ea9b78123dde5daf0fddf374c78cfe75ae336f598907bdf4f6eea48
+    small_sha256: 68437a53e7b493a228cc0cb3d600241e167a25d891d2d910ed1e7bc95ddadf47

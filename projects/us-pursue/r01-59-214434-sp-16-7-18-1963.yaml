@@ -1,13 +1,31 @@
 file: r01-59-214434-sp-16-7-18-1963
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/59_214434_SP_16_%5B7.18.1963%5D.pdf
-file_sha256: null
+file_sha256: cddcc196385c373ef7fd55fee4c196bfad531860a05777786cf6d90a2fd7dabd
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a2d6f728c8d53097cd6e0aafac9bb3dbcbb0fc05172c2016784b928aa12531f1
+    page_sha256: 4ae8cd031601b7949f50c94781e7a60c9c8048a8f4777f8a6df4e504424e8860
+    small_sha256: 1c656e835428e0ec0102f7aed27f276e63f7c6967dcb91526c1ad0c7513fb076
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: abf213a0efc9929d039cc33c13988babfd3d8fd0cf5c7831677084868ce8d7b4
+    page_sha256: a323eb6733b915e87231d7809a21dcbb93cb17011cf8130a60933a61a4640302
+    small_sha256: 751d3b02085b496d1b86d2ee741cc9ac40a57f90685b34285d8e0cf51f5e3b62
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4ce28765eb7ef7a6160627c65a8eb3e0d1f637b8778da0fb3574e737ccb91f09
+    page_sha256: 44a79f4289eeb5ccd18cdbe58ab42ca77851759779f39884c7a35322e5a6adbc
+    small_sha256: 9fcd22407f91678b537707b5bf4ffe3bbc5a143af31416f95aab6481b49c7697
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 20d80de2614894daa059f1fb544b31bbeb69dece207f271c95295b2b158db1c3
+    page_sha256: 07421e02260fa99e7751e2a4217b13085ad0b35b102a7803b81e1b95abd3a748
+    small_sha256: 1f931380e308f864f7ca2e5ac91fac9d3aedbb7eccd0e717fbd255fc2ad320cc
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a5e8f0e9fcc3ccee613ae597f2ee87799987591c9dafd68f313e747474d715d5
+    page_sha256: d00170038e217dab669af114054b3900544324af0bde0c119a34c510b6e3a92b
+    small_sha256: 4c1a7e9749de2d39d4d868a3a6bd57ffacb8cbaedc7b0dcc728532b2c533a258
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c8d3f18dfab91e3c1c02af515207ffc4f9451cec1995bc94aa31c03a15938caa
+    page_sha256: 193af9890deac08d1b20d3ab3884372ba845717b7ca54f8a1ffdd6eab3b52e8b
+    small_sha256: 5db641c2de5632967673b44932e9cda5759a014c9839bf43d9ae1fa53d9d17b8

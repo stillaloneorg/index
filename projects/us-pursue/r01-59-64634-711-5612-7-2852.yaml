@@ -1,9 +1,15 @@
 file: r01-59-64634-711-5612-7-2852
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/59_64634_711.5612%5B7-2852.pdf
-file_sha256: null
+file_sha256: 2539850305227baf0b3bb487cbf41f5834eca2b188dc2d65849fdb06b683bd13
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: e2c2420bc6e5d4f8f279c7b172089a9e2ec7d2cc861c478bfe0208271c2c2d38
+    page_sha256: 71c98d67faa914dc4f77f4c87646eeb6b060765f06600e97457cf346198b9361
+    small_sha256: 83af6f269a1d31a2bc1cf12cbfda2705eab31376fd70578d0fdfe7d5b91bbda9
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 98883570d1d662dfecfaabea9621ee03c749c3d5d1fd327e4214d1ffa43f3c45
+    page_sha256: 39b3305f484e169da0ee93746eb5bfb60f5de54165992f9d235cb5f6f1a7ae2d
+    small_sha256: e7f0550cae6da001dd8b22518fb6a0bc9bde4e29cdc0b2e9474b021ec205c449

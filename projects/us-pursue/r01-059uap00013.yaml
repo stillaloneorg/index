@@ -1,14 +1,35 @@
 file: r01-059uap00013
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/059UAP00013.pdf
-file_sha256: null
+file_sha256: 257e2388f838975fcee0b00a381059e903e64018b7aafb7a12e5392437154f5f
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7cf66edc9c041cb422f27f84bcf586a939c4add765816b13548fca9c9cd0a590
+    page_sha256: dfaa12701c5d9bc238d1a16855e423fc0d8fa61e7c69e0b6d7c28113979fe217
+    small_sha256: cca2027b4dc119f9dc686cb01cc2d08f7a739403b0a820ca9f5139ef49c6845c
   - page: 2
+    sha256: dc05767da1b3fcdda7dd1eaeef526f633a6e4fd1db486eaabf31573c2c9b1894
+    page_sha256: d74468c921155d108b02ac807b0c32862482b5e63699639fb9c97e5ed386d507
+    small_sha256: 66da5e90122396ad620ebcbd2a8d0b264ddd936adf9e5a16267e2850c65e4620
   - page: 3
+    sha256: 4e9d157fbc716e2b038626358f8abae32504117dc53bc9d911cf867313bf8286
+    page_sha256: 818c908f26f60f8c39d3c3847c9d3a991b5d498aa097055d0cc7004a270ce51b
+    small_sha256: d59f3b2f27df78ff30d3880b3b9081002c1ee2dae15eb4c9f8a98f49b9444e01
   - page: 4
+    sha256: 72f0c6a8de573473d046076b1d3c2d6185ab72ad45a21946be0cb79efedf3e08
+    page_sha256: cb4ddac56323fe6e0bc80095815b265e15c698e4d9e19d34f671d73725d1a93b
+    small_sha256: 539fc40922a2e6c62f8670285c9c961f0b4dd4425aed5e69df3a9964d8713edf
   - page: 5
-  - page: 6
+    sha256: 4cc21b1754b02616a8c43c1c90aa8aa80cd2d542684e2d7d228e538a7ce38a1a
+    page_sha256: 9dbf8d0e294b5046f16feac7b39916f4d2fac5863bfb42944fc514d41311948b
+    small_sha256: e9c183eddb1979a9669f0202ba395cb1910bd3187e6f214ce5dd50aa5980b4f9
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6dd8de2b76184aff5944a995d27e1cf2219d207c6cd8cd0535b4e55e905fe477
+    page_sha256: c6f6346b96221daa21bfe674617f6df799ff02e047619a61b0b4e0a386024a4c
+    small_sha256: 9e928e69910dfb5e7fef008b9b8fc4ed990e1a2c456e9701505cfd4f0f672ff3
   - page: 7
+    sha256: da58c6ac5e3697da212ce2e385c4e5eb530047b266badac21153c4253e14fbd2
+    page_sha256: 7ea6397a437227720c17a6c9870bc97cb872eb090d0faab7ea5c1a7730ce9b8e
+    small_sha256: d317159cff9235d112b02a8fb9d7949623af8ae4adbf52d625163385b3b98140
