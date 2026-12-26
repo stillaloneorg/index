@@ -1,11 +1,23 @@
 file: r08-cia-uap-d024
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/CIA-UAP-D024-Approval_in_Principle_Research_Concerned_with_UFOs-1952.pdf
-file_sha256: null
+file_sha256: a7f6c2359afbb5c63a040e6e86915ec7a90c9aea878b148fcb22be36637c6d49
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4ce118517c5926cd77c3e7281dcab4f05e455f089cc5b04c3e9f96ccc295310c
+    page_sha256: 56d1021779eb5d6ab2709de33dcd24a4b30886e535354058c0cc27424925ba90
+    small_sha256: c677ffe2bc8856ba16fb2e86d1d1500b6e832c162c1f766d059549f21a67c138
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: f3f9664f83f126d4b0c40027b6b07270d69329cb6e6d89724810741e2e51d625
+    page_sha256: 1a9cc8f3acc7ae8277c466d649d4ffc1740c46b7b6c60aa6e099c40012f78870
+    small_sha256: 4d07cfa7890f6e631333ccb6032aab11905620a2b6efa50fbc50194ce126997c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 04ca3e95684f14b5f19e63edd8204192eb98d4ddbb00c767c04f366598bf03af
+    page_sha256: 76f6e38e90c41a1672c1907f0b0eca35734cc4ab8f137beac69f5ce64d1ac018
+    small_sha256: 51102242a85a1e4b2396eb909e6231c16364d6455c3664860d853f2a765f0f47
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: b6493cbc9a254c63e7bb7d72777e47592420d988814ad56b9272f5df61a492ab
+    page_sha256: 08c5485636c4be7513cc85303132644e29432c7b24cc8df387a132581a2283dd
+    small_sha256: b7b3dd7a21a9176202563d37014197a9839fafc14224b2b85f3071719a0f2cc7

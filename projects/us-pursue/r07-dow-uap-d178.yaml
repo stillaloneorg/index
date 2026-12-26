@@ -1,12 +1,27 @@
 file: r07-dow-uap-d178
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/DOW-UAP-D178_Unresolved_UAP_Report_Catalina_Island-1953.pdf
-file_sha256: null
+file_sha256: 30163aa0db350a0216a9662573af4ccf8fe1c130cac3f01b0ed8769c8d71186e
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 538df640de3749e14413a2d4dd7bab41433e9c296952f177d9c0f2219994eeb3
+    page_sha256: 961fc061cb07d3182793e5e1189734a972c43ecb724402453d7903b1483ace3f
+    small_sha256: c902b05d3503d2dc9e655f9fcb60122925a7a306da2a597a26a72e74173cfc87
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4322b6f531e7ec75aecc8f2e5756fff10682ea5bd0d025a2a1c175f1caeba5bc
+    page_sha256: be031512e4655b494d88c71701a86e69cb5fc4c1776f29bbc2a33d2816df8fa8
+    small_sha256: 98d618c689d9da356ea7ef48c8f6bece8bd7ef6c6aebd779147c39aa602a4d0c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: db8bd72fbc9a0ddf08ee2dc537244ed8ee4c3db65a158aee2bef37ba936eb8b1
+    page_sha256: c2f3ac7d274022378f8357e7decece98f56222e48f5c4ff37cda76111d1e698f
+    small_sha256: d3f2f261023ddf44955779997c74b9b5edbaeec37280c70b777f2ac449abf6cd
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b00124400d1c7673cb3c2d6e11938e9d5eb55cdc5d009db6d69115ad1451cd34
+    page_sha256: b68e3f95c552e0eb24e90c5e21e77222a9446153ca1eb5d359497c4a2ee62221
+    small_sha256: 23d85f2b763f9c0323a70e0178bbbf64d0fec811a254e540c7a20c7b994e3e40
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1a17935f8c01db7c4c8eba002b30c9f7b5b60de9db0c32444b7a8e8859d1d5a2
+    page_sha256: 0821ea9b88cef826fe6d5c44b66975908bf7c6372b186a3dd7de68a121dc28ad
+    small_sha256: 86af94b0e7d83b2e98e742929cd7e748b82d1faaee3495bf029cb5927a4a8d28

@@ -1,18 +1,51 @@
 file: r07-fbi-uap-d043
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_07/FBI-UAP-D043-FD_302_Unidentified_Aerial_Object_Observation_Report-2026.pdf
-file_sha256: null
+file_sha256: 0c7430d1f1da11cecbcf476c4cdaf16c8ed5bceb4fce6e56b51ed93b4d386298
 page_count: 11
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
-  - page: 11
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7e7b41f75ef096ef821b042c3ae25cfa1287a4f8ce6c7bf1565403d601767ae7
+    page_sha256: e36561f292358e89f5928e68db6c547f8bddaffa774a907fbd3520fe5f38f29d
+    small_sha256: e7ecb8cd8a1b48dac736cf238c5de18ba89f9041a317d5c327ecd8a3dda542f9
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3a46c7658731087c21ecc0a258a1655819a04bf6a47759a855b3d0a14d71decc
+    page_sha256: 5b9f6ff31d79563d7954b5383c2fe77d4966d961a4641ea56ca5f021ebd704ad
+    small_sha256: 950afd72ae519a832a16fd50fdf71465d5eeb61cdadbfa223700ce032978ffae
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: b8bfcb882bfed33949af489e1b0606a7625768c689de8e75db64601d7ef90c4e
+    page_sha256: 742b92176890ff3463ac538107a101227a7d3d7d1791bf1e2a3f84ee28cc1a93
+    small_sha256: 08f2fa3bc85cd8d070e5e7a262caf08c27903e92879f731bd39d0b1a71354088
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 32830c344975ecdd953906b6c1223101551d9aa4b0abfcad8edd78a73a51b374
+    page_sha256: c18c4144bb901916f655aaa3f641ed14e26b047a6dd8994864098cd54da8d54d
+    small_sha256: 912ff990ec47038af3112e38948f5a61ea2adfab4dcd951ac90e9435f552714b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a8802ab687daabc36cad239fde36fffc38e190cabb8a0e4ee74d8fe4b285299f
+    page_sha256: f3effd7bdb4bdea3181ecb0656973adbd4a95833878438dda9c25ef8b4ed2930
+    small_sha256: f09364e672c359a60e0b631e1802345bee06982c2f661dcdab54e1e43a163ff8
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 96a97898a48ab8f839bdb4e0ee2d2731273e0b7f4e2108e3bf6c2110e5407886
+    page_sha256: cab4384491e142aad534d99be51b146c746609ea675841034c1e43ceb825283c
+    small_sha256: 04d4ad24dfc6cce45794bd9a48b07f53974a7b286c60b5391c4892e8cf884487
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 5e12629c4d808ae4ac4ddf8f6db92633f07adcaa85caa03cf75948ac4604e985
+    page_sha256: d641cbaf6f3c9b6b5cb6067066b805700790fe896cd3472186c1a50485841150
+    small_sha256: b24a270efa72e6b4b4d8aad91ffebee7338bd4129bb92235f84ed03c78949103
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d98e003d4cc7c3922ca174ddf9ca7146292ad8e68d9c47a77ce1e49e5e2c9bb6
+    page_sha256: 80442bb66f1e0fa7855fda9ad69ee367847626c7640e28bfae3b2c94c07d2e41
+    small_sha256: b091e3cf38b542774e16c9ee24a266c313c0a2dbab7e6328eca0ee2e5e339ad3
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e1dc1d34e36a5035aef045f7b99ae57d09ce9f4d1e88e60b09589663c2ce8315
+    page_sha256: d4f11f795007cac9bdc71fa04fcb95abac664bb2cac1f4392b480cef3b091e89
+    small_sha256: a03294c1026895aecb5e1281b5921b0dda48c5cbe61414a39bed92f95575418b
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: f9619ab40b8095ee0cab8f386882d6cb07048e4eeef63d620642069afe821661
+    page_sha256: ad13db4f8314c7db12c95f8d0370db24af021b72d00188ce87762023ffd0021e
+    small_sha256: 64ad05b18757b2b0dae8a2f957c7fc6a0fb3e36055ba3020e75c646dc6e24814
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e700a6d0d3446d2c26d0bfb6ef42f6a1370af95f991557e1c5b8c4a8527fe888
+    page_sha256: 1547e18e3b731542f9f8d2887840d8f85a1f38c8dea903d1c00cd5335015522e
+    small_sha256: 9416917e79af4d04d65327a3010de3ff956207611c5bf8558afdf33f18ae2c20

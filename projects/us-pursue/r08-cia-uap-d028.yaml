@@ -1,11 +1,23 @@
 file: r08-cia-uap-d028
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/CIA-UAP-D028-Assessment_of_National_Security_Issues_Relating_to_Flying_Saucers-1952.pdf
-file_sha256: null
+file_sha256: f17fd0343afa76340d11906f7bcfa92aa05a0bfb06b8da05ad4dee951be4c817
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 5589475b4495a110aff52b0f2cccb308ea6dd973bb1223b95bd2f9744a840736
+    page_sha256: 8c73ccab09f248d37c48f5fec282645ed1aa4be49f22390a12417a0ee6a6ebd0
+    small_sha256: 3ad7ec0c008019cb3596da5c386805a65a57de6c3da4d4ed6c47a37522297706
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: f6d44be0e1b03b44e45e7e6b31aeb0c692563b8df351bfeef4c8a8faaedd7691
+    page_sha256: 562e6118fdfe11b4ed32c46aa73e32d2e450ddddcbf79bf06588fbac1f32433c
+    small_sha256: cf9a72b16146e1587e6818b75c003dead3fe42c631d56f5fcbeadd04ccd75bde
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: acdf29c400121e2826f5350661c194b1b5dcd1800842fb9eb68b17022032e1aa
+    page_sha256: 45b058f692a16351f3b65a8b5d57ce6bdb147646aac1faa4cf9d0e2927893936
+    small_sha256: 3bbba853ac0ab19c2589b7e511b207b662dd0b8676ef32c3f13d63e3e7c2a431
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 378004010ae594e9a8fc1c053d32eaa6079fe387a88588d381c15307ca9a3898
+    page_sha256: 1a0f7316f13a835ba3efa9cdca9ee2b31faf5ffdc0cc3890c58b43c79e37b973
+    small_sha256: 7247670d5b774dc548c5ed89dd4b4fff00f2eb2bedfb5c6f58e1d1c8742d3542

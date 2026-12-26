@@ -1,18 +1,51 @@
 file: r08-cia-uap-d027
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/CIA-UAP-D027-Office_of_Scientific_Intelligence_Briefing_on_Flying_Saucers-1952.pdf
-file_sha256: null
+file_sha256: cc7b83c815f91f1a8e1710cff3b287b1c578a69665f56a0140ee755a9f48983a
 page_count: 11
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
-  - page: 11
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: af97f1cbcd28fb6cbffd6829fe4310fea2151d3170a837e99b16acc928d58384
+    page_sha256: 30e45b99834ded6f5f2e531a9e67d22c44a170d0ba6d9323aa627babe24688f2
+    small_sha256: 6e4a96e1cd9d9b577df1f960f58e78091f27f804faf29e2eed4605b7649b5978
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 8396660a81ffc155f51c3b11ca1c883cd1db137ebc1909ede32eba6d327ed2e8
+    page_sha256: 662d76f503bd8eebabc469b0ea6984aa735ffa0ea0d4c3239620a2e64ccfcb25
+    small_sha256: 8ef9418de3113830102d578df26b40d3cbd2d25c11dd2d8c8730f0e3a6b42c8a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 2c9d8552274aafa903a92a04441afefd006c3fdebb0a0471e52c1f7089c78907
+    page_sha256: af8e6e5d79b1e48e4750322abc47650122bd5522016ff3098e5a07b1fd08bd9d
+    small_sha256: 640f8c9ffc9e8e3c52fbd0ffdddec216749a6fd2ec77a34a6341e6223f915635
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 1a550e712b2caab82b0847f5a07f7eb6f5d86716835b7bd819777250287cb54e
+    page_sha256: 2b7e95255fe350bff539aff6cc486558d638dc6716b9db912a8b1b16668a2c92
+    small_sha256: 6e6d9a5291d9894f1699cd12a37838e1dced245ec3198b0260717f2878ff64c8
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 29a74b49b5f87d1e19a4327e2d5aa57a4535577bdd9cd22e7d13a531514d2157
+    page_sha256: 97a91306bd03e85a844f922e797b0ff0e9350dd4b90a67a9989c01b1a2e49503
+    small_sha256: 4b1fa41a3b4d9258bca40e86bad5075d10b08b10b4bdf09c01fc1661bf6451bb
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: f282407982b40ad47f5aeed232ce60132a5f6df351630135b53d6c5e6907c4b2
+    page_sha256: 206e955c986559b8fc3d9dcce4fc994303059c4a924aa0e7a1659be5825c58b3
+    small_sha256: 3b335787d8d154859b56075623b0f34a07c42e7a0c8930d494108aaf95200705
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 0ac72ec72ebbfc53510677baf72cb118ddb7009cabb42804579eb3d13848380b
+    page_sha256: 353dc301f80d089670106a14243d6533ec6fa4792e831f1aed2789432aa7f87a
+    small_sha256: d1f16a6283084d3b2ec91e1fd1da1ff50fb73c45d38e3a6cc4d73d8f4f9b1236
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 96f46023fca21f7c6956ba95cedc3b98e165743993693cf724720fd4e9bc05e7
+    page_sha256: eb01bd4419b217dd53f2c173935a307bee4ae9216c13d4393db4d781ade72433
+    small_sha256: 27b15c51854d3d24f6844d6a9c4915341b322db88e9926f292a63f0e6d601389
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: e52ec624a5c99bb088af35dc6fd8b64b2b3c220b7689d9bb15fdaa7618fec96a
+    page_sha256: 40fd73bb07f9e99868f87c8b86084379c14977884c91419e0a2fdc3f1df519ae
+    small_sha256: 63307444b008b8795a3254cbe7a6bf0ce910510fddc7c1711145d831ca0cbe30
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 93dbf8b663b36a2d864bae5ab1c0e2d7cc4a4f156163ccfcc5cb70cbcdef262e
+    page_sha256: 330497e0f9c00612e402513be0456016ba2537b29b42e45704b0cecab7c3dec4
+    small_sha256: 4f639aa7e4f999bdda4ca3bf540dac758d83dd13c43e2b2899a2f7883a5747e6
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 6dd88f87baeb9eb8c1ee74589930be3d63b8f8623f4a53afacd1182712e0c16f
+    page_sha256: 18a02231b775a3abfb73fb07020670fc3af700ef5a783e416d15085e79cd66a9
+    small_sha256: ca64e35b6ee925197daeedfbf8c26e5aa04a54586aa64b537aeab14875ba65db
