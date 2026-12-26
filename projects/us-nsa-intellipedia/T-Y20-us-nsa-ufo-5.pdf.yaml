@@ -1,0 +1,22 @@
+file: T-Y20-us-nsa-ufo-5.pdf
+holder_url: https://documents.theblackvault.com/documents/intellipedia/intellipedia-UFOs.pdf
+file_sha256: 157b3904768d8c64606de3c216692882a2fe894844ef069ba9934ed1528de2a2
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 49b5705154310896f1442707432182d8676fbeded90acc8bb471ca09e06efc3b
+    page_sha256: 295823fb5d41bc98ea016a7cd42695e41ca8a18ea09f08e29c1dfe8067c562a9
+    small_sha256: 8e099ceb07e0a7f15d68bf52492b70c18af9fdcbc658087f7602206f1e10f767
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 6b2632311440a072adafe248c2c2e02075df0e58032708349aa0ab098e5f9647
+    page_sha256: 3e4562c4ce9d7eab738f3e758ef3e483d209584cc2efb0af8b7613c6ad38b9d2
+    small_sha256: 4894a5388a1dcc7df53da0afe5be4d26205dc7113616b7b8bd55af01604c4c55
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: d5312ba1716c0bd20ded7a2109b0843070594cb6937be5c6d6558039a0ecc128
+    page_sha256: 9baa0fbfa063633a9308f81c695ad15fdfdd5a0b1901a3d99777dc67ab35007a
+    small_sha256: 60655e4b7a197af4322d68ce87136fe63d55b9764a4dc6b32533edb776f14a3a

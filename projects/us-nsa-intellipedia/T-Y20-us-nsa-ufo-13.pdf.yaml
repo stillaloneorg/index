@@ -1,0 +1,18 @@
+file: T-Y20-us-nsa-ufo-13.pdf
+holder_url: https://www.theblackvault.com/casefiles/wp-content/uploads/2018/01/intellipedia-aawsap.pdf
+file_sha256: b795be2143b7c19c2610f292f9c0427f2ad66036c0a4c759070713d72fbd1ec9
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: cbe8305fb1416efff185d3f58e620560d5b71f607663683ff5d5f880bb248674
+    page_sha256: cee7fdbcb8c390c156aaca6e4f72b37fb28d528bde4b997ceff8d0bc10ab6da0
+    small_sha256: 3500332d3f1885048b4b48a00edb00717fe7e61be33b00bac94c15dd8d8c658e
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 390c1572a14698dea2ed1099147a5391dcda2888e55ee7605b989d40dfbcd22b
+    page_sha256: 21935291d6807ca3ca0456a9577d3cca8f3d863224313d2b2bff91b65856e58c
+    small_sha256: f0346f478f975ac3c3d64145254245bd1e10184d86fd9522ceaf4f96d095df82
