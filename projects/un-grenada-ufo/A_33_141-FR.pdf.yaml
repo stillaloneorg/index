@@ -1,0 +1,19 @@
+file: A_33_141-FR.pdf
+holder_url: https://digitallibrary.un.org/record/655114/files/A_33_141-FR.pdf
+file_sha256: 875308fc77bf2c10461d5fce5f437080e7e18f9b552c5bc75f781ff781bac9a1
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ce880b10cbead070b1a93c7fe7b38bfef5fe792ed16e3883081045fbcb3779c5
+    page_sha256: 2a9439b8b4e1efc366c4320a94fc5edb47862ff496cd0565b1b565374a1c99b1
+    small_sha256: 5a9c5f3daf7b76f05eaa51665801389e6545d86a1fa3008849bd08bd1476812b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 27ab36793efa0d1c8a964ad311a113b1c4d2443c7ba3acf8fdc69e7f1f9e9008
+    page_sha256: b2b130e09d4da1dcf6eb631cb049c22fa0a360e3ea379d5a56f4412c7b105feb
+    small_sha256: 59e09c18a8c9ec47be189d9fc6423701645dab6018187434f8f947861994561c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: bcbd7532cdac8cbe9873481ca2f69146e189014e7b84f131ca67d65350bd5502
+    page_sha256: 5a71a80f5da7168a56e7a8615f1e95bfe9dfdf7e2bb433c36e87d95b597609ed
+    small_sha256: b3b472530d6801a28134433ec766e087ae4aa1f8bf791ac38a00ee7aa8c1255c
