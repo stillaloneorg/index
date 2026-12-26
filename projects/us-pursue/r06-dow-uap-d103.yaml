@@ -1,12 +1,27 @@
 file: r06-dow-uap-d103
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-D103_Project-Blue-Book-Photo-File-Relating-to-Tremonton-Film-Utah-1952.pdf
-file_sha256: null
+file_sha256: 950cc1f3d5a9b4f74c1342784a846a2cd2d2dae95f825b89839ac229292e6fa1
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: e962395ab2aa1db0a739c45eeef738de9d7a56be4aa59b75d74c78448ef838ef
+    page_sha256: 23dc9c3d2d595910cc6cac43febe8ae38908ffdf67d7c2b0601eee87a134ae6f
+    small_sha256: 6abc127f2ab9afc49a8a4decf68f920f6081aaab0b9340ca172410c757ea98d3
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b9b041e68edf21d5cb49947e50362e44a3da2c7ddfcfbb658eee9a3ea03d0154
+    page_sha256: b0abaa67544d2667e9db1b74c2ca66ef8d80759385c965e35558763d0185291e
+    small_sha256: d14c8195c2c0de5dd5a492ade052e3e71db8f0708a8ec524ca31bbc7150e3533
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7bdc63f1e43ccca21b001b7d27e1bbef24fea38b85bf5f3872b833005634b6e2
+    page_sha256: bc6e79db6d4f9f650599d8df9736568ad252a362ba227479c6a7b6af5445a914
+    small_sha256: 9d6516c5648649ed6735b01f16d7e0caf376bcdee6fe6d4d819e2233aacc18dd
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 5d7d9943f7e6e9127187700f68a7382828dbd79cc84f53495d44905351c4ed24
+    page_sha256: 8c5d517e105eaa800339791e005f12ac6171ff20a5b125e7d2aa766d71f3a056
+    small_sha256: fb32aa8c3f9960087f43e5db41946d90fb102a0127b7162d55740933aa780624
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 0385c577e3bfdccebc2b85c8b2223471460e45e68c029f68421a04f51436407a
+    page_sha256: 09c9dcb9edf6ed56719fe445f7fb5eb4c8b46b08f8b64994297b655779df8387
+    small_sha256: f095fdaae462eeca81c8d4dc551d9ea5891af0bedb20bdfd1852d28d10a9c41d
