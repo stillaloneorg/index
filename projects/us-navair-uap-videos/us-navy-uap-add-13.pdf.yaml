@@ -1,0 +1,18 @@
+file: us-navy-uap-add-13.pdf
+holder_url: https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/document/%5Bfilename%5D/2020-006828%20email%205%20AFOSI.pdf
+file_sha256: 37b45486bfd9ff546f43e9f073d9fb1908d9167ee5a2a830238948ae797887f7
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5a96cf913a6d1769b49d68493532967e0502e0a8543f6f3e72abe70220cf6722
+    page_sha256: f5b43df2f5c092a36983d15c1433c8351dbd5d5f08e602a2a693aa40905ec5f1
+    small_sha256: c65ab7614bb16509a7c355545343e1e29bc2859b38bc23e3dd9720c088a6dc4a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e49e9272c51cd2b4e015f9f1a95e089043790d2c3d38b5a282659219033bc5b2
+    page_sha256: 5ac20bc182fbe2e6e08a2dba4db148ad5ef91efc3fc287cb55c6d8621883136e
+    small_sha256: f2c14993d97c9de7ab9283257271795719d39bbe51687c4b7ba058c936779fd0
+  - page: 3
+    text: held
+    scan: none
