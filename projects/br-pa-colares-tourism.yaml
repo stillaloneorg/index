@@ -1,7 +1,8 @@
 # Pará’s tourism inventory for Colares records reports of UFO sightings at
 # Humaitá and Machadinho beaches (PDF pp. 49–50). A local legend describes a
 # fireball resembling a flying saucer near Machadinho (PDF p. 69).
-# The file has 76 pages, all shown.
+# Of 76 pages, 20 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 56 cover other business.
 # https://www.setur.pa.gov.br/inventarios-da-oferta-turistica
 # SETUR’s website reserves rights in its footer. The inventory has no known
 # specific republication restriction. The Machadinho photographs on PDF
@@ -18,7 +19,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 76
-holder_units: "1 tourism inventory file, 76 pages, 0 hidden, 76 shown"
+holder_units: "1 tourism inventory file, 76 pages, 20 shown"
 famous_cases: []
 state: draft
 gate:

@@ -2,7 +2,8 @@
 # 2025. The 2025 report discusses how local UFO accounts feature in tourism
 # around Juaica on PDF pages 135–137. Those passages contain no witness
 # transcripts.
-# All 309 pages in the two files are shown in the current selection.
+# Of 309 pages, 21 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 288 cover other business.
 # https://www.tenjoculturayturismo.gov.co/rendicion-de-cuentas/
 # The institute’s terms reserve copyright and recognize public information
 # under Colombian law. They state no express republication ban for the reports.
@@ -18,7 +19,7 @@ language: es
 translation: true
 unit: page
 unit_total: 309
-holder_units: "2 annual accountability reports, 309 pages, all shown"
+holder_units: "2 annual accountability reports, 309 pages, 21 shown"
 famous_cases: []
 state: draft
 gate:

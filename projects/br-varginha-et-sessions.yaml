@@ -1,7 +1,8 @@
 # Varginha City Council minutes, an agenda and session reports from 2022 to
 # 2026 show how the city debated and voted on commemorations of the ET case,
 # Memorial revenue, a land exchange and proposals for access.
-# All 291 pages in 36 files are shown, with no pages hidden.
+# Of 291 pages, 123 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 168 cover other business.
 # Brazil's Law 9,610/1998, article 8(IV), excludes official acts from copyright.
 # https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
 # The council's site asks for attribution and sharing under the same terms.
@@ -18,7 +19,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 291
-holder_units: "36 files of minutes, agenda and session reports, 291 pages, all shown"
+holder_units: "36 files of minutes, agenda and session reports, 291 pages, 123 shown"
 famous_cases: []
 state: draft
 gate:

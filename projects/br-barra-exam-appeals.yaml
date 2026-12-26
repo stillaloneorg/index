@@ -2,7 +2,8 @@
 # council’s 2022 civil service exam. On PDF p. 30, an appeal cites the
 # Discoporto, a UFO landing site, in a question about urban hierarchy.
 # The response addresses regional services.
-# All 47 pages in one file are shown.
+# Of 47 pages, 4 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 43 cover other business.
 # https://www.barradogarcas.mt.leg.br/transparencia/concurso/concurso-2022/materias-relacionadas-ao-concurso-publico-no-001-2022/10-anexo-iii-relacao-de-recursos-contra-o-gabarito-preliminar-do-cp-cmbg-2022.pdf/view
 # Under CC BY-SA 4.0, credit the council and share adaptations alike.
 # https://creativecommons.org/licenses/by-sa/4.0/
@@ -17,7 +18,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 47
-holder_units: "1 appeals annex to Concurso 1/2022, 47 pages"
+holder_units: "1 appeals annex to Concurso 1/2022, 47 pages, 4 shown"
 famous_cases: []
 state: draft
 gate:

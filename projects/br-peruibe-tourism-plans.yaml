@@ -3,7 +3,8 @@
 # and labels the updated plan “Plano Diretor de Turismo – 2022.”
 # See PDF pp. 51, 73 and 102 in the 2018 file and pp. 49, 71 and 115 in the
 # file posted in 2023.
-# The 2 files have 302 pages, all shown.
+# Of 302 pages, 23 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 279 cover other business.
 # https://www.peruibe.sp.gov.br/plano-diretor-de-turismo/
 # https://www.peruibe.sp.gov.br/wp-json/wp/v2/media?search=pdtur
 # The city’s site has no known express reuse restriction for the plans.
@@ -22,7 +23,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 302
-holder_units: "2 tourism plan files, 302 pages, 0 hidden, 302 shown"
+holder_units: "2 tourism plan files, 302 pages, 23 shown"
 famous_cases: []
 state: draft
 gate:
