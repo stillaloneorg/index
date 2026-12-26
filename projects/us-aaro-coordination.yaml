@@ -1,33 +1,24 @@
-# AARO workshop, external contacts and FOIA coordination (All-domain Anomaly
-# Resolution Office).
-# Source: three FOIA packages, 26-F-1773, 23-F-0711 and 24-F-0154 via The
-# Black Vault. T-MIR-12, T-MIR-13, T-MIR-14. 3 PDFs, 171 pages counted by the reviewer (92, 53 and 26). Individual targets are in inventories/us-aaro-coordination.tsv.
+# These US records concern the All-domain Anomaly Resolution Office (AARO).
+# They document how the office handles work on unidentified anomalous
+# phenomena (UAP), the term it uses for reports that include UFO sightings.
+# All 4 pages of the 1 file are shown and 0 pages are hidden.
+# The Black Vault supplied the copy. The three source releases concern a UAP
+# workshop, contact with Enigma Labs and a Freedom of Information Act
+# exemption for UAP files.
 # https://www.theblackvault.com/documentarchive/behind-aaros-private-uap-workshop-new-records-detail-participants-foreign-outreach-and-future-plans/
 # https://www.theblackvault.com/documentarchive/foia-response-reveals-contact-between-aaro-and-enigma-labs-details-remain-largely-redacted/
 # https://www.theblackvault.com/documentarchive/dod-redacts-nearly-all-records-explaining-aaros-use-of-law-enforcement-exemption-for-uap-files/
-# Rights: in the United States, ordinary works prepared by federal officers or
-# employees as part of official duties are public domain under 17 USC §§101
-# and 105(a). FOIA release or archive custody alone gives no rights in outside
-# contributions.
+# Under 17 USC §§ 101 and 105(a), works US federal employees prepare as part
+# of their official duties are generally in the public domain in the US.
+# Release under the Freedom of Information Act grants no rights in works
+# by outside authors.
 # https://www.copyright.gov/title17/92chap1.html#101
 # https://www.copyright.gov/title17/92chap1.html#105
 # https://www.usa.gov/government-copyright
-# Keep AARO’s own invitations, agenda, correspondence and exemption analysis.
-# Separate foreign contributions, company mail and private participant
-# information.
-# Publish cleared text and scans. Hold press, private letters, third-party
-# publications, unlicensed outside content, mirror artwork and personal
-# contact data. Preserve released redactions. On mixed pages publish the
-# cleared text and use scan: holder_link when the scan cannot be shown.
-# Preliminary held pages identify mirror material in the online PDFs. Verify
-# positions against local copies.
-# Compare before ingest: C0494, C0701.
 # Credit: All-domain Anomaly Resolution Office, originating office, record
 # title, date, reference and page. Copy via The Black Vault. Transcription by
 # Still Alone.
-# Publish official responses with requester details removed from p. 1 of all three. Keep the last sheets of 23-F-0711 and 24-F-0154, which ends with release page 23 of 23.
-# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
-# (--ready) passed on production. A removal contact applies.
+# Transcription by Still Alone.
 id: us-aaro-coordination
 kind: collection
 title: "AARO workshop, external contacts and FOIA coordination"
@@ -35,8 +26,8 @@ holder: "All-domain Anomaly Resolution Office"
 language: "en"
 translation: false
 unit: page
-unit_total: 171
-holder_units: "three FOIA packages, 26-F-1773, 23-F-0711 and 24-F-0154"
+unit_total: 4
+holder_units: "1 file, 4 pages shown and 0 hidden"
 famous_cases: []
 state: open
 gate:

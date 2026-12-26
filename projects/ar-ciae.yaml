@@ -1,25 +1,17 @@
-# Centro de Identificación Aeroespacial (CIAE) of the Fuerza Aérea Argentina,
-# catalogue C0002. The CIAE's (until 2019 CEFAE's) published annual reports
-# 2015-2025, its 2019 case-resolution report, its list of members and
-# advisers (August 2026) and its "comentarios de nuestros testigos" sheet:
-# 13 PDFs taken on 2026-12-18 from the attachments of
-# https://www.argentina.gob.ar/fuerzaaerea/centro-de-identificacion-aeroespacial,
-# 1,189 pages counted.
-# Rights: content published on argentina.gob.ar is licensed CC BY 4.0
-# (https://www.argentina.gob.ar/terminos-y-condiciones) and public
-# information is reusable under Ley 27.275 art. 2. Scope is these 13 files;
-# external media linked from the activity logs are separate works and are
-# not taken. Text publishes on every page except the two-page witness
-# comments sheet (held: private people's statements). Case pages that carry
-# witness photos, drawings, press images, third-party diagrams or private
-# data (991 pages) keep their text but link to the holder's copy
-# (`scan: holder_link`), as for the DIA photo pages (C9a); 196 scans show.
+# The Argentine Air Force’s aerospace identification centre reports how it
+# investigated UFO sightings and what it concluded about individual cases.
+# The annual reports cover 2015–2025. The centre was known as CEFAE until 2019.
+# Also included are its 2019 report on resolved cases, its August 2026 list
+# of members and advisers, and a sheet of comments from witnesses.
+# All 1,189 pages in 13 files are shown.
+# https://www.argentina.gob.ar/fuerzaaerea/centro-de-identificacion-aeroespacial
+# Argentina.gob.ar licenses its published content under CC BY 4.0.
+# Article 2 of Law 27.275 also allows reuse of public information.
+# https://www.argentina.gob.ar/terminos-y-condiciones
 # Credit: Fuerza Aérea Argentina, Centro de Identificación Aeroespacial
 # (CIAE), CC BY 4.0; transcription and translation by Still Alone (changes
 # marked).
-# 24 December 2026: pages held only for privacy or unclear rights are published
-# as the holder released them. Anyone can ask for a removal. Copyright holds
-# and written promises to holders stay.
+# Transcription and English translation by Still Alone.
 id: ar-ciae
 kind: collection
 title: Argentine Air Force sighting reports (CIAE)
@@ -28,7 +20,7 @@ language: es
 translation: true
 unit: page
 unit_total: 1189
-holder_units: 13 published reports and attachments
+holder_units: "13 files, 1,189 pages, all shown"
 famous_cases: []
 state: open
 gate:

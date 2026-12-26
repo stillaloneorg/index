@@ -1,26 +1,19 @@
-# Deutscher Bundestag. Catalogue C0164 pairs the 2026 inquiry 21/8323
-# with government reply 21/8662. C0166 covers the 2008 and 2009 written
-# questions in 16/9554 and 16/13570. Four PDFs taken on 2026-12-18
-# from https://dserver.bundestag.de/ (individual links in the inventory).
-# Added the federal information commissioner's reports for 2010–11
-# (17/9100) and 2012–13 (18/1200) on 2026-12-19. Six PDFs, 366 pages.
-# Rights: official printed papers under UrhG §5(2). Preserve the originals
-# and cite their sources under §§62–63. No third-party rights assumed.
+# German MPs asked about UFOs in 2008, 2009 and 2026. The Bundestag papers
+# include the 2026 inquiry (21/8323) and the government’s reply (21/8662).
+# The federal information commissioner’s reports for 2010–11 and 2012–13
+# describe the dispute over public access to a UFO research briefing.
+# Of 366 pages in 6 files, we show 8 and hide 358 outside the UFO selection.
+# https://dserver.bundestag.de/
+# German copyright law §5(2) allows reuse of these official papers.
+# Sections 62–63 require respect for the original text and source credit.
+# No permission to reuse third-party material is assumed.
 # https://www.gesetze-im-internet.de/urhg/__5.html
 # https://www.bundestag.de/services/impressum
-# Show both C0164 papers in full. For C0166 show only 16/9554 PDF p. 14
-# (question 16) and 16/13570 PDF pp. 24–25 (questions 28–30).
-# Show 17/9100 pp. 2 (contents), 44 (§5.1.1), 77 (commissioner’s account
-# of the Berlin ruling) and 113 (UFO subject index). Show 18/1200 pp. 44
-# and 56–57, including the opening of §5.1.1 with the UN resolution and
-# research request continued on p. 57. Page 58 concerns other litigation.
-# Hold all pages outside the selections above. Transcribe only the exchanges,
-# relevant locators and passages about access to the UFO briefing and litigation.
-# Credit the federal data protection and information freedom commissioner
-# (BfDI) for the two reports.
 # Credit: Deutscher Bundestag, Hartfrid Wolff, Peter Hettlich, Lars Haise
-# and co-signatories, and the Bundesregierung. Cite each Drucksache and
-# distinguish Still Alone’s transcription and translation.
+# and co-signatories, and the Bundesregierung.
+# Credit: Federal Commissioner for Data Protection and Freedom of Information
+# (BfDI) for reports 17/9100 and 18/1200.
+# Transcription and English translation by Still Alone.
 id: de-bundestag
 kind: collection
 title: Bundestag UFO questions and access to the research briefing
@@ -29,7 +22,7 @@ language: de
 translation: true
 unit: page
 unit_total: 366
-holder_units: 6 Bundestag printed papers
+holder_units: "6 files, 366 pages, 8 shown, 358 hidden"
 famous_cases: []
 state: open
 gate:

@@ -1,35 +1,18 @@
-# NARA UAP bulk-download items not held elsewhere. 29 PDF files, about 2,150
-# counted pages (two PDFs await a page count), downloaded 20/12/2026 (Fred C42a).
-# Source: National Archives and Records Administration (NARA), Records Related to
-# Unidentified Anomalous Phenomena, bulk downloads updated 2 December 2026:
+# The Navy’s 1949 incident summaries and Air Force files on flying discs
+# show how the services recorded UFO reports and circulated information.
+# The files also cover Army reports on flying saucers and Scandinavian ghost
+# rockets, CIA records, NASA correspondence, State Department dispatches from
+# Rio de Janeiro and FBI records from Newark, Seattle and Chicago.
+# All 2,164 pages in 27 files are shown, with no pages hidden.
 # https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
-# Individual record URLs and ZIP members are in inventories/us-nara-uap-items.tsv.
-# Contents: Navy incident summaries of unidentified flying objects (RG 38,
-# exhibits 528 and 530, 1949, ~990 pages); Air Force decimal files 000.9 Flying
-# Discs 1947-48 and INT 2-2-7 Unidentified Flying Objects 1955 (RG 341); Sandia
-# Base folder 333 (RG 374); Army G-3 case 21, flying saucers, and Intelligence
-# Review 47, Ghost Rockets over Scandinavia, 1947 (RG 319); CIA 475 Flying
-# Objects (RG 263); NASA 1320-4 UFO correspondence (RG 255); State Department
-# Rio de Janeiro despatches (RG 59); FBI field-office files from Newark, Seattle
-# and Chicago and 117-HQ-0 serial 109 (RG 65); Air Force regulation 80-17
-# supplements, REL 2-4-1 UFOs 1965 and community relations 1970.
-# Left out: 28 files that are byte-identical or same-name, same-page copies of
-# us-pursue lists (FBI 62-HQ-83894 sections and serials, among others).
-# Rights: Released works prepared by US federal officers or employees in their
-# official duties are generally in the US public domain under 17 USC §§101 and
-# 105(a). NARA: "Links to items in the National Archives Catalog are
-# downloadable and can be republished with attribution to NARA." Check
-# authorship of each enclosure.
+# US federal employees’ official work is generally in the US public domain.
+# Check the authorship of each enclosure before reuse.
 # https://www.law.cornell.edu/uscode/text/17/105
-# Publish official text and scans. Retain redactions. Hold private letters,
-# press clippings, third-party publications and personal contact data; letters
-# from the public as the government released them follow R5a. On mixed pages
-# omit those portions and use scan: holder_link where the scan cannot be shown.
+# NARA: "Links to items in the National Archives Catalog are
+# downloadable and can be republished with attribution to NARA."
 # Credit: National Archives and Records Administration, record group,
-# originating office, record title, NAID, date and page. Transcription by Still
-# Alone.
-# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
-# (--ready) passed on production. A removal contact applies.
+# originating office, record title, NAID, date and page.
+# Transcription by Still Alone.
 id: us-nara-uap-items
 kind: collection
 title: "National Archives UAP items: Navy incident summaries, Air Force, Army, CIA, State and FBI files"
@@ -38,7 +21,7 @@ language: "en"
 translation: false
 unit: page
 unit_total: 2164
-holder_units: "29 PDF files from NARA's UAP bulk downloads"
+holder_units: "27 files, 2,164 pages, 2,164 shown, 0 hidden"
 famous_cases: []
 state: open
 gate:

@@ -1,38 +1,23 @@
-# Expedientes OVNI (catalogue C0189), the Spanish Air Force's UFO case files,
-# published by the Ministerio de Defensa in the Biblioteca Virtual de Defensa
-# (BVD, https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/micrositios/inicio.do).
-# Our inventory counts 2,033 pages in 82 PDFs. The 80 Internet Archive PDFs
-# (https://archive.org/details/SpanishUFOFiles, 1,790 pages) comprise
-# 78 expedientes, the listado de expedientes and the normativa. We obtained
-# the two missing expedientes through the Wayback Machine on 2026-12-12.
-# Valencia, Motril y Madrid, volume I (150 pages), came from the raw capture
-# of the BVD download (registro 38287, path 102238, capture 20241123165210).
-# The mirror has volume II only (registro 38290, 12 pages).
-# Gallarta (Vizcaya, 93 pages) came from Euskal Memoria Digitala (capture
-# 20240701100945), which cites BVD registro 38268. Whether the bytes match
-# the BVD original is [unverified]. The 80 expedientes and the listado
-# account for all 81 BVD records in the Hispana extract. Coverage of the
-# full BVD catalogue is [unverified].
-# The mirror filenames take their dates from the expediente numbers, so
-# four differ from the catalogue. The covers, read on 2026-12-12, confirm
-# each match and the catalogue: Villa Cisneros 680314, 13 March 1968;
-# Madrid/Barcelona 680515, 13 May 1968; flight Barcelona-Zaragoza 791216,
-# 16 December 1979 (filename 1979-12-12); Alicante 810625, date
-# "Desconocida".
-# Rights (Fred, 2026-12-12, 699a): "publish everything, download what's
-# missing from mirrors as long as they are correct". All 11 BVD records
-# captured in 2026 state CC BY 4.0, as did registro 38332 on 2025-12-05.
-# Earlier captures (2021-2025), Hispana and the Internet Archive item carry
-# the Public Domain Mark. Mark changes and give the licence link
-# (https://creativecommons.org/licenses/by/4.0/) and credit below.
-# Fuente: Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa
-# Do not use the BVD name or logo to promote the project.
-# Witness names are already blanked in the release. Third-party inserts
-# (witness letters, press clippings and photographs) are published as
-# released, as for us-bluebook and us-fbi-vault. Nothing is held.
-# normativa_ovni_(08-11-1996).pdf (51 pages) has no BVD record in the map.
-# The match to registro 40220 and its licence are [unverified]. Publish
-# the text and link to the Internet Archive copy under 699a.
+# Spain’s Air Force UFO files include case reports, a case list and rules
+# for handling UFO reports. The Ministry of Defence published the files.
+# All 2,033 pages in 82 files are shown, with none hidden.
+# Most copies come from the Internet Archive. Volume I of Valencia, Motril
+# y Madrid comes from a Wayback Machine capture of the ministry’s download.
+# The Gallarta copy comes from Euskal Memoria Digitala via the Wayback
+# Machine. We could not verify that it matches the ministry’s original.
+# We could not confirm coverage of the full ministry catalogue or verify
+# the catalogue entry and licence for the rules in the Internet Archive copy.
+# https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/micrositios/inicio.do
+# https://archive.org/details/SpanishUFOFiles
+# All 11 library records checked in 2026 cite CC BY 4.0. Earlier captures
+# and the Internet Archive item carry the Public Domain Mark. Give credit,
+# link to the licence and mark changes. Do not use the BVD name or logo
+# to promote the project.
+# https://creativecommons.org/licenses/by/4.0/
+# Credit:
+# Fuente: Biblioteca Central del Ejército del Aire y del Espacio /
+# Biblioteca Virtual de Defensa
+# Transcription and English translation by Still Alone.
 id: es-defensa
 kind: collection
 title: Expedientes OVNI (Ministerio de Defensa, Spain)
@@ -41,7 +26,7 @@ language: es
 translation: true
 unit: page
 unit_total: 2033
-holder_units: 80 case volumes, the listado de expedientes and the normativa
+holder_units: "82 files, 2,033 pages shown, none hidden"
 famous_cases: []
 state: open
 gate:

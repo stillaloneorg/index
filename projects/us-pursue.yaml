@@ -1,37 +1,24 @@
-# Presidential Unsealing and Reporting System for UAP Encounters (PURSUE),
-# releases 01-09 (catalogue C0511, https://www.war.gov/UFO/). The US
-# Department of War released the tranches from May to December 2026. The
-# PDF inventory counts 338 files and 13,248 pages for releases 01-08, and
-# release 09 (11 December 2026) adds 78 files and 1,496 pages. Standalone
-# images and audiovisual files get no page list.
-# Rights (fact sheet settled 2026-11-29): records made by federal staff in
-# their official duties are works of the US Government, with no copyright
-# under 17 U.S.C. 105. The holder permits copying unless otherwise specified.
-# Publish the cleared text as released, with the holder's redactions and a
-# removal contact. Credit: US Department of War, PURSUE, war.gov/UFO.
-# Holder links at launch (P225, decision 207, answering decision 205):
-# agents fetch each PDF from the Internet Archive's per-file copy (item
-# pursue-uap-documents-2026). Still Alone stores no PDFs or scan images at
-# launch. Signed-out holder check (2026-12-13): all 338 holder links answer
-# a PDF with no sign-in (333 at once, 5 after a redirect or a retry).
-# Held (fact sheet item 140): the whole Release 01 COMETA report, privately
-# authored, reserves reproduction, translation and adaptation rights on PDF
-# p. 9 and shows private contact details on p. 2. FBI-UAP-PR003 (DVIDS
-# 1010267) was filmed by a private citizen and gets no page list.
-# Release 07 DOW-UAP-D180, the 298-page personnel file of a named airman,
-# is held in full for personal data. The two PDFs use `text: held` throughout.
-# Source: the 338 PDFs were downloaded per file from the Internet Archive
-# item on 2026-12-11; page counts were measured from them with pdfinfo and
-# agree with the item's per-file page derivatives, and the download's
-# manifest records each file's SHA-256. unit_total counts all 14,744 pages,
-# the 392 held pages included. Matching Release 01 mirror copies to the
-# holder's loose PDFs file by file remains [unverified], as does other
-# third-party material.
-# 24 December 2026: pages held only for privacy or unclear rights are published
-# as the holder released them. Anyone can ask for a removal. Copyright holds
-# and written promises to holders stay.
-# 26 December 2026: 62 PDFs (5,172 pages) are the same records as files already
-# in three collections of the site, so they are read there and not here. Their
+# The US Department of War released these records of unidentified anomalous
+# phenomena (UAP) from May to December 2026 through the Presidential
+# Unsealing and Reporting System for UAP Encounters (PURSUE).
+# They include incident summaries, intelligence studies and astronaut
+# debriefings that show how agencies recorded and assessed UFO reports.
+# Of 14,744 pages in 416 files, 9,478 are shown and 5,266 are hidden here
+# because they appear elsewhere on Still Alone or belong to the copyrighted
+# COMETA report, which reserves reproduction, translation and adaptation
+# rights on p. 9.
+# The other collections cover the Defense Intelligence Agency's reference
+# papers and the National Archives' UAP and NASA records.
+# The Internet Archive supplied copies for releases 01–08 through its item
+# pursue-uap-documents-2026. We have yet to verify each Release 01 copy
+# against the Department's own PDF.
+# https://www.war.gov/UFO/
+# The Department permits copying unless otherwise specified. Official works
+# by US federal employees are in the public domain in the US.
+# Credit: US Department of War, PURSUE, war.gov/UFO.
+# Transcription by Still Alone.
+# 62 of the hidden PDFs (5,172 pages) are the same records as files in three
+# other collections of the site, so they are read there and not here. Their
 # lists use `text: held`. Where each one is:
 # in us-dia-aawsap, Release 06 DOW-UAP-D117 to D153 except D141, the Defense
 # Intelligence Agency's 36 reference papers:
@@ -106,7 +93,7 @@ language: en
 translation: false
 unit: page
 unit_total: 14744
-holder_units: 416 PDFs in 9 releases
+holder_units: "416 files, 14,744 pages, 9,478 shown, 5,266 hidden"
 famous_cases: []
 state: open
 gate:

@@ -1,36 +1,23 @@
-# UFO files (National Archives of Australia), catalogue C0019: 80 digitised
-# Commonwealth files (RAAF, Department of Air, Department of Defence,
-# Department of Transport and others; series such as A703 580/1/1, A9755,
-# B5758 and E1327), 10,781 pages counted. Taken on 2026-12-18 from The Black
-# Vault's mirror of NAA RecordSearch scans
-# (https://www.theblackvault.com/documentarchive/australian-ufo-documents/);
-# each file name keeps its NAA series, control symbol and item barcode.
-# RecordSearch answers automated requests with a bot check.
-# On 25 December 2026 the lists hold 100 files, 12,524 pages: 20 files more than on
-# 18 December. Each list names the page its file came from.
-# Rights (Fred, 2026-12-19, C8a): Commonwealth works made before 1 January
-# 1976 are out of copyright (Copyright Act 1968 as amended in 2019; NAA:
-# https://www.naa.gov.au/help-your-research/using-collection/copyright).
-# A page is published only when a page review has established both that a
-# Commonwealth body made it and that it was made before 1976 (its own date,
-# letterhead or signature block, not an event it mentions). Every other page
-# is listed `scan: holder_link`, `text: held` until that review or NAA's
-# answer to request au-2026-001. The years shown in each scan's text only
-# order the review: by them about 6,100 pages look pre-1976 and 4,700 later
-# or undated [estimated]. Letters, and the enclosures sent with them, from
-# private people (not Commonwealth works) are published as released when
-# they are dated 1975 or earlier and filed in the RAAF's files, as letters from
-# the public are for the US collections (decisions 82 and 141; Fred,
-# 2026-12-19, C15a: "letters and enclosures from private people in the RAAF
-# files, before 1976"), with a removal contact; later ones, and those in
-# other departments' files, are held until Fred widens the rule.
+# These Australian government files show how the Royal Australian Air Force
+# and the departments of Air, Defence and Transport handled UFO reports.
+# They include letters from the public and material sent with those letters.
+# Of 12,524 pages in 100 files, 11,117 are shown and 1,407 are hidden
+# pending upload.
+# The first 80 files came from The Black Vault’s mirror of the National
+# Archives’ RecordSearch scans.
+# https://www.theblackvault.com/documentarchive/australian-ufo-documents/
+# Other sources include UFO Scans, the Internet Archive, RecordSearch and
+# the Australian Transport Safety Bureau.
+# https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=12055850
+# https://www.atsb.gov.au/sites/default/files/media/5226347/197802563.pdf
+# Commonwealth works made before 1 January 1976 are out of copyright under
+# Australia’s Copyright Act 1968, as amended in 2019.
+# https://www.naa.gov.au/help-your-research/using-collection/copyright
 # Credit: National Archives of Australia, with each file's series, control
 # symbol and barcode.
-# On 20 December 2026 Fred decided to publish the whole collection as the National
-# Archives released it (R6). The 1,407 pages held before that, and the files not yet
-# loaded, follow as they are loaded.
-# Opened to readers 23 Dec 2026 (Fred, P15a), after the loader's opening check
-# (--ready) passed on production. A removal contact applies.
+# Credit: The Black Vault, UFO Scans and the Internet Archive for their
+# respective copies.
+# Transcription by Still Alone.
 id: au-naa-ufo
 kind: collection
 title: UFO files (National Archives of Australia)
@@ -39,7 +26,7 @@ language: en
 translation: false
 unit: page
 unit_total: 12524
-holder_units: 100 digitised files in RecordSearch
+holder_units: "100 files, 12,524 pages, 11,117 shown and 1,407 hidden"
 famous_cases: []
 state: open
 gate:

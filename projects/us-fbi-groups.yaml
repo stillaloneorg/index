@@ -1,24 +1,22 @@
-# FBI Vault subject files on the civilian New Project Blue Book (C0526),
-# authentication of Majestic 12 papers (C0527) and the National Investigations
-# Committee on Aerial Phenomena, NICAP (C0528, three parts). Five PDFs
-# taken on 2026-12-18 from the FBI Vault, 118 pages counted.
+# These FBI files cover two civilian UFO groups, New Project Blue Book
+# and the National Investigations Committee on Aerial Phenomena (NICAP).
+# They also show how the FBI assessed the disputed Majestic 12 papers.
+# The FBI marked the briefing papers on pages 4–7 and 15–23 “BOGUS”.
+# Of 118 pages in 5 files, 110 are shown and 8 are hidden for copyright.
+# Copyright holds cover the briefing papers and NICAP part 1 press clippings.
+# On pages 7–8 of NICAP part 2, the questionnaire fields and FBI marks
+# are shown, with NICAP’s introduction and terms omitted for copyright.
 # https://vault.fbi.gov/unexplained-phenomenon/search
 # https://vault.fbi.gov/Majestic%2012
-# Rights: federal duties cover FBI casework, findings and annotations under
-# 17 U.S.C. §§ 101 and 105. Fred's decisions 82/141 and 706a allow ordinary
-# incoming letters as released. Senders retain their rights.
+# FBI work done on official duty is in the public domain in the US.
+# Correspondents retain their rights in their own work.
 # https://www.law.cornell.edu/uscode/text/17/101
 # https://www.law.cornell.edu/uscode/text/17/105
-# Hold both sets of disputed briefing papers in C0527 and the newspaper
-# clippings in NICAP part 1. Keep separate FBI covers and findings.
-# C0528 part 2 pp. 7–8 are an enclosed NICAP questionnaire. Fred’s letter rule covers the transmittal. Publish the functional fields and FBI marks, excluding NICAP’s introductory, confidentiality and publication terms. Link the scans. https://www.copyright.gov/circs/circ33.pdf pp. 3–4.
-# Preserve FBI redactions. Remove private street and telephone details before publishing scans or text, including part 1 pp. 4 and 24, part 2 pp. 3–4 and part 3 pp. 19–20 and 22–26. Keep the letters. Omit witness names from descriptions.
-# In C0527 retain the FBI’s BOGUS annotations as separate metadata for pp. 4–7 and 15–23. Keep the underlying briefing reproductions held.
+# Blank form fields are outside copyright protection. See pages 3–4.
+# https://www.copyright.gov/circs/circ33.pdf
 # Credit: Federal Bureau of Investigation, FBI Vault, and correspondents
-# as credited in the releases. Preserve redactions and mark transcriptions.
-# 24 December 2026: pages held only for privacy or unclear rights are published
-# as the holder released them. Anyone can ask for a removal. Copyright holds
-# and written promises to holders stay.
+# as credited in the releases.
+# Transcription by Still Alone.
 id: us-fbi-groups
 kind: collection
 title: FBI files on Majestic 12, NICAP and New Project Blue Book
@@ -27,7 +25,7 @@ language: en
 translation: false
 unit: page
 unit_total: 118
-holder_units: Three subject files in five FBI Vault PDFs
+holder_units: "5 FBI Vault files, 118 pages"
 famous_cases: []
 state: open
 gate:

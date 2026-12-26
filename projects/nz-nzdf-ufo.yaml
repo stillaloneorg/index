@@ -1,26 +1,18 @@
-# New Zealand Defence Force files on unidentified flying objects, 1952 to 2009:
-# sighting reports, letters, investigations and the 1978 Kaikōura interviews.
-# The Defence Force declassified copies in December 2010 and released them to
-# the public under the Official Information Act, with the personal details of
-# members of the public removed. Its cover sheets say so in each volume.
-# Nine PDFs, 2,101 pages, holding twelve of the released volumes: AIR 39/3/3 vols. 1 to 4, AIR 39/3/3A vol. 1,
-# AIR 244/10/1 vol. 1, AIR 1080/6/897 vol. 1 and AIR 1630/2 vols. 1 and 2.
-# Three PDFs hold two parts each. The National Library of New Zealand lists fifteen
-# pieces (record 22979464). Three are not here: AIR 1630/2 vol. 3 and
-# NZDF 1461/4/2 vols. 1 and 2.
-# Source: the Internet Archive item NewZealandUFO, a third party's upload of the
-# released copies. https://archive.org/details/NewZealandUFO
-#
-# Rights: Crown copyright applies (Copyright Act 1994, section 26).
+# New Zealand Defence Force files from 1952 to 2009 contain UFO sighting
+# reports, letters, investigations and interviews about the 1978 Kaikōura lights.
+# The Defence Force declassified these copies in December 2010 and released
+# them under the Official Information Act after removing personal details.
+# We show all 2,101 pages in 9 files and hide none.
+# The National Library of New Zealand lists material missing from this copy
+# in record 22979464, including AIR 1630/2 vol. 3 and NZDF 1461/4/2 vols. 1 and 2.
+# A third party uploaded the released copies to the Internet Archive.
+# https://archive.org/details/NewZealandUFO
+# Crown copyright applies under section 26 of the Copyright Act 1994.
 # https://www.iponz.govt.nz/get-ip/copyright/crown-copyright/
-# The Defence Force was asked for permission on 18 December 2026 and has not
-# answered yet. Fred decided on 23 December 2026 to publish the files as
-# released, with credit and removal on request.
+# The Defence Force has yet to answer our request for permission to reuse
+# the files. We show them as released, with credit and removal on request.
 # Credit: New Zealand Defence Force, file number, volume and PDF page.
-# Inventory totals — 9 files, 2,101 pages, 0 held, 2,101 publish.
-# Approved 23 December 2026, after all nine page lists loaded to production.
-# Opened to readers 24 December 2026 (Fred, P52 and P58), after the loader's
-# opening check (--ready) passed on production. A removal contact applies.
+# Transcription by Still Alone.
 id: nz-nzdf-ufo
 kind: collection
 title: New Zealand Defence Force UFO files (1952–2009)
@@ -29,7 +21,7 @@ language: en
 translation: false
 unit: page
 unit_total: 2101
-holder_units: Twelve of the fifteen volumes released in 2010, in nine PDFs
+holder_units: "9 files, 2,101 pages, all shown and none hidden"
 famous_cases:
   - Kaikōura lights
 state: open

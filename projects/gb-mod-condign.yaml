@@ -1,23 +1,17 @@
-# Project Condign: Defence Intelligence (DI55) report "Unidentified Aerial
-# Phenomena in the UK Air Defence Region", December 2000, Executive Summary
-# and Volumes 1–3. Released by the Ministry of Defence under the Freedom of
-# Information Act on 15 May 2006 and published on the MoD website.
-# Source: the MoD's 2006 PDFs, 11 files, mirrored at
-# https://archive.org/details/condign-vol-2-1-258 (the MoD pages survive only
-# in the UK Government Web Archive, which refuses automated fetches).
-# Each inventory row names its archive.org file; SHA-256 of each copy kept
-# with the download on Barney (downloads/condign-ia/SHA256SUMS).
-# Rights: Crown copyright; MoD FOI release published by the department.
-# Fred decided on 21/12/2026 (P2a) to load it as a draft project; the
-# MoD's Crown copyright records are published under the Open Government
-# Licence, with credit:
+# Project Condign was a British Defence Intelligence study of UFOs.
+# Its December 2000 report, Unidentified Aerial Phenomena in the UK Air
+# Defence Region, includes an executive summary and three volumes.
+# The Ministry of Defence published the report on 15 May 2006 in response
+# to a Freedom of Information request.
+# All 442 pages in 11 files are shown with the original redactions intact.
+# The Internet Archive supplied copies of the Ministry’s published PDFs.
+# https://archive.org/details/condign-vol-2-1-258
+# The Ministry’s Crown copyright records are available for reuse under the
+# Open Government Licence v3.0.
 # https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 # https://www.gov.uk/government/publications/ministry-of-defence-copyright-and-merchandising-information-and-documents/ministry-of-defence-copyright-licensing-information
-# Preserve the release's redactions. Credit: Ministry of Defence © Crown
-# Copyright 2000; released under FOI 2006. Transcription by Still Alone.
-# Inventory: 11 files, 442 pages.
-# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
-# (--ready) passed on production. A removal contact applies.
+# Credit: Ministry of Defence © Crown Copyright 2000; released under FOI 2006.
+# Transcription by Still Alone.
 id: gb-mod-condign
 kind: collection
 title: Project Condign UAP report (Defence Intelligence, 2000)
@@ -26,7 +20,7 @@ language: en
 translation: false
 unit: page
 unit_total: 442
-holder_units: Executive Summary and Volumes 1–3 as released in 11 PDFs, 2006
+holder_units: "11 files, 442 pages, all shown"
 famous_cases: []
 state: open
 gate:

@@ -1,32 +1,25 @@
-# U.S. Congress through GPO (C0663, C0664, C0665), Congressional Research
-# Service via University of North Texas Libraries (C0690) and GAO (C0698).
-# 18 PDFs, 2,652 pages on 25 December 2026: the first nine (876 pages) and nine
-# more, with six printed hearings, a hearing exhibit and two Air Force volumes on
-# Roswell (1,776 pages). In C0663 crop to SA 797 (S2953–S2959, stop before SA 798), SA 2610 (S4943–S4950, PDF pp. 415–422) and SA 6344 (S3466–S3473, stop before SA 6345). Exclude the other 616 pages of the 2024 section.
+# Congressional hearings, bills and Senate amendments trace the debate
+# over what the US government should disclose about UFOs. The collection
+# includes Congressional Research Service studies, Air Force volumes on
+# Roswell and the General Accounting Office's search for records of 1947.
+# Of 2,652 pages in 18 PDFs, 1,806 are shown and 846 are hidden here for
+# unrelated subjects, copyright or duplication in the House hearings.
+# The printed hearings include the statements and articles Congress printed.
+# The Senate excerpts cover SA 797 (S2953–S2959), SA 2610 (S4943–S4950,
+# PDF pp. 415–422) and SA 6344 (S3466–S3473), up to the next amendment.
+# In study 76-52SP, copyright holds cover the sketches and captions on
+# pp. 9–12, the chart on p. 28 and the Low memo on pp. 126–127.
+# The CRS reprint conveys no permission to reuse third-party material.
 # https://www.govinfo.gov/app/details/CREC-2024-07-11
 # https://digital.library.unt.edu/ark:/67531/metadc992803/
 # https://digital.library.unt.edu/ark:/67531/metadc993849/
 # https://www.gao.gov/assets/nsiad-95-187.pdf
-# Rights: 17 U.S.C. §§ 101 and 105 cover federal legislative papers,
-# CRS analysis and GAO's search for records of the 1947 Roswell crash.
+# US government works are in the public domain in the US under 17 USC 105.
 # https://www.law.cornell.edu/uscode/text/17/101
 # https://www.law.cornell.edu/uscode/text/17/105
-# C0690 76-52SP pp. 9–12 reproduce NICAP sketches and captions, p. 28 a third-party chart and pp. 126–127 the Low memo. Hold these inserts. On linked pages transcribe only Smith’s prose, headings and citations. Omit external book and article extracts, private hearing testimony and third-party graphics. No permission passes through the CRS reprint.
-# The printed hearings of 1966, 1968 and 2023 to 2024 are shown complete, statements and
-# reprinted articles included, as Congress published them (Fred, 23 December 2026). So are
-# the contractor reports in the Air Force's Roswell volumes. A removal contact applies.
-# Remove identifiable medical details from 76-35SP p. 28 and 76-52SP p. 110 and identifying child and health details from p. 114 in all renditions. Omit private witness names from descriptions.
-# Cross-reference NAID 147873187 to NSIAD-95-187. Keep only SA 2610 between its heading on PDF p. 415 and SA 2611 on p. 422, including in scans.
 # Credit: U.S. Congress and GPO, Marcia S. Smith (CRS, Library of Congress),
 # UNT Libraries (digitization) and U.S. General Accounting Office (1995).
-# Still Alone transcriptions are marked separately.
-# 24 December 2026: pages held only for privacy or unclear rights are published
-# as the holder released them. Anyone can ask for a removal. Copyright holds
-# and written promises to holders stay.
-# 26 December 2026: four files (217 pages) are the same files as in
-# us-house-uap-hearings, so they are read there and not here. Their lists use
-# `text: held`: CHRG-118hhrg53022, CHRG-89hhrg50066O, CHRG-119hhrg61718 and
-# HHRG-118-GO06-20241113-SD004.
+# Transcription by Still Alone.
 id: us-congress
 kind: collection
 title: Congress investigates Roswell and debates disclosure
@@ -35,7 +28,7 @@ language: en
 translation: false
 unit: page
 unit_total: 2652
-holder_units: 18 PDFs - three Senate amendments, two bills, one committee report, two CRS studies, one GAO report, six printed hearings, one hearing exhibit and two Air Force volumes on Roswell
+holder_units: "18 PDFs, 2,652 pages, 1,806 shown, 846 hidden"
 famous_cases: []
 state: open
 gate:

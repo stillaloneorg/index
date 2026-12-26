@@ -1,21 +1,15 @@
-# Japan Airlines Flight 1628 information releases (FAA Alaskan Region),
-# catalogue C0619: NARA series 733667, the FAA Alaskan Region's public
-# releases on the sighting of 17 November 1986 near Fort Yukon, Alaska, held
-# at the National Archives at Seattle. 40 PDFs from NARA's UAP bulk download
-# (https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download),
-# fetched on 2026-12-18 under Fred's slow-access ruling for the catalogue
-# (R1b), 1,577 pages counted; the series ZIP's 1,531 JPEGs are page images of
-# the same PDFs. The cassette audio is not digitised and gets no list.
-# Rights (decision 82; Fred, 2026-12-19, C4a: own project): records made by
-# FAA staff in their official duties are works of the US Government, with no
-# copyright under 17 U.S.C. 105. Published as released. Letters from the
-# public are published as released under decisions 82 and 141. Held
-# (`scan: holder_link`, `text: held`): newspaper and magazine clippings and
-# airline publications with their own copyright, set page by page in the
-# lists. Credit: National Archives at Seattle, FAA Alaskan Region, NAID 733667.
-# 24 December 2026: pages held only for privacy or unclear rights are published
-# as the holder released them. Anyone can ask for a removal. Copyright holds
-# and written promises to holders stay.
+# The Federal Aviation Administration’s Alaskan Region released these
+# records about the UFO sighting reported by Japan Airlines Flight 1628
+# near Fort Yukon, Alaska, on 17 November 1986.
+# The National Archives at Seattle holds the records. The cassette audio
+# has yet to be digitised.
+# Of 1,577 pages in 40 files, 1,434 are shown and 143 are hidden because
+# of copyright in newspaper and magazine clippings and airline publications.
+# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# Records made by FAA staff in their official duties are in the public
+# domain in the US under 17 U.S.C. 105.
+# Credit: National Archives at Seattle, FAA Alaskan Region, NAID 733667.
+# Transcription by Still Alone.
 id: us-faa-jal1628
 kind: collection
 title: Japan Airlines Flight 1628 releases (FAA Alaskan Region, US National Archives)
@@ -24,7 +18,7 @@ language: en
 translation: false
 unit: page
 unit_total: 1577
-holder_units: 40 PDF releases in NARA series 733667
+holder_units: "40 PDF files, 1,577 pages in National Archives series 733667"
 famous_cases:
   - Japan Airlines Flight 1628
 state: open
