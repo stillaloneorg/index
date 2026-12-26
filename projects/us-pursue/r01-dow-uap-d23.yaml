@@ -1,16 +1,43 @@
 file: r01-dow-uap-d23
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D23-Mission-Report-United-Arab-Emirates-October-2023.pdf
-file_sha256: null
+file_sha256: ea1cd5296143f378db533066b524c32c1ecfbfd43d74ec6be7d832c20fa271bb
 page_count: 9
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 8478cccd6114731607a0eff5b399cdfd27221d651a1957cef1c838353bdae5cc
+    page_sha256: 09fb39fbdc02bcc50dedc5380791237f551763561200eb66c994c6c892cfba49
+    small_sha256: a26ab94925df380451ed4d4b8d55d80443acfb39acb8cfc3cb21af29f76184cf
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: adbd4a6e6fa460cc807ea6df12b89f484b77a467907c7ae1164a9c695f3e6566
+    page_sha256: 7b260d984d6041351d7076450945e4c9b8d18e8192e6d0871ac2f371d12cfedb
+    small_sha256: 18d8606355e99bd96630678444e3c97e128c6359948ef92056603b305a162b9a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: c80c9b9335e1eade1b01b321339be739c165ae62a64190befc1cbbdd92e02359
+    page_sha256: a29471f8237a6cd326d85998b64f62913cbc8071f2ff4f91101ce93f9696d235
+    small_sha256: 78a73635543a651c33621e793ffba8e7851af7c1c73534c9067e7bbafe55b9fe
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 7ad2c971851eea424f01ab5b92298e73786e56e2838fad0880e978bbd354902f
+    page_sha256: a58aaf73376f4b3db94521fd2e674ede3f7f8438aede3f62482f1473425f5b03
+    small_sha256: e63f5c739d0f3e17f361a5375f09546fad0b728c43572ee761bb50a8ad22cef0
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 6c3ba214b7a0e3c55f6ebaadeea901f1c8063e44c2c45218bcc9d40da6be1c10
+    page_sha256: c2eed6b41475d3944b48840c6ff35c0f72280b26922fce1efd4709a436f31391
+    small_sha256: 0dbbbaca0aee14cc671761a207dfe3f5df845befc8bbf9ef1f9f02f42669b556
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 76e46149bd8984a2800860a640139d685016a82d7647d4b12311b89cb6fe54e6
+    page_sha256: bf20f7235852f318f24d8cb06f9ade79dbb175059cd19fd2265f4c47e017b5f1
+    small_sha256: 6d5e958224e842524a20b20deeb3af0eeadeb4ca679df5e6b33073204827d116
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 48bb5dd7dbd7383130eae5033b04fec1ef68716d72c7c8bad78dfe93e50723e4
+    page_sha256: 33c661ef8fdf26463876dacfb46d4f14df5e6096b76c67276b1a27deb72cc6de
+    small_sha256: 52af12e9858a0d9bd981285a10d24ced4267188295a2cdcf388c7f7cb232a859
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: be8f843478057a2f2f91f9fd15dfc424ea41e9dc01930383711f5d37a6aa70f4
+    page_sha256: f9a19a2b933439466e388d31c98c24d85505dfe0d236090d0bdf826e47cf6a42
+    small_sha256: e7610513d57eab6df1ce30e2e8674adc3dccd9aa6c1b3c29d55d1ff9f8333446
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 7ca31f0ea3c77660cbc0a6ca35129080478788a463bf052cad26efc1d26f4a33
+    page_sha256: 60abb6b7ffa82d4dd5335e2f88a25877797f032649ac69faec2a3607f35c6301
+    small_sha256: f2e81e0d892f998479606cbe5681c3ab093e44925b61805a73c4886c79604824

@@ -1,10 +1,19 @@
 file: r01-dos-uap-d2
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOS-UAP-D2-Cable-2-Kazakhstan-January-1994.pdf
-file_sha256: null
+file_sha256: e1d583556594e3e98f0ceea5598760c9d122283c4582f7d5f6c6c9ad96ad76e3
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 01df2d75d7510e3203e95c2b7b2302168028d473cbe762f78e6b3e1bbc6f8e4a
+    page_sha256: a722fb736b263a2d6ecfd44ff20a372693486a8a4f9ed879d3730d44ad67391d
+    small_sha256: fea2755039687dabe5c012166e68c09fc58c131eee840353893714ad5dcfaf18
   - page: 2
+    sha256: 2b9e3d96040fa46900cf2fe90a8b049895c360df3609494891fb5f4d776f8321
+    page_sha256: 9e781e6aad1f68f06052f3314fd34e4981990319009ea4fa8183bfe004286851
+    small_sha256: de354e2c05ae32c2f6fe8ed884c5944bc21a7a6819eccd295e3a6367d70de6a9
   - page: 3
+    sha256: 50eae0d70593b367db4f1e0f07873a2486027677b2ed9b3cacab88ccc940372f
+    page_sha256: acae9fabe7f0fee226c8ff4a49de007e3c6a676f5b4de11089bad24ab4a0e3e3
+    small_sha256: c6d28e77f723c5f0a9d791c2f4ae77ebaf0970e98652ef93b69c94363cc09f26

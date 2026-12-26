@@ -1,14 +1,35 @@
 file: r01-dow-uap-d35
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D35-Mission-Report-Greece-October-2023.pdf
-file_sha256: null
+file_sha256: b4f4f4ce6dc7687a543905990671f999cd6c5a9e579159bfda501bf6d04f4445
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 513d335c8177cc891f507f1e4dbbf0fd251c12d5d942f6a492dcc5c2d4412e63
+    page_sha256: e45db3c882acf5a9cffc5f7244af6096be95f723e82bb78e12ef22ac5f9cc449
+    small_sha256: b46ec362616d3195cf64e644d4341d843e29039f1dde16b4e44062eb5e44f63d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 9d4eb3572653b4c79781ce8dd4d002b804f40b9014db20240e295cf472d37a51
+    page_sha256: 2510b36c637b8e1d4fd5c79b035418f3adaeb076f2b230589ae5d386bcc6fb83
+    small_sha256: 1f4a4ad9081cf963e3b071144900dc5f84b388ced20d15999500f784eb0991ec
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 2f2c5592cd9a49e56c80b2edc64c575d7539b3439fbc43d39c4377d9ab778b29
+    page_sha256: ddbbcac9dd9828d7c64aa49e0dffadb5922b1751d0df202c997ed4af83c4809e
+    small_sha256: 1a016aad27b6c16fc494981a1fb48e802968236d44755e3e50d3de7d4902b5f0
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 9b4b7f3afa26b716b97e900c2ef2ffd28f83523151f85c8b1676444037bf2d2a
+    page_sha256: 1ef0fa57cf7db3fba92ea8957eb1b1a5ba8e58d60445617426ed00f88b81a760
+    small_sha256: 1b4646c4689e5f884e7c0e131191ac38273a46a08849eea29bea6a0712f85881
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 8bfc1b609af9c5e932b25035273c9926df736fd3819f72b8dc380fe4315a004a
+    page_sha256: 97fcb76e98337720a4fcaae2db28114ee5a57778288389e3ce0e127d8439b6db
+    small_sha256: 52219a0ed77d6b802a687902b90e3bd879566be6a0f0888b308e60297d761960
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: f39c5a2b5c6fff1ecd98c862a9ca431c8cba1168b5f0b20c7ea0c991ecae9964
+    page_sha256: 5319ecb40580d240e12776e0c4650f3ad823d1be15e636a7e3749b4dd8e9e87a
+    small_sha256: 9dda1389e7b3254554c88f3dc586d2838f974f26c81857668cb83609021be4ee
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: e53a9da8fbda7b3db49e94aad2d267554286529aef32f80214fec409a2bf8dac
+    page_sha256: be7bde9d974375261bda3dbb484329d50d197ba91b46c68a764a04dcee7d7427
+    small_sha256: 5dd07ac2136fa5da6d7a65cfbb5ed65526df619fcce93b7b9ca064180fb42b48

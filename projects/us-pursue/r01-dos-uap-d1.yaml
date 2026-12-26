@@ -1,10 +1,19 @@
 file: r01-dos-uap-d1
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOS-UAP-D1-Cable-1-Papua-New-Guinea-January-1985.pdf
-file_sha256: null
+file_sha256: 566894d9cb31e15818e87d54e848a634ddd711aa7fb9ed72402d4a759e3a3bf8
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7664007d21cccf876e68791bc3e00496362e97b66a54250342a2e4818cf6298a
+    page_sha256: 01b64bbf65567548b7fb489e60e2d0e8828de1d7b3aad3deec002ab71e21c251
+    small_sha256: dcdfc9cb2f14d60e306c4b2c93ae00d4afa7512dba1d37a14c070529b038cee0
   - page: 2
+    sha256: be38bc87ade494b4cb938609c44ffc6149caec58f30e9e14b97de5febc60179e
+    page_sha256: cead747e0f6f5f9e432dae05ba01c18becb695d2a1d5bc693d85ed6c9b150082
+    small_sha256: 0f41d2aa4df2197b969bcb9e0a03728bc8f20bceeccbde33775b787f0792fc23
   - page: 3
+    sha256: 14ef8542a6d5eb474920dfe76b13044bd7d0f3bff23040e2a48ff6c09b99b556
+    page_sha256: 9d1ebc8953f0fab0becee47781ffd13397f55520b3ee90ad849c8a1c87c3bfcb
+    small_sha256: 81d6bb4c2a3e555990fd622035184a3a36495d9c63ba0b270e7dea955722c576

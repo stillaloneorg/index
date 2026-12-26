@@ -1,14 +1,35 @@
 file: r01-dow-uap-d25
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D25-Mission-Report-Greece-January-2024.pdf
-file_sha256: null
+file_sha256: bd5478d2e420f6ff46fb06014e39027e1caa415f55efdc9bd70a849ff6990356
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4eb3a657dd6861430d879eb713d17c360b310725125e904b1dade0f71e2d07e9
+    page_sha256: 005c1658097ae34e7fd7993d4aa2377009974cf12bf9c1911c0163f8e5af4766
+    small_sha256: d87a196330865adcdfeb0f01597c3616fc2b0baa9cfb98a510382b14fd3df23d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e034f89a15f7e05f3c30d6aa41737c79c220b16d9a94d178b1a56cc62ab3220d
+    page_sha256: 499a89ee381fa964804a43730924fdda02429f95235790ab30c881a081b2cf4e
+    small_sha256: 875b2dd719599ea9bfcf760505e6ba3d44bdbec80b00cf25839f5311c51873b0
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: a4278f14fdeedefde5ca234ff363ec6431903383d26badde8bd191938d51fa95
+    page_sha256: 2b4068c6017b1cd11f8dd6b48e9ce2c35420675dcc154474bced7d4027469bb4
+    small_sha256: 4ab678fe95f642384b2f9e327cd1e364043a4b093ab12c0b104357a8572520d2
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1400c5da7c60b26f8c126e5311f0aefb17493627ab90815c10903c93dde84849
+    page_sha256: 989769c9277a8c957375d34f17afce8bd1f1aff5727e7a1dfb68e0fadb6f04d5
+    small_sha256: 5831189e3ad426c03cd1984ea18a1d859a23509aa6c935a960d44583e0dbb303
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: cf8a63cb142cf5c89d4a86072a1089d4bfa9f983861d568ea847d5233e8417f0
+    page_sha256: 99b1e57c5a7054d385f41e6e99ba19738f43bc9bdd7de980feac2eece1afd40a
+    small_sha256: df0e01b1b445388ea307b106c545f88f093a449dad00168533b0de9a07aa72aa
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7aee348b3ef8433ff919595ac3d3b2e3fac89bf668f839032bf96b5005957875
+    page_sha256: 594305e4926a2aef9894b0ecb66087b1cf35d48ba4205cf4adad6370753460fc
+    small_sha256: f39b71a73b82f8cd15f0d7c57349a99cde402d035531d3650655c941b62e0365
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0364477ae01c160000b9206903282955fa94039053c06cc3ddfe21470ad4a903
+    page_sha256: 429a932c648bab5f2d86c4c4e84df8c224d26a16ac11491529f792a1974b86c5
+    small_sha256: 4b6988e544e7c258d9591a966f2545f036ba9c7bbdb39b5cda41f45109bac920

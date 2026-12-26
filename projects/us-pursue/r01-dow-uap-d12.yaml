@@ -1,13 +1,31 @@
 file: r01-dow-uap-d12
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D12-Mission-Report-Iraq-May-2022.pdf
-file_sha256: null
+file_sha256: 00afb60938d05101a62d0af41fdfc6749612fcea806d90d5a1035a9dc874afb5
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 60a3fe0f15905f029355df4bc0ecc4c9b471d9c5f82dbc853dc8841104448aff
+    page_sha256: db32c46d213b11a6e57f737af7defc01e2f41bf818e94294983d6f0d5e27e1e9
+    small_sha256: a1bb16793c3da9ffcbd50f2f07e943fcb3dfb6d9977129f8cd0ffdeea09b9c54
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5b6601e8e40dcb5a6b61981161e217259656f5ec5695f915a833d1a9792b1641
+    page_sha256: 4e7f6c84933667be78088e75fa78f302ecb994e5b1a1d7a3922f9c289c4af79b
+    small_sha256: a57f7d56171b617b7bcb0e9d4b873a5f9b92fc325db7b9d3eb6dc7e507807758
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3361b969d007a2fa535645f12fe6ad692dd5ad2e795d213d4bb462b7d888653f
+    page_sha256: 0d6493198fde5ca476a0988507b8cdd628eb0117236a3eac80488726b1946aa7
+    small_sha256: ab4a20b895acf17fbc442cb1d735df0ecfe1fae9402070ffbc40e1c10a70a352
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 26fcbe4c829c619aa5b3b5ebcc67a7978bc25219f2ed92857519d8bf6b173f0f
+    page_sha256: bc61cc25570364ef203a1ce54af692f493947326adfa3d7f551a0c27d9aa1211
+    small_sha256: f1e261a5c916db08be676739ab63fbb6edbd0d13a737e085bf637464e5ea8444
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ea4a264c14d923ff66d789344550f5558397fe9b23e212314328467bbf47df0a
+    page_sha256: 1a401af8eb4dfc415230aa17ebe3ed747b0e97837b7ecbbd695eef934b0ca0af
+    small_sha256: a183f2287112a18f3c3ab5358ab40b29cc71bcbb494489d9b3925e0027cd5875
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: b9d2698aa36f097af8db055258e6459c2842f958cffe02b4440d4b1ba1db5c08
+    page_sha256: 4c2c2cf5ec85dcb1c32a5b03f26fddb3e7074c65761b138308c9c65f47dedb27
+    small_sha256: aca280d1a80e3641e52e6fea0c3a56e5d74f56a77d95adbff3e3557b0afd8fef

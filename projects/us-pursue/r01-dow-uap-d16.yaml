@@ -1,14 +1,35 @@
 file: r01-dow-uap-d16
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D16-Mission-Report-Syria-July-2022.pdf
-file_sha256: null
+file_sha256: b3b3f023d70bcce3178de9fe6a019ea6db5e5145bc7e28a49308442e190ef817
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: cd798c75df868146ea17c9057ec7ced0f4b97ef7cc2f50e9e955641b06e4e6f6
+    page_sha256: fdbca64faed638067c9bf7542e72eab796cf11395e22666287cb164a6f2e946e
+    small_sha256: 501f1a18df2bbe62b9a3f08c2e39331762e6efc57278e046e69c12696290ff19
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 1871c4e7e85627151828a08f581a0f9e44d7d131f64dcbdb67a440b75b8267c9
+    page_sha256: e5b3040ad5b9b0042828a7a357d23fa1459998af2179a74239c07a499efeb705
+    small_sha256: 3d75cde7823506029f17d51554d34ee70b8de3b6a3390673ea933afe2e07fe07
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 5a23797e976b3caaf3170a6001f61ebd91eaf049a804367c917ce38a83dc6352
+    page_sha256: e7e35f51e9c49981030dddce51596c5eab2516781cab94c5502b49df80e8eda1
+    small_sha256: 3de812a7ca362d148aae252265c18df8cded5889571d1fdde980e4cc1ec5a8e1
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 3459e10f9953a6d69a2a15a41f4f97641561ed91cb124aabad6962b469117dcf
+    page_sha256: 6607667495108a949fe1350740e4376966c88a1f5f984ec4e9f81fb342387e10
+    small_sha256: 93df1fec3d2e40fbfef95df8e3d73cf63142d7d297992846a6759ee23337ac4b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 1d7202456e2d80b77fe8c0b1e56b1d631ee7d94cc4bfbb20a105eb1a648d6270
+    page_sha256: b844a6b25b727062f49d59a835ebe0dd9d1147126d4a5bdb6f36afa60a2b2b53
+    small_sha256: 922edd484ca8ae405f82ba15e56bfde7e01fd933deaf5902845a6d35efcdf304
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 604470f8a374b1a80d6b478cd06da19c7b07533c3692756bc3105be4676cbc52
+    page_sha256: 117d26f2bb5eda8a33cfbfb833631dee69ad777a79a430dcf3f5dbe9be69763e
+    small_sha256: 42644014e4ba9c9d990e497bd56813a2e85555e088708529f9b561d382169605
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 0952683021b68945a98a288fbe5891e6cdea980d62a3b3f979422b3f12a99743
+    page_sha256: e922e8f435f56f5775ce2e60d559792d73578644c9eaaab1e7f8ff762a8f90f2
+    small_sha256: dd61b8269084e4dd476438a6a14657e95a8c84ba726668facbaf4c7b0f3f139e

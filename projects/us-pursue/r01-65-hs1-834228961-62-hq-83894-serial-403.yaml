@@ -1,10 +1,19 @@
 file: r01-65-hs1-834228961-62-hq-83894-serial-403
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/65_HS1-834228961_62-HQ-83894_Serial_403.pdf
-file_sha256: null
+file_sha256: b557b29df1c6f2c5ff8fa51e5cafb9ef9b61672a38ec0522658a1a13efb8bcae
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c55e78d95fe519186abdc819a4ca934dd2107dac3702aeb2e2de6f859b735299
+    page_sha256: 601c91ff253e6b167366813a1731ffbfc9ca12427fd0d0d0f1f38daa584255da
+    small_sha256: 0a91dadcc842ce8ad3758b4b223760e8c177d8da0903ba39b60a95cfc19ff3d0
   - page: 2
-  - page: 3
+    sha256: d351fb86d86afa62e2908026dc32814373ce3fe5c9345db3d47c2de9e03af3ce
+    page_sha256: 03e9bdede1054d42a3b975b2715a041cf4e9958b83e0f4e38668c16a01f971dd
+    small_sha256: e16130bc4498032808a62826bc2182f45f1ad8596b886dbcd4ed3997ae0c188c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c462e6392795a54f1239b61b4d453886192b0311e54c06c8cd29d4d95f874e88
+    page_sha256: eea3808d8ed7e7fdc1d03018d4e9141b518b2ecbada5ce48a9be8a1dc2bff337
+    small_sha256: 2438008a07842a44cff2356dcde144d6a7830cb24b6feeb7a6042d6a06899c97

@@ -1,13 +1,31 @@
 file: r01-dow-uap-d20
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D20-Mission-Report-Iraq-2023.pdf
-file_sha256: null
+file_sha256: 71ca8826db94d61583083ef8465a6902564532dcab7d49d0d2db3e86aaf85b2f
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 268745ee546720e987efaf624eab43a566e5fb969ef8f76405f31519fa458833
+    page_sha256: 11be5ba846a1c89558c121513f9e3cf3cf90a965cf7b500ce45d5a7aba6411d8
+    small_sha256: 8dc42c99aa7cc727def2a940e11825bf7e497c49c7045bf83293f1d8bd68f812
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: a0eed5710800ddf2b71f00aa7d7c9959f4b94d6d948ebe71ced33f459231b4dd
+    page_sha256: 383fab4cc01eae9ce7dccdd247a61a988a8cb59a4bd495650ad6281b7340a839
+    small_sha256: a59f12b763b895d5a839d74f2b8ee90d12d5206f5e3faa1584b0226c5c6a3f7a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 0f1474762e473fc6e0635fa74f3c9788c56aab66ddf970d97812834e8e36c6b9
+    page_sha256: 80e9c4afad467b8415dbcd832cfddddfc3195a6be71031e342389febe2679384
+    small_sha256: 8b33c4cea1381ccda8d5051afeffd7ecb598356fa42050347c20b16b4c9517ee
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 3e7a46708bd57d3477b446622b386d0e2f926380c431a1f4ddbd7c8b227fe50f
+    page_sha256: 04971cd73b03dab2899416eca69863781d5471dabb777a12df558d2fa18458fb
+    small_sha256: b1b7f9645ad4b793073296255877198cbb79fc2feeedaa35d4aace47b41dc50e
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: a3e6ca2c8da9828b1a02ac4fc6ed1c33edc44779aea3f7ac36945d55a2e9670e
+    page_sha256: bdf45c0e045f8a41421518ba72d3dc3e24d0cb124474184919e84b815329bf74
+    small_sha256: 520c49baf982cb8108b35164de69d64b61e7e9d21b2fad543524cb47fa7a2721
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 06a6d376da48a642a63ba1506c1af4ce4acab63b4d69d282b49e90d85d4127a5
+    page_sha256: 6f4f5a701373b721e3d77552a06ff9324badbcd99577800fab482cd382e17433
+    small_sha256: 4a7db5c3f7c180edd44225c34038026aa60b275cb736a52ddb5c1e9522c19ddf
