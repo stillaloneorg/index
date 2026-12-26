@@ -1,10 +1,19 @@
 file: r03-cia-uap-011
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-011-The_Sary_Shagan_Weapons_Testing_Range.pdf
-file_sha256: null
+file_sha256: b5a4f68efde9027964d44f4b6f1d0c83a57d44a842c3030f2fd8a58e5f115baf
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e8c639a845259427d1ca91dc402d9a90052cad246e9157a5b817887000d5e8f4
+    page_sha256: d5ed1994776980740ba9ecbebf1885f8d44a2901afb671fbaed4d15ebd3990db
+    small_sha256: 56c63e3d35d858a7d4c870ec24e3584fcbbd85cc7b78c850cf2964a95342b103
   - page: 2
+    sha256: 7ca859857e501cbdf1073513dfb17d0fe0040c78a22dc0203ced65ccd8b7ac98
+    page_sha256: d4fa78868e5a18bad17a2ba6a61d414f4bbf5cff913a28fa668cf1a933f18e5d
+    small_sha256: 0ccfcea54620c7a29289b2cd30e367b4f0cb688572354343ba7fc5ffbbfd4fdc
   - page: 3
+    sha256: 87a1d660699e52270ea9394a83cce1a6dccbd1c989e9f4dc08e37dd266145ade
+    page_sha256: 6ae3e548de03dd2b546c9c3958e2904aad953b2fbbc2e5482bfb5d98fde75749
+    small_sha256: a74c39f267bced7f992a9cc0dc846aab624eb0f64e506d00556f34c6e8b9ab4a

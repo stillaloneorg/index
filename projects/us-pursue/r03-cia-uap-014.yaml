@@ -1,9 +1,15 @@
 file: r03-cia-uap-014
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-014_British_Activity_in_the_Field_of_Unidentified_Flying_Objects.pdf
-file_sha256: null
+file_sha256: a1eefc277c9c98450d4d5cf6dde3e191184a38db541b82a767804ab503926a6c
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7f971f3dcfe1d03c606c2a122e8bafe38dabaf0924a6d07f8be06091b3d9131d
+    page_sha256: ef8235148cb18c4719c6da1dd2ffa89ece0fe3b00338123ad77ecead93c13f7c
+    small_sha256: bc5cab155967e963a21f7491e77e00caeb59f19fc36e30ddc964ca00ef8e3608
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 637d6da9eb78845581ef945fea22d0199b96e8ba89b7a52e162ae5d1ea1bd3a1
+    page_sha256: 14c7ed52d3c99f8cf929aaa593f6a7a626d0688fb09b457003555217bd25d15c
+    small_sha256: d71867a74185c9f041c54882e648577949902aa00fb5a662f27db6bdb87e828a

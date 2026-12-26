@@ -1,9 +1,15 @@
 file: r03-cia-uap-008
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-008_SPECULATIVE_PAPER_BY_N_KARDASHEV_AND_A_SAKHAROV.pdf
-file_sha256: null
+file_sha256: 3e8ee13c5fa8d61a646144adcf3469b728339c11d6303a1f1b98f1ef1827799e
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 938b4444eb1539dbc5a48b3e8b472b6be5820ecc4b923b5d960d861c97f3b0b5
+    page_sha256: 2052f418b4023365b89ce09d50212ec3151283f2c5a36a4234ced7e72d898718
+    small_sha256: a0e27e499c09c2bf33e108e3b7f74a46c415a049b5cdec9dd252f6eb96db3ed9
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: d3b7e88194a5f33a4346b4e81df19109125616cc515922fed9ea3a2affe9dcbb
+    page_sha256: 7b172f7680c4db2d7c59499b6ef21ea6a66e711b4db5e14c190e786a864b3508
+    small_sha256: af9d4e9b39687a61ed1414fc0ebeea32ed68dc6d116305f7089621d79b02166e

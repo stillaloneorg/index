@@ -1,9 +1,15 @@
 file: r03-cia-uap-006
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-006_Sighting_of_Unconventional_Aircraft.pdf
-file_sha256: null
+file_sha256: eaa9a2e8a96ab61bf2a4e1bac1a68b6a896f2fec16fb2b11a158072d9e9ba58e
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: fc2d568ecde9a95c75351be72115b7b8796db91b3891d3cf2e3ae07c0e77f513
+    page_sha256: 1ac514e71eb269a7aa2acd88602da1a81d8b948a67a1de00efed8bf1b4a939cb
+    small_sha256: 418061791e9c0a26ace737234ce4caae9dc5e1de7e8e3bb380d23406ffde93c2
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7780e8117386e6d9902eb31178243ba800e869a17c96b719d7881276cfc19cdf
+    page_sha256: 3051b77df852a20bd10d146aea70d61b2ea73216031ba8e7d46a3ddc550d35a0
+    small_sha256: 7cc1283bafbf20b72eb9cafc0ba445f1a713f6c3e03f3a6782e932c09da87037

@@ -1,9 +1,15 @@
 file: r03-cia-uap-012
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-012-Combatting_Fatigue_in_Crewmembers.pdf
-file_sha256: null
+file_sha256: 490841ebe7487b3e7386ca5fa22c256b678fafa58aa79fae925bf9fe72771c28
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c6bf5419724bfea5d64eac646da5b7592c5830e7c810d21c640a49d3bce5ab00
+    page_sha256: 92021d9ce0d16fc025d96a7b9d5c2272361bfc8918c420403a8148b92f88f4de
+    small_sha256: 78d3295230449af339d84859230343ff99ad586b9621e3b3c3c4f4a3f7f04dd1
   - page: 2
+    sha256: 9a039338c389d4723352e529bff210fcf6ae82dbf88b99ff393c7652181823ff
+    page_sha256: 3112cccf870fea3307b7fb9e5c93fcd30fc397f396acdbbe485f0e5d1a772ea0
+    small_sha256: 36a46d80e99bbeb062c8980fae177ec6b72201abf98f86a6d1e3f51067514997

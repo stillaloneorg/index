@@ -1,8 +1,11 @@
 file: r03-cia-uap-009
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-009-UNKNOWN-FLYING_OBJECTS_OBERVED_OVER_BUDAPEST.pdf
-file_sha256: null
+file_sha256: d2ff89273ce8bf19a5e9962b210e3954d4e0153ac493a5c9d8c2c140af6a5c17
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ea4cd26218fc985d316a37338709ee724cd9faaa1b94e3cc7115ae644efd9b51
+    page_sha256: e62205d8c1a6e36ae8aaade072b3f6442896974515d0b619e15bfa7f6bf6193b
+    small_sha256: 79644b1aedba5e544fef1bd23240ee02cd22eefee805425adf0eb51059e230d9
