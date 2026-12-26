@@ -1,22 +1,27 @@
 file: 2026-0174-P_z053_Exchange_2008_07_29_2008_12_09
 holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P%20PART%201.zip
-file_sha256: null
+file_sha256: 2046c55b3ba3efbc367f6fd480c731191ec68186bed2d26d828d084a4ffbfa49
 page_count: 5
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: a0d60fd6d14d51ea3e3a015d2ba6d93d25ccdaa9d06e979bbe6662ddd39447b1
+    page_sha256: d870094b77816816c17e9d9633e737e8994fa41090435e364ec1d23b2b5826bd
+    small_sha256: dd3122b806c7b77b6397f89563c3212ea02caddb96ddf0ab20d449ff4bf11f5c
   - page: 2
-    text: held
-    scan: none
+    sha256: 11c4399afc98cd6b0d0a5b10b899c328502680b29fcbde6dd907257ae33b1c61
+    page_sha256: 2f5c7e17adac189be503abda8f715501839259eb19efce95ea44bbf4a13330fb
+    small_sha256: db7651abb4c26830ecec203b415d52f1b2fe5c08a766a0762a80ce86cea53c14
   - page: 3
-    text: held
-    scan: none
+    sha256: 85350c3733631c8ee38173bea9fde26ee143f76adce6c0bd05ea3a6976b5f05c
+    page_sha256: 1bfe72477dd30d9f6656808ca8bc2bb72e3ce9f8664ef2bac830c91f82190330
+    small_sha256: bacc65478c9592461db50b51b3170a2a0b5ad88b7ace5b238627d628b1e9be77
   - page: 4
-    text: held
-    scan: none
+    sha256: cfdbef2ab6a706d7b8c0fc75314420fc6d83c4be1d5b2ca61f5e78c1226c9813
+    page_sha256: 5ed9c71d2c9a52ccb262e5c59caa1880fca3508876869e9c6d971829d255218a
+    small_sha256: 7bca43842a9c45079f5e582c3f7ab8caeb1e1cdf9c29500e22be9a4a2fbd9e7e
   - page: 5
-    text: held
-    scan: none
+    sha256: bc03e61a8ce30df2005ac3d65e15ebd750b56c625bb3849f26786b532cff33cc
+    page_sha256: 51c0e6131c4a9a300da6924e7fa74beed3e5a5ff7895d396a7964ad31885aaaf
+    small_sha256: 274c65bb5816b66b46614e5f0257b55d54e1242578936f6bd4cce0236760c946

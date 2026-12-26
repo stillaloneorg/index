@@ -1,46 +1,59 @@
 file: 2026-0174-P_b09
 holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P__774245.pdf
-file_sha256: null
+file_sha256: eaa27ee2e23f1703a6a6d5cbacfc22bca7410825fa2dd5c9b7d2d7d0c1b4c58c
 page_count: 13
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 3a66edb55a71747cc3471b5cb61fa6c8d87471acab6ecb6a8f70a6b5d10a56f6
+    page_sha256: efc624c9875faa95de28a265ea02d9287961eeb2b77aad34a20860baa0130a40
+    small_sha256: 01caaf16081ccdacaef6342d2e043b5e9c011887b9aeb28992ef81699a5436de
   - page: 2
-    text: held
-    scan: none
+    sha256: 3aa6e6edec694ff783080088a2ec6696a38256d65f7eeac30f775ff7e4676572
+    page_sha256: 4e66e3c4b00cf76554815a1d2923781f07cdaa6ee63d39b7052001b3f44ef14e
+    small_sha256: 558c32ef2af6178a8aba0c22623e7f59b6873b49e1d076873b962151d61f65d5
   - page: 3
-    text: held
-    scan: none
+    sha256: 0bcfc8b4f73914fc06f4d56d63a3cb92810877de161aa17a2ec0a739f3046aac
+    page_sha256: a4618ee753413d4f22d000f9fe692929593ce10064ee5cd7a4d182e6ce3063e0
+    small_sha256: 6b3a0601aa48be2cfb2965078a1e8d300c2366c16189c7166194c29879b6c317
   - page: 4
-    text: held
-    scan: none
+    sha256: eb96db6d47a08cd569a7dd1f4bd678a6f1ee5dcec60669029e67587b9f1583e0
+    page_sha256: e1f2100c4f1c3505a1b33b5ca7d82642692952049c82cff3f8ed0e4bff285a6a
+    small_sha256: e5592aa7281532dc4b8afb90ab2c24b008664a5fc4457e9aabafa473e75bcea8
   - page: 5
-    text: held
-    scan: none
+    sha256: ce4ac3ec057977b8ae5197984d4ad35b184f697028363a02c6b3fb15427b38c2
+    page_sha256: 325af883210563ecc61394386efb76691374a999ff049ed9fd63bb9ff9f58a94
+    small_sha256: ee5ac4f8de3f01b9ca9473b59d4e4b14aed1e8d88e1e3e01c80b739db89928e4
   - page: 6
-    text: held
-    scan: none
+    sha256: ea84eadeb43d539a6c6c936d0c074598f69831920c0d83b60d98b675ec8f9d3a
+    page_sha256: 2f1834e4121dcd49a3ac6be413964cbf80151d0974026769ab47fd96b4567cad
+    small_sha256: 65c0187dee5bf7d8245e08b81cfabe563f139b7cf24d2c2fa4424a24bd4b210d
   - page: 7
-    text: held
-    scan: none
+    sha256: a5bde9034cd99a7446634ef39db58f486d88dde46c60e273624f1854913112ed
+    page_sha256: c73baaeef9db0ab24dded2e28c611445232604df464798bcec155888e7319c61
+    small_sha256: 89f99bc5695da3954a8499277901117140d4314ffa23923cd8042b90ed1a1ba4
   - page: 8
-    text: held
-    scan: none
+    sha256: 5dab6e35d36674f805037a7e8545a5d5412e77541f8d37a095310492376ec07f
+    page_sha256: e8208d117529155ca9e4d6850a562b814caeb4b1916e4568536b5ce9117120a2
+    small_sha256: f81db5e788815f4d524f3c205c94d183b600e978e09f35799ee415244c63d3e9
   - page: 9
-    text: held
-    scan: none
+    sha256: f63ed69d0780a4da2bfa45c587803cab424da37e12a8eeb92ca676a941587019
+    page_sha256: fef926f556d6b624f419409b6be5423bbdeb449da555b6f6575553fb64a36354
+    small_sha256: 4bb2d69e6f6a3c60c31e42b4411aa90825fa68e4a5c1d11f5f656c404f411967
   - page: 10
-    text: held
-    scan: none
+    sha256: 2d8f8fdf1afa44e4988199fafac83a45aa28e624269a0a56184a7be0870d6a37
+    page_sha256: 7054340a4abac47b9f86c99740809958c82868901bbaa6d94d9dbbd6470a90a7
+    small_sha256: 9a044d861ae82de7488e2da585b619cf27dcc7818979df22cf7d74262d62a8b7
   - page: 11
-    text: held
-    scan: none
+    sha256: 0eb3376f73399550203027da51b5a0399f13db2b8d0e0be9cb02b57a4086731c
+    page_sha256: 83daa5e5950515710109a3876ac7a489a9fa96fd86a100c04d51e0d1e94188db
+    small_sha256: b982e76881f3e215e473706944b5bda973af0f749e07cfb9145cfc8e4f63058e
   - page: 12
-    text: held
-    scan: none
+    sha256: e9fe2ecd470c3818adb6c46845fe7d91a4c103b8217ef5d33bec46da753fd2f1
+    page_sha256: 87b8f81a552abc2cee1bb9edac299d24f7c63a3bbd02c3fe7ee63594eaff4bca
+    small_sha256: 168aa90c3541cf8216ef3d9664f7d108e4a768de0929e6fd6ab8142e46086165
   - page: 13
-    text: held
-    scan: none
+    sha256: 9d9a122a4f5f48c0d56b75675b9b2137342c3e7b94ae6b2014e991e66a91e456
+    page_sha256: ad552cf420c060018843c52f9bc4d4bce74b87c5a3d54144716e4b77e4f74c50
+    small_sha256: b1b6f28d2050c30f7be2a8ae1b5af7d371134973265aee132891b87ad8615da3

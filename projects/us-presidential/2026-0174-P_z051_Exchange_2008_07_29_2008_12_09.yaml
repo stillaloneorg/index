@@ -1,25 +1,31 @@
 file: 2026-0174-P_z051_Exchange_2008_07_29_2008_12_09
 holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P%20PART%201.zip
-file_sha256: null
+file_sha256: cc0f6ff1e16f468cdd14114ffa53a50ca9fba28acd3d07f10360d3f5df7ca007
 page_count: 6
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 61ca60eda1e38f7748998eb63e448e67b3e7893b890190e942ab63ed49d3bfef
+    page_sha256: b892b3cd88150e8aa112d3e1b78e0522ca9e2ea5f195fd8b0f173acd9456d2c8
+    small_sha256: 3ef2fc254bc71ce84e9243b4ec50a369c36574d1d07542f800a7223dfd7cf4a5
   - page: 2
-    text: held
-    scan: none
+    sha256: 41d8506f6ca0423a85f1d56dc051a6940c4377f308cc5590fddd5ec14f557420
+    page_sha256: 4853aac5791b0b728e90a62d18195ba8927ffd216fc8ad37cf05315f80e30235
+    small_sha256: 295fc20c769eb29be5c768c0d8a0f233f37e974f2a5d4413b45dec5958859922
   - page: 3
-    text: held
-    scan: none
+    sha256: bc03e61a8ce30df2005ac3d65e15ebd750b56c625bb3849f26786b532cff33cc
+    page_sha256: 51c0e6131c4a9a300da6924e7fa74beed3e5a5ff7895d396a7964ad31885aaaf
+    small_sha256: 274c65bb5816b66b46614e5f0257b55d54e1242578936f6bd4cce0236760c946
   - page: 4
-    text: held
-    scan: none
+    sha256: c84a790489854df58e28a2b6b9b55c21a945c178b4bd97b9eaf04c76c0d63751
+    page_sha256: be9e709e547dcdb1fa6f838e7eed587d3786a604540006ff5332cb897e990eee
+    small_sha256: 5d123170c9a8bab966c71e24a4d7a89374f6e9f78ecceec2b85e650b3a73e8bd
   - page: 5
-    text: held
-    scan: none
+    sha256: 85350c3733631c8ee38173bea9fde26ee143f76adce6c0bd05ea3a6976b5f05c
+    page_sha256: 1bfe72477dd30d9f6656808ca8bc2bb72e3ce9f8664ef2bac830c91f82190330
+    small_sha256: bacc65478c9592461db50b51b3170a2a0b5ad88b7ace5b238627d628b1e9be77
   - page: 6
-    text: held
-    scan: none
+    sha256: 8c80c51c517c1567e3d977d50bd51424514cec8b4f4a56014e12ddd3a9ccfaa1
+    page_sha256: bb4745f83c2d1affd57671c8bf3cf05092787a23b6caba876854f50aab350454
+    small_sha256: 451585a7f8cf10d1bca623e63c7e75be4be1859ff3c010ba42e751112b3edc3d

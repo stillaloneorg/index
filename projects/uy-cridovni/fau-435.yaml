@@ -1,10 +1,11 @@
 file: fau-435
 holder_url: https://fau.mil.uy/api/noticias/435
-file_sha256: null
+file_sha256: df47aa665167975700d60a25f4ea087305bd67b5d58c6e213cbf8dc307a23008
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6ade68aa8c9e68a29e458794a64312684dd9fa8197c9a41f7ebfd2eb7fe6c320
+    page_sha256: 75be3123d316e07dee13206d8914fb48ca5ac8208f80582a6b6860e8ddf9b95c
+    small_sha256: ce04672202b2378225d3256bd79f26bb2ffc5a2e172f226f66cb43cd14dd8251

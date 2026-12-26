@@ -1,10 +1,11 @@
 file: fau-360
 holder_url: https://fau.mil.uy/api/noticias/360
-file_sha256: null
+file_sha256: 88d6d1e86ea1b0bddb130c57a219219649c860ca2d14069b4ca0d0ebfb760d2a
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3f4cb77566961a1dbc83a26d249c593c8f56792fd2c2310901092cd182530f24
+    page_sha256: e3f7d4eed86a5f61a99f5b9936461a015d148f520aace6778ece17a8d1209ab5
+    small_sha256: 4f93d0c14e7ce825b352e5239d517041b7a65df1a3e827845feae2cee5e8a466
