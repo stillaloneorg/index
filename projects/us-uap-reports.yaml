@@ -1,21 +1,22 @@
-# All-domain Anomaly Resolution Office case resolutions (C0494), the
-# NARA-approved Pentagon records schedule (C0605), ODNI and DoD reports
-# to Congress for 2021-2024 (C0631) and Office of the Federal Register
-# rule and notice on the AARO reporting system (C0632).
-# 15 PDFs taken on 2026-12-18 from AARO, NARA, ODNI and GovInfo,
-# 126 pages counted. The FY2024 report occurs once, in C0631.
+# The All-domain Anomaly Resolution Office (AARO) explains how it resolved
+# cases involving unidentified anomalous phenomena (UAP). Reports to Congress
+# cover 2021–2024. A Pentagon records schedule, a Federal Register rule and
+# a notice document how the government keeps records and collects reports.
+# All 126 pages in 15 files are shown, with no pages hidden.
 # https://www.aaro.mil/UAP-Cases/UAP-Case-Resolution-Reports/
 # https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-defense/office-of-the-secretary-of-defense/rg-0330/daa-0330-2023-0002_sf115.pdf
 # https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2024/4020-uap-2024
 # https://www.govinfo.gov/app/frtoc/2024-05-06
-# Rights: federal employees prepared these case reports, assessments,
-# records schedule and notices in their official duties (17 U.S.C. §§ 101
-# and 105). Every page is `text: publish`, `scan: shown`.
+# The load list credits Douglas Johnson as the source of the Joint Staff
+# reporting directive and Marine Corps FOIA file 2024-USMCFOIA-001666.
+# These works by US federal employees on official duty are public domain
+# in the US.
 # https://www.law.cornell.edu/uscode/text/17/101
 # https://www.law.cornell.edu/uscode/text/17/105
 # Credit: AARO, Office of the Director of National Intelligence, Department
 # of Defense, National Archives and Records Administration and Office of
 # the Federal Register. Still Alone marks transcription changes.
+# Transcription by Still Alone.
 id: us-uap-reports
 kind: collection
 title: Pentagon case reports and UAP reporting rules
@@ -24,7 +25,7 @@ language: en
 translation: false
 unit: page
 unit_total: 126
-holder_units: Eight case reports, one records schedule, four assessments and reports, and two Federal Register documents
+holder_units: "15 files, 126 pages of case reports, assessments, a records schedule and Federal Register documents"
 famous_cases: []
 state: open
 gate:

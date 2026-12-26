@@ -1,40 +1,21 @@
-# Spain’s parliamentary question and access to UFO records. 7 PDFs, 73 pages including 50 held and 2 linked.
-# The inventory gives the source URLs.
-# C0190 and C0191, 11 pages taken on 2026-12-18. Enrique Múgica Herzog’s
-# question about the TAE Super-Caravelle diversion (BOCG E 378-I, 14 October
-# 1980) and R CTBG 2024-0977 (699/2024, signed 3 September 2024).
+# A Spanish parliamentary question concerns the diversion of a TAE
+# Super-Caravelle. Access decisions and military replies show how officials
+# handled requests for UFO records, including the search for the Boado files.
+# Of 73 pages in 7 files, 19 are shown and 54 are hidden because they contain
+# outside authors’ work without a licence or fall outside the selection.
+# The Boado study supplies military documents on pages 26, 31 and 34–35.
+# The letter on page 31 refers the request to the archive director.
 # https://consejodetransparencia.es/reclamaciones/nuestras-resoluciones/resoluciones-ambito-estatal/2024/09
-# Added 2026-12-19, 62 pages. Three Defensa decisions (001-076770,
-# AC2000000722924 jointly with AC2000000722975, AC2000000584536), the
-# Boado study with four official replies and the separate 1967 course paper.
-# Rights and holds by PDF page, including covers
+# Article 13 excludes official acts and decisions from copyright protection.
 # https://www.boe.es/eli/es/rdlg/1996/04/12/1/con#a13
+# Preserve the meaning, source, update dates and reuse terms. Mark edits,
+# transcriptions and translations. Do not imply endorsement.
 # https://www.defensa.gob.es/comun/avisoLegal.html
-# Art. 13 covers the official acts and decisions. Show all of C0190 and
-# C0191 pp. 3–7. Link C0191 pp. 1–2, retaining the official text and Defence
-# reply with marked factual summaries of private quotes in Antecedentes 1 and 3.
-# Use only the edited inventory copies for release.
-# Show all 8 edited Defensa pages. Keep the source masks, marked summaries,
-# requester redactions (including hidden text) and masked signatures.
-# boado-apendice-documental: show only the redacted military inserts on
-# p. 26 (Canarias), p. 31 (official 1998 archive-routing letter) and pp. 34–35
-# (Escuela Superior del Aire). The study connects the search to the Boado
-# inquiry on p. 18. Describe the referral to the archive director without
-# implying that the signatory granted access. Crop the facsimile, preserve
-# masks and remove the external caption, header and any signature on p. 31
-# as on pp. 26 and 34–35, in scans, text, translations and previews. Hold
-# pp. 1–25, 27–30 and 32–33 for third-party material and scope, including
-# the duplicate C0189 650910 insert on p. 27.
-# boado-1967-curso-73: hold pp. 1–19. Authored course work, art. 10,
-# no republication grant found. Never serve whole PDFs containing holds.
-# Credit Congreso de los Diputados, Enrique Múgica Herzog, Consejo de
+# Credit: Congreso de los Diputados, Enrique Múgica Herzog, Consejo de
 # Transparencia y Buen Gobierno, Ministerio de Defensa and Ejército del Aire.
-# Cite the Boado study by V.-J. Ballester Olmos as the facsimile source.
-# Preserve meaning, source and update dates and reuse terms. Mark Still
-# Alone edits, transcription and translation. No implied endorsement.
-# 24 December 2026: pages held only for privacy or unclear rights are published
-# as the holder released them. Anyone can ask for a removal. Copyright holds
-# and written promises to holders stay.
+# The copies of the military documents come from the Boado study by
+# V.-J. Ballester Olmos.
+# Transcription and English translation by Still Alone.
 id: es-disclosure
 kind: collection
 title: Spain’s airliner diversion and access to UFO records
@@ -43,7 +24,7 @@ language: es
 translation: true
 unit: page
 unit_total: 73
-holder_units: 1 parliamentary question, 4 access decisions, 1 study with 4 official replies and 1 course paper
+holder_units: "7 files, 73 pages, 19 shown and 54 hidden"
 famous_cases: []
 state: open
 gate:

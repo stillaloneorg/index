@@ -1,11 +1,11 @@
-# UFO sighting reports from the DIA electronic reading room. Added 21 Dec 2026 from the almanac-lead intake (plan item 8,
-# COLL research/intake-21-12: intake-map.tsv and new-projects.tsv).
-# Rights: US federal government work, public domain in the US under 17 USC 105 for official-duty content. Exclude third-party material.
-# Notes: Multi-report releases. Preserve redactions and withhold press articles and private reports pending review.
-# Rights settled (government records); approval for cutting under Fred P16a
-# follows once lists land (index check: new projects start as draft).
-# Opened to readers 23 Dec 2026 (Fred, P54), after the loader's opening check
-# (--ready) passed on production. A removal contact applies.
+# The US Defense Intelligence Agency released these files in its electronic
+# reading room. Each brings together reports of UFO sightings, showing what
+# observers reported and what details the agency made public.
+# All 288 pages in 2 files are shown with the agency's redactions intact.
+# Work by US federal employees as part of their official duties is in the
+# public domain in the US under 17 USC 105.
+# Credit: US Defense Intelligence Agency.
+# Transcription by Still Alone.
 id: us-dia-ufo-sightings
 kind: collection
 title: "UFO sighting reports from the DIA electronic reading room"
@@ -14,7 +14,7 @@ language: en
 translation: false
 unit: page
 unit_total: 288
-holder_units: "2 files fetched from the holder's site"
+holder_units: "2 files, 288 pages, 288 shown, 0 hidden"
 famous_cases: []
 state: open
 gate:

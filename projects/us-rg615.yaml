@@ -1,36 +1,17 @@
-# UAP Records Collection, US National Archives Record Group 615 (catalogue
-# C0587, https://www.archives.gov/research/topics/uaps/rg-615; NARA Catalogue
-# collection https://catalog.archives.gov/id/445887258). The PDF items of eight
-# agency series, each one catalogue item (one NAID): DAF 656595571 (C0607,
-# 30 items, 8,093 pages), FAA 493468575 (C0608, ~575 one-page reports), OSD
-# 493468580 (C0569, 30, 330), NSA 580103959 (C0567, 38, 207), FBI 580705010
-# (C0566, 6, 58), ODNI 493468579 (C0568, 4, 55), State 608806625 (C0575, 13,
-# ~67) and NRC 488808322 (C0609, 9, 72). About 705 items and 9,460 pages:
-# 8,850 from the agencies' own inventories, ~600 estimated (FAA, State), so
-# unit_total stays null until the inventory counts them. CBP series 665701604
-# (C0583, 12 videos), the two FBI MP4s and the DAF audio item 342UAP00031 have
-# no pages and get no list. Source: NARA's nine bulk ZIPs (Fred, 681b, 682b).
-# Rights (settled; fact sheet rg615 settled 2026-11-29; decision 82): records made by federal agencies are works of the US
-# Government, with no copyright under 17 U.S.C. 105; NARA: "Generally,
-# materials produced by Federal agencies are in the public domain"
-# (https://www.archives.gov/global-pages/privacy.html). Published as released,
-# with the agencies' NDAA section 1843 redactions and a removal contact (FAA
-# reports show callsigns and aircraft registrations in clear). Credit: NARA,
-# RG 615, Unidentified Anomalous Phenomena Records Collection.
-# Held (listed `scan: holder_link`, `text: held`): the eight NSA press items
-# whose Catalogue use status is "Restricted - Partly" (copyright):
-# 457UAP00003, 00019, 00020, 00030, 00032, 00035, 00036 and 00038 (NAIDs
-# 596347891, 923, 925, 945, 949, 955, 957, 961); and OSD item 330UAP000025,
-# "Restricted - Possibly" for copyright, until Fred reads it. The OSD series
-# note ("Some of these records may be subject to copyright restrictions")
-# holds nothing else by itself: its items are AARO reports and slides.
-# Letters from the public (DAF "Correspondence Regarding Unidentified Flying
-# Objects", 3 items, ~450 pages; McKee papers, ~296 pages) are published as
-# released under decisions 82 and 141, as for us-bluebook and us-fbi-vault
-# (Fred, 2026-12-12, 706a); the dk-forsvaret hold (decision 142) does not
-# apply. The Catalogue pages were not read (robots.txt disallows scripts), so
-# the use marks come from NARA's open dataset of 2026-09-28 and the NSA rows
-# from a read of 2026-12-01.
+# The US National Archives brings together records on unidentified anomalous
+# phenomena (UAP) from federal agencies in Record Group 615.
+# Air traffic reports, public letters to the Air Force and Pentagon briefings
+# show how UFO sightings reached officials and how agencies assessed them.
+# Of 9,439 pages in 707 files, 9,380 are shown and 59 are hidden because
+# of copyright restrictions on press items and a possible restriction on
+# one Office of the Secretary of Defense file.
+# https://www.archives.gov/research/topics/uaps/rg-615
+# https://catalog.archives.gov/id/445887258
+# The National Archives says, "Generally, materials produced by Federal
+# agencies are in the public domain".
+# https://www.archives.gov/global-pages/privacy.html
+# Credit: NARA, RG 615, Unidentified Anomalous Phenomena Records Collection.
+# Transcription by Still Alone.
 id: us-rg615
 kind: collection
 title: UAP Records Collection, Record Group 615 (US National Archives)
@@ -38,8 +19,8 @@ holder: US National Archives
 language: en
 translation: false
 unit: page
-unit_total: null
-holder_units: about 705 catalogue items in 8 series
+unit_total: 9439
+holder_units: "707 files, 9,439 pages, 9,380 shown, 59 hidden"
 famous_cases: []
 state: open
 gate:

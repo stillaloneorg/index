@@ -1,58 +1,15 @@
-# Project Blue Book, US National Archives microfilm T1206 (add-blue-book-images):
-# 128,733 catalogue pages in 10,716 catalogue records of series 597821 (case
-# files), 595175 (administrative files) and 23857152 (rolls 88-94), fetched from
-# the National Archives Catalogue. One page list per catalogue record, written in
-# batches of 199 records in the order of the fetch's page list.
-# Two more series of the same records, 7,392 pages in 1,019 catalogue records,
-# joined the lists on 19 December 2026: 23857158 (copies of the case files of the
-# 4602d Air Intelligence Service Squadron, 1954-1956; 1,014 records, 6,374 pages)
-# and 23857159 (case files on sightings, 1953-1960; 5 records, 1,018 pages).
-# Together: 136,125 pages in 11,735 records. The Catalogue marks series 23857158,
-# and each of the 1,002 of its records read on 25 December 2026, "Unrestricted"
-# for access and use; the 5 records of 23857159 are marked the same.
-# Rights (fact sheet settled 2026-11-28; decision 82; launch collection, 308.3):
-# federal records in the public domain; the Catalogue marks series 597821
-# "Unrestricted" for use and access. Fold3 made the scans in partnership with
-# NARA and may not claim copyright in them. Published as released, with the Air
-# Force's redactions and a removal contact. Credit: NARA, RG 341, T1206; scan
-# by Fold3 in partnership with NARA.
-# Series 595175 (administrative files, 55 records) and 23857152 (OSI records,
-# 39 records; NARA: "redacted investigative reports") are covered on the same
-# terms: the Catalogue marks both series and each of their 94 records
-# "Unrestricted" for use and access, with no restriction note (read
-# 2026-12-11). Pages by federal staff are public domain; third-party inserts
-# (clippings, private photographs, broadcast scripts) are published as
-# released under decision 82. The unredacted series 595466 stays out.
-# Named cases, each with the catalogue records whose title or machine text holds
-# it. Named by place, not by witness.
-#   Mount Rainier (1947): 28929152
-#   Maury Island incident: 28929303
-#   Godman Field (1948): 28930469, 28930550
-#   Montgomery airliner (1948): 28931059
-#   Fargo (1948): 28931965
-#   Great Falls film (1950): 28938188
-#   Lubbock Lights (1951): 28939743
-#   Fort Monmouth (1951): 28939549, 28939862
-#   Washington, D.C. (1952): 28945857
-#   Chesapeake Bay airliner (1952): 28944268
-#   Tremonton film (1952): 28943362, 28943418
-#   Flatwoods (1952): 28950718
-#   West Palm Beach (1952): 28948541
-#   Kelly-Hopkinsville (1955): 28963358
-#   Lakenheath-Bentwaters (1956): 28966873
-#   Levelland (1957): 28972840
-#   RB-47 (1957): 28970538
-#   Trindade Island (1958): 28976748, 28976909
-#   Loch Raven Dam (1958): 28980858
-#   Pennsylvania airliner (1959): 28982097
-#   Boianai (1959): 28983630
-#   Red Bluff (1960): 28988281, 28988390
-#   White Mountains (1961): 28994660, 28994718
-#   Socorro (1964): 302532129
-#   Exeter (1965): 302543878
-#   Santa Ana photographs (1965): 302541154
-#   Portage County (1966): 302549714
-#   Minot (1968): 302580672
+# Project Blue Book was the US Air Force's investigation of UFO sightings.
+# The case files and administrative records show how the Air Force handled
+# reports such as the Washington, D.C., sightings of 1952 and the Socorro
+# sighting of 1964. The scans retain the Air Force's redactions.
+# Of 136,125 pages in 11,735 files, 136,122 are shown and 3 are hidden.
+# US National Archives Catalogue, microfilm T1206
+# The Catalogue marks series 597821, 595175, 23857152 and 23857158 and
+# the five records of series 23857159 “Unrestricted” for access and use.
+# Federal staff's work is in the public domain. The files also contain
+# material from outside authors, including clippings and photographs.
+# Credit: NARA, RG 341, T1206; scan by Fold3 in partnership with NARA.
+# Transcription by Still Alone.
 id: us-bluebook
 kind: collection
 title: Project Blue Book (US National Archives, T1206)
@@ -61,7 +18,7 @@ language: en
 translation: false
 unit: page
 unit_total: 136125
-holder_units: 11735 catalogue records
+holder_units: "11,735 catalogue files, 136,125 pages, 136,122 shown, 3 hidden"
 famous_cases:
   - "Mount Rainier (1947)"
   - "Maury Island incident"

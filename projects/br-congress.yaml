@@ -1,35 +1,26 @@
-# Brazilian congressional UFO records, taken on 2026-12-18. Câmara dos
-# Deputados (C0054), ten PDFs from https://www.camara.leg.br/proposicoesWeb/
-# and https://escriba.camara.leg.br/escriba-servicosweb/pdf/79033, including
-# information requests, referrals, the Defence reply and the 2025 hearing
-# record (63 pages). Senado Federal (C0084), the request for the 24 June
-# 2022 special session, its printed edition and eight guest presentations
-# from https://www25.senado.leg.br/web/atividade/materias/-/materia/152222
-# (292 pages including the 73rd special session transcript 25017).
-# Added 2026-12-19 from https://legis.senado.leg.br/escriba-servicosweb/reuniao/pdf/14943
-# (28 pages). 22 PDFs, 383 pages counted, including holds.
-# In the 8 September 2026 committee record retain only Ulf Bogdawa's
-# comparison of early drones to flying saucers on p. 16. Credit the speaker
-# and Senado Federal. The rest of the drone hearing is outside scope.
-# Rights: Lei 9.610/98 art. 8 IV excludes the texts of official acts
-# (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm). Apply this to
-# formal requests, procedural papers and official proceedings.
+# Brazil’s Congress sought information on UFOs from the Defence Ministry.
+# These records include its reply, the Senate’s special session of 24 June
+# 2022 and the Chamber of Deputies’ 2025 hearing.
+# Page 16 of the 8 September 2026 Senate drone hearing records Ulf
+# Bogdawa’s comparison of early drones to flying saucers.
+# Of 383 pages in 22 files, we show 124 and hide 259 because they cover
+# other subjects or contain outside works without a licence to republish.
+# Copies of the reply to RIC 4470/2009 and the 1958 Ilha da Trindade
+# request came via the Internet Archive.
+# https://www.camara.leg.br/proposicoesWeb/
+# https://escriba.camara.leg.br/escriba-servicosweb/pdf/79033
+# https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2994625
+# https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3009102
+# https://www25.senado.leg.br/web/atividade/materias/-/materia/152222
+# https://legis.senado.leg.br/escriba-servicosweb/reuniao/pdf/14943
+# Lei 9.610/98, article 8 IV, excludes official acts from copyright.
+# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+# The Chamber’s terms allow quotations with credit to it and the authors.
 # https://www2.camara.leg.br/termo-de-uso-e-politica-de-privacidade/termos-gerais
-# Credit Câmara dos Deputados and authors under item 2. Quote excerpts. Before any output, permanently remove identifying details of minors and personal medical claims from text and images, including C0054 1656251 p. 2, 1898085 p. 12, 891762 pp. 3 and 8 and 79033 p. 7. Publish the remaining official material only.
-# Link the four Almiro Baraúna photographs in the Defence reply instead
-# of showing scans. Hold guest decks 03-10 in full, including photographs,
-# articles and books. Senate hosting gives no separate rights under art. 7.
-# In 1898085 link the Navy history reprint on pp. 8–11 as well as the photographs. Transcribe only official annex labels, Ministry statements and dated facts. The Crônica is a separate publication.
-# RQS 193/2022 is repeated in avulso 01 pp. 2–7 and signed 02 pp. 1–6. Index the text once with both versions and preserve the signature sheet. Guest decks 05 and 09 are English and remain excluded.
-# Include the C0054 HTML agenda and minutes as unpaginated links, https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2994625 and https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3009102.
-# Omit witness names from descriptions. Apply the same privacy cuts to transcript 25017 pp. 16, 26–27 and 35. Keep non-identifying proceedings.
 # Credit: Câmara dos Deputados, Chico Alencar, Marco Maia, Rose de Freitas,
 # Celso Amorim, the Ministry of Defence and each named author and speaker.
-# Senado Federal, Eduardo Girão and the co-signatories of RQS 193/2022. Retain
-# per-record credits and mark Still Alone transcriptions and translations.
-# 24 December 2026: pages held only for privacy or unclear rights are published
-# as the holder released them. Anyone can ask for a removal. Copyright holds
-# and written promises to holders stay.
+# Senado Federal, Eduardo Girão and the co-signatories of RQS 193/2022.
+# Transcription and English translation by Still Alone.
 id: br-congress
 kind: collection
 title: Brazil’s UFO hearings and Senate commemoration
@@ -38,7 +29,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 383
-holder_units: 10 Chamber records and 12 Senate files including the special session and drone hearing transcripts
+holder_units: "22 files, 383 pages, 124 shown and 259 hidden"
 famous_cases: []
 state: open
 gate:
