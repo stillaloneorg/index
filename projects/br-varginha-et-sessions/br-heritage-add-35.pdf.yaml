@@ -9,18 +9,15 @@ pages:
     sha256: 821e336ef01ed238b6a5129f73b005579a57bc3aa1a9b66d7c5bc6580267d687
     page_sha256: 0aa3c9db31beb69c99ffff7590f569e0d02cde7a0d63438e6440edba807d647b
     small_sha256: 392deacacbdc742528741d92bb690972430a4c3929de5a0dda5a2344221a8e79
-  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
-    sha256: 5f58c1e34cd1be743f3f50519a35005f50e6bb464cca9a824bc37268e12eb741
-    page_sha256: c7c0e1f1cf2ac3b6981e2b96cf2f78caabbce7cddda0d8ee4554e2591221eda2
-    small_sha256: 5eec7aa4a732a7495ba9e8562055e4a9a39ae5529e24033090103b50a50aa4ab
-  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
-    sha256: 1e1db13f0b5f3dce14fc9ace564a321a2fe96288d96c69ffacf085d81907696e
-    page_sha256: 29bc0fc93e479704ffc926e0e5ccad81550f8eea8a589ba0e087503402b269c8
-    small_sha256: 541f7f2d6ad69d50cbca8352bf510f87e09a9614bc95fab3bd6e3978c7ab79de
-  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
-    sha256: 7e57db542231ac380eff878cb51826cdea6176e1eebb712edde58da56b25d6f0
-    page_sha256: 6f56b032af0001b22adc7696c6ef93d71dff7d19ea8a4220d81112ac2242ea80
-    small_sha256: 8d328c91b7b95a66407ad3a9dad28cd8bc516d4fc83a5edbe449c685586ffe1b
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
   - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
     sha256: 799e89be673f7b9505109eda9d4d6b22de644f2fd4cb37e633e02e5d1ed54524
     page_sha256: 42dba585e5f0f9d7e07dbdf8de973141bb5a19bbd1e0423ee4fcafbdfadd79f5
@@ -33,7 +30,6 @@ pages:
     sha256: 709a4a73fe62a1c3d11a018789624a7acfa50851d14e9ea1954a93254caafde5
     page_sha256: c9dc3794cab2e3d7c2a71fb3129c8d0aaa2249ebc216a3c1e04b4b071b9a509b
     small_sha256: 1929e2b9ef6835e8e3080baca9d81f41743b606224b028fe8092f6ef964e655a
-  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
-    sha256: 866df24c19574cf1213f84521babfcdbb3ae9ffa90d0c1e95e7cda2bccb33f9c
-    page_sha256: 798f6496aab44afc206197a26dd5e6f06f97fcf1dcbb256a669bd9ef888a5cec
-    small_sha256: 4d5f1edcbb56b8fe8f8f58f9edd6a9cdcdeec4a79efebec5d3c7d2fa6eb95c30
+  - page: 8
+    text: held
+    scan: none

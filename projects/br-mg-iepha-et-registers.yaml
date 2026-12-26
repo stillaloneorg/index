@@ -3,7 +3,8 @@
 # 02/2024 and decree 12.233/2024 (PDF p. 49). The 2027 edition lists the case
 # and Varginha’s local identity under registration 01/2023 and decree
 # 11.628/2023 (PDF p. 68).
-# The 2 files have 120 pages, all shown.
+# Of 120 pages, 8 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 112 cover other business.
 # https://www.mg.gov.br/iepha/pagina/programa-icms-patrimonio-cultural
 # The Minas Gerais portal permits reuse if the source is identified and credited.
 # https://www.mg.gov.br/pagina/aspectos-legais-e-responsabilidades
@@ -20,7 +21,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 120
-holder_units: "2 heritage register files, 120 pages, 0 hidden, 120 shown"
+holder_units: "2 heritage register files, 120 pages, 8 shown"
 famous_cases: []
 state: draft
 gate:

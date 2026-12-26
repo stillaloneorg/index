@@ -2,7 +2,8 @@
 # Ufology Congress on the Varginha Case, scheduled for 19–22 July at Theatro
 # Capitólio in Varginha. A festival in São Thomé das Letras also lists ufology
 # among its subjects. See PDF pp. 53 and 55 for the two listings.
-# The file has 207 pages, all shown.
+# Of 207 pages, 6 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 201 cover other business.
 # https://www.agenciaminas.mg.gov.br/ckeditor_assets/attachments/4853/calend_irio_de_eventos_tur_stico_mg_2018_2_sem_periodo_eleitoral.pdf
 # Agência Minas permits nonprofit reuse with source credit. Reuse must preserve
 # the integrity of the information, respect third-party confidentiality and
@@ -19,7 +20,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 207
-holder_units: "1 tourism calendar file, 207 pages, 0 hidden, 207 shown"
+holder_units: "1 tourism calendar file, 207 pages, 6 shown"
 famous_cases: []
 state: draft
 gate:

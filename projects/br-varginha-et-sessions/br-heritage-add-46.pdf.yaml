@@ -3,7 +3,7 @@ holder_url: https://sapl.varginha.mg.leg.br/relatorios/4929/sessao-plenaria-pdf
 file_sha256: 14e3b8cae85fd3692ed6885644e96f038745fb515e8d4264bc2b730ab7904501
 page_count: 12
 scan: shown
-text: publish
+text: held # never mentions the ET case
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
     sha256: 24277252c9427ccf4121e2d9e36ed0ad68e411ac3a75359af2ae07119e16c5eb

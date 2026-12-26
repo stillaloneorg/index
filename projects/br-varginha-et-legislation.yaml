@@ -1,7 +1,8 @@
 # Varginha's laws and proposals show how the city commemorates the ET case
 # through a museum, ET Day, and the ET Memorial. They cover funding, land,
 # staffing and proposals for public spaces.
-# All 148 pages in 33 files are shown or linked, with no pages hidden.
+# Of 148 pages, 72 are shown: first pages, pages that mention the UFO
+# subject and the pages next to them. The other 76 cover other business.
 # The council's motion is on PDF page 1. The accompanying design study on
 # PDF pages 2–40 is available through the council's copy.
 # https://sapl.varginha.mg.leg.br/materia/1117
@@ -21,7 +22,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 148
-holder_units: "33 legislative files, 148 pages, all shown"
+holder_units: "33 legislative files, 148 pages, 72 shown"
 famous_cases: []
 state: draft
 gate:
