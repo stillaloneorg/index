@@ -1,12 +1,27 @@
 file: r01-dow-uap-d4
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D4-Mission-Report-Arabian-Gulf-2020.pdf
-file_sha256: null
+file_sha256: 857deb5a9363aad6e7604c828574d1f44caa0128b3ee0cb5a69204cbcd95d269
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ebda9e3bdc27de56972e9af0394d0803cb2857d5f7fbd1ce1ebaca6940d7db7f
+    page_sha256: 818b3afaad481a59259e73419d461dcf009a5dd785d064dd99245f3e70e6460e
+    small_sha256: 02bfa32c285ca020da3e92adb0797e0cab4533fc6fa74e2484185b4ec8579d03
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3bc497c07c6e21b3287c4aacce7e0e1e6904693034bee3ef123ced18c7b31ec2
+    page_sha256: 7951cf36561548a07f25a6973cf6983af4df5bf12691176a9429cb616bd984dc
+    small_sha256: 8e2280c3ae05c77499726a6bda4c4007a3ef247e8e54ebe45d8dcb1df5c06c23
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 73e737f3803f46f0d5b97d5a784a53c683853a7386eae35b2420470f9714920b
+    page_sha256: b03a1808e5aa814891d29cd0e4241f3f05dc1e6c97d43e4db508b8af69272d24
+    small_sha256: 59b91a3efa1df35e61489ed2f6eccc291f7604e3599a325965f025f69667995c
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 366a15f8293bc37a235815d877664f795ad06556efe73b041be4812b43c91b5a
+    page_sha256: 0750a660049992b588db2ecf924516907074ac75f5236331e1d3d512819d3f35
+    small_sha256: e7582dcb608b575e5456057e3558bd8f2d40e503e728a7efbba739507d51d752
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 744fe755da5b8db442ae7dc6a7c2d670d6be26c36617bf221b830b1e15e47af1
+    page_sha256: 456bea76f2bcb1ff07266ad50e4928eed58b6355d03a1cfedce8cde54869da36
+    small_sha256: 82d0d34b537200546b839994646e630a080e9ab873201386353f7356c6422086

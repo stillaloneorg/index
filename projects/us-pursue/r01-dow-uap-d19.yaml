@@ -1,17 +1,47 @@
 file: r01-dow-uap-d19
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D19-Mission-Report-Syria-February-21-2023.pdf
-file_sha256: null
+file_sha256: 46701a48cefa62a834941f073aa47234bcd5358b1ecc53bfa58cfc7cb5aeec41
 page_count: 10
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4b9529e2ce9c5233103c57606b3cbb615824801dd7c7d7d15a2818c836862ac2
+    page_sha256: d3e4c96096147f54c1d7de6add20408a314a79f45a77980d9b253f4282eaec66
+    small_sha256: 363a82afc69d3ff958a641035fc9e931dbd2563402c0b6da527cf1a110a780ef
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 2672cfb1ac2e8f455a350f6517bb807f916a915e6f3ccbf3e388039e3904b946
+    page_sha256: 5f25b2048251ad0d7d855505fd9ca289c66e2275774ec9ede56d241a02ecedcb
+    small_sha256: c929bdaab30f4548fcd3e90da5ee556f654b3ea9df2a65109a6b9c130ef94445
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: f9cd66060de3f8df6dd615873f6178225062a78cb6e2f1e40d2644b645d3b3c6
+    page_sha256: 4364219080eae3bfe678eeda660aa434ec5395a81bbdb916503553eb97d0e624
+    small_sha256: d3e268cadcf174666a5e9e228b00cecc76549f43550ea08bcd7a407f5e685f5c
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9514106f3782f342f7fadfd5bc00c62def8b76956503579d006bac32f41330f6
+    page_sha256: a78f286cae6a52195557d61af0c68be46780272258291908e4f9495009ef5d68
+    small_sha256: 5d26887b56dab95910cb8eefcb90fc77e1d84a7c4b08706612e7722cf0537085
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 303abc58290b5b7a0bc7506b5ac043941499c9e62daa82a84a2f9949737ef84a
+    page_sha256: de7e8c71a0b941e2f39ed30d488ace0c1288c926dd13cd79150b7cae61bf9cd4
+    small_sha256: 2a3b8f99d332138750d27b409b997e406d863221233ba98b0a4be789d62058e3
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 690f1e064a8c1888e06b42e23bddf6facb547303f02cf7c8751a445b891bfdc5
+    page_sha256: cb39a931ca79a469cbd3256170b72e8c0516d141c9645a8b1df77df81e58de86
+    small_sha256: 6240b3634f16ff8ed84d71692b880ae80a32cce01eb66d34d28bc2ed52eb79d6
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 991f9a8d2997d3eacc66f396399580adc91309cc0b4f08cf7e15738650a72708
+    page_sha256: 48cbc1dbd82bee6c3b19ee0bd29a46f2e133be9f33f451da24b9e3ca5bc64cf3
+    small_sha256: 034ba31e0b7e15dc8ace1616c1abc0a477609252778a6a18e4a5226e399d20f7
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 6b308428f08a565b40818956d127fafc3b3820de9da4841cfdbe3834a451c13d
+    page_sha256: 1e3ea43fcba02966cf839c588da4dcecbc69c78c82d4ab4dea2437ee9b5e03e7
+    small_sha256: 32ab26df186925853c4b8a05b8479a87f18f2f5362f448ba0bced2ebbd3c1b7a
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 445910b577016daf60b23137ae051e8651b270d92f0e033e1e5f49eb29f69221
+    page_sha256: 3821457ad02ce52d716daa5c3701c23749ad8921c8d962c36384a30b62c3e442
+    small_sha256: ffff865bc5b110ea3290b70d0676e1b26e83eeadc9c21d68e9f9b09c2326b40f
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: ebe74d4ff634ef897b1d971971a535b541b35f9f9a916a2786f71c94f248eaea
+    page_sha256: 60b461029a4467e308e063372acc1b3a2af2ebc5d1e91174afed6d321328d5e7
+    small_sha256: e85227890b6f314d2606f7fe88aba28689981e2a614879da2a27026726bf5893

@@ -1,8 +1,11 @@
 file: r01-dow-uap-d42
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D42-Range-Fouler-Debrief-Japan-2023.pdf
-file_sha256: null
+file_sha256: d52431b354af55b1e86cb454e61fd61993af3b023a38f2d9e014a9c9d18d16b4
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: d9d994c9cb5da34909a2c2410d98a50253d2e319770576bfb7b99c467306df70
+    page_sha256: f198f951ff2074c9b45dc09f535ceae04776fcc758d59c7dd6d3b6e559f55216
+    small_sha256: 1ef015537af3f03353fc12cefcbfc7ed757117b9ebee417f0ad45528d85f22eb

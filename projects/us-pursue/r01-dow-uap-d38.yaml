@@ -1,8 +1,11 @@
 file: r01-dow-uap-d38
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D38-Range-Fouler-Debrief-Middle-East-May-2020.pdf
-file_sha256: null
+file_sha256: 90b353682ba2181149054d0911b7553e58e959438dd4de531a06fc387a332f85
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 40b6f7330e0e501a5475d23d8cb45dffa7ebf0d0bc0270927f897bb6111dabce
+    page_sha256: 8fb65bc1a82e10e8e4547d58eaa8f210d86ffd958cbc7519d35829c87c16b443
+    small_sha256: e1cb6f3e3659de51ed2acfcb632113cd017384739b5a886bbeaa0a727236e2e8

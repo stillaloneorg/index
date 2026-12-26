@@ -1,8 +1,11 @@
 file: r01-dow-uap-d44
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D44-Range-Fouler-Arabian-Sea-October-2020.pdf
-file_sha256: null
+file_sha256: c5cfbc8bacca29db64346aaa03846a6e36eab01ac09e1e93d8d50028593cf3f9
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: cb197ba453fc55c4ecc7bc6d1a6cdb9f8684464e256aed8745c32b1f33f6882c
+    page_sha256: c6fa07ef82f148ee67d0ccafa4ef52568bdfbdfa5af958bfc153f0b7cb6aeb4b
+    small_sha256: 402cf390a20ffdb1a9c1c1732de00ade42154ac128abdb9af23537e8f9b0b4ab
