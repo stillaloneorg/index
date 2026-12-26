@@ -1,10 +1,19 @@
 file: r03-fbi-uap-d004
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/FBI-UAP-D004_FD-1057-02_Northeastern-US_2024.pdf
-file_sha256: null
+file_sha256: 24438d15d989c8b1dc90087c6babd258981a3a1bc16d8fd17e0e44d366561da7
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 650697af525503fc86b9344c9a5ea0f341d17a1c5c927e9eb75d4dd2457c0350
+    page_sha256: 5fcc9e5390c82c57589e3ef460e2d93b4404f584ecdc2575909aea6fc913af10
+    small_sha256: 883b43b97e9298c58545f0ee26b91f73907afa383b712ea5eb568c34b83e8e81
   - page: 2
+    sha256: cd6d6c4e3980ca0e906eefefa4337a0309e003050b5c7e7fa92afd2401c8b388
+    page_sha256: a68d73994e47dc121c107517102572e9dbc46c092ac622069b0d5e8715efc813
+    small_sha256: 97bedd67510b7f743209c4e833ca9dc325b723c013db7ae9bae2ecde8ccc379c
   - page: 3
+    sha256: d292dc3d492a17e2131be60ba4e3f67488778f88a4e25bc313a477eed5de6fa0
+    page_sha256: 6ed39530e061289e4a5bf83d5a51ea8daf25516301d9101fc50a941844b62c46
+    small_sha256: 288d6350818b4a3a8b09ba7e28cf525aa331cbd4a6b3fc9c97b4dcac6d4c1c86

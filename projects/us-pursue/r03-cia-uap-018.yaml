@@ -1,10 +1,19 @@
 file: r03-cia-uap-018
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-018_Report_of_Unusual_Flying_Object_Sightings_and_Attendant_Scientific_Activity.pdf
-file_sha256: null
+file_sha256: 1f6d1a95647dbd14d34534db4c71654e4b437c61a160df24fc142ef60790b730
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8ae49666b7f8f7c00a706623ffa94d7d72b9e42617e61c08169861f90476319e
+    page_sha256: 6541049f0df1345f94325f6890ed9626094b6f024590a7d1c399628bc037a145
+    small_sha256: 3c10f09249b9b7db2c58ab8062589903ff34349176bb7617f23609e90e49db9a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 161e247fe59355812be3baa88ef67457b788dd463a97127d70cfb69108ee3927
+    page_sha256: fc4b72e9154769f66cebe239105c45f568400b254674508e45dfc00066bd053f
+    small_sha256: c8593368bd087d6dbe83300cba31e2205f2406db17f5a1412d2fd4355b7bb5b8
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f2df9a767a4c5bdd23b8175f4533be24b6c65d2d48603225b692409379a3c7c3
+    page_sha256: 38c85b54a81c4fb7c55c4ebda8ca1484fb1ad1a7a94c197b1af7ed9c3e4f735b
+    small_sha256: 04f662372ca0a177acf36f6e83b886f6e651f25d7ecf6f3eb29ed6da32335f5d

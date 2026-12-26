@@ -1,9 +1,15 @@
 file: r03-dow-uap-d079
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/DoW-UAP-D079_Narrative-1_Western-US-Event.pdf
-file_sha256: null
+file_sha256: 670dbdbe40e70fa5f46485273d8f2c0eef7e604a7487416343ebec8bfc5f30c1
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
+    sha256: b8e841319e4edef167ce2325417e5ba3f2ab23269690af63e0f0a2f72130effb
+    page_sha256: 124081e3d2ef28ce5523edd0f69df967e2cc7ed255386dca1fbf05be45ef4c4d
+    small_sha256: b60874e962e04176f5136717b5e08881281535a421e493441d6c3d8146495aef
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: e5a540550b6a8fbbbd3942ae4d346af9fce8c139b4f095322adac421be0ceeb7
+    page_sha256: 6bfb76ca7fcf0db4df214fe2e22ee4f1d50f998be9d8a4447813ee1cab71e0df
+    small_sha256: 54a601f0ff8bfc53de7292019561603478cec1058ae6dff0a859e09a56c0b162

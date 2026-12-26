@@ -1,9 +1,15 @@
 file: r03-fbi-uap-d010
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/FBI-UAP-D010_FD-302-71_Northeastern-Orb-Sighting_2026.pdf
-file_sha256: null
+file_sha256: b612cbe81c33546e3cea6f047ada247df054cbb294a84977d4600a0c72ffeb4d
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 0c3d047b190df16a67d174ceea881cd65a662e5daf925fba3cde5e7d6443d5a1
+    page_sha256: 9292db972f22915ec2721b5857a9b86becda19056648c8b8c8dbc5aa96e89e89
+    small_sha256: a1e3759825d288b6dbad5bf61c8a09c354a1a10ace19841f9c5b90269f86ab8e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 064576c18aa2253f19235ac07d7dff18d23efbe7da2f010a2304b6fe96ee156a
+    page_sha256: 35504bdbddc849e18e9793c134ca99ee8e6d7459b72218c5ddaffbe63effe3b4
+    small_sha256: 57e79002f4cbab3204179e72fa5471f62ac9efb32005c5ddb1ea16e94b2d963d

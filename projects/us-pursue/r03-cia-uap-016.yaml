@@ -1,13 +1,31 @@
 file: r03-cia-uap-016
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-016-Sightings_of_Unidentified_Flying_Ojbects_in_Ladakh_Nepal_Sikkim_and_Bhutan.pdf
-file_sha256: null
+file_sha256: c6c33cf9f578f24210e3d6454139f20279d025f6d25b4bc6bf3cc3d27865e7fe
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 14161bb284100723fc1c5840c2bd8f4e2940964d2e2e4be6b8f6e6d924448cde
+    page_sha256: 4c138bb90f5aab0bd14d1ca96ce0b01df63acc2cb86863ee3f3d36d4cb7ebb9d
+    small_sha256: 1f3205f2d8949d3c688ca1273d7aa539d431208f0b02b99b8034e66f3e2f784a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 08e2fee8a444904f419013bfa4cdbbf59c7f166015cad0ba4c91a75978fb7a78
+    page_sha256: 4e7fe54bc150d77766ac02a03bf439c50e88dae38827433a06daa63728815549
+    small_sha256: eee94b2a8c40bf3ef6a9d041eafb077f94480283dfff8c8469e1e02bd86e0119
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 70e0c80b658a833ad89c61c5673623514eb743ebe20b380bfd4b4150f59eab41
+    page_sha256: b85095f8587df02b5669583331a27cdcd931ba298e14d1c7b1a78352a71f3607
+    small_sha256: 26ebd22c82613b33f4bb161849b2aafcd60ff61cafb1592c7d51ad82c2ff4deb
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a0e08629996926f7ef307e2e0a1b5bd844dd27bdc9bc4ee5311ced095db50a48
+    page_sha256: c0d6dccb64b81bbd926072ab7a6b53fc86ef55bf07176d7c22d1af1e1ccbd05b
+    small_sha256: 048f3e4a888fee13f814ffceba294bf5ca696881d2a72960ae7a402df036b0bd
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e795c7dfaf33b155983b0dd516fbe86cc688a5486caa0fbaa5d812b6bc4b6d8b
+    page_sha256: 2003a4bf20a0d0029e59f60f0857e12281f1534f8ea9d39113d2284f0b40c10a
+    small_sha256: 523fc57a3236cadb67e1710f09323eb9bac3f81bbf819a31e0d85e5be6a15272
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e0cb888c65affcffc6bb6dfa88800c07b8d53bf5a8d52837ffa92f387241740e
+    page_sha256: 73519c2520eb04b3b555765f074697471a43a52b5fb0d0b9a1aff7dbf36b8a93
+    small_sha256: 18a38e9d3ad92dd5b288cacababe7d7d4b34c45c20d165039e476b329535606e

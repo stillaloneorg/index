@@ -1,15 +1,39 @@
 file: r03-dow-uap-d080
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/DoW-UAP-D080_Narrative-2_Western-US-Event.pdf
-file_sha256: null
+file_sha256: 2b011f25bb6fed4870766506b5799374cb3589d747c29e4227bab99ee779665b
 page_count: 8
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d337051dca4d4d1f995ec43a7b18f11c5ba0363f2809a2ec33c9f1829d861c58
+    page_sha256: 9a498551e2c90a0633ef3b61480e28f1b57704df951151cc4b097dbd6f35e3b3
+    small_sha256: 14b8738cef9678742b0d8d6672209d6de593642520cf7257892116df6b875f67
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c7f2882a42c1399eeb6895fa4efb5d71a3573ff9f958174a22ac8252884bd659
+    page_sha256: e4b417b7fe68048706e988533cef43a4176ba899ef31ac122c6a79c331175a39
+    small_sha256: 8ea1858d9b8e8f0092a8fbef4accd57c6744ae9c60c281dd13341073b4d87daf
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4e272e6c6aa7fd285f3230ce5462cf291902b25e757ed2766d01db0953e2a65e
+    page_sha256: 5c900484814f4ef631bf0bae30f129dc0aecc5d345618092f7e03794dfea04a9
+    small_sha256: 381a4c7c7ffdd9a79caf16a888482e21c3946361d5ba4406f61f54049f8b0a72
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9a6868d8c6326fa3776cac380df17938e7d978daca952e2243a46467507d6054
+    page_sha256: e980f0713b68a510ba667ad3cb1f7acede45beba43632a8d03e8f31d268520d1
+    small_sha256: a10c97a2ee9e4b8d6e24db259d1a6ce6dd1f53d50a8d658f1812a8a437d70cac
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d697f6e479246f03e0f3d1bd7b44efabc5355b0e6aa33f0d3b977c4ac406db57
+    page_sha256: d9e476c29a8e9b89cc6556615b1fe7874ab352aaac87e0b7e2fc10e5c40ba90c
+    small_sha256: e96496e9949c125e2a434ac4b58af1e465d0e5e476b4b008b061831877747222
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: a53c40f51ceaeab804cc9baf2319e782706118fb18fa8ad65aab7ff79d43b23c
+    page_sha256: 5a5f1b8f5970fdb762f2b5509261bf0ed5e2f5f35d62d873fc7a82cafc13b49d
+    small_sha256: 64fa42a386440a3df9455ffd4cbfacf8c3b8cc505f696d3f6042cbbfe6106220
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 3f6468c1194e146f45d63df19338925c5b41ad462de3567f1faddab3f6619da1
+    page_sha256: cf2204be663d322ac88787138f037dcfc2617cea1072792f5ae161992b8520f6
+    small_sha256: 484ea3e9cb2895017555b705bd98d47cb1aa622f86bbe3b159668f7087cc3be0
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: bebfb0fc482f921020e50a16fa442c7cad1e4bcba98f12f32c7a7a0536f875da
+    page_sha256: 0f362c73ed40d5667fa8df262b6002cc79c7b6841add626bf9728cd8a48d8f6f
+    small_sha256: c40699e0f5f8363050b2068c37490122489aaaa0932597713b0bd6eea0ca5d66

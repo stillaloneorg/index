@@ -1,9 +1,15 @@
 file: r03-fbi-uap-d008
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/FBI-UAP-D008_FD-1057-07_Northeastern-US_2024.pdf
-file_sha256: null
+file_sha256: abcbc0042ec0f228c81cff200fb59f82f8b8b1374e8c4e5d0e8b2f32160bef8b
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 36772dcf6c6496604592fd03ae8543ecfcd551423a75075e4ad16c5566cf84f4
+    page_sha256: 22e133d0e12d92354621fb4397402fa030f6de145d8600179b9ec83f80c5c780
+    small_sha256: bb7b860304e8a361c0ec7de267ae0d3b8b671fdcb1f637d0b8b70ab3758761b6
   - page: 2
+    sha256: b55b649dd3a3b4758f38d544d532e21b49790e25eac893a87ee4c200b1df9a9b
+    page_sha256: f1715e43bacbf4bf36529a23eebdb20821dffd39e6cc9d5238e633116b50c097
+    small_sha256: b459c97fc74ac3d08b91858fe13a82870733cdd1ed820717145cdb28b46af679

@@ -1,10 +1,19 @@
 file: r03-dow-uap-d086
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/DOW-UAP-D086_USNavy-Report-of-Flying-Discs_1948.pdf
-file_sha256: null
+file_sha256: f96457d53f3cd65aec3fc539e7138cc42a5ea962654a83c75abbd0f13d54383c
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1e78c853a3b295871c85674ace3ee86d80735c84dde758585029e7857fdef674
+    page_sha256: 8d7391c14e25e316cebe547ebaf9dbde0b54a53091d46bcc47ba2f374d88648c
+    small_sha256: f0776d67235300fce4d1baa7fcc295ed8290085cd574797776832027275f3d8e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 2dcb8bdb1f375f3016b290c4d825980ac5f4c1245688d0491386dae30c71a4ef
+    page_sha256: c091da6e5d3f971684563daaf0665a109e1c1b00691aba49b28335e761f0e9c0
+    small_sha256: 45cf96cc5821f0e80e1ac063ccd832194600b0ffb53773e8db9770ccfe87cd49
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6aa50320868dfb33fedaa82bd990e5d4e60e1436df95abad962aad82c926e625
+    page_sha256: 763d963c62eeb5f3cfcacbd25436abbe8fc9b055b9dd682b32d6f79ffa507908
+    small_sha256: 7eeebeff03260f014c40f474349de3d85ad6605c7cec6d27d1aa4908e5f2b1fc

@@ -1,12 +1,27 @@
 file: r03-dow-uap-d083
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/DoW-UAP-D083_Narrative-5_Western-US-Event.pdf
-file_sha256: null
+file_sha256: ad70e6d8f9091d432dd89d9cd803734c0a297f16cb211311feb609fb435ff360
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+    sha256: b6245f7baa2e02238ae1dedfbeea9cb3dea3a00b1899ac788b8cc82db90ee879
+    page_sha256: 4811213cd6e6409aaa9f937a9bf14ed08db9ef47f475b719d61af4c8f63560aa
+    small_sha256: 57e6fcb598818b2475c57afd2de182032b8ae510c0abf589ee0732bd9b068b20
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 990c6cdf9440d88cf2e4cbf657a49b3e46adf2e3cade7ab9d298d5798b54a226
+    page_sha256: b47bfa2e1c07d6115069559ad9b0437a1c19bc4eb1395bf3146715cc4736f419
+    small_sha256: 085237d722aece7ef4e4523964fffce7692bb080118e8fedf33fe5d8d4fa8c57
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2cce6692c3c34d41dff667788a527850ee8232efdb1cc1eb3ad6933ce980a788
+    page_sha256: 69d3e3bd486afc196a26e6bddbc5ef7022b02af458a6c9064b590ea1c0bef528
+    small_sha256: 4e1cba217b785a4473cb72352988c2ecc0dfd8060bd77885e30001ceb81a6032
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 9482ecc8168a0066c0ec0abaad48bfe342d3ca158832439aeea43f3b4d24ba4e
+    page_sha256: d54349da5ebe8017ccb3fcdd152992de7f295c23364de0ef98628a408c63f6af
+    small_sha256: 6c564966e24bac6e66deb7ce0414aa05e16cd2a95767a3d07f3bebc39400791b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: d426c31a2fb6f9035d91386fdc0f2a33c54badfb0283231d279c6fa621f768a5
+    page_sha256: 404e1f48b42a0a0a8a446c95feb5a6fc5f2249044a9e9935cbf641c19dc8548e
+    small_sha256: df035082d31f48996182aa0e6939c9a349dea6d31fb396081305e7a8ed00732b
