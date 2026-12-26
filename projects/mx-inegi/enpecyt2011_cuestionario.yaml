@@ -1,0 +1,53 @@
+file: enpecyt2011_cuestionario
+holder_url: https://www.inegi.org.mx/contenidos/programas/enpecyt/2011/doc/enpecyt2011_cuestionario.pdf
+file_sha256: 3706dd098304cd28358d1218d8610ecc2ec2fcf575a827a3fac218d6fdd42f8b
+page_count: 15
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    text: held
+    scan: none
+  - page: 11
+    text: held
+    scan: none
+  - page: 12
+    text: held
+    scan: none
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2a61f4e4c6584c72c06e5c02445696bedc3dece36e836a756ffce6bfe5a36d29
+    page_sha256: d9973b3eaeeeaedb9d8a189c941c28e592587a8b12ace8ea5b7a6b0266fbface
+    small_sha256: 50ff5e19b791c736eff8957411d5413ad95852e46b3ebb06f6c06760378659b9
+  - page: 14
+    text: held
+    scan: none
+  - page: 15
+    text: held
+    scan: none

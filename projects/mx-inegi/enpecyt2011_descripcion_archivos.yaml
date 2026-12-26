@@ -1,0 +1,35 @@
+file: enpecyt2011_descripcion_archivos
+holder_url: https://www.inegi.org.mx/contenidos/programas/enpecyt/2011/doc/enpecyt2011_descripcion_archivos.pdf
+file_sha256: d4010f2a35ceb92e215bea14dbcaf5bbf5d3fa0a73641ed8f4e6abd83d4fdcc1
+page_count: 9
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4d5416922e4d26680138af18316b8a4e15287bdb03296804de2d9fdb79d45d11
+    page_sha256: ea82a9c14df6abfc70a5faf1f111c95e7fbc15d7756f57f3029d563abc0e5a05
+    small_sha256: d5e4c12f317340107a2ff638d65ddc4f455841f9d0a3a65a02170343ab313942
+  - page: 9
+    text: held
+    scan: none
