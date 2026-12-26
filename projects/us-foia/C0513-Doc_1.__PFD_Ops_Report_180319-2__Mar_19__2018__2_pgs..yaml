@@ -9,6 +9,7 @@ pages:
     sha256: 476c5bd71790e2789f40afd8e8fe282cb66946783894c2a9d70e9a251bb92a5b
     page_sha256: 96a1db7ae9d6fe70f7edd0fdc462e1ee6484fa3010829a7415fc991195e618f2
     small_sha256: 7cce52f2c917ad54b315ad56d5da232ea7e8339331bd1d85a7c05e42ca661969
-  - page: 2
-    scan: none
-    text: held
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: stencil outside the CCITT page rule
+    sha256: ab2173fabce6147a9d6ca8f5ca1f0a32e7ebe9e2c31ba449a40b4e99937433dd
+    page_sha256: 51e358938c8b21bf50989945796bb1e4520a7f5dd0f201018d60561a3d97f622
+    small_sha256: de060adae642a447f5251f143d5cf831e5a7a1141db7b5812306febab63dae98
