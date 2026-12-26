@@ -1,0 +1,48 @@
+file: T-Y19-us-foia-3.pdf
+holder_url: https://documents2.theblackvault.com/documents/dhs/25_0428_2025-HQFO-01883.pdf
+file_sha256: cbe25d009c16d99bf12a30d9d2040352771a857171a89e9fa24f59fec76134d9
+page_count: 11
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: 7ebba89a2e31703bdd6645ee9706d160158a8802cac9bf274433553b97f55970
+    page_sha256: 579eda355f520ec71e6818aef80c71b68c8f471f6f96a99b01b7d57b8474e66a
+    small_sha256: 766ac1ed3432cc90bed3f1abc619f9b7ac3dbd805f6ec089cd6004e9c2c20c48
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: e9c8513413460911eb49262f2efcf88b2049cd561b27fdf4ee6bc17c5aa0776d
+    page_sha256: 0a495ecca3de2724d9e99e6106077b0d86696e8c1e0a10f8f0debf36c76aca92
+    small_sha256: 5541fb73e619b88576a93e283cb747515583ce966b1f7f341f810e436367fa4b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 1c498b8412200d63105cc6da72dd40a16ab17b4274926ffb25e48eb88ec324ea
+    page_sha256: 5747dc4c24f75b81626f892525c5cc586db93a9aca8d3db7c20a1d64a6d9a193
+    small_sha256: 14da180c4632c657ce97adb6127144ec911853ba642c4c682bb0222b00256f70
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: ee728efa0be32551f93a6706943c7f299029542e18f485a5ced9ee9a99c23c81
+    page_sha256: 6847489249d0b8a7c223eee643e68e205ff7b44deb7840b24f7b1e3293f087c1
+    small_sha256: 28301a8a1dd729940b0a04817aeefe09712ec1bbffc10e806c8f07a507afd568
+  - page: 7
+    sha256: ef2aed996cbdcd96cc3a87d93150e2221257e0b04b567ffb2a8e57934459c469
+    page_sha256: bec7e75e13ce942fb3d2316267488f755e33df19594ca2274cf541438a58369c
+    small_sha256: 32c55c0d1a3aff08602af2982af4ef4d7864bb365ec22a17144c58f8c2ff223b
+  - page: 8
+    sha256: 305c76e091a7e18e2f641592623a2ab1c5ba31ba736e88d5f9f3b1305db9b0c4
+    page_sha256: 4dd950bd16fff39005bcacb3bc9740471d1210f9547608ecec8a628005a6a193
+    small_sha256: acfb3e4623d333627b6299f037722d55fa5f51d12c383961c48768dad1996521
+  - page: 9
+    sha256: 1fbb7470eed249d741c7c44d300738458ef35fa5c5eebb4d60afc07a55ef5280
+    page_sha256: 34c2e1718de67a4c199973c3fce0d1ff982aea1999f779e5e9f33fc4fbfad2de
+    small_sha256: 9e95fba65df9d03001d70cac1fbdd5516a97789e252a8674aa5b08bcfba0269c
+  - page: 10
+    sha256: 08ce71a46cb4655c2969ea76740e26cea00ef0d3ba54a6e36373dfa7a08c861d
+    page_sha256: c7ba90a01ac91436c16dbce3cf2af1de14fa1aa30c7b8fbc72f83f9e772df288
+    small_sha256: 267db43661beb003b891f04f95aca5b1507094453faf25f595c882c3fd42bfcc
+  - page: 11
+    sha256: 9f3d8557258ed3aa203cfbdc6de874dacd7e971d827e78dd8d86194f6d0f4022
+    page_sha256: 98338dbeba7fa0ac54b5a9409f439d67037ec53dffbb2db0bb9ed5989bbc13df
+    small_sha256: 4955d83126cf31324b1007b0e7870339620de3570f9c8c4c9e79843ef3c95d45

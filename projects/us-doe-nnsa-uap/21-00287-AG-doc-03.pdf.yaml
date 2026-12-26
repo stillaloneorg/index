@@ -1,0 +1,19 @@
+file: 21-00287-AG-doc-03.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-08/Doc%203%20PFD%20Ops%20Rpt%20191018-2.pdf
+file_sha256: 7b53a70b4e3554cfdec13e31244efc8bb55565491ab24194ed449578b2b85938
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: fbcd310c236c5c05c7e6a0188c007830252ad89a04cef928e688b76953461b7f
+    page_sha256: 795a9fefa68a7ad3bf9255d6b4ac604286398a59f4b65f22a11eded631de23fc
+    small_sha256: e6abd9ba46965d8348327e098a488d5b4c7690f83a3dd54e9b21e5eb0ed1152c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: jpx image
+    sha256: 5fd2e5c0eb762513127d7765dac2fba3c642bb9692757d002f0a706ea860c2ce
+    page_sha256: 9fa7a56094a8f91ce0a2168c50ca6dbea3e47ac0e087fc6dc6913247d140dd38
+    small_sha256: c5737b68660faee6cd1cb858b3dccdf08317c8ebc3fd55e2486d67870619aa7e
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 9995f3e600f5f4da33c700177fdee0c93373e7355b8d4dceaf7b1fc722ce08e5
+    page_sha256: e7a6bdb57932286ca49e808b030fdbe4cda5aceb13c708f5f6479e3bace899ff
+    small_sha256: e5164099cccc21fe751328f3341f1d9c41105ea9864e265e988d202608dd9ae4

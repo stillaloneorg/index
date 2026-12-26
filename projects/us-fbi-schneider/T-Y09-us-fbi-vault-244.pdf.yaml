@@ -1,0 +1,66 @@
+file: T-Y09-us-fbi-vault-244.pdf
+holder_url: https://archive.org/download/fbi-schneider-report-117-hq-2708/FBI-schneider-report-117-HQ-2708.pdf
+file_sha256: 72708f0b40ba0a715e379b8b819e5434d5ef47559aa72fb38b072b92ef5428af
+page_count: 17
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 0da10bcd00656068c7a2c773af64bb55e0a88ddc2b3265c1f1feacd16b916577
+    page_sha256: 6a2e31525bc791cda167e522d98e6d8c3cad4a796437e57bc1e9283b0e92c533
+    small_sha256: 9703b9514e81ea08d0340c50f69c42d9d03eb81a84318d1ab1168c52800719d5
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: fe5c015bddfe5e25c0a9ce8462a1b65a41d11b3ff4a04a747fc1484a4c57f804
+    page_sha256: 8c0b14f79a38652c4cd460e4291789db156424d2f5f3565cccc63171c422bc78
+    small_sha256: eb71721634a9aad3e000a8ec5483063e87748189875f56a135776d9a249aecd6
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: a67a199c9414cffae44eacf59957821f452263c6844f3a62778c6eb0a547a505
+    page_sha256: 7fd75fa6067b341bfab0b10a6fe7fdca3c671f63d4cacd0478cbd552a318d9f8
+    small_sha256: 38d1d34105df3dfd7af628da21d402efd3a4f75bcc0cd17d695879e57927a586
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 41a4c7695005147fa79924e77512798c95fe416bd3b828622c3707b38202e69d
+    page_sha256: 531f79279436e8355cd93c9567368a37eab2427212bf2c5e709a420901fa91d8
+    small_sha256: bdf162090dfb3d35e281f2e43c17e2174f6d4a27314e94ccc9d5ae701cc614ff
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 782dc820714f4e2c1b855fab0c5960e9cfe3e3e2288e4ed5db5d4d3ab982676b
+    page_sha256: 180b413431a40526adc911e2d5f7e1a80fa95f477aabb9d8a3a7412ccbecbea3
+    small_sha256: bb40d56f9dd3f3e87449fcd7fb142fb7ab14aa6ab81e9e692bd137b4c25af096
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: ee589efcb2aa6562f1c3de3891e6f4f5ec29ff71ef6223bb6371abea68157700
+    page_sha256: a2496c7e6cd63b2dd554b5454ca108b82308482dac47b99f1b86a60d6a505967
+    small_sha256: 53cba4925b2657b5d83c770ada67cd3e7d47bf8b4188d390491b440b4c68c372
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: fd3d7114404f0547efdd256a58431bf50dffa51ddbfe257fd5a94e3335c3491c
+    page_sha256: 26bf7841c44ad4ec07ce5a8d3695c2c524704d2943cd7897e55df6241f2a4ac3
+    small_sha256: 43866d1182df940667870b9b2369d24dba1531e84e54455cd16f9ac35d52f5e0
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 7f9721046826a48397030e418779e25cdd8ca15f20d70736f3ad84073b5c11ae
+    page_sha256: be1746db1a93c1840fc3534e2d326054e5c70654dc041b992a80f23afbe973a8
+    small_sha256: 171f7a142baa80cf11ad57fc19b96c7895b67ce0f1bce30914b27860c66f8ee1
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: 06f775235ab59cbf3df8983727779d1437944ebf20bd0414b04c47497b7a4128
+    page_sha256: d35c5746df5722c5312af286c5ae09c43d5076e54f1fa5b3a1733adea9956a7d
+    small_sha256: 52f121dd94719dbe4a0ef857e00c8e6adc0d6c6750f4bb8ec0b41ee70eca7049
+  - page: 11
+    scan: holder_link
+  - page: 12
+    scan: holder_link
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: d66943cb67075b606fb1324add18c3237a5e036886d241970036dabb0019ffd8
+    page_sha256: fc82935a0bd21d04366a503b4063519075b69a3e54bcc492626820db2ca54a26
+    small_sha256: a970b8d53e3c7aa8187453bf61f514555fa9cbb882c910893b2329992b426815
+  - page: 14
+    scan: holder_link
+  - page: 15 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: cbcbd7c9f4836284a906a041474b041595a1dd9fec01a55c0e3eb2cc89bf1c49
+    page_sha256: 7ab4db3a092d2e2b972c9b88eeb8c8f4f6118387545ad0f5a7523614d7546491
+    small_sha256: 5bec9dbf043e0cefc9770d0207fc2e0d075b01ef1c1d287ac65bb018761709f0
+  - page: 16
+    scan: holder_link
+  - page: 17 # rendered by pdftoppm 26.11.0 at 200 dpi: jbig2 image
+    sha256: db8d9d5cfea3c975d5768a616deef071844ac0d06950f9a8709ad167e3a08d05
+    page_sha256: 40f0ea7370a5a55ad2e83676317f825bcb705ce071d2f4fc1812d0c61a77cf0c
+    small_sha256: 100fa9b87886062bb40124949359ce136646d73905542f9d45b5ed76fa6e6681

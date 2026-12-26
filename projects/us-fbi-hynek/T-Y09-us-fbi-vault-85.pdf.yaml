@@ -1,0 +1,21 @@
+file: T-Y09-us-fbi-vault-85.pdf
+holder_url: https://archive.org/download/Josef_Allen_Hynek/Josef%20Allen%20Hynek/Ee053572aa223ea51d2e9afbab0e1507a7129f199_Q67339_R351051_D2356992.pdf
+file_sha256: 0d9dfc80bbbba78561caeed69c91f8ab6550725285e451757e619081636e611e
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: 8c3208f5a5f30bc4e10ae62f21df404e533ed1b421cb916f8bf0af55fe76e01f
+    page_sha256: 952a9480f8a97c721098027ec6608d2fc85cd9df7446a9529e21474e6524f299
+    small_sha256: e165d33a21c3a58b154de0bd01ce3cc88a1b8d5ae4932948fe6f9b4001a6827a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 82696cd3beb55f85ff3cd133d32e95f557f13cdedcda73685b4ca8aef0873784
+    page_sha256: 2a870074bc66a0cf4e175253d6080e894c3773b939cb166502684cd4608cfc6a
+    small_sha256: 0d75490a9745ce592c6cc92e66b7a5939f5acd2138509c0311a80998d04ec43e
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 535d2807b8907570b9f19f6cf759c9691f54f1e54c5080177607271ce3046ffd
+    page_sha256: ef7042ac9ae060433d09cc57f91fd5f52de7f0bdbbcceae15346f9af6c1bff4f
+    small_sha256: 38d8d1f4349cebca70c51e73fdde2f27d849f887b1e1e3ba57e4f2be71a76b89

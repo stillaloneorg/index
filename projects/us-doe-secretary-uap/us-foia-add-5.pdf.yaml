@@ -1,0 +1,54 @@
+file: us-foia-add-5.pdf
+holder_url: https://documents2.theblackvault.com/documents/doe/HQ-2024-01974-F.pdf
+file_sha256: 675ca615422104723d19729a72750e75a18c0312220ee7227b72f320255e8d01
+page_count: 15
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: e48e6615b9014142cf63b30e693fa4f9772b3373b7a70096fbe7c2d7607406e2
+    page_sha256: 71370c333b2d4184d07b9ae6462dfb6e0c84775508bbd82fbca21a165e9d1547
+    small_sha256: f74182f4dd9a917fbde0b2caa02bb0cd2c5b7e3bde664f72d657b6ff97c4d54f
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 8826b2895a35c8126c5aa7670434697fb44c9b85857172a0eeb299c0a9cecad0
+    page_sha256: 1d75df483472094ce1e66127b5a5b4da6bfc030e1df68aaf7c55bedc300d1442
+    small_sha256: 5cf2bd993c287810378e5abf3e1d2727515a0b181193ba3e1e101c061d5c3154
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 58b1a509081446a664a53d4ddb3478c74496913313bdc20e328bd53efed77280
+    page_sha256: a83c40a326df40316f486eee9d9c6ee200bb0fb822734186bba39187f1891afd
+    small_sha256: f7f0537fdec3627f0a08b2ef08f0e0ea557da10d329e715e91c8bdf6168e5026
+  - page: 5
+    scan: holder_link
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    scan: holder_link
+  - page: 8
+    scan: holder_link
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 13cc390203fb9ad44e259f4fef827e3b2e59cfc047436246cdd2e4eef50421e8
+    page_sha256: e4eecbc3b50749b91194988046ebf73d5f499fcf4b9d67199aeb3f01613162b3
+    small_sha256: 8a44be620bff3c351a2b91943aabd1693d27ed5df816d652e7d2baed316458d3
+  - page: 10
+    text: held
+    scan: none
+  - page: 11
+    text: held
+    scan: none
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 2adf775d8fc9d724db9492301efc69226796331fa8e236aae408c39657afc878
+    page_sha256: 2ab2a324097be0cbf9d8cea0278b8cbd365a2e589e65308ca597b232d5d826ab
+    small_sha256: 33d215fde27eabbc7909b2038b1750ee1d28fb597afae5f8682636fd3a6e1739
+  - page: 13
+    scan: holder_link
+  - page: 14 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 1fd77d56e7d0310ffee9d29e27e2f68db4f6527a243c4f33c09da9611c61c3f8
+    page_sha256: 86eda6d00f09737cbf09a622b960c7b7b692c259090bc117bbd8e190a93424b0
+    small_sha256: 83e932c1a55d899cca618b9c5dbfb334d97c46aa5bde07683c0b016c19348732
+  - page: 15 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: be503c73b4d0bbc3f61cb28be8e79f8d9737d9816189e0f26801eb7d053cbe6d
+    page_sha256: a1ff1674b93d7ae66f9fef4af6a57f0900e445478dc6a1ca2dbe0cb49ed182c7
+    small_sha256: 89ec01b8f3e14486d462c121b8c8abbe44d84dc9f807c03601735c17fa560a7f

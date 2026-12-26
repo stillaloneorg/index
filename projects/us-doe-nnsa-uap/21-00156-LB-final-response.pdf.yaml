@@ -1,0 +1,23 @@
+file: 21-00156-LB-final-response.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-08/FOIA%2021-00156-LB%20Fairchild%20FRL_Redacted.pdf
+file_sha256: 3e195ed4082d44d378876c32dc03436580febccbdbcfbab3a09babe54032eefc
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: 1984135026e87c60116d92fbe25990b3794ed8936e0ef81cb4ad602ed126401c
+    page_sha256: dd32eec06fa7b633beb9e16d6bf31a6e27a8324ab3e29fa733255f758165b322
+    small_sha256: 7bc0dad11fd2f7b516a118ad0dac15d6f32d948c368041c530d1ad0d62cd0ea3
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 9dc4bd4aaae0f71ebdf5add772d8b96aaace55072d3f2e3429a1bc91edc096d4
+    page_sha256: 484fd1b02e5c5532ac12c98448f8b313abb12e8b3a39193f15cca8585a0a0066
+    small_sha256: b26fb0562276e6f0a7b4c6ecd11eebafa1f3b082415d13400b8cc9022fef4f99
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 713ea849479838572ad53fcdf56c9f4251c8900364daea33c406891f43c786e3
+    page_sha256: 5c69af09fe06df5077129d3ca6cfdcf2bb5855e121def81972506c0f34ee1409
+    small_sha256: 0b278de8d58a647667475a14e805e7570b24183f08637fd49ebd52ef6380682d
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 117a9f7b4b584919ed68d656c9d5b764ac8dc5e6586b5f6dbddb06686e3ef418
+    page_sha256: 6a3b489426c90303fa6a9fe6c5698e811b0a85c40ad088c0de7d51c0978b8a83
+    small_sha256: 033dda79b664dc41b135123b3dd4524df46b249e6363d0e14ae1e0ca21bc7c21

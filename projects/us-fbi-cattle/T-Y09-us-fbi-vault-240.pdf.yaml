@@ -1,0 +1,48 @@
+file: T-Y09-us-fbi-vault-240.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/paranormal/cattlemutilations-fbi1.pdf
+file_sha256: 2d0633d47f123195ec60f5d6693fbf4fdb40c0dc408a220e913dfe6815b285a1
+page_count: 11
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: b61cb799dd7d5cf517124fc11456566218fe8d06d9fc59d8e17b8ad4b1f24ca5
+    page_sha256: c6342859c39a3436e5d3925f3f6d3c107babdded90dddb428e39df24897272f6
+    small_sha256: fda4997e1e9e2d6b2b6f187294f0e7fc791773326469bd4e80d96031eb9ecae4
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 237c7e63f1bcd284b3efa0e1f6d2b13c2809e56935dc290369d67b0de981fdef
+    page_sha256: 412da7a0d0fb33a3a8f8c2f799d8cce4f9394e833ae838d4e44b8411cd80e6aa
+    small_sha256: b7648020ca9747ad16c880c0ca77ca3a88ca8fac90ada5e558d0bd7715125ed5
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 147ec08a56271974bdb20e95e4852d4af48816ed8b752013eaba254f41de95e8
+    page_sha256: 0f574df3e15346e97d48b4bf0a249254bb06e332138ccb9f3bf538dacd1e9c94
+    small_sha256: ff0ec28f58307c2ee078f904f24227ff52de6c28a070982084781d2c5965596b
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: fc1469d188dd4f6c424f667fba5bb7fbb09e8c89052a5ac1d8e5cb1c9738e7af
+    page_sha256: 2fc4dc3f23b08ff5bada4dcfc07c0922cf43fe8621ae4a38bb7b6fe7c3a0cd75
+    small_sha256: b5ff869bfe02a1d056e9aa5df66a440a293b98951ba66ef5a3641310c2ce4880
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 7fdd1cb06464b9b0f7f87fde9f76237371a00d5e5d8ebb7d79ba87c36309d8b1
+    page_sha256: ae686c894f98e986a5d766e9d2078d74dfde8282a39cbcfbf9eed30a243f0bcf
+    small_sha256: 12af5b1d3830d91009a08b7f3f2fcf6955476c6a680da8d7c0f79fddf55b37cf
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: a81278e5de93a8a99578ead4a400db9bb9a8156974f2300601d31e713f1e8f31
+    page_sha256: 2f9b20bcc7ba1ba773fbadd5cc197212496bf99bf24d7396bede050cbec122b5
+    small_sha256: e8625ef9478f9c3714ce9386e61b8469a9ef24a6a157ca72e12f1bf7412622a7
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 62bb331e66b3e35bfe27aeaf385a9bb218ae9e0ce2ff1d2dd6e4d507d8f6f856
+    page_sha256: 6db9d416b8aba56dd8d6bac974522b26a218c0cc85771368126af4b6a5543ca7
+    small_sha256: 5613345b72a8eef940ff1d715f783413e1a978d232c06a80fdfda273391a90c6
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 393b28b533f0ee4e72a6d2ff30232d55112312fbe6cadc7f85d72c63473ca56a
+    page_sha256: db3a12e94bdd66648c551bc1dd4a2542b6f4164371604d1b044fd50b79a2fc2d
+    small_sha256: 1bb1da9fa9303d78e654acd179a481a647cafd64dfb098527cded638a1e4b5fa
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: fe6b3f1e43c020d9e2669ee20ca19fab7bd80841ea289372476c30ff59c7c1c8
+    page_sha256: 7a6d36ffdf330d8f772702e4df707e15400a78ddd42c03d8aa890c51703ab284
+    small_sha256: 10307778543024e85d8edac284c7a7934bb7c6943d7e614f5fa6febb88623a48

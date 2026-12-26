@@ -1,0 +1,28 @@
+file: T-Y06-es-defensa-4.pdf
+holder_url: https://web.archive.org/web/20161228171640id_/http://www.ikaros.org.es/kansasalcoy.pdf
+file_sha256: 2803ef3e5eddc9a97511dcd70f0319a56d9f2852a880fe27865b5adf920204e0
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 33060fda95a8ed6141ffbe75af7974bab605de4a408014cfdee1f774d2830c02
+    page_sha256: a17c5b07a37c417e2dec4e07c59c28b11be74b7e321c079b0c0a45770a49dd3e
+    small_sha256: 9104b4aad617a518b5dab32dbaf448cbf9407b4b1d29db13793adcebe76374df

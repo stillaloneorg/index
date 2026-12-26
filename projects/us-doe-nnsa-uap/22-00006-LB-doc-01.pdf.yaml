@@ -1,0 +1,15 @@
+file: 22-00006-LB-doc-01.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-08/Doc%201%20PFD%20Operations%20Report%20180319-2.pdf
+file_sha256: e30f205fc00da500124643b5649c0ba3f080d806afa09ca3c79908fe94a30ac3
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: stencil outside the CCITT page rule
+    sha256: bae92850025c1380653f06d24f1f7d103309182656601a53a89b480a64371db7
+    page_sha256: 56bd3aa82877c0f78409c1c917aa4b9e7bd51cfc26d2fbb9d94b5227bf677fc2
+    small_sha256: c7c05d0b5f022e0e79b1169822737d06287bc2a0056d1d32d5deeadc2e4501fd
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: stencil outside the CCITT page rule
+    sha256: 3513ec37dbf58dc06a11d33aebcc470b6e67e2971d3594e9fb972279bcf393c5
+    page_sha256: 4be93bb2cc598e7001c975aa6cfb3990c9798d91c1698ad19c5919bff70eea88
+    small_sha256: f7e389775f8a4bc3bc361b1d0237f17ff58bf73873cb40835098c735aa728bc9

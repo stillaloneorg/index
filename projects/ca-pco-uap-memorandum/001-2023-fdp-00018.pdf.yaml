@@ -1,0 +1,15 @@
+file: 001-2023-fdp-00018.pdf
+holder_url: https://unidentifiedphenomena.com/wp-content/uploads/2024/05/feb-2023-memorandum-for-pm-on-uap1.pdf
+file_sha256: aba9702524c9cb745fd69e65469d345d61b6ca025bc7b5e9cf64b0524ce81957
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: extra visible drawing
+    sha256: 225aa6ff35f62caae7b0bdfc48def4a565f44820c825a70c9504fdea41336921
+    page_sha256: 275ed58a1e5293e2d7d69e3532a284975f4d86148b285f6256a1373c34da629a
+    small_sha256: e818d5f469308c90ebfed687cba5e4a7c70f61ffcefaaa94fe6fa607b11b275d
+  - page: 3
+    scan: holder_link

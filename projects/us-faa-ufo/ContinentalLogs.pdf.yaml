@@ -1,0 +1,23 @@
+file: ContinentalLogs.pdf
+holder_url: https://archive.org/download/FAAContinentalFlight2822/ContinentalLogs.pdf
+file_sha256: df62a1f7cbc7003d30e943ba8afe4794893c30f2a2c4771a7e6910723f3a826d
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: extra visible drawing
+    sha256: 7924aa7d56c035e6d29c58015deaac92c3e53063b08f925ffd757783b16dd806
+    page_sha256: d3dad113162aaf2491f58b9fb9e701b066bb4b49a2ea35205988a9ec82f5bb38
+    small_sha256: 955bf5ab907082c2423bdb3fc00e7784e702c3a4371977d0b92c1f376133709b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: 3e8c3e009dcaadb948fda7de96ce2dd0f2bc10b090e6a58364aaff4497fa6675
+    page_sha256: a75fbe507bd0df02dfe329660d402ea7d90be0392aadfb075baf7a914b76e335
+    small_sha256: 9617c228b003cc5c508eebe2311863105f306a7931f0216bb8dda5de54fe2a64
+  - page: 3
+    sha256: bc9a934ea206688e7c1870c73402fc51f949ebae61509f1cc3871ef9cb2a50b4
+    page_sha256: ed4e2fe91e65aba3e08088d0bb15d4df1e3fb3b68e1551a5740a7159d83f20b4
+    small_sha256: 39a958412463d4e99991da5f23228fbb6310d306a79f7214643a3e3ca74c900c
+  - page: 4
+    sha256: 882b2402da26f79c808cce460f5d6af8a0802b2d64f056ad126a9edbb990ed3a
+    page_sha256: 70ae27f34465b1cf1fc84227a54eac675e2f9dc8b2874c10d00c2e74529812bc
+    small_sha256: ad7cad70a68a4f756b95260a817f1c07561bf7c15999b654d04aa37816d2c143

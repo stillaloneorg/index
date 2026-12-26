@@ -1,0 +1,17 @@
+file: T-Y12-us-osd-uap-75.pdf
+holder_url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.591669/gov.uscourts.vaed.591669.31.2.pdf
+file_sha256: a6b7dabd5f7d94d5f7ca0e32e6eefb2ad0ce49d31d880aaa6d9f934d91424ac1
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 95f12177834d38e7c0d22ba288edfb2d0449f10c7e6ca6c08344fc40ba6047f1
+    page_sha256: c225bdf98a463824c6f6de4fe2759ce4a7400c9018ad86ee42a3a7b1596b5e03
+    small_sha256: fef49ab1ebe4824da6de4eb5bf2653a1ff708c57066303daab7ecee2f38217a7
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 00c86eb36978eea3fddaa05af5135b411ba39cae38a5dd936952c7cb042621b8
+    page_sha256: 2465a44ad79dc77d8d5ff5bc2b60465a787d0957dfcfacaa1e6a034d79789f3b
+    small_sha256: ce34e9a773c42d9c4ac1b31a60e2a91df2c61f04ef4853ec43c9b7198721c6aa

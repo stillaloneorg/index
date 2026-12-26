@@ -1,0 +1,13 @@
+file: 001-awm288-r723-1-1.pdf
+holder_url: https://www.ufoscans.com/raw/Australian%20UFO%20Files/File%20AWM288%20R723-1-1-1.pdf
+file_sha256: b88a9ab1ce892bc710d1e3f1a9fe8a41650d53383dce21983b5a68217f2ddd3b
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: ca507bf7eea3608fb973e1dc728b1f4471b010637d3bbf3e4b859cfcfc071ce1
+    page_sha256: e778af93cdd7b7a18c73559784aa4bdcece9d4eadefd40dbdc68c3e7536450c0
+    small_sha256: b668dce6961f79598748e391319e09daf6c46b658d62bbfd64f6fdfc6448e86d
+  - page: 2
+    scan: holder_link

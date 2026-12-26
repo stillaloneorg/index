@@ -1,0 +1,19 @@
+file: 22-00006-LB-final-response.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-08/FOIA%2022-00006-LB%20Rogan%20FRL_Redacted.pdf
+file_sha256: cd07dc6fbea5ecf377843026a9ea08c725137c417aa0957a656425a99d96ea47
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 65d7ba260acd94e15b8fc9d7134468b1d35f662c38ba59135bf64b55b2c6c341
+    page_sha256: 41edab0ea9ca3be38240eef7a5c33642e84b1ce4ea2d6138045e63fb37bb2505
+    small_sha256: 59b0968d6415633aa96f0e0b04532dd12ff3925a8050af757b02f9919c0a759f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: 43c03b4ce5eeb875174897fe905eca74f3be7c7447269a463aa66274df32b92b
+    page_sha256: a11e3793bfd99ba98b8263f6e32ea9194dcc3ce10c86f175180c40090a3420f9
+    small_sha256: feb4648f0f348650f05b0c6a4baaf2fda719d173569011f652bbbe85972794d1
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: e5e52852c51adb5e8ad87e140e77d19f4c25f4c99ce3eaa48aa0891087b81f3c
+    page_sha256: 39ad06428765bf3d706677ea5c9e80553d2c228abc781f15e9318b8c7a40b2fd
+    small_sha256: d08b5304b4c4b6e644e9441c52e96e8da76205a19d6e6f45fcf7de73cd495264

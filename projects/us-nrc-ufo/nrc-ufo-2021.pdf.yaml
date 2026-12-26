@@ -1,0 +1,43 @@
+file: nrc-ufo-2021.pdf
+holder_url: https://documents2.theblackvault.com/documents/ufos/nrc-ufo-2021.pdf
+file_sha256: e4fb21237ca1a6bd8fe3377d57a74a0b9d84edfbf5d9f7578f73cbafd7269f15
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 295c3a5bc5eefeed420cecfdf76624ff84933859ba1f21f657a08ef10dfe014f
+    page_sha256: cd7e666a181db45bcc8539f1c9509616da41dfefd9984bf4e1b80e230f43e508
+    small_sha256: c53261253f738da103d2c6c269ec52a6e35e56f764db2b36c5be45d1ce4e2852
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: f9febed873c2d9a1768ed038d48f3f9c05c452d88b6bae36e1de9109bc99e306
+    page_sha256: b68a6d86424828be20203cb793cbc37f6b3b004082250d4ec9f67d0739d1aa94
+    small_sha256: e5e54a9dce45837653222cb9aee351dce7bf2d371076ee633b708f98e8c6af49
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    scan: holder_link
+  - page: 6
+    sha256: 22be825b3634b77393e48efe3525d8093621709fb0cc8f6546c70bc19bbbda65
+    page_sha256: 4fe50f0c8244f6deb4a6ce2aa17cf28bfa8f49afef9364e9b67c20021db519bd
+    small_sha256: 5901c281227a2696a8102f14f0a8174862e3af1cc5ff748ec47bd8f27d4a2ea2
+  - page: 7
+    sha256: 75eee723f174567c55205d391bc465b424acf2806555bbfe79f9d8bbed822c2b
+    page_sha256: bafb4a2baf832fcc5048059d23ffbe3c5d3d3f253411a2d625b12cc74b45d287
+    small_sha256: 2c22fd619ea537b68e277575bd9d0a4bee905f9490e873c22fa38dfce1f49263
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: tiny stencils of at most 16 samples
+    sha256: f61fde2cc55e4de3e960108d37cb7b74e78b7aab1998061a14cd112c7413f6d4
+    page_sha256: 24326c5b0baba8ef7adad6f3486b4ffb4ecf049197da336695f2f5f9b65f142a
+    small_sha256: a7441f4f4a4ee55e5245721328153109166c2928cb12b3fbf9d2d1cbd62622a1
+  - page: 9
+    sha256: f70792c7e20d4f6266bff11d8c0908e7dd31920c1c2eb7ca933a104d56b4aaa2
+    page_sha256: 9e532d21d87599614330c15f3cb982e013490280f9e3b58a69529a68dde2dba5
+    small_sha256: 774e36ffd6b79b83c16bd70be1009f5c24d34603014957f61c0e20db79e06cf7
+  - page: 10
+    sha256: 8010c8bfe72e8e93ee8a2079fd485021c99a2b7f4eeced21c72e5c74bff141a8
+    page_sha256: dc9d989e63fb997d180411f484b317a1e92884c776fd7ec558f1f694874a15df
+    small_sha256: e86429ffbeddec90c07d34c8c744522ed5dc78b890b18162984298d543b12917

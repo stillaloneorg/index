@@ -1,0 +1,31 @@
+file: T-Y19-us-foia-2.pdf
+holder_url: https://www.dhs.gov/sites/default/files/2025-05/25_0428_2025-HQFO-01883%20Final%20Records_0.pdf
+file_sha256: 3e75a9b7bd88d9c57a3c8c48b8b26399c4fb6ec1faf660489d5138a9d4deb225
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 76d6eb6edc974120e2fd982547d6c0d92fc2e2cc73b8081b408b5e2051e7d0bc
+    page_sha256: 1b2bf04b51ccd225403106b6593b5eb89c5684ab524d4741433c7eb26218bf01
+    small_sha256: 0771c6238084870573e777dd07b2b6ec0e9d680c7cf3df9e37457a6819d0b0cc
+  - page: 2
+    sha256: 416ff5469267d1807d1bdca40ee286f8d0821e9b93128ab1bb38cc371cce96b0
+    page_sha256: b20814709d86d85f5d1e59a2d132110cb84be36487fed721a5247e321d364291
+    small_sha256: df510a937e37189f4a51ce61b270b3f5cb78b0eae6816bb0389283e35ceefea7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 8b0cbd8b3fc18866e7845849ebc75a8c730cbc5518e006266bddb37ba4a2a773
+    page_sha256: 4d6b598c4b4e165147bd031b1ec0a25c508db89d3efd978a2f3e16049769840c
+    small_sha256: 41b2e65904f1ff6d982b64b8c9973abfb18f712e75b0093a8af05548ba1c99d8
+  - page: 4
+    scan: holder_link
+  - page: 5
+    scan: holder_link
+  - page: 6
+    scan: holder_link
+  - page: 7
+    scan: holder_link
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: 35034ed0a23fc1252a946e16eda197a14a9799ccd7e7af9ae882f5c4040ac971
+    page_sha256: cc445245f3a64fc16a40c3ffa04cd4b47d4015848a30f4403e843da2ca49055d
+    small_sha256: ec809b8c12a86cec09644eef78a2f40d2156d715acf78e1794829824a9771ba5

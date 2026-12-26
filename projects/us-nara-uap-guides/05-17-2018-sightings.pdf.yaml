@@ -1,0 +1,29 @@
+file: 05-17-2018-sightings.pdf
+holder_url: https://www.archives.gov/files/citizen-archivist/images/05-17-2018-sightings.pdf
+file_sha256: b997a420d8eb58c280a6104e2c478e6037c7de570a94c7d5b04e15e6656afb8b
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: c47020830ea27f5834bb0b01e473ce1efb78c0d460f34ba36625cf616def774b
+    page_sha256: ef263ba2bd58cba224fc672f2abf1b356fa88a22c2cd770ef9064a169163c73e
+    small_sha256: 3901d865597b17c790dd281afa95178bc044e9e00d9aea3a5170931ba0f58158
+  - page: 4
+    scan: holder_link
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: image does not cover its page
+    sha256: fec560863d5785b001c9a75ad3f3da3f63ab98a8340e795602d14ba92922ac7f
+    page_sha256: d5a12e20cedbd204a90128874f451aededd40daff015023223572dbf2849c24a
+    small_sha256: 6076500c6bb09fb0969baf5b4d3f3fec4c92a8819949ad714d858c42bb7e99ef
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: multiple embedded images
+    sha256: e9531cc6519e8bbe45e4ebabc50577add6e5942fdb30c5cb13fefbe462e594ff
+    page_sha256: ec541f494f14a56e598b8c1e4bfbeebfe6d2b8d36998745535184d76db1ec235
+    small_sha256: dc25ad21c2954da95b2e8e6c0867e3182e9c3e82a467f4bfdf02111ced5b7865
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
+    sha256: 392064cc9db24433c5df53c41171a1386dac5244be0b15c603567c21a557f79f
+    page_sha256: e22d9b746d7bc58b1c6e1255170c70c271b0e7f406664e1893939cdcd95b225d
+    small_sha256: e90b8ff165c661e1307b9448d4f2719af521f73ebaac3f82ecb8f4ade380cc3c

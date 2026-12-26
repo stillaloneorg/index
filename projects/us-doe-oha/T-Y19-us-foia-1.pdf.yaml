@@ -1,0 +1,15 @@
+file: T-Y19-us-foia-1.pdf
+holder_url: https://www.energy.gov/sites/default/files/2024-07/FIA-24-0038.pdf
+file_sha256: 1ac4b32862ec5f9f87697592eb0e7f720904b8a8784976539faadc396829a7e5
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2
+    scan: holder_link
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: no embedded image
+    sha256: d596a89e38f23b590e15c7bd7817859278658f225e23ff354b2158c917d5122b
+    page_sha256: db9b5f90bbf16a891a8cd9c3a34530539dcb77df112f27db9ebe95202fc36ff6
+    small_sha256: 7f8c359581782a70d3b40a968fef997266599259ee2c9f5d23eddd4e4ce29a9d
