@@ -1,9 +1,15 @@
 file: r08-dow-uap-d184
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D184-AAWSAP_Talking_Paper_for_Senator_Reid_Engagement_May-2009.pdf
-file_sha256: null
+file_sha256: 00d35350e4f29b915f8279b0c4fcbef7a29147df67a52b8a4fc37a16fd53787f
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 738ecbfe048e1d3a98e2ed26f1d9ece622a2ae2fcecbdfc5dad9b0b5c8374f6e
+    page_sha256: 7392cac01755a53430bee90473cb796865ba83578375fe4938abf1589a893346
+    small_sha256: 4f2e99949e280a2978f8ed07467b05c268e38e697d2ce44c2935a9d7a2a936b8
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: ab7a5a331ef3d391222e73215fab8792cd604c665ca203884e40e9656870ba80
+    page_sha256: 011c51a08d1436a903e10cb481bc2d164c2e6a470ca2fdeb0304d29810a7a739
+    small_sha256: ba7a6cae7f7041788ea07c5344ca8357da19770c2d0e09ef7a0e09e60d35b2f8

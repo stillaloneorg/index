@@ -1,12 +1,27 @@
 file: r08-dow-uap-d205
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D205_Air_Intelligence_Information_Report_Japan-1956.pdf
-file_sha256: null
+file_sha256: e6bd0d26ec339371945f751c272cf1a05a6cc3c6db47270290acd87330a8a12e
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b2eacc45754552f8427e109860aa10cfea9b77596db5349c32f1dd4fea00a0dc
+    page_sha256: 7d9e38964aa7367bf73c5b27ba8d302d6d4f493e90655b4e5bac98662194f8c2
+    small_sha256: f1dca6eff5542fe8b5ff2e754fbd8748f3b1a373d8c33150e14308226680cf5a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3b505b4d9bdae8d20d3b0a2d7d6fab24c340349802dc57aba4b4b21c0afc8fa3
+    page_sha256: 83722518e0c58831ba430d285e8ab53bac71b6d2a65ca586ef2899665e5b9f85
+    small_sha256: 5e2472e1ef80155e3920af8e7e197553ab32c7ef2305d9c8b6ea5da458661fdc
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 750eb643d984d98e2e19424c03cde5485e061584e02ca6fac6096c0ebb5f3e8e
+    page_sha256: 4ac3a0083317da33a3a80e0706c9cb82b7756d90042d9bba375e0eccd25592fd
+    small_sha256: 4a5a4a3f48119e0f4e7a9149bc1e2ebe51d42ac45344426de4547970b5759baa
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7c36316379ca192d765e3a70a2c2f4ca106a54a796e406e0c64187cd128f64f0
+    page_sha256: 3442661092bbf333063bc1dea03f4caad6d50fd4f26e2aad8e185d648998c7f4
+    small_sha256: cc40e2670a6b00cb9bbb8ff6e035321ea632a95aeb0f944293c46c1c260b24a8
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 91a73151008b7905e9c98e43e0e5172ac6e3464a8d7c79a86bb6feaaf36b0f65
+    page_sha256: 724ec8536049aa3412e6e173c831286f3e06b32a24d0221f346959953151f8b5
+    small_sha256: 6803f4b98beb9c9756c34253d374ccd673897783ca7a6440d5494bb04f9fac0e

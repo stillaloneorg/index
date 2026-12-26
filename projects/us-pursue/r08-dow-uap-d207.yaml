@@ -1,12 +1,27 @@
 file: r08-dow-uap-d207
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D207-Unresolved_UAP_Report_California-1956.pdf
-file_sha256: null
+file_sha256: 3cea20ac9d66cb0432220c74e65825781fbca6733d8950efb0425c26d8d8ffbf
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 0f46ca0cc76ce2e4566c476fe22e23fef12ac58da7bac53411987e593dcef741
+    page_sha256: e4a943238b052edf016c475c1f4936b27a68f83a2475f0d1c9521419c429e652
+    small_sha256: cbd6db1cff92439359e4601e2c985045736e3e819ab67c353afa0c4e814b2e89
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: e3c31f738c4691fd309e07df52a98fa8578380817f5dba4b60463f2da390966d
+    page_sha256: e9da8a9a39dc327d657e60ac396a7ad46b1330166e4b829699db9ca947aa2cef
+    small_sha256: 6de84a4967260419a404d82dd96789207723bc19e77f97b5b8577f6c9fa64e78
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: dd0390c4916a9945a1bc1dbfd8d855dd77538378f296d9c873efef8ec7de69b0
+    page_sha256: c43717ed90f808e345adcee558b00b3d25a86b4da92ecc0632b74be3bb596206
+    small_sha256: 8208d33d89ff00a4732becda38a2e9f9cdb79d9c7e43d3bee575cdd6a0a411fb
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 0782e359f50519a149674c6e81f78156b651762bfd69d2c317fd41a055d7845a
+    page_sha256: dbab55c207ed19d0d14f5f360e828a99f585ee1058405eb6a119237f5fa475ed
+    small_sha256: 74f43b6c2fca391b07c22947f6ec1845195c77ae7239e46fb5c4a14054a5dd01
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: bd89bd2dd6bb3d84f7f7517c405f30752a655354cfecb09a398303e345470e5b
+    page_sha256: 2a3256b4820a41543cb403bff4387112c2667ced47baa42d8c216ab19a6b6c85
+    small_sha256: 12511821efeb38e7c8796af35eb7e787bbc00b36bc142791dd0e12f05c62f01f

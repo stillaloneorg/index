@@ -1,10 +1,19 @@
 file: r08-dow-uap-d200
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D200-Air_Intelligence_Information_Report_Peru-1957.pdf
-file_sha256: null
+file_sha256: 621735603f8d9b1362eec40e10b52680b1eaf1f3320f76b75143b3c01fd78e46
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 058d39a8ef18c35ec76ec765e8e0d74b5afe69f6245a3e50f6e800525b87dde7
+    page_sha256: ea5438a75b645eff6cae5ef9c1371b1c30b2699c38dfa10cf42a956be55cfa77
+    small_sha256: 53fe049e55eca40ef202f5b2c36c9fe23387d25d77d123ab4fc8a500c6adde6e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 10e7dac5884476967f76324809f9a4e1db6cbad70af4af13fd41d85563091a83
+    page_sha256: 0bdc927043b90e577750a67ebed21025b783e8facc6d4f04a57d3f6263f064b6
+    small_sha256: e68b4c543bdc892d519738a143374292b3bc561dfec5a62746756858a6de041d
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 624095c3322a88f9782f885a111e6abfb952c1867842d0ab183bc2860562943f
+    page_sha256: 9a6a3bcb48368ff48286596f17c2654ce8548d6b386df45c5f62e530ef3cf7c2
+    small_sha256: d6506ee39dd5f3c6a800c9f56e9dcd58fc4b626504003dd46e002223165aef7c

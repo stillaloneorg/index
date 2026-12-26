@@ -1,10 +1,19 @@
 file: r08-dow-uap-d185
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf
-file_sha256: null
+file_sha256: eb7c8e63dba1faced3947a1b0500a5b9f9e7ab7c043c740ffd876896b19c967a
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: d3282ac565feae2a2178d7e54f2ccf42133931adf80cb731332df4410fa408fa
+    page_sha256: 2df4131685cae482dbd8ae65e4c052ac557949aef33c046f874adc2965204855
+    small_sha256: 13d6e950ecf5f08d4e4588eeddb27cb773724d01bfa629634ddcfb5e7fd525b4
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 0b99ca82c1b560a4799f117c59690aeb94097a107ed7fdef6a11512b1f94d0e4
+    page_sha256: a4defa1c437f536a1932ccca40051b72f7ec9563b1959a7c39e1d508b36a2f27
+    small_sha256: c6d87b395ff23671428bf5c371f0d16e7ad816980c37dd2d6cd4ca8922ea8a2b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: fb121966f097307ffd4bd48c229bc05cdbf00bfd77f9a0d53fde2d4bcb5833e1
+    page_sha256: 01531cddf55e52231d7aaacedba040998dd3731b4fbf435c3d085a7dff809e37
+    small_sha256: d7d4fdf5b0b1d1095cf5ec646f882c4094f360a81ab167d3fed7156c7bb157d8

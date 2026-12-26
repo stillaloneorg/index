@@ -1,9 +1,15 @@
 file: r08-dow-uap-d186
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf
-file_sha256: null
+file_sha256: 7cad36cd5860f42d04e786d3960dfb593ea1b9e5c705163adcc2b2121c23ae2e
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: c25ed5227644ab22628022d16c8dbfa54c3da6005c5753fbe29961e99186ff89
+    page_sha256: eb28ac3cc9cdc258dbddab3fe1ee09311860249767b4d77998a43eec876d6466
+    small_sha256: 9588b2ab4c00e81323ca8e4f7eab59fddf410570817498819785bd2880c91283
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 6397483c4fb358f2df831466341acb166af225b593359dbbf4f359f6d4155479
+    page_sha256: 94f305dd72e19060e4473488cb396d3eb3f2838c8db1b506c46c5228fdd334fa
+    small_sha256: 1c9e48950a29dce80e7f2fa867f2cb4cbf74a02391c037dbf59d22d9d168e30e

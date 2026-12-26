@@ -1,12 +1,27 @@
 file: r08-dow-uap-d189
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D189-Air_Intelligence_Information_Report_Virginia-1957.pdf
-file_sha256: null
+file_sha256: 5e57da39e316e669a69472125dd7f88c27beed1cbf73c302783ce82b1473431e
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+    sha256: c8d8efd76271a97b0b555f8fb90d306fc8c743c18e123bd05b96fcdafd2c982b
+    page_sha256: 6ae8619bfafbee72d02dfea96e8ea710c72e6665560420a7c04a958b3b4b5776
+    small_sha256: 60e2f7fd70309c3dd411b85f4f49eede102e10156c742ef245c257c33f3c1319
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b03f37f5191a820afa2840dfc0a76812be7fc585e7137032e996c4045fbb5ce4
+    page_sha256: 2221cad1e4c70ab9af0aa7bd3044243b1534310ebf232f5d5270ff3d88e4b000
+    small_sha256: aa700f3101a17001490107e031d8be6304e75deb7a7d2e09cf2433a3fae73ab9
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b4935a12334a43f15c472504a70a02e5f6f66a78000b39bde62ca57cba9db8e2
+    page_sha256: 8619416018575c0b4364b01f76e6e837e7d7adfb1b418c6a2f271b7af84cd51e
+    small_sha256: ecce6137c60d763c2309f18fb39bd9c48b5bb9b4003a6862f6c45003a7c2c808
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6fdd1672eb2f599d43ccf432a999318ddc21e369b6374e8264293ba8043d3011
+    page_sha256: 064a8a7ecf7ed44c6d05aee3ff2b1b3be4d5662a899c2fa361f2797c0c82081c
+    small_sha256: 93f7ba28e1643da0ad573888820a71206b9326421cca03cebc7315862b2b8865
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: bcbf827e9ad6d7fc130c5ae6de6c874e38e55057ff0f6fa9388e2b7ef84150dc
+    page_sha256: 94ae398e2ea3f613db8b15fc083fb74a74b3bd5cfd3100d55dcd7a3188c7d10e
+    small_sha256: 00571388a145402ad19bfb4150ecbb9107c9918f7ebaa36f8502516949f14b86

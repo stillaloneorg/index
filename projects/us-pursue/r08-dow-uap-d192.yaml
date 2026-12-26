@@ -1,17 +1,47 @@
 file: r08-dow-uap-d192
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_08/DOW-UAP-D192-Air_Intelligence_Information_Report_Nebraska-1957.pdf
-file_sha256: null
+file_sha256: e51a571a8cde60179645face924b6e3467145fe042b76e095d64129579496961
 page_count: 10
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
-  - page: 9
-  - page: 10
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: eacf6e4f557017ec39837f67c125a297287babafe3da8e6765bc84adad7e2cbc
+    page_sha256: 864b185cb226f0b645d765aa7de56f07924b78cae4b8c2f9aabc8f503e794ed5
+    small_sha256: ba1e48bfce1c2669ff5a21d6f5f431988bcbf4771b7b93de2926449cd2163226
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3ae83d6ccab063301faada1007c661c33d13cbc2c0ebe1b8e18ca1b09164222b
+    page_sha256: 5c3e0057ed1118f10c64a70586afa4daee59c01aeeb71e00fec99bf06be4b330
+    small_sha256: 1682134a044be41172d30571bbb4d000b36c0c2a7f795293a53a3250d1c65e90
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 85f2609d7c6dbd4e0897dec61b32767078ec2d82fcfb2678cc20b28e320be893
+    page_sha256: b592bd1f0e25ad205739d619c08e5b5d2a9c22a49d36e1d706c9e11b23dbe712
+    small_sha256: 9480d791b17e56abac6962379615fcfaaf77b55ce4bf32cf6e5ca61dbf3509b4
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 645694dbdf858fab043d09e2d9933278de8af06515d583f92be286f70d8ba261
+    page_sha256: 6d7888ca7bc7100ad458f647df4e9d58b95f20f0620d4df618db1743faa2902c
+    small_sha256: 2782c59d8985b8a85d2256d2b3c038d7be435b3a6ab67bed69be5423d4748b7c
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: dba99cda3135c5d7d388e8aba6de430c69f659eccc5de18003387057e0d909b7
+    page_sha256: df9067422c057407d391e30d9db12d9e2865cd833a6e138c5e4cd0e7ae3d1535
+    small_sha256: 4683bbcd40efce8a1bd53d374740b21de404868e52241c70d6fe2ff856694da3
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 51670a4e3642bd2f241bbb729de019c92777e7bfde49535fc7d3e990997e38b5
+    page_sha256: 835d8e4eb859c382e1bad6c2b978664485fba2f3b76f749ac5886adde7a7aef7
+    small_sha256: 4a3958781953798ae7072fc4d9a806587854d9da2d0c77da1f16829a1f0e49cd
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7497601060d06fd076281257f1d1890169999be197650f0033f2c6459db59c5e
+    page_sha256: 5f3fa4e8e29853786dc37529e78569bfcb86646b0983163b2bb0fd7ef59601df
+    small_sha256: 66bf3b6e8482b130a495174f4dee7d6c10b1f518cd2426f9ac3c31ecf8e164dc
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 28cb681ee5d0bfe9422d7aeee6d022372a53d1f2b94936cd0dbca93d16e187b4
+    page_sha256: 50fd7d5a4c040e84c6daf957d03e7ec27f5611a446e9aeb8738850a9aaf8c35e
+    small_sha256: f3ab30b043f36b9b64c164030178773c6637a04483ced848c9ce1cf08886a0f5
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 54465363aa00b1398d7ae19960eb4ff0b88ad38082abfbea2087fd6d301b98fe
+    page_sha256: 82a97b9265e5f8f824e1f0ad34be06afeddad1de9897f4652effa219968088ec
+    small_sha256: 4612c1c747109d20b0b6c20e04f045590b7508fd4fcf453b306653ae585165f9
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d2cd8a9cf4c4c9cf731d6d351474df5a561e3d227626a7b983032e7b8e1c13e0
+    page_sha256: 8f17ce73ea96a882122c87b22bed839556343725a312b211e3650c1618cd0d99
+    small_sha256: 30602b8d912a466aabb417ff9929b11bd39cb239633cb26d865cefe5a411a565
