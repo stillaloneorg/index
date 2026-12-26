@@ -1,0 +1,38 @@
+file: TTECG-Final.pdf
+holder_url: https://documents3.theblackvault.com/documents/dod/TTECG-Final.pdf
+file_sha256: 192f957565dabe8f53953e18d4d7ccaee5d97b6abecbce8e6a76a74abf01da93
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 52a3cb005237f4c679d3b83c5684adf1770935d7e9f82991b2f343bcbb6c49d8
+    page_sha256: 44e1e20f2888eb3af2125e0961b2b7bc43753c81cb285984fdb993d5e6462e61
+    small_sha256: 9d6bf88510d2a0d2076b0dabc46bab21b6f9b74d335e4c6b1eafd1d81297811b
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 69527f5dd067c8cbb92dc9dfbcd1931ae2b49cbcc36504ebffbfe6ae5e02d40d
+    page_sha256: 253bbce2c4abc2c51c44c4c75dc6ca98e26c3e2ebfb7f9c4252d304906257127
+    small_sha256: 7218326b4bea72c162b0cd690076f89d31de94e5ab41571f417c9f386badf8fa
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a5afab5330b8a9d98c4463a253a142b3e1dfba9c4b7377a21feea7b34f672335
+    page_sha256: 9d5fa72244bfeff586d927ff85d5ccfaf00b277feb06d24bf2a5872d4170b9ed
+    small_sha256: 0de8bef230b21c7644c782c57ef48417a693e9d717fa7327ed39b6bff1a6caf2
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 5893d293c1fbe392ff21c1a3dd6c08c0568dae0cda1b622216d2112969f2e7da
+    page_sha256: 76b9fd69aba7a983aaafce563d082fce2ed2b2f5a36759a353c94967597fc2ae
+    small_sha256: dfb1354ac35c78f38a0a4048402183dce5c4bdf073197dc689acfac773908b82
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c2c73ad0aa4e24321c05ae30bf6466448d388165fc42b0df1e9ac086358cbaa7
+    page_sha256: 9f015493960e4bfa09813e8a90075133ed9c8b1ea4e360904f21070590725bb8
+    small_sha256: af8dcaa24998fa279e8da20ea7c11fbe15d5696c0ee6a331eb1e50b43f7ad8f5
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1f5d6dcf3db82ca443071007b7606e91e1919f6c332105b7be727a18c2a319bd
+    page_sha256: 91e99a29a6ce762c3cef6bdfe244c5354d539636ce3e07bad1d7a30289584c19
+    small_sha256: 88049de397ef4a3ec4fd1dd2be1f65e659036642524dd886fe563f48b044fb07
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: eeb5bfb433c19734c33e57fbc3aa6be6ccb4b0a89739153128d3aeb74c749989
+    page_sha256: b18b14591b529fc4f76cb16c061be884e421f8ae6f00b876788fb3d562426268
+    small_sha256: 64c6c9da105f60467039cabdf9005dd4a37fb8d136c748bfc2c25efa698aaf59
