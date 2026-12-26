@@ -1,0 +1,26 @@
+file: ST-14171-2021-INIT-EN.pdf
+holder_url: https://data.consilium.europa.eu/doc/document/ST-14171-2021-INIT/en/pdf
+file_sha256: c264d060e328cad843559e664fdc6affba3aef2dc14f9e425c6d1a3536d7cbf6
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 38edcd436db633c9406487fc7e75c0dd82dc110da06ed987740d77d6cc22f784
+    page_sha256: edd5916be0422da06d12374d0076f7f6ed781d544861d159a5d80f8bc8b217c6
+    small_sha256: 54daad4b05c2e9af85f658ccc6a106e17abee75aa06643a766014ec58311cbf8
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 9d2ed3346e3751fd7fff525a9496ac7ebb17e8a28fcc32404bbdcd25fac240be
+    page_sha256: 8caab3e0b2379c465660f6ab92961b2c6163e4f9e3b93745c698c5b7937964de
+    small_sha256: c112615e2a36d73dea5670566a23d42428ad5ce4a76d462babfd7fcdb572a4b3
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    scan: holder_link
+  - page: 6
+    text: held
+    scan: none
