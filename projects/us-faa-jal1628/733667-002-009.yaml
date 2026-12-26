@@ -6,8 +6,8 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    scan: none
     text: held
+    scan: none
   - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
     sha256: 0856afc09feec07cd709d51c8c6453871cea8e458eec8e9b36cb2ac3dc3eff4b
     page_sha256: 23c2b94d79c6e9d0f313f7231032d35043a59fc85b0a0322e4bb466189bc328b
@@ -288,9 +288,10 @@ pages:
     sha256: 83fa00bd5db112b92b6b708ff565c4a3b7e73859fe411f84d05d7976cba07f74
     page_sha256: a6d8c2bd5cebc33cd76cba10cde334b534424afc7e758ff4d7b5bcb210d154de
     small_sha256: e608903b5045130559ae5697d982be06f0ac33397605c72ba43a2c08a52d1c0b
-  - page: 72
-    text: held
-    scan: none
+  - page: 72 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 1fe16f4d02365426e0096c2eb9177adc60d7b6ad886c12e75b63f79b57e29011
+    page_sha256: 98edfdaa9665dd7915298ea6546b6bfa2cc7e5eda1b746323b33c6ccaac5ec4b
+    small_sha256: c9a4f2edfbfb1a7b1c493e1fe915cc4d0eb678404278a5d9c445eaeab7443f14
   - page: 73 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
     sha256: 4d019bf03c19096caa3677a9783581df5a53306245a8df65268c7f4715078c1c
     page_sha256: 90f7b19d76883ca58ffb9bc53a6c420d8f74699284a7234f860d148abcb88f63
