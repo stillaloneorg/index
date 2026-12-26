@@ -1,11 +1,23 @@
 file: r04-cia-uap-d021
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_04/CIA-UAP-D021_Analysis-of-Unconventional-Aircraft-Sightings_1955.pdf
-file_sha256: null
+file_sha256: e2640e79f3733d5ed3e8aebd510f130f5601555f306eefee5e1c08a24d002ad0
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d44882f54123cfde71daf9dc49016aa739b7bfe043794efb81f6a5c4cbc35ef6
+    page_sha256: ddb2880a7d012f371bd38515f00a079f48569c7c397ef4e012bc96474019df05
+    small_sha256: 63ec7e085a78480e515d5bd95604cfc3191b85f96129032182e0f77615b44e97
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 5e164e93b2bc00c2f030455f5d20583c150e3b69b10a56f0fe0dbafb68565abc
+    page_sha256: a17a2951ea514aa1dd122bc09055e4305b73f55775a7e45420e316b329877427
+    small_sha256: 8e20a1d078e717b005a70be28baca68e02ca327e407737cf68461030b3ea391f
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: fb71a0499730545a9b07d3174cf1c665b4624d96f51143b4ee378759dda1d942
+    page_sha256: 4ed8aec126f23aad9e3ba2eeef405f043a0824222d530e327e1bcd70d11620af
+    small_sha256: c035279f238aee7ad10b8d949f1d54af7d8e72b163d0c837d7a0de89854035b2
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 502626d4cbff189b3f52efa06298c2ddf2467aa3919bf9c23e70308159e39e9b
+    page_sha256: b71dbe1e386decfbb2e508764e4ad9b832835c9c262f5e8a768ef76b7b223046
+    small_sha256: 7f6bc01bb645b12a9a9716e86578a1e764ff5e242f5ae45bc8366454f9e4df01

@@ -1,9 +1,15 @@
 file: r05-cia-uap-d023
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/CIA-UAP-D023_Briefing-Notes-for-Mr-Walter-Elder.pdf
-file_sha256: null
+file_sha256: aba51f51191bbcd37dc1f591171b6edc78c9bfb9632cfed8fae6a8bf1d61ca40
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6275d67ac594e444c05e9cb3e2bf7c4e7d49b07d1e6ac3a3195ff109b0e99fc8
+    page_sha256: 269c09ce802feabf9031e8fbae16f61cf7b04f1f890621a6da7d47c126cdf233
+    small_sha256: e7dee16703a581cced9f80fdc3f41f8780dd118723d60d7b980e78d691fc1a94
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b6c3f82d877de8954109b31bc8dd3940e1560df1f042a18d3dfb5b82527a12e2
+    page_sha256: 26540499cf5597a6bf07a122996999273f2f984b699073e576675016d63f3e86
+    small_sha256: 30f4cbbd18e3f10d302d725e3345fdedf63af3b5ec5fae2e6cfdf06f1cf85b2a

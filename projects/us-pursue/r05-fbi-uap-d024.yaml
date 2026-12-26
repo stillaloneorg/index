@@ -1,10 +1,19 @@
 file: r05-fbi-uap-d024
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D024_FD-302_Airborne-Lights-and-Triangle_2002_2023-2024.pdf
-file_sha256: null
+file_sha256: 949c9dc80fb247c6ea12d6750cebe629f00c37930f9572a9d0ef43365d5d4489
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 29e5610b954e4552b617e46bef1111f756e851c421cfd488a95bc5e136a1a0ed
+    page_sha256: 01286869360002102d1cc23ebc103496380f8841870fa6e6889269aa71c5bd82
+    small_sha256: e9e71c068e020d9239e3b1e2c3e05a422e9b9dd00f50a55063f69c337a5962a1
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b865bf5c77b7e0e7ca02ef617a009fa94ff85d1e77cec2244a49180672233f8e
+    page_sha256: eed1ea61a6a554133fc02074c4a78c9df6caf1492e2bc5a04c2a04fe2c890539
+    small_sha256: 1ccab8993934ecb2e801c97dc249b32da074ad18486eea7a80088da51d1d4cba
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: bc8ced886a45289dd8e473fa78e3bc21fabf90557686561fb5e61a198ac27fdb
+    page_sha256: 2ebf7b475bc72d7130b64f53a4906519fb673bfb62448769893f6421760fcd3f
+    small_sha256: c27d750627ac1cb4124fe0f6fd6d42ca5b30c1cf4affb246992f513ecd3eae2c

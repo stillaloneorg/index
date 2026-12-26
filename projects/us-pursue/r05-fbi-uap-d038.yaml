@@ -1,8 +1,11 @@
 file: r05-fbi-uap-d038
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D038_Digital-Rendering-1_Multiple-Red-Lights_2026.pdf
-file_sha256: null
+file_sha256: 53e69e5d6dbe46fc435574c3f0246fcdfbbd537928a8a6c46c3f35752f68133e
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 8404e4d0cc69e759b7e9892531b538712c33b22db27bc2c21b5b53d0cd147742
+    page_sha256: 23d9e4a4dab8898d371b562a7b55ddb3f55e1a59320bcc6c9ccd7d4098a82350
+    small_sha256: ffe634f6ba35e30f596daabc3a0d66733b8ace475816e803015ef869f8afa22f

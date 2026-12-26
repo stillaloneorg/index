@@ -1,12 +1,27 @@
 file: r05-fbi-uap-d027
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D027_Digital-Rendering_Dark-Translucent-Triangle_2023.pdf
-file_sha256: null
+file_sha256: 207f31090a4f187a365c552d45b1e0f3eb2aa47541dd9a8b0d1f7b5769c5d0ab
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a022adc866123930352c20d2f02b7a6601f464435a6191aba733cae373cc9fc0
+    page_sha256: 45ed8a3733891c64e51bd3237cdd17446ead0fd329401c895b93ff6caeb9f0a9
+    small_sha256: ab6640d9067236cb4ca72bcc5a8bd75bd2f8d54581c83810ae96a2742f4bb83a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e854944071c6141d96067ffe386f70e81f195cf73b2df2f50fd8ff864aa06a43
+    page_sha256: 07e2e28b2ec44d0a41026ae0f0243d12fd76a61a52b25467b690d51512980e1b
+    small_sha256: 6a1aba5c7e9d2be7c141d48e07666090dbda683866b7309591035e5c9bf02961
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 10f035c58574479b56786826455baf4078a336243f90e1ccc284e9e8c865195b
+    page_sha256: 43259eeff015ec72b6af9452a2c55ed927cbdf5bc5794e79d8b6a6ccbda6c1eb
+    small_sha256: df4fee468d1b5e56d288b0423bd2ff1b4de866622baf48cac18a387d3dda8a91
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 8fc5071304c480f8040cd2cfa2d3376aee097487d8c3a76871f8808e905b1fed
+    page_sha256: 985044a4dbfc203f41c5a2b54faac9cf7ac6d71c897cd6bd6d1fb3b0313f4065
+    small_sha256: 7e35e7b92e5415c8dd95ba08c11df734611ba9adfc9ab411cc65a6d0aea12e52
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 683be0078c8dbab2cfe5de94ca1f76eaef47cc0d8ba9f5ae9819360bd79ed4b6
+    page_sha256: 98bfa15eb9401d65813258439646a54ac729b62f595cbc838c92a619902c2ab2
+    small_sha256: 9b60047d4914fecc2fc7c707a151642da23f163ea6248b660137b8e130376fac

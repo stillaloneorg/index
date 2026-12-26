@@ -1,9 +1,15 @@
 file: r04-dow-uap-d091
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_04/DOW-UAP-D091_Range-Fouler-Debrief_Atlantic-Ocean_2020.pdf
-file_sha256: null
+file_sha256: d13ab718a436af2d13d1e3060e49239528b174829ba4ea89003f27da3ea3d7be
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6e7c841f396e9a268df5c72f7ce01b7ae5ad36d86dbe2f458639e9a597d52b84
+    page_sha256: 7bafa7c648b9956f7ce1de6ea22a411ff25aad4bb1828966fab8bf33baa1e1c9
+    small_sha256: bf9a9ac98a7691c8b4ff4ff00cf8956fef861139cc70d5928b4faf6728a2cf4a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 95da80d15dc56260ca2cc6df92bc223cb8f9227e767b4bc571debe1e5373d6c3
+    page_sha256: 54083e73509e9b74f5f6de226a0431d67f496b7ac0a7de4ae646ec10ffb7b6e1
+    small_sha256: 1c2356b83644ca70f032bb8e29fbd3a1347488492ec2b65dfdc82f3fceb30e40

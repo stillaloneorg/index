@@ -1,9 +1,15 @@
 file: r05-dos-uap-d002
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/DOS-UAP-D002_Diplomatic-Cable_Brazil_November-20-1963.pdf
-file_sha256: null
+file_sha256: 3c9e5cf5f15c62e89826b482af3820ebe9914f9d3442f0d652f2ff1019c8f4c4
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 638ddea775fdfa4bf00a625bccd1543391be5ae01b31a78598175b8f5a137342
+    page_sha256: 668541d059e39632669bffd1c81bedc21c72fbfe0fba7aa7fc3613ef428eb389
+    small_sha256: 17b618d4976bec3257114ab9b6cb72d7bc883ab1299903b73c54701a3a79eb12
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 7405d784b58edfecdd40f4ae733b397505c769af39d7651297f634e88889a520
+    page_sha256: 162a36cc0bbde992b497980c9698b0b89d57ead2f9c46a035798a97df2d1776d
+    small_sha256: 18d088d91e4ed1e37b68d9ccc09b57171b6cbefed3c0936edb1d12a93c14a900

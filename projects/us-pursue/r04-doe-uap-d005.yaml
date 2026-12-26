@@ -1,14 +1,35 @@
 file: r04-doe-uap-d005
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_04/DOE-UAP-D005_Pantex-Unidentified-Object-Incident-Report_2015.pdf
-file_sha256: null
+file_sha256: 249cd9f5b85c4a92dc819d65e1dad180744479d1c8a68ebbc202ade66facbcbb
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 684b08103370bf6d2a97f146e6c6c19b0be115f081cedc2aa43e82c9b188f362
+    page_sha256: 6174ed779114e7e253ccc51d8e146ce0f52d79baec695da2c59a96818bace2fb
+    small_sha256: 3598ae65e989e35cb6f7597e0f9902859a495fc8bdb51e4e11ec8d48f7cdab81
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b4d7e1f5778e1bbfd0bb56c47ae6f1852a8e15e56ce500b7215358c56923a93e
+    page_sha256: 5a89959d474d2433de9f196de4572facaef8786d907c557484073900c5d94216
+    small_sha256: 5d970e9d220d6204d9c2795046c5a50a80472339c831357395c9e3b17ed70bda
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 7983090cf5cf49e63706dc0fe22ff79b45fccf9fd005134945eb1f9153b1c3bd
+    page_sha256: 86ad4ce14164c7c2b4fad0a423b8e29c091199cda04312b71cfc1a7dcc25641c
+    small_sha256: 6b412752eeff90b023353a864b75777a4af6175a5b70f591fc1b68f567d57969
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 33bdf4d76cbb7a1e9905f703b0ae96dfda25f88da2bd8adb14672582fcba66b0
+    page_sha256: bf53d8266dde601290506232cbe761e0d569409ede7b7d8e3f9cd7e74618ef5a
+    small_sha256: 386c3255182183c7418686ab3e7c3e74da39e9da66f845c0b20c2ac1bc4a3f61
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: feddfe20904194f6f3d4f527a3ed81ff7559633adeaac20bf908a5992def1200
+    page_sha256: f30098f57e89f9b7c52c41664fcda64f8ef94155ab82a4412f4a8021927ebe05
+    small_sha256: fb602717e9436d74a4be9cca4ceb8d53acff1323eba51ddb1498c9c3ecf7c1c9
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: cb04ec9ad27b3af9b2e6d2af3b661810c713e1661cd0c555a915c1725bb23d80
+    page_sha256: f59cbc5e44f00bd6e8c6d3dc9661533f9deee84c60747fa59f0fa59141279041
+    small_sha256: 2b32a8db6a37d0a41521a2863969d146dc79a4dcb534c41b9044b17a9bd218ff
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6c71e8308e55a632054334519b8bea40eb996801e707f652cbd0999b092ae470
+    page_sha256: 52b834e6d1ad59138574ca2587564973aab8d02e501e37f87082951b32399bdd
+    small_sha256: ee179df22a43fbc6d60b6e000b4d4bad158ca5facbbaad13876c78631462ae6e

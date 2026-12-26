@@ -1,8 +1,11 @@
 file: r05-eop-uap-d001
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/EOP-UAP-D001_NASC-Inquiry-into-Bahia-Brazil-Incident_November-13-1963.pdf
-file_sha256: null
+file_sha256: 63654bcd90c0515f30e31ed511a12a05f170ff4470e3d8a6f40fca12012a1adb
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f6e66a6aa7c17a4059fab1fe73c102cf22810ad23a9a8c091e195f5a00c728ad
+    page_sha256: 3f91d284f835b14dba9ca704c147675e8e0996d34e923ed825a4badcc04f1826
+    small_sha256: c97dbc4e0ff59a20ef7a8731969f29bda2e665fe21527f08166135ddaaa3b353

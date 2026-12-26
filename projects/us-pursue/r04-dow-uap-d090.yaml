@@ -1,9 +1,15 @@
 file: r04-dow-uap-d090
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_04/DOW-UAP-D090_Range-Fouler-Debrief_Eastern-US_2019.pdf
-file_sha256: null
+file_sha256: 1bd82107a638e44f4f6011aaf6fb323bcdd36334a59980a5c19a5aad9ff69b52
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b126d4d316a17d7f08eb0cdd85477a54fb84a3994fe18343d379b683b03fb95d
+    page_sha256: 639085ee4f6aea12a2556003613d9f9f03a6f59e228c03e55fb59325b79a1108
+    small_sha256: f72beabd714df907c55a216c7d98be4a1bbc9d69111d511c8eb3122a3b29dd36
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6de96295305cbccbfc627bc65c03d4ab4fd0a29240010e96404930a90103d387
+    page_sha256: 54b8c054becae3163c86c1d0c01318ab4ee9c9c74e02d9c2e3cef0d792d6036b
+    small_sha256: eb43d7d18cc141782e8227606e820fc9c0f82f659e8f58c625c664adc2a01ad3

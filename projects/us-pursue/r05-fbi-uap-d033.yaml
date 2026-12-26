@@ -1,9 +1,15 @@
 file: r05-fbi-uap-d033
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_05/FBI-UAP-D033_FD-302_Thermally-Elevated-Aerial-Object_2026.pdf
-file_sha256: null
+file_sha256: bea21a52d0bfcf82ca2845628f39aeaaeccb447a924babfd448ab89a57f5eb02
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 40c5d52e23bb2d019fde44f1f19b0abc1283d8627d2652c0e1b353f57817238f
+    page_sha256: f58c5275d40d1bcf9e8de834cd851efd4934407f3ff717c082501fd218d9c425
+    small_sha256: 52a24aba51861c90c6a18a267fee4cb319213be127ca1d435fe2276130e38f60
   - page: 2
+    sha256: 79c6a416ed38977ccf5c464bfc76fc79f4b14c72623eef7f166f4128cf4b79e2
+    page_sha256: b0b8941735e6fd2478f2236806b6a94fcc019320dca27354af6e79ef37afc413
+    small_sha256: eee682884892d32fac93fb4cb22cbd6bbfdac50bcf78fd12954a5075178aff77
