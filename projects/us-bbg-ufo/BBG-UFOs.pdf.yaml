@@ -1,0 +1,26 @@
+file: BBG-UFOs.pdf
+holder_url: https://archive.org/download/BBGUFOFiles/BBG-UFOs.pdf
+file_sha256: 5f000fb29be650bc48c9600050d8f0f0eecb3fceb856aab72a1a7c8a6264245a
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 9e929e8fc8139fc15e23f2554266d2f2ef9e380574f14957a69c6596f11c59de
+    page_sha256: c3432f393739bf5e413ccb641752823e257d3b081b1137402b588535537c855f
+    small_sha256: 17a372e04eb52ca84618ef87b9f37ca02a92823d30494d7c21ec0344a38706b2
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 250b66d4ad6ae23656c9679ba8b5ab725d82f603b089629807dad54c68555590
+    page_sha256: f14e1e695c697ee6b240ddf9bc9860047b6cd93a966f114e3fe3e94d91b2bbe1
+    small_sha256: 6548e74f331039608240bee84036059f66baad3065fb6ff99f9ebf76017cd996
+  - page: 4
+    sha256: 5f00416a1e094ec44c4d38e3baba36b070cc21ea7e355de5854e7ce55322fc7f
+    page_sha256: acfbf271a73139ccd55d603592ce474bc1f25c9cc81787daad99558aabc8b5d8
+    small_sha256: 08b8fc621c451fb1cbb616eddab142c51dc23bcaa502d9fdfb27236897119e8c
+  - page: 5
+    sha256: 6b4c7f1d9688f662ed996eedc3d4adc3d355b81ad34aa1b731c440b4e9d9c5c2
+    page_sha256: d3bd902bb84a7d34849c0ac55d47e0089d8419f0fa18dc0b3b299051c7ac6ef8
+    small_sha256: c7da46133a748da2a4af586aacc8eed75fb9d57b06aaf3e5d42293b0b04f16f8
