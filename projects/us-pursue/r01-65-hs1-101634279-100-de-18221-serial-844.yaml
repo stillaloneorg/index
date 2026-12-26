@@ -1,8 +1,11 @@
 file: r01-65-hs1-101634279-100-de-18221-serial-844
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/65_HS1-101634279_100-DE-18221_Serial_844.pdf
-file_sha256: null
+file_sha256: 36b00fdf99e456dff9a507db7fd90fadb995db235650966f14b77279095fcc6a
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1be486735183536c6432aecdead4da0688f28bb8d3f45d9c2de98790447735b2
+    page_sha256: 2ab483f63eb58e914986ae290989e01db526cc0767a18a5fb31d2eb8bae1a5f4
+    small_sha256: a4eaef4e14be96f464d5f6fe467698eda17be8c9834e96c9b851971f7a1f8a1b

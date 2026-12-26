@@ -1,14 +1,35 @@
 file: r01-341-110448-records-relating-to-the-collection-and-dissemination-of-intelligence-194-92eea8310a46
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/341_110448_Records_Relating_to_the_Collection_and_Dissemination_of_Intelligence_1948-1955-TS_CONT_No.2_2-5300-2-5399.pdf
-file_sha256: null
+file_sha256: fc5b1c8ab566157080d8137cdbbbf7f2c3d74e7e1fae52d49dcd5c44b06237ba
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4a873675313fd1723d5fc4f1f2d8f93a2ab1e0adaaa9c554789dfd9748ff93d3
+    page_sha256: 2aecc0771adb510da2af8429888ef50505e012496159193daed7b9107046e68e
+    small_sha256: 6eb4a46de1d72edd75880f967865f716afd5c921b5cb77f7e3dd7033b72c76de
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ee491256f67d12fcb3b057e8a5cf53305c135dafaac4b6a2cd2d0dafd3f39cd3
+    page_sha256: 773b2c21f4a5efb5bd81bad0c00202445643e4f1746795d5581ebd12f0ef04c2
+    small_sha256: ebe381572a3f1eeeeb17aa80c3fadc444e245c42862b30a76a99eeb3329fc49f
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a3370b5b3adb93654f4143ced809f3bf67a1d4d74719d30562e7369c63ce18ea
+    page_sha256: 2596bfc8791bff7c6ac83339bb1f9e2c63a5c9390bc35a48cefff7a00496f972
+    small_sha256: 077fce09f5336c2cf906974c456f194fe67c93c79e2406b488b7b5aaa1654938
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 299322244a4fddd4a9923d6d94a81ef35d2b5e326e1056c7ca349b68d29cef2b
+    page_sha256: e155c928307152d5841a456d2628b3f87b3607344059120e3b68498e2d0bdec3
+    small_sha256: 3ce43a05c5f447775fe61473ed38f9dc113cd8345be00ded580d10da6fd45a87
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: aa14b70b9f532e94b71e7f97df935b15a4ff253a16c52e689a2b3967ecc4f698
+    page_sha256: ed98975675c23073412ec4b5eb0c552ccf7a9ec5e414300f894ce4f3ac3b6962
+    small_sha256: f94a9bb2c06080897071baa6a5faadf361c5dd06b8b7d479435a22a710ee210f
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 729cec71f7323bf6dfaef2d4147f31fb477fc4279f046607a489c22adcf0d0e7
+    page_sha256: f8f819d2fedd73f1f2f6e230bfa9eae9d0ac77fc89432edf07f2b60793968e3a
+    small_sha256: 97945f046454b88d1fa625ee737f3a339c9bc9ffbb1f5028609a0fdc8ebcc48b
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 5f5f47fea0cdd5ef1898603d06346ca253884f32642c2c0923891883126f3dca
+    page_sha256: 2823da2aca9fc2eb90affd3eddcbcfe070e9b17701b9b48ce475dd5786050817
+    small_sha256: 91fdcdade0680855a63ab5b9972271bc71d95973d9c69976b33245a470c5f18e
