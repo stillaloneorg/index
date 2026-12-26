@@ -1,0 +1,26 @@
+file: T-Y09-us-fbi-vault-317.pdf
+holder_url: https://documents2.theblackvault.com/documents/fbifiles/paranormal/reinholdschmidt-fbi1.pdf
+file_sha256: 2034f68b671e6f990e352aab6eea42f78584ce778a59757760a6a2da15c6a444
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 2cdd4d193f70aa0bb58b2c1991195a39c50655f03ae744c5fadb7f6e07cbde4e
+    page_sha256: eaf7956d2a093a0f81ecc45cdb8721441fc1619736343df7442e4e93168af961
+    small_sha256: 2033384b931ff6c47d9ac531db905d2c74762d8934a547495c4eee360bd0dd88
+  - page: 2
+    sha256: 0d707f50cd7d2e36271a590cf848d6bda80bd93a3558c4ae663276dffc9a164a
+    page_sha256: 8cfb8d3f6f264ab2f55f8e9df521749a810431d47763e35c6c647fbfc89dd539
+    small_sha256: 82c8be3ca93290861e9e1b5a7bfc651662fcc5f6055dde6d89654c9bff3a0868
+  - page: 3
+    sha256: 1f2341420adc554ba906ffa50d086d048b20a240de2cd95cad26e48baf72397c
+    page_sha256: 1658b7029d8f1b9e4e74309ac99ecbcb3df3af7b3b610ffc1a6bdd17055bd720
+    small_sha256: 6fc123d584f1e2925da59244011339ab5e02eb85849af1c630b11eb340218862
+  - page: 4
+    sha256: 97b2b5501dbb80ee6e20c2eb8bc58ccb8044d0884bb4e3e8acf81d1fe1e502cb
+    page_sha256: 14d4046b165b5c9d8d3ecb7203e3c507654acfbbec7e252eeab53fe2f7041036
+    small_sha256: 2f26fb1ee5a93a8a54fd6560e84f223cf6bee3528ca5e7855679ea30aa53f867
+  - page: 5
+    text: held
+    scan: none
