@@ -9,21 +9,27 @@ pages:
     sha256: 413c7c51fe27273802c9bc6ce948f99681bac75fadd61f187767c9da756e13ad
     page_sha256: f0034f2facdc3bb68dd77c36427db6a3678e4cff06f8237658069da52a3f3af8
     small_sha256: 56e1fd29c642886be0c6115b5522e0d8f44dd72cafdd184360b8851a5e283ec7
-  - page: 2
-    scan: holder_link
-    text: held
-  - page: 3
-    text: held
-    scan: none
-  - page: 4
-    text: held
-    scan: none
-  - page: 5
-    scan: holder_link
-    text: held
-  - page: 6
-    scan: holder_link
-    text: held
-  - page: 7
-    scan: holder_link
-    text: held
+  - page: 2 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: 19568a92a5fa41d74039751fbc898dc7433175bf0edd50e31b1aad5473fd1940
+    page_sha256: df54a0335277e4b49e9aa80789bfa9defcec09a4801e2239b3cadcafbd6336a4
+    small_sha256: 957aab6738b5563abe981870018a13bb0c85b4615840736b1e713d100151d02b
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: fc33142fac60cc03b28d8ee434f1f77aed9876667ed456fc5927d89c1276621a
+    page_sha256: 44bdf50264ae2152216a2734115072c70c491e3a6e681d271eb10f00fe6651b5
+    small_sha256: 38c4b504f7a78321a96941c2c0ced516b46713c3cee56a86b4cea444c3459cc5
+  - page: 4 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: ae143002d5a5099dd01bafc76c21fc64af56af0f0a690a8dea1b3034950f48e9
+    page_sha256: d9462244fffb67627bc74e1bddb6c94b31918b235987109aa9e46d6f549fd39f
+    small_sha256: 081372bb480e4d2a91a5b8e9b9e9551f87400a3d9b9368986339cc78346d7ff1
+  - page: 5 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: e158e979519a77beda5550a71dec24ade8c3de567fd61bc3586f9391dba5c2e1
+    page_sha256: a01fec92641951bf7baabdd3df2ff9b5d525c7769684df3f41a7bc9a85e51246
+    small_sha256: 3c4fee11914cf4279c2c056429ca04ce0b71dce6e6e780993041ca4cedd58813
+  - page: 6 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: 4c5964d55996e6e906e9e9bd228568e837f7316d107ebe1ea360be80ba47ee33
+    page_sha256: 66e0db535fa463ba3c55f8c4374d7d58177fdccab9616ec8efb984f55fed1c79
+    small_sha256: 446c9fa4d76a85c796ac5ce342e28ad81fcd4b3cc36b451a2599f74b22861d08
+  - page: 7 # rendered by pdftoppm 26.06.0 at 300 dpi: jpx image
+    sha256: 00225449146b2d43553e8f3470aca1b9129793e9492da83b11b6e99b45f4362a
+    page_sha256: e4864c9b33f631ab0e12bfeda32ed8785d52682253ec99dff1ed4a1e4103cd30
+    small_sha256: 81b58ea3cdc9863862b77f9d11b721f72f5b46557efc894768d52c2690452ca7
