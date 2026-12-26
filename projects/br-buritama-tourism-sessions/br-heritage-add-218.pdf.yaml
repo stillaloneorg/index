@@ -2,34 +2,13 @@ file: br-heritage-add-218.pdf
 holder_url: https://sapl.buritama.sp.leg.br/relatorios/370/sessao-plenaria-pdf
 file_sha256: 07f79fc8cf3494fa2b6c7819996c15fd6d818c4efdc1e2b71fefee031578f133
 page_count: 7
-scan: shown
+scan: none
 text: held # never mentions UFOs
 pages:
-  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: 1b794f2c413dbe921d339d1c8b163093278d8d113debc9b0e8636f4d7036064a
-    page_sha256: 59aaf69b0317e88c73f0b9e8db5ae32ec1307c025fb3efa1f322687e1acf9154
-    small_sha256: 022d5b46c06ea737474547ff30f41cb1edb3ce60b554ec453df1011e76faae68
-  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: f264e0ca42f3eb82491187ffaf3417b722470e9076c108a0b10f9b045af70894
-    page_sha256: a37ef2098c5e49e72588e0fe90a7a0dab052d45031a0208ffbd41ebc4b276ebc
-    small_sha256: ac00ef8da4eb4c6d152f77f6a14f34322776bdb403a19dfe226d96545ad65cad
-  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: 50583c6bf9be378ed6287d765cb0186a571d40e87eb5473a04ca1d9f4056d5b8
-    page_sha256: 535ded71ea44768bc70fb32d462a01ba1cc8adefe4816a4c47c311ecaf9bc496
-    small_sha256: f77560b3b8ff238514f07e2746a3ccff6ae16ec9d8987ab65a8122aa016ae3c6
-  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: c11a7c2144d46d30616152c664e3e6297196d671d8aed37093feefc6c6ccdad2
-    page_sha256: 70fc3112d03808ed6d44618b48889a3b48c04fc61f28f2e5fda4d9361b885701
-    small_sha256: 412ece1e597648f6936acdd33ceae99d665bcf0e3edc47c638e5b05c6b5eec41
-  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: c681e9e5b45f925a3f17677e973e97271f5c8fc50bc36d9d70a746107abf9c58
-    page_sha256: 084cb2d7baf7cddb2062427ce28ecd2f559e20d4b64af85be825dee37bd04cda
-    small_sha256: 098b55f697462748820228c54078cc00f4fe720b88c4a8fa6579cd0da54e0bc1
-  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: eb4a6aacc642251ff4f98531e4f25e7c674bd4475df70c09818f49873ce9a7a1
-    page_sha256: 231f9af5386e73f0b67fb5dd36f83b59a0d374fd8d0fbc498cccc6efdc741921
-    small_sha256: 4d5f8bfb4fe708b93ed8795ee101fc19149bb9cf19b9f37c4a0625ae4972fca8
-  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: 0861c2afce53f8c4c5e00480a5de8a2ffe93e3860d1402862d43cf0846b764b8
-    page_sha256: 32bdd9ecb78ee59bcd4cd5199f2c080262711861cea0c4b3b1ba7715e9224c92
-    small_sha256: c0562d71ead84bfec05effba9f5114f0e9d1a6fedc02b4fabe7d2c3b242628a4
+  - page: 1
+  - page: 2
+  - page: 3
+  - page: 4
+  - page: 5
+  - page: 6
+  - page: 7
