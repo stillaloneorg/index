@@ -1,10 +1,11 @@
 file: fau-461
 holder_url: https://fau.mil.uy/api/noticias/461
-file_sha256: null
+file_sha256: 49199eebe4e3e20066e6e6fa2ff345850d99835baa0009182f3784b1f09743f4
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f98a262521b2eeb1a9f2de8c637046eae102261764c7e80e2fe5b2008da3081b
+    page_sha256: dc9ad37f0cc246ca8f5f9de953cff85aacdc323bc86088a301dc7a41caadf7d7
+    small_sha256: 1a99fc6f51ba07e932fd8ee11fdbe7358c2ec6850e7f0c93bbc82c830e2ce676

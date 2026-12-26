@@ -1,10 +1,11 @@
 file: fau-597
 holder_url: https://fau.mil.uy/api/noticias/597
-file_sha256: null
+file_sha256: 417326852046fd1b26168f60fa0a83da1a74d8bd1f185baeb04d74e93d668301
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 22f03cf93bf58258419ea79a29a939910af9e0b6231c6dfc0959d9caa37e356e
+    page_sha256: 5ffbb62a4cc47baa3687cf82ecfd79a33fd6a8691b9b51a2dd7a24df860506a2
+    small_sha256: a558f12b189a8112fe67365596e68f0e3b7a6c8432b414a86a26d50c2c6e663a

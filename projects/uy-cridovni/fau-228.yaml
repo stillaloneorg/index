@@ -1,10 +1,11 @@
 file: fau-228
 holder_url: https://fau.mil.uy/api/noticias/228
-file_sha256: null
+file_sha256: b951340da7a7548084f18ee32c1e87f6a448b24016e48e54a71ee41bd2005cd5
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f9b6d5fc5d1ec605e37815d4b68727634821640a657a8c287e7629f357e057af
+    page_sha256: 0a837b0e13f405749071ab96cf2ced9e5e7c10be4a186d438192d2a8fa41b8bc
+    small_sha256: 4cf9aba155e734d3af3e1fd063e546db32c88cb505e61b1a731abc5e53c61da2

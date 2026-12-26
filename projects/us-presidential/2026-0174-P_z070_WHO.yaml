@@ -1,13 +1,15 @@
 file: 2026-0174-P_z070_WHO
 holder_url: https://www.georgewbushlibrary.gov/sites/default/files/2026-12/2026-0174-P%20PART%201.zip
-file_sha256: null
+file_sha256: 451f70b53f1864a766717c60f67c57a5459693f2f33af57b1d480a069fc96ac4
 page_count: 2
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: cb980f90aec63ec651e89fb333c46609b1b1004b51774e8789b9bd01aed1cd1d
+    page_sha256: bf6399170abf870d1eb5cc9e85659318aa8e39e5f73727cf2ec7dfe3e5690615
+    small_sha256: c89b569ecd238e0bf9fa548b8a00b5e21b2905a14203adbc962a0b0057f75b1e
   - page: 2
-    text: held
-    scan: none
+    sha256: 3da7185e95a55bef07f476fe86fd292aeca3c6d6947024f9747271594cb346da
+    page_sha256: e767a61465ba3a826d539ad269cb37924026724f5f0b0fefe72d7b3a8b624a74
+    small_sha256: 5e199183a7ef73cba7319f9c3be1c550da3dd41f2ede36c17340267c1b492569

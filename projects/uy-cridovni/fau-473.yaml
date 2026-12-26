@@ -1,10 +1,11 @@
 file: fau-473
 holder_url: https://fau.mil.uy/api/noticias/473
-file_sha256: null
+file_sha256: 48440c690fec21a5f627109d1176a2e960597247c368cecb5f697391f779c30d
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4ee28b374981dd7c04a0ff6bc7760ea95ba3a0ecd63dba804c5f6f75e993d09a
+    page_sha256: 58664a04cc839bbeac328cc8ebdcb3201e6d4adcd998bb2468d6ba0ec6e5903e
+    small_sha256: 8767fa251967ecc6d90db9b3f98035bdc3830c9ec4394ecaddef2a5b29e3cf16
