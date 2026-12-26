@@ -1,0 +1,29 @@
+# Official Japanese reports of lights seen in the sky during earthquakes.
+# Memoirs of the Kakioka Magnetic Observatory, volumes 28, 31 and 33, by Yutaka Yasui:
+# first report (39 pages, with the lights photographed at Matsushiro from 1965),
+# second report (12 pages) and Santa Rosa, California, 1969 (6 pages).
+# Kenshin Jiho 19(2), printed account of the lights of the 1953 Boso offshore
+# earthquake (PDF pages 22-24), and 23(1), Niijima, November 1957 (PDF page 18).
+# Sources: https://www.kakioka-jma.go.jp/publ/journal_DB/ and
+# https://www.jma.go.jp/jma/kishou/books/kenshin/
+# Rights: the agency's website content follows Japan's Public Data License 1.0
+# unless marked otherwise (https://www.jma.go.jp/jma/kishou/info/coment.html).
+# Credit: 気象庁 (Japan Meteorological Agency), title, volume and page, with the link.
+# Inventory totals — 5 files, 61 pages, 0 held, 61 publish.
+id: jp-jma-earthquake-lights
+kind: collection
+title: Japan Meteorological Agency reports of lights seen during earthquakes, 1953–1972
+holder: Japan Meteorological Agency
+language: ja
+translation: true
+unit: page
+unit_total: 61
+holder_units: Three studies from the Kakioka Magnetic Observatory and two extracts of earthquake reports
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
