@@ -1,40 +1,26 @@
-# Air Intelligence Reports on unidentified objects, 1948–1953. T-NARA-3, RG 341,
-# series NAID 23857122.
-# Source: National Archives and Records Administration (NARA),
+# These records come from the U.S. Air Force's 1948–1953 Air Intelligence
+# Reports series and show how it documented reports of unidentified objects.
+# Of the 1,385 pages in 147 files, 1,303 are shown and 82 are withheld.
 # https://catalog.archives.gov/id/23857122
-# https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# https://catalog.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
 # https://catalog.archives.gov/medialz/bulk-downloads/uaps/zips/textual-and-microfilm/23857122.zip
 # https://catalog.archives.gov/medialz/bulk-downloads/uaps/JSON/catalog-export-23857122.json
-# Draft count from the research manifest and the ZIP member listing: 134 UAP scan groups in
-# 1,325 TIFFs, 1,325 pages before matching and clearance.
-# Rights: Released works prepared by US federal officers or employees in their
-# official duties are generally in the US public domain under 17 USC §§101 and
-# 105(a). Check NARA use notes and authorship of each enclosure.
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://www.law.cornell.edu/uscode/text/17/105
+# U.S. federal works made as part of official duties are generally in the
+# U.S. public domain. Some donated and other materials may carry copyright.
 # https://www.archives.gov/faqs
-# Use unrestricted, access partly restricted. Publish released Air Force
-# intelligence reports. Separate foreign submissions, private statements and
-# externally supplied exhibits.
-# Publish eligible text and scans. Retain redactions. Hold private letters, press,
-# third-party publications and personal contact data. On mixed pages omit those
-# portions, publish safe text and use scan: holder_link where the scan cannot be
-# shown safely.
-# Verify MIME type, size and CRC against the ZIP for every derived URL. Match
-# C0613 by report number and page. Keep this selection separate from C0562 and
-# C0563.
-# Credit: US Air Force, RG 341, series 23857122. Cite the record title, NAID, date
-# and page or frame as available. Source: US National Archives and Records
-# Administration. Transcription by Still Alone where applicable.
+# Credit: U.S. Air Force, Air Intelligence Reports, Record Group 341,
+# National Archives and Records Administration, series 23857122. Cite the
+# record title, date, item identifier and page where available.
+# Transcription by Still Alone.
 id: us-nara-air-intelligence
 kind: collection
-title: "Air Intelligence Reports on unidentified objects, 1948–1953"
+title: "U.S. Air Force intelligence reports on UFOs, 1948–1953"
 holder: "National Archives and Records Administration"
 language: "en"
 translation: false
 unit: page
-unit_total: 1325
-holder_units: "134 UAP scan groups in 1,325 TIFFs"
+unit_total: 1385
+holder_units: "147 files, 1,385 pages, 1,303 shown, 82 hidden"
 famous_cases: []
 state: draft
 gate:

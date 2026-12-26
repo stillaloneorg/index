@@ -1,31 +1,26 @@
-# UK Government and Parliament petitions service, C0315, T-X18-4. Archived
-# UFO and UAP petitions from 2011 to 2023 across four Parliaments.
+# These archived petitions show what people asked the UK Government and
+# Parliament to do about UFOs and disclosure, and how the petitions service
+# handled those requests. They include closed and rejected petitions.
+# All 108 pages in 44 files are shown.
 # https://petition.parliament.uk/archived/petitions.json?parliament=2&state=all&q=UFO
-# 44 JSON records, 12 closed and 32 rejected. One estimated print page per
-# record. Retain IDs, dates and outcomes even where the submission is omitted.
-# Rights checked 2026-12-19. The service footer applies the Open Government
-# Licence v3.0 except where stated. It permits reproduction and adaptation
-# of covered information, with attribution and a licence link.
 # https://petition.parliament.uk/archived/petitions/651012
+# The petitions service allows reuse with attribution under the Open
+# Government Licence v3.0 except where it states an exception.
 # https://petition.parliament.uk/help
 # https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
-# Publish official fields, moderation reasons and government replies where
-# present. Link to the original for petitioner prose unless rights to reuse
-# it are established. Use a factual subject description in that case.
-# Omit personal data, contacts, signatures, logos and unlicensed quotations
-# or attachments. No blanket hold for a rejected petition. No endorsement.
-# Credit UK Government and Parliament, Petitions, archived ID, date and status.
-# Contains public sector information licensed under the Open Government Licence v3.0.
-# Inventory totals — 44 files, 44 pages, 0 held, 44 publish.
+# Credit: UK Government and Parliament, Petitions.
+# Contains public sector information licensed under the Open Government
+# Licence v3.0.
+# Transcription by Still Alone.
 id: gb-parliament-petitions
 kind: collection
-title: Archived UK petitions on UFOs and government disclosure, 2011–2023
+title: "Archived UK petitions on UFOs and government disclosure"
 holder: UK Government and Parliament
 language: en
 translation: false
 unit: page
-unit_total: 44
-holder_units: 44 archived petition JSON records (12 closed and 32 rejected)
+unit_total: 108
+holder_units: "44 archived petition files, 108 pages, all shown"
 famous_cases: []
 state: draft
 gate:

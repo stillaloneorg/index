@@ -1,31 +1,25 @@
-# UK Parliament, Hansard written answers on UFO reports, defence policy,
-# records and named incidents, 10 June 1958 to 8 March 2010. C0310, T-X18-1.
-# 64 Commons and 29 Lords sections from the official API. Search example
+# Written questions and answers from the Commons and Lords show what the UK
+# government told Parliament about UFO reports, investigations and records.
+# The collection includes answers dating back to 17 April 1957.
+# All 104 pages in 96 files are shown.
 # https://hansard-api.parliament.uk/search.json?queryParameters.searchTerm=%22unidentified%20flying%20objects%22&queryParameters.take=100&queryParameters.startDate=1958-01-01&queryParameters.endDate=2014-12-31
-# Each inventory URL identifies a section. The 96 pages are provisional
-# print equivalents based on search hits. Retain all relevant Items in order,
-# including answers and table notes. See plan.md for two displaced tables.
-# Rights checked 2026-12-19. Both Houses allow publication and adaptation
-# under the Open Parliament Licence v3.0, including pre-August 1989 Crown
-# material published by Parliament. Give attribution and link the licence.
+# The Open Parliament Licence v3.0 permits reuse of covered material with
+# attribution, including Crown material Parliament published before August 1989.
 # https://www.parliament.uk/site-information/copyright/
 # https://www.parliament.uk/site-information/copyright/open-parliament-licence/
-# Publish the official questions, answers and tables. Omit personal contact
-# data, uncleared personal data, press, private letters, other third-party
-# works, the Royal Arms and Crowned Portcullis. Keep cleared portions of
-# mixed items and hold only inseparable excluded content. No endorsement.
-# Credit each House, Hansard, date, heading, section and item IDs.
-# Contains Parliamentary information licensed under the Open Parliament Licence v3.0.
-# Inventory totals — 93 files, 96 pages, 0 held, 96 publish.
+# Credit: UK Parliament, Hansard, House of Commons and House of Lords.
+# Contains Parliamentary information licensed under the Open Parliament
+# Licence v3.0.
+# Transcription by Still Alone.
 id: gb-hansard-written-answers
 kind: collection
-title: UK parliamentary written answers on UFO reports and investigations, 1958–2010
+title: "UK Parliament’s written questions and answers about UFOs"
 holder: UK Parliament
 language: en
 translation: false
 unit: page
-unit_total: 96
-holder_units: 93 Hansard JSON sections (64 Commons and 29 Lords)
+unit_total: 104
+holder_units: "96 Hansard files, 104 pages, all shown"
 famous_cases: []
 state: draft
 gate:

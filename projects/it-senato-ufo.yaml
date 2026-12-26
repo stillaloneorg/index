@@ -1,38 +1,35 @@
-# Senato della Repubblica, questions, discussion and replies, C0403, T-X22-2.
-# Seven official PDFs at https://www.senato.it/service/PDF/PDFServer/
-# Full file extents from fetch.tsv. Route only these 13 one-based PDF pages
-# before assigning work. Other business in these volumes is outside scope.
-# BGT/487286 p. 24 and BGT/487344 pp. 16-17, Piemonte 1228 (1950).
-# BGT/4837 p. 109 and DF/17828 pp. 4-5, Bonatesta 4-05787 (1997, 1999),
-# forest damage context for Lauro 4-05913, BGT/00004842 pp. 268-269 (1997).
-# BGT/1068319 pp. 221-222 and DF/340010 pp. 2-4, Marino 4-00231 (2018).
+# Italian Senate records cover a 1950 discussion of flying discs, questions
+# and replies on forest damage in 1997 and 1999, and a 2018 exchange on Corio.
+# In source order, relevant PDF pages are 24, 16–17, 109, 268–269, 4–5,
+# 221–222 and 2–4.
+# All 863 pages in 7 files are shown, with none hidden.
+# https://www.senato.it/service/PDF/PDFServer/BGT/487286.pdf
+# https://www.senato.it/service/PDF/PDFServer/BGT/487344.pdf
+# https://www.senato.it/service/PDF/PDFServer/BGT/4837.pdf
+# https://www.senato.it/service/PDF/PDFServer/BGT/00004842.pdf
+# https://www.senato.it/service/PDF/PDFServer/DF/17828.pdf
+# https://www.senato.it/service/PDF/PDFServer/BGT/1068319.pdf
+# https://www.senato.it/service/PDF/PDFServer/DF/340010.pdf
 # https://www.senato.it/show-doc?id=1068287&leg=18&tipodoc=Sindisp
 # https://www.senato.it/show-doc?id=1076563&leg=18&tipodoc=Sindispr
-# Rights: Italian Law 633/1941, art. 5 excludes official act text.
+# Article 5 of Italy’s copyright law excludes the text of official state acts.
 # https://www.gazzettaufficiale.it/eli/gu/1941/07/16/166/sg/pdf#page=4
-# The Senate authorizes public-interest reproduction with source and
-# integrity, linking CC BY 3.0 IT. Its own notice also bars modifications
-# and requires written authorization for derivatives. Disable translation
-# until that conflict is resolved. Keep the Italian text and pages intact.
+# The Senate notice is reported to allow public-interest copying with credit
+# and content kept intact. It reportedly requires written authorization for
+# derivative works. We could not verify the notice directly.
 # https://www.senato.it/guida-al-sito/avviso-legale
-# https://creativecommons.org/licenses/by/3.0/it/legalcode
-# Publish official text and show intact Senate pages. For mixed pages use
-# scan: holder_link and publish separable official passages verbatim. Omit
-# press, private letters, third-party publications and personal contacts.
-# Preserve redactions. Hold only pages with no publishable material.
-# Credit: Senato della Repubblica, legislature, sitting or answer volume,
-# act, date, printed page, original URL and CC BY 3.0 IT link above.
-# Identify Still Alone as transcriber. Retain the Senate's attribution.
-# Inventory totals — 7 files, 863 pages, 0 held, 863 publish.
+# Credit: Senato della Repubblica, Atti parlamentari, questions 1228,
+# 4-05787, 4-05913 and 4-00231 (1950, 1997, 1999 and 2018).
+# Transcription by Still Alone.
 id: it-senato-ufo
 kind: collection
-title: Italian Senate questions and replies on flying discs, Tarquinia and Corio
+title: "UFO reports and related questions in the Italian Senate, 1950–2018"
 holder: Senato della Repubblica
 language: it
 translation: false
 unit: page
 unit_total: 863
-holder_units: Five Senate proceedings and two written-answer volumes with 13 selected pages
+holder_units: "7 official Senate files, 863 pages of proceedings and written replies"
 famous_cases: []
 state: draft
 gate:

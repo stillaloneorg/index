@@ -1,34 +1,22 @@
-# Ibram’s national program includes the Itaara museum on p. 376. The Minas Gerais
-# education archive serves this copy.
-# Source: Governo de Minas Gerais · Educação (espelho do Ibram). 1 national program
-# guide (2013), 445 gross pages. Queue IDs 234. Direct URLs in
-# inventories/br-ibram-itaara-guide.tsv.
+# Brazil’s 2013 Museum Week guide lists the ufology museum in Itaara,
+# Rio Grande do Sul, on PDF page 376. Museum Week ran from 13 to 19 May 2013.
+# The entry links to the full guide, a single 445-page file with no pages hidden.
 # https://cedoc.museus.gov.br/publicacoes-ibram/11a-semana-de-museus/
-# Link by file ID and PDF page: 234 (376).
-# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
-# isolated names or titles). Check original works and compilation rights under art. 7,
-# title protection under art. 10 and permission under art. 29. See
-# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
-# Privacy: Lei 12.527/2011, art. 31.
-# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
-# Review: Link p. 376. Publish museum name, location and program dates. Separate
-# museum-supplied descriptions, artwork and private contacts.
-# Publish all cleared text and clean scans. For mixed pages, publish the separable
-# official text or record facts independently and use scan: holder_link. Exclude press,
-# private letters, third-party publications and personal contact data. Mask private IDs
-# and signatures. Preserve redactions. Hold only pages with no releasable body.
-# Credit: Instituto Brasileiro de Museus (Ibram), Guia da 11ª Semana de Museus, 2013, p.
-# 376, via Educação MG. Transcription or factual entry by Still Alone.
-# Inventory: 1 row, 445 pages, 0 held, 1 linked.
+# Ibram’s website lists a CC BY-ND 3.0 licence, which allows sharing unchanged
+# material with credit. The guide’s own rights notice could not be verified.
+# https://creativecommons.org/licenses/by-nd/3.0/
+# Credit: Instituto Brasileiro de Museus (Ibram), Guia da 11ª Semana de Museus,
+# 2013, p. 376. Copy hosted by the Secretaria de Estado de Educação de Minas
+# Gerais. Factual summary by Still Alone.
 id: br-ibram-itaara-guide
 kind: collection
-title: "Itaara ufology museum in the 11th Brazilian Museum Week guide"
+title: "Itaara’s UFO museum in Brazil’s 2013 Museum Week guide"
 holder: "Governo de Minas Gerais · Educação (espelho do Ibram)"
 language: pt
 translation: true
 unit: page
 unit_total: 445
-holder_units: "1 national program guide (2013)"
+holder_units: "1 guide, 445 pages, 0 hidden"
 famous_cases: []
 state: draft
 gate:

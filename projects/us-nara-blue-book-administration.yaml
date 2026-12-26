@@ -1,33 +1,20 @@
-# Project Blue Book transfers and public inquiries at the National Archives. 74
-# inventory entries, 149 counted pages.
-# Sources: Individual record URLs are in
-# inventories/us-nara-blue-book-administration.tsv.
-# National Archives inquiries about UFO sightings and Project Blue Book
+# These records show how the National Archives handled public questions
+# about UFO sightings and Project Blue Book, and how it assessed the Air
+# Force's Project Blue Book files for transfer in 1975.
+# Of the 149 pages in two files, 140 are shown and nine are withheld while
+# the basis for withholding them is checked.
 # https://catalog.archives.gov/id/28270819
-# Project Blue Book transfer, appraisal and disclosure correspondence
 # https://prologue.blogs.archives.gov/wp-content/uploads/sites/9/2018/03/report.pdf
 # https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+# U.S. federal works made as part of official duties are generally in the
+# U.S. public domain. Some donated and other materials carry copyright.
 # https://www.archives.gov/faqs
-# The RG 64 subject file (40027753) documents public inquiries. The separate
-# NARA posting includes 1975 transfer appraisal NN-375-209 and Air Force
-# correspondence. No record group is assumed for that PDF.
-# Retain federal replies and file notes. Hold private incoming letters,
-# addresses and uncleared annotations. Match any enclosed case sheets against
-# us-bluebook before indexing. Credit the Air Force on its letters.
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
-# exceptions, authorship and separate rights in enclosures. Disclosure alone
-# grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://www.law.cornell.edu/uscode/text/17/105
-# Hold private letters, press, uncleared third-party material, personal
-# contacts and mirror inserts. Preserve redactions. Publish cleared text and
-# scans. On mixed pages omit restricted portions and link the scan only where
-# safe.
-# Credit: National Archives and Records Administration, originating office or
-# author, record title, identifier, date and page. Include the record group
-# where established, series and item NAIDs and frame number. Transcription by
-# Still Alone.
+# Credit: National Archives and Records Administration, Project Blue Book:
+# UFO Sightings, Program Subject Files, Record Group 64, NAID 40027753.
+# For the transfer records: National Archives and Records Administration and
+# U.S. Air Force, Project Blue Book transfer and appraisal records, 1975,
+# NN-375-209. Cite the page number.
+# Transcription by Still Alone.
 id: us-nara-blue-book-administration
 kind: collection
 title: "Project Blue Book transfers and public inquiries at the National Archives"
@@ -36,7 +23,7 @@ language: "en"
 translation: false
 unit: page
 unit_total: 149
-holder_units: "73 RG 64 TIFFs and one transfer and appraisal PDF"
+holder_units: "2 files, 149 pages, 140 shown, 9 hidden"
 famous_cases: []
 state: draft
 gate:

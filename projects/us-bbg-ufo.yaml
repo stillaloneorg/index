@@ -1,38 +1,31 @@
-# T-LIB-24 | May response 16-019 and July release 16-041. The larger PDF
-# contains a July letter, Central Scripts results, Program Masters entries and
-# a commercial newsfeed search. Count only what the agency supplied.
-# Source via Internet Archive. https://archive.org/details/BBGUFOFiles
-# 69 gross pages from the research manifest (IA page images, including any held pages).
-# PDF order and totals await local verification.
-# Rights: Official-duty work of US federal officers and employees is public
-# domain in the US under 17 USC §§101 and 105(a). Faithful scans add no new
-# copyright. Enclosed works retain their own rights.
-# https://www.law.cornell.edu/uscode/text/17/101
+# In 2016, the Broadcasting Board of Governors, now the US Agency for
+# Global Media, released correspondence and search results that show what
+# its archives returned for UFO queries, including references to commercial
+# news reports and an Area 51 item on pages 5–7 of the July release.
+# Of 69 pages in two files, 67 are shown and two are hidden because the first
+# page of each file is a reproduction cover.
+# Some pages show only agency text or factual catalogue entries. Unlicensed
+# news copy, an unrelated medical story and a New Zealand UFO story of
+# unconfirmed authorship are omitted.
+# https://archive.org/details/BBGUFOFiles
+# Official-duty federal works and material produced exclusively by Voice
+# of America are generally in the US public domain. Licensed third-party
+# material requires permission for reuse.
 # https://www.law.cornell.edu/uscode/text/17/105
-# https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf#page=27
-# VOA identifies its exclusive productions as public domain and excludes
-# licensed wire content. Factual catalogue fields can be separated from
-# expressive text.
 # https://www.voanews.com/p/5338.html
-# https://www.copyright.gov/comp3/docs/compendium.pdf#page=122
-# Page treatment. Hold both p. 1 mirror covers. Publish agency letters,
-# catalogue data and verified VOA-only work. In July: For 3–5 extract the search context only where relevant. Skip the unrelated medical story. The Area 51 item starts on 5 and continues on 6–7. On 9–12 extract government catalogue fields only where outside media are mixed in. Keep 13–64 facts only. Link affected scans, including pp. 9–11, and omit syndicated headlines, copy and rundowns. Retain federal fields on mixed script pages.
-# Keep release redactions. Exclude private letters, outside press and
-# publications, and personal contact data. Publish each cleared page with its
-# scan. For a mixed page publish the cleared text alone and link the scan.
-# Hold only pages with no separable cleared content.
-# Credit: Broadcasting Board of Governors, FOIA number, release date and page.
-# Also credit Voice of America for its material and The Black Vault for the copies.
-# Copy via Internet Archive. Transcription by Still Alone.
+# Credit: Broadcasting Board of Governors, May and July 2016 releases, and
+# Voice of America for its original material. Copies via The Black Vault and
+# Internet Archive.
+# Transcription by Still Alone.
 id: us-bbg-ufo
 kind: collection
-title: "Broadcasting Board of Governors UFO archive searches (2016)"
+title: "US government searches of Voice of America archives for UFO reports, 2016"
 holder: "Broadcasting Board of Governors"
 language: "en"
 translation: false
 unit: page
 unit_total: 69
-holder_units: "Two FOIA packets, 16-019 and 16-041"
+holder_units: "2 files, 69 pages, 67 shown, 2 hidden"
 famous_cases: []
 state: draft
 gate:

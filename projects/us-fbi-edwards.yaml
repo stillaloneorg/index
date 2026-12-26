@@ -1,30 +1,14 @@
-# FBI records on broadcaster Frank Edwards.
-# FBI public releases via Internet Archive. Source rows 40, T230 in fetch.tsv.
-# Individual PDF URLs are in the inventory.
+# These FBI records contain correspondence and memoranda about broadcaster
+# Frank Edwards. A connection between the records and UFOs remains unverified.
+# Of 42 pages in two PDFs, 40 are shown and two are hidden, including the
+# unlicensed Gallup Poll clipping on page 6 of the FBI copy.
 # https://archive.org/details/FrankEdwards
-# 21 physical pages including processing and held leaves. Match the NARA
-# issue and verify UFO broadcast references. Separate private scripts and press
-# material.
-# Rights checked 2026-12-19. Under 17 USC §§101 and 105(a), works prepared by US
-# federal employees in their official duties are public domain in the US.
-# Publish their released text and faithful scans, including FBI letters and
-# deletion sheets. FOIA disclosure grants no rights in outside contributions.
-# https://www.copyright.gov/title17/92chap1.html#101
-# https://www.copyright.gov/title17/92chap1.html#105
-# https://www.usa.gov/government-copyright
-# Keep release redactions. Hold press, private letters, third-party
-# publications, publisher covers and personal contact data. Check photographs
-# and other inserts for separate grounds. Where only part is restricted, omit
-# that part, publish the federal text and use scan: holder_link. Hold a whole
-# page only when no publishable material remains.
-# Link pp. 1, 4, 7–8 and 10, omitting requester and correspondent addresses.
-# Hold the incoming letter (5) and Gallup clipping (6). Retain the FBI
-# reply and memoranda.
-# Credit: originating agency, record title, date, serial and page. Federal
-# Bureau of Investigation records via Internet Archive. Cite NARA and DOCID for
-# transferred records. Transcription by Still Alone.
-# Inventory totals — 1 file, 21 pages, 2 held, 19 publish.
-# Linked scans included in the publish count — 5.
+# The Department of Justice allows copying and distribution of its website
+# material unless otherwise indicated.
+# https://www.justice.gov/legalpolicies
+# Credit: Federal Bureau of Investigation, records on Frank Edwards.
+# Copies via Internet Archive.
+# Transcription by Still Alone.
 id: us-fbi-edwards
 kind: collection
 title: "FBI records on broadcaster Frank Edwards"
@@ -32,8 +16,8 @@ holder: Federal Bureau of Investigation
 language: en
 translation: false
 unit: page
-unit_total: 21
-holder_units: "1 PDF of FBI records via Internet Archive"
+unit_total: 42
+holder_units: "2 PDFs, 42 pages, 40 shown, 2 hidden"
 famous_cases: []
 state: draft
 gate:

@@ -1,36 +1,27 @@
-# FBI replies to requests about people known in UFO history, 2013–2019.
-# Sources: checked 22 Dec 2026. File URLs are in
-# inventories/us-fbi-ufo-name-requests.tsv.
+# These FBI records and replies to records requests concern people in UFO
+# history and show what the FBI said it found when it searched its files.
+# Some replies report finding no responsive records, which does not establish
+# that no records exist. One reply says records that may have been responsive
+# were destroyed.
+# Across 21 files and 1,147 pages, 1,138 are marked for display and 9 are
+# marked hidden for copy suppliers’ covers and unlicensed outside works.
 # https://www.theblackvault.com/documentarchive/fbi-files-the-paranormal-collection/
-# Budd Hopkins (FOIPA 1244698-000), Marjorie Fish (1233882-0), Leonard
-# Stringfield (1233776-0), Orfeo Angelucci (1387547-000), Robert Friend
-# (1441379-000) and Stanton Friedman (1436967-001).
-# Four letters report no records found. The Angelucci letter says records that
-# may have been responsive were destroyed. The Friedman letter came with five
-# pages.
-# Index these as disclosure letters. A letter that found no main file does not
-# prove that no record exists.
-# Hold the mirror covers (Hopkins 1, Stringfield 1, Angelucci 1, Friend 5,
-# Friedman 1). Hold Friedman 6–10, his 1973 paper and a private letter.
-# Before loading, hold every page that shows the requester's address block: a
-# page is published whole or held.
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are in the public domain under 17 USC §§101 and 105(a). FOIA release
-# alone grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
+# Official works by U.S. federal employees are in the public domain in the U.S.
 # https://www.law.cornell.edu/uscode/text/17/105
-# Credit: Federal Bureau of Investigation, FOIPA number, subject, date and page.
-# Credit copies via The Black Vault. Transcription by Still Alone.
-# Inventory totals — 6 files, 29 pages, 10 held, 19 publish.
+# The FBI’s copyright policy allows free reuse of public-domain works.
+# https://vault.fbi.gov/copyright-policy-directive-1173d/copyright-policy-directive-1173d-final/at_download/file#page=6
+# Credit: Federal Bureau of Investigation.
+# Copies via The Black Vault, Internet Archive and other sources.
+# Transcription by Still Alone.
 id: us-fbi-ufo-name-requests
 kind: collection
-title: "FBI replies to requests about people known in UFO history, 2013–2019"
+title: "FBI records and replies about people in UFO history"
 holder: "Federal Bureau of Investigation"
 language: "en"
 translation: false
 unit: page
-unit_total: 29
-holder_units: "6 FBI reply letters with their notices"
+unit_total: 1147
+holder_units: "21 files, 1,147 pages, 1,138 marked for display and 9 hidden"
 famous_cases: []
 state: draft
 gate:

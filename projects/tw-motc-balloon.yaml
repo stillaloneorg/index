@@ -1,38 +1,26 @@
-# Taiwan weather bureau clarification of balloon posts. See inventories/tw-motc-balloon.tsv.
-# 5 source files, 5 pages, 2 held and 1 text-only. Page positions start at 1.
-# F39-h-asia-2-98.html · Mystery balloon posts • 15 February 2023 clarification · 1 page
+# On 15 February 2023, Taiwan’s Central Weather Bureau issued a statement
+# and accompanying images explaining balloon pictures circulating online.
+# All 7 pages in 5 files are shown, with none hidden.
 # https://www.motc.gov.tw/ch/app/argues_list/view?id=1687&module=argue&serno=202302150001
-# F39-h-asia-2-99.jpg · Mystery balloon evidence • 貼圖1 · 1 page
 # https://www.motc.gov.tw/ch/app/data/image?id=1687&module=argue&detailNo=1075338172017152000&serno=202302150001&type=pic&init=N&preview=&aplistdn=
-# F39-h-asia-2-100.jpg · Mystery balloon evidence • 官方1 · 1 page
 # https://www.motc.gov.tw/ch/app/data/image?id=1687&module=argue&detailNo=1075338172293976064&serno=202302150001&type=pic&init=N&preview=&aplistdn=
-# F39-h-asia-2-101.jpg · Mystery balloon evidence • 貼圖2 · 1 page
 # https://www.motc.gov.tw/ch/app/data/image?id=1687&module=argue&detailNo=1075338172495302656&serno=202302150001&type=pic&init=N&preview=&aplistdn=
-# F39-h-asia-2-102.jpg · Mystery balloon evidence • 官方2 · 1 page
 # https://www.motc.gov.tw/ch/app/data/image?id=1687&module=argue&detailNo=1075338172956676096&serno=202302150001&type=pic&init=N&preview=&aplistdn=
-# Rights: MOTC grants attributed reuse of its own web materials. Publish the statement and
-# bureau documents. Retain the gallery labels as metadata.
+# The ministry allows free, nonexclusive reuse and sublicensing with
+# attribution, subject to its stated exceptions and third-party rights.
 # https://www.motc.gov.tw/ch/app/artwebsite/view?id=205&module=artwebsite&serno=null
-# Hold 99–100, the two press-captioned photographs, including the altered NASA claim
-# on 99. Despite the gallery labels, 101–102 show sections 1 and 2 on cwb.gov.tw.
-# The feedback contact on 101 belongs to the data processing section.
-# Credit: Taiwan — MOTC / Central Weather Bureau. Taiwan weather bureau clarification of balloon
-# posts. Cite the original author or issuing office, document reference, date, source URL and
-# page. Identify Still Alone excerpts and transcription.
-# F39-h-asia-2-98.html · Retain the bureau’s clarification without the named contact,
-# direct telephone details or email. Keep the two official technical exhibits.
-# Withhold press, private correspondence, third-party publications and personal contacts from
-# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
-# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+# Credit: Taiwan Ministry of Transportation and Communications, Central
+# Weather Bureau, clarification on balloon images online, 15 February 2023.
+# Transcription and English translation by Still Alone.
 id: tw-motc-balloon
 kind: collection
-title: "Taiwan weather bureau clarification of balloon posts"
+title: "Taiwan’s weather bureau clarifies mystery balloon claims (2023)"
 holder: "Taiwan — MOTC / Central Weather Bureau"
 language: "zh"
 translation: true
 unit: page
-unit_total: 5
-holder_units: "5 items, one statement and four gallery images, C0484"
+unit_total: 7
+holder_units: "5 files, 7 pages, 7 shown, none hidden"
 famous_cases: []
 state: draft
 gate:

@@ -1,45 +1,26 @@
-# FBI releases on Milton William Cooper.
-# FBI public releases via Internet Archive, The Black Vault. Source rows 39,
-# T224, T226 in fetch.tsv. Individual PDF URLs are in the inventory.
+# These FBI releases document the agency's dealings with Milton William
+# “Bill” Cooper, a figure in UFO culture.
+# Of 355 pages in two PDFs, 323 are shown and 32 are hidden because they
+# contain unlicensed outside material or are a copy provider's cover page.
+# The cover is p. 1 of The Black Vault copy. In the Internet Archive copy,
+# see the federal form on p. 100 and the FBI newsletter discussion on p. 144.
 # https://archive.org/details/BillCooper
 # https://www.theblackvault.com/documentarchive/fbi-files-the-paranormal-collection/
-# T224 has 333 physical pages. T226 has 22 including its mirror cover.
-# Compare serials across issues and preserve release redactions.
-# Rights checked 2026-12-19. Under 17 USC §§101 and 105(a), works prepared by US
-# federal employees in their official duties are public domain in the US.
-# Publish their released text and faithful scans, including FBI letters and
-# deletion sheets. FOIA disclosure grants no rights in outside contributions.
-# https://www.copyright.gov/title17/92chap1.html#101
-# https://www.copyright.gov/title17/92chap1.html#105
-# https://www.usa.gov/government-copyright
-# Keep release redactions. Hold press, private letters, third-party
-# publications, publisher covers and personal contact data. Check photographs
-# and other inserts for separate grounds. Where only part is restricted, omit
-# that part, publish the federal text and use scan: holder_link. Hold a whole
-# page only when no publishable material remains.
-# Hold T226 cover 1. In T224 exclude the album cover (9), web prints and
-# biography (65–68), commercial maps, news and Daily Update (92–99),
-# Veritas (101), web and message copies (123–130), incoming private
-# letter (150), email chain (246–249), article continuation (312) and
-# Offshore Secrets pages (325–330). Keep federal forms, including p. 100.
-# On 132, 298 and 311 transcribe only FD-350 fields and agency notes.
-# Keep the FBI newsletter discussion on 144. Omit personal numbers on
-# 102, 158 and 261 from text and metadata.
-# Credit: originating agency, record title, date, serial and page. Federal
-# Bureau of Investigation records via Internet Archive, The Black Vault. Cite
-# NARA and DOCID for transferred records. Transcription by Still Alone.
-# T224 pp. 126–130 are US Marshals Service and FBI fax pages: publish the
-# legible federal transmission fields, leave out the message content, link the scans.
-# Inventory totals — 2 files, 355 pages, 30 held, 11 linked, 325 publish.
+# Official federal works are public domain in the US and may be reused
+# freely. Protected outside material requires separate permission.
+# https://vault.fbi.gov/copyright-policy-directive-1173d/copyright-policy-directive-1173d-final/at_download/file#page=6
+# Credit: Federal Bureau of Investigation, records on Milton William Cooper.
+# Copies via Internet Archive and The Black Vault.
+# Transcription by Still Alone.
 id: us-fbi-cooper
 kind: collection
-title: "FBI releases on Milton William Cooper"
+title: "FBI records on Milton William “Bill” Cooper"
 holder: Federal Bureau of Investigation
 language: en
 translation: false
 unit: page
 unit_total: 355
-holder_units: "2 PDFs of FBI records via Internet Archive, The Black Vault"
+holder_units: "2 PDFs, 355 pages, 32 hidden, 323 shown"
 famous_cases: []
 state: draft
 gate:

@@ -1,26 +1,24 @@
-# C0463 · T-X24-22. Interpellations 5052, 18970, 20472 and 20630
-# (2024 and 2026). Original term X attachment URLs in the inventory.
+# Polish lawmakers asked about unidentified objects in national airspace.
+# This collection includes Defence Ministry replies to questions 5052, 18970,
+# 20472 and 20630, and extracts from Sejm proceedings on 21 March 2024 and
+# 9 October 2026. They record what lawmakers raised and the ministry reported.
+# All 8 pages across 6 files are shown, with none hidden.
 # https://api.sejm.gov.pl/sejm/term10/interpellations
-# Discovery register: https://newsyzsejmu.pl/interpelacje?q=niezidentyfikowan
-# Rights: Polish Act on Copyright and Related Rights, art. 4 point 2,
-# consolidated in Dz.U. 2025 poz. 24. Official documents and materials are
-# excluded from copyright. https://eli.gov.pl/api/acts/DU/2025/24/text.pdf#page=3
-# Publish the four official texts and plain facsimiles. Preserve redactions.
-# Omit personal contact data, private correspondence, press, third-party
-# attachments and mirror commentary. Link only mixed scans when necessary.
-# Credit: Ministerstwo Obrony Narodowej, reply date and interpellation
-# number, Sejm RP, X kadencja, Kancelaria Sejmu, attachment URL and
-# page. Identify Still Alone's English translation.
-# Inventory totals — 4 files, 4 pages, 0 held, 4 publish.
+# Article 4(2) of Poland's copyright act excludes official documents and
+# materials from copyright.
+# https://eli.gov.pl/api/acts/DU/2025/24/text.pdf#page=3
+# Credit: Ministerstwo Obrony Narodowej for the replies, and Kancelaria Sejmu,
+# Sejm Rzeczypospolitej Polskiej, X kadencja, for the parliamentary records.
+# Transcription and English translation by Still Alone.
 id: pl-sejm-uap
 kind: collection
-title: Polish defence replies on unidentified objects in national airspace
+title: "Polish parliamentary debates and defence replies on unidentified objects"
 holder: Kancelaria Sejmu, Sejm Rzeczypospolitej Polskiej
 language: pl
 translation: true
 unit: page
-unit_total: 4
-holder_units: Four one-page Ministry of National Defence replies, Sejm term X
+unit_total: 8
+holder_units: "6 files, 8 pages, comprising 4 defence ministry replies and 2 Sejm transcript extracts"
 famous_cases: []
 state: draft
 gate:

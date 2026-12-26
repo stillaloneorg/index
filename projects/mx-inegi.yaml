@@ -1,26 +1,26 @@
-# ENPECYT, 2011, 2013, 2015 and 2017. The belief items are 33.2(5) and
-# 31.1(5).
-# 9 PDFs added on 2026-12-19. 436 pages counted.
-# The four questionnaires each contain the item on p. 13. The 2011, 2015
-# and 2017 dictionaries cite it on pp. 8, 28 and 96 respectively. See also
-# the 2013 methodology pp. 34 and 97 and 2015 methodology pp. 30, 41 and 91.
-# Show the 12 pages bearing the belief item, including each questionnaire and the corresponding dictionary and methodology entries. Hold the remaining 424 pages as unrelated.
-# Survey forms are blank, sample contacts are placeholders and INEGI channels
-# are institutional.
-# Rights. Términos de Libre Uso de la Información del INEGI permit copying,
-# redistribution, publication and adaptation. Preserve metadata. Credit INEGI
-# with product, edition and URL. Identify Still Alone changes and translations
-# without implying endorsement.
+# Mexico’s national science and technology surveys from 2005 to 2017 show
+# how INEGI asked about belief in UFOs and documented the survey responses.
+# The UFO item is on p. 13 of the 2011, 2013, 2015 and 2017 questionnaires.
+# See the data dictionaries for 2011 (p. 8), 2015 (p. 28) and 2017 (p. 96),
+# and the methods reports for 2013 (pp. 34, 97) and 2015 (pp. 30, 41, 91).
+# Of 616 pages in 13 files, 192 are shown and 424 are hidden as unrelated.
+# INEGI’s free-use terms allow copying, redistribution, publication and
+# adaptation. Keep the original metadata, credit the product, edition and
+# source address, and identify adaptations without implying INEGI endorsement.
 # https://www.inegi.org.mx/inegi/terminos.html
+# Credit: Fuente: INEGI, Encuesta sobre la Percepción Pública de la Ciencia y
+# la Tecnología en México (ENPECYT), 2005, 2007, 2009, 2011, 2013, 2015 y 2017.
+# Selection by Still Alone. INEGI does not endorse this adaptation.
+# Transcription and English translation by Still Alone.
 id: mx-inegi
 kind: collection
-title: Mexican public perceptions of unidentified flying objects (ENPECYT)
+title: "What Mexicans believe about UFOs — National science surveys, 2005–2017"
 holder: Instituto Nacional de Estadística y Geografía (INEGI)
 language: es
 translation: true
 unit: page
-unit_total: 436
-holder_units: 4 questionnaires, 3 data dictionaries and 2 methodological reports
+unit_total: 616
+holder_units: "13 files, 616 pages, 192 shown, 424 hidden"
 famous_cases: []
 state: draft
 gate:

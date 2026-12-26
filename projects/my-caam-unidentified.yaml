@@ -1,41 +1,30 @@
-# Malaysian procedures for unidentified aircraft. See inventories/my-caam-unidentified.tsv.
-# 4 source files, 13 pages, 0 held and 0 text-only. Page positions start at 1.
-# F39-h-asia-2-17.pdf · ATID-ATS • historical unidentified aircraft procedure · PDF leaves
-# 42-43,115 · 3 pages
+# Historical Malaysian air traffic directives set out procedures for
+# identifying and handling aircraft that controllers cannot identify.
+# All 13 selected pages from 4 files are shown, with none hidden.
+# Air Traffic Inspectorate Directive, Air Traffic Services, Edition 02 (2016),
+# PDF pp. 42–43 and 115:
 # https://www.caam.gov.my/wp-content/uploads/2021/02/3.-ATID-ATS-Ed02-eff20161115-1.pdf#page=43
-# F39-h-asia-2-18.pdf · CAD 11 revision 01 • unidentified aircraft · PDF leaves 42-44 · 3 pages
+# CAD 11, Air Traffic Services, Issue 01, Revision 01, PDF pp. 42–44:
 # https://www.caam.gov.my/wp-content/uploads/2021/11/CAD-11-Air-Traffic-Services-ATS-ISS01_REV01.pdf#page=43
-# F39-h-asia-2-19.pdf · CAD 11 revision 00 • unidentified aircraft · PDF leaves 40-42 · 3 pages
+# CAD 11, Issue 01, Revision 00 (1 May 2021), PDF pp. 40–42:
 # https://www.caam.gov.my/wp-content/uploads/2021/04/CAD-11-Air-Traffic-Services-ATS.pdf#page=41
-# F39-h-asia-2-21.pdf · CAD 1101 • air traffic management and identification · PDF leaves
-# 193,220,323-324 · 4 pages
+# CAD 1101, Air Traffic Management, PDF pp. 193, 220 and 323–324:
 # https://www.caam.gov.my/wp-content/uploads/2021/04/CAD-1101-Air-Traffic-Management.pdf#page=323
-# Rights: Act 332 excludes official legislative and regulatory texts of government and statutory
-# bodies from literary works. Publish the binding directive provisions. Separate copied ICAO
-# guidance, diagrams and other outside material.
-# https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20332%20-%20Copyright%20Act%201987%20Cetakan%20Semula%202013.pdf#page=15
-# Compare subclauses across ATID-ATS, CAD 11 revisions 00 and 01, and CAD 1101. Check the target
-# leaves against the text, since some fragments point inside the selection.
-# Credit: Malaysia — Civil Aviation Authority. Malaysian procedures for unidentified aircraft.
-# Cite the original author or issuing office, document reference, date, source URL and page.
-# Identify Still Alone excerpts and transcription.
-# F39-h-asia-2-17.pdf · Original PDF positions 42-43,115. Apply local ranges after extraction.
-# F39-h-asia-2-18.pdf · Original PDF positions 42-44. Apply local ranges after extraction.
-# F39-h-asia-2-19.pdf · Original PDF positions 40-42. Apply local ranges after extraction.
-# F39-h-asia-2-21.pdf · Original PDF positions 193,220,323-324. Apply local ranges after
-# extraction.
-# Withhold press, private correspondence, third-party publications and personal contacts from
-# all outputs. Preserve redactions. On linked pages publish only cleared text or independent
-# facts. Never expose a contact-bearing source. Blank checks mean review remains open.
+# The authority publishes these directives. Its website disclaimer limits
+# liability for use of the information and places no bar on republication.
+# https://www.caam.gov.my/disclaimer/
+# Credit: Department of Civil Aviation Malaysia (2016 directive) and Civil
+# Aviation Authority of Malaysia (CAD 11 and CAD 1101).
+# Transcription by Still Alone.
 id: my-caam-unidentified
 kind: collection
-title: "Malaysian procedures for unidentified aircraft"
+title: "How Malaysian air traffic controllers handle unidentified aircraft"
 holder: "Malaysia — Civil Aviation Authority"
 language: "en"
 translation: false
 unit: page
 unit_total: 13
-holder_units: "4 aviation directives and revisions"
+holder_units: "4 files, 13 pages, 13 shown, 0 hidden"
 famous_cases: []
 state: draft
 gate:

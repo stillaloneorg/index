@@ -1,30 +1,14 @@
-# RG 341, series 341-PBB, NAID 542184. One page per digital image, including
-# contact prints, strips and film bags. The inventory retains 2,504 queued objects and
-# 4,195 additional catalogue images after removing seven display copies. Exclude bulk ZIP and PDF
-# renditions.
+# The U.S. Air Force kept these photographs, radar film strips and film bags
+# as part of Project Blue Book, its investigation of UFO reports.
+# Each digital image counts as one page, and all 6,540 pages in 6,540 files
+# are shown.
 # https://catalog.archives.gov/id/542184
-# https://catalog.archives.gov/proxy/records/search?q=542184&limit=100
-# Rights checked 2026-12-19. Publish released US federal work made in official
-# duties, in the US public domain under 17 USC §§101 and 105(a).
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://www.law.cornell.edu/uscode/text/17/105
-# NARA custody and public access alone do not clear private or donated
-# content.
+# The National Archives generally allows copies of its photographic records
+# to be published without special permission. Some images may be copyrighted.
 # https://www.archives.gov/research/still-pictures/permissions
-# Publish official USAF radar records, duty photography and federal captions.
-# Check the maker of each run. A military observer alone does not establish
-# who took a picture. For NAID 324354618 hold APRO contact print 473_001 and
-# negatives 473_004–006 absent clearance. Assess bag labels 002–003
-# independently. The separate display copy of 473_001 is excluded. Check
-# civilian and foreign contributions individually.
-# Keep released redactions. Omit personal contact details. Hold private
-# letters, press, third-party publications and uncleared images. Where
-# official text can be separated, publish that text and use scan: holder_link
-# for the mixed page. Hold both text and scan only where no cleared content
-# remains.
-# Credit: Creator where known, National Archives, RG 341, Project BLUE BOOK,
-# child NAID and complete 341-PBB image identifier.
-# Inventory totals — 6,699 files, 6,699 pages, 4 held, 6,695 publish.
+# Credit: Project Blue Book, Record Group 341, National Archives and Records
+# Administration. Cite the creator if known, photo number and item identifier.
+# Transcription by Still Alone.
 id: us-nara-341-pbb
 kind: collection
 title: "Project Blue Book photographs and radar film, 1954–1966"
@@ -32,8 +16,8 @@ holder: National Archives and Records Administration
 language: en
 translation: false
 unit: page
-unit_total: 6699
-holder_units: 21 file units and 2 standalone items (6,659 TIFFs and 40 JPEGs)
+unit_total: 6540
+holder_units: "6,540 files, 6,540 pages, 6,540 shown, 0 hidden"
 famous_cases: []
 state: draft
 gate:

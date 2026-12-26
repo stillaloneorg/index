@@ -1,37 +1,23 @@
-# DoD OIG FOIA case logs. The Black Vault mirrors the 2012–2015 compilation.
-# The five annual logs are OIG releases on media.defense.gov for FY2014,
-# FY2017, FY2018, FY2022 and FY2023. Use the March 2025 posting for FY2023.
-# Sources include the FY2022 processing request for the DARPA briefing
-# https://media.defense.gov/2025/Mar/20/2003673003/-1/-1/1/FOIA%20CASE%20LOG%20FISCAL%20YEAR%202022%20%28REDACTED%29.PDF#page=13
-# and the earlier log compilation
+# These 2012–2015 Defense Inspector General logs record requests for agency
+# records, including a 2014 UFO-related request on PDF p. 46. A log entry
+# does not establish that the agency held or released the requested records.
+# The file contains 148 pages, with 147 shown after omitting the cover added
+# by The Black Vault.
 # https://documents.theblackvault.com/documents/foia/DODIG-2012-2015-CASELOG.pdf#page=132
-# Count complete physical PDFs. A request does not establish custody or
-# release. The annual files have requester and summary columns throughout.
-# Rights checked 2026-12-19. OIG employees' official administrative entries
-# are US public domain under 17 USC 101 and 105(a). These logs fall outside
-# the academic exception in 105(b)–(d). Requesters retain any separate rights.
-# https://www.law.cornell.edu/uscode/text/17/101
+# The official log entries are in the U.S. public domain.
 # https://www.law.cornell.edu/uscode/text/17/105
-# https://www.usa.gov/government-copyright
-# Publish official log fields on every data page with scan: holder_link.
-# Retain identifiers, dates, dispositions and agency descriptions. Omit
-# requester fields, direct contacts, personal allegations and quoted requests,
-# including compilation pp. 25 and 29. Keep all release redactions.
-# Hold only the host cover. Index FOIA-2014-00035 once from FY2014 p. 2.
-# Skip that entry on compilation p. 46, preserving other rows and FOUO marks.
-# Credit: Department of Defense Office of Inspector General, FOIA case log,
-# fiscal year, request number and PDF page. Credit The Black Vault for the
-# compilation copy and Still Alone for transcription.
-# Inventory totals — 6 files, 329 pages, 1 held, 328 publish, 328 linked.
+# Credit: U.S. Department of Defense Office of Inspector General, FOIA case
+# logs, 2012–2015. Copy supplied by The Black Vault.
+# Transcription by Still Alone.
 id: us-dodig-foia-logs
 kind: collection
-title: UFO and UAP requests in Defense Inspector General FOIA logs
+title: "UFO information requests in U.S. Defense Inspector General logs, 2012–2015"
 holder: Department of Defense Office of Inspector General
 language: en
 translation: false
 unit: page
-unit_total: 329
-holder_units: Five annual FOIA logs and one multi-year compilation
+unit_total: 148
+holder_units: "1 file, 148 pages, 147 shown, 1 hidden"
 famous_cases: []
 state: draft
 gate:

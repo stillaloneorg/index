@@ -1,38 +1,26 @@
-# Nuclear Regulatory Commission UFO allegations and Pilgrim records (Nuclear
-# Regulatory Commission).
-# Source: two NRC releases from 2017 and 2021 via The Black Vault. T-MIR-25. 2
-# PDFs, 54 pages counted by the reviewer (44 and 10). Individual targets are in inventories/us-nrc-ufo.tsv.
+# These Nuclear Regulatory Commission records cover UFO reports, the Pilgrim
+# nuclear power plant and drone reports at Palo Verde. They show how the NRC
+# responded to reports and requests for records. Page 5 of the 2021 release
+# contains the NRC's reply.
+# Of 77 pages in 4 files, 73 are shown and 4 are hidden for copy-source
+# inserts or outside material without reuse permission.
 # https://www.theblackvault.com/documentarchive/nuclear-regulatory-commission-nrc-ufo-files-released/
-# Rights: in the United States, ordinary works prepared by federal officers or
-# employees as part of official duties are public domain under 17 USC §§101
-# and 105(a). FOIA release or archive custody alone gives no rights in outside
-# contributions.
-# https://www.copyright.gov/title17/92chap1.html#101
-# https://www.copyright.gov/title17/92chap1.html#105
-# https://www.usa.gov/government-copyright
-# Keep NRC responses, agency summaries and staff assessments. Separate plant
-# operator material, verbatim civilian reports and identifying details of
-# informants.
-# Publish cleared text and scans. Hold press, private letters, third-party
-# publications, unlicensed outside content, mirror artwork and personal
-# contact data. Preserve released redactions. On mixed pages publish the
-# cleared text and use scan: holder_link when the scan cannot be shown.
-# Preliminary held pages identify mirror material in the online PDFs. Verify
-# positions against local copies.
-# Compare before ingest: C0677.
-# Credit: Nuclear Regulatory Commission, originating office, record title,
-# date, reference and page. Copy via The Black Vault. Transcription by Still
-# Alone.
-# 2021: hold the mirror and private CAUS request on pp. 3–4. Publish the NRC reply on p. 5 without the correspondent’s address and retain eligible federal pages through 10.
+# https://www.nrc.gov/docs/ML2119/ML21197A017.pdf
+# NRC government work may be reused with courtesy credit. Copyrighted
+# material requires permission from the original source.
+# https://www.nrc.gov/site-help/disclaimer
+# Credit: U.S. Nuclear Regulatory Commission. Copies of the 2017 and 2021
+# UFO releases via The Black Vault. Palo Verde records via The War Zone.
+# Transcription by Still Alone.
 id: us-nrc-ufo
 kind: collection
-title: "Nuclear Regulatory Commission UFO allegations and Pilgrim records"
+title: "NRC records on UFO reports and drones at nuclear power plants"
 holder: "Nuclear Regulatory Commission"
 language: "en"
 translation: false
 unit: page
-unit_total: 54
-holder_units: "two NRC releases from 2017 and 2021"
+unit_total: 77
+holder_units: "4 files, 77 pages (73 shown, 4 hidden)"
 famous_cases: []
 state: draft
 gate:

@@ -1,29 +1,17 @@
-# Twentynine Palms exercise records for 20 April 2021 (United States Marine
-# Corps).
-# Source: three exercise files from MAWTS-1, TTECG and Ranges via The Black
-# Vault. T-MIR-23. 3 PDFs, 139 pages counted by the reviewer (49, 8 and 82). Individual targets are in
-# inventories/us-usmc-mojave-triangle.tsv.
+# These US Marine Corps files contain exercise schedules and range records
+# for Twentynine Palms, California. They document military activity on
+# 20 April 2021, when lights known as the Mojave Triangle were reported.
+# The schedules for that day are on MAWTS p. 3 and TTECG p. 6.
+# The three files contain 139 pages, with 136 shown and three hidden.
+# The Marine Corps' original redactions are preserved.
 # https://www.theblackvault.com/documentarchive/the-mojave-triangle-uap-the-foiad-documents-photos-and-video/
-# Rights: in the United States, ordinary works prepared by federal officers or
-# employees as part of official duties are public domain under 17 USC §§101
-# and 105(a). FOIA release or archive custody alone gives no rights in outside
-# contributions.
-# https://www.copyright.gov/title17/92chap1.html#101
+# https://documents3.theblackvault.com/documents/dod/MAWTS-Final.pdf#page=3
+# https://documents3.theblackvault.com/documents/dod/TTECG-Final.pdf#page=6
+# Official-duty US government works are in the public domain in the US.
 # https://www.copyright.gov/title17/92chap1.html#105
-# https://www.usa.gov/government-copyright
-# Retain Marine schedules, control sheets, orders and range logs. Check
-# outside map credits and remove private numbers and nonfederal images.
-# Publish cleared text and scans. Hold press, private letters, third-party
-# publications, unlicensed outside content, mirror artwork and personal
-# contact data. Preserve released redactions. On mixed pages publish the
-# cleared text and use scan: holder_link when the scan cannot be shown.
-# Preliminary held pages identify mirror material in the online PDFs. Verify
-# positions against local copies.
-# Compare before ingest: C0515, C0701.
-# Credit: United States Marine Corps, originating office, record title, date,
-# reference and page. Copy via The Black Vault. Transcription by Still Alone.
-# Select the 20 April execution schedule on [MAWTS p. 3](https://documents3.theblackvault.com/documents/dod/MAWTS-Final.pdf#page=3) and [TTECG p. 6](https://documents3.theblackvault.com/documents/dod/TTECG-Final.pdf#page=6), plus directly corresponding airspace and exercise entries in Ranges. Exclude unrelated daily schedules, rosters and other dates. Preserve masks.
-# Index routing: us-military-sightings. Single exercise, preserving MAWTS-1, TTECG and Ranges as issuer credits.
+# Credit: United States Marine Corps, MAWTS-1, TTECG and Ranges, Twentynine
+# Palms exercise records, 20 April 2021. Copy via The Black Vault.
+# Transcription by Still Alone.
 id: us-usmc-mojave-triangle
 kind: collection
 title: "Twentynine Palms exercise records for 20 April 2021"
@@ -32,7 +20,7 @@ language: "en"
 translation: false
 unit: page
 unit_total: 139
-holder_units: "three exercise files from MAWTS-1, TTECG and Ranges"
+holder_units: "3 files, 139 pages, 3 hidden, 136 shown"
 famous_cases: []
 state: draft
 gate:

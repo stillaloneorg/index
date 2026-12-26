@@ -1,33 +1,24 @@
-# The Colares inventory mentions a flying saucer near Praia do Machadinho on p. 69.
-# Source: Secretaria de Estado de Turismo do Pará. 1 municipal tourism inventory (2015),
-# 76 gross pages. Queue IDs 240. Direct URLs in inventories/br-pa-colares-tourism.tsv.
+# Pará’s tourism inventory for Colares records reports of UFO sightings at
+# Humaitá and Machadinho beaches (PDF pp. 49–50). A local legend describes a
+# fireball resembling a flying saucer near Machadinho (PDF p. 69).
+# The file has 76 pages, all shown.
 # https://www.setur.pa.gov.br/inventarios-da-oferta-turistica
-# Link by file ID and PDF page: 240 (49-50,69).
-# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
-# isolated names or titles). Check original works and compilation rights under art. 7,
-# title protection under art. 10 and permission under art. 29. See
-# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
-# Privacy: Lei 12.527/2011, art. 31.
-# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
-# Review: Link pp. 49–50, 69. Identify the locations and describe the existence of the recorded
-# tradition independently. Omit the wording of the story, photographs and cartography.
-# Publish all cleared text and clean scans. For mixed pages, publish the separable
-# official text or record facts independently and use scan: holder_link. Exclude press,
-# private letters, third-party publications and personal contact data. Mask private IDs
-# and signatures. Preserve redactions. Hold only pages with no releasable body.
-# Credit: Secretaria de Estado de Turismo do Pará, municipal tourism inventory (2015),
-# document number or title, date and page. Transcription or factual entry by Still
-# Alone.
-# Inventory: 1 row, 76 pages, 0 held, 3 linked, 73 publish.
+# SETUR’s website reserves rights in its footer. The inventory has no known
+# specific republication restriction. The Machadinho photographs on PDF
+# pp. 50–51 carry individual credits.
+# https://www.setur.pa.gov.br/
+# Credit: Governo do Estado do Pará, Secretaria de Estado de Turismo (SETUR),
+# Inventário da Oferta Turística de Colares, pp. 49–50 and 69.
+# Transcription and English translation by Still Alone.
 id: br-pa-colares-tourism
 kind: collection
-title: "Colares flying-saucer tradition in the Pará tourism inventory"
+title: "UFO sightings and local legends in the Colares tourism inventory"
 holder: "Secretaria de Estado de Turismo do Pará"
 language: pt
 translation: true
 unit: page
 unit_total: 76
-holder_units: "1 municipal tourism inventory (2015)"
+holder_units: "1 tourism inventory file, 76 pages, 0 hidden, 76 shown"
 famous_cases: []
 state: draft
 gate:

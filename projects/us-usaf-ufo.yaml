@@ -1,6 +1,11 @@
-# Air Force UFO studies, unit histories and public affairs records. 10
-# inventory entries, 1465 counted pages.
-# Sources: Individual record URLs are in inventories/us-usaf-ufo.tsv.
+# Air Force studies, unit histories and correspondence show how the service
+# investigated and responded to UFO reports. They include the Roswell volumes,
+# Project Twinkle, a guide to identifying flying objects and Malmstrom records.
+# The Malmstrom messages concern the March 1967 incident. The records do not
+# establish that a sighting caused the missile failures.
+# Of 5,066 pages in 77 files, 5,009 are shown and 57 are hidden because they
+# contain unlicensed outside works, added cover sheets or unrelated material.
+# Project Twinkle PDF pages 2 and 23 are among the pages hidden.
 # https://archive.org/details/DTIC_ADA326148
 # https://archive.org/details/DTIC_ADA326147
 # https://archive.org/details/project-twinkle-november-1951
@@ -9,41 +14,23 @@
 # https://www.theblackvault.com/documentarchive/ufo-case-malmstrom-afb-ufomissile-incident-march-16-1967/
 # https://archive.org/details/AidsToIdentificationOfFlyingObjectsfoia
 # https://archive.org/details/MalmstromAirForceBaseIncident
-# Index Roswell editions by DTIC ADA326148 (881 images) and ADA326147 (232 images). Reference shared exhibits under RG 341 once. Check ATIC’s 1957–58 transmittals and
-# illustrations. In Twinkle hold the mirror sheet and clipping and check
-# Land-Air credits. Separate private affidavits and news from official
-# analysis.
-# The 4602nd history and Malmstrom chronology are unit records. Use the
-# individual dates in the separate four-page message file. Do not infer
-# causation from adjacent missile and sighting reports.
-# For the 2021 correspondence retain the URL’s 03311/03312 while citing
-# 03111/03112 from the letter. Exclude reporter contact details on pp. 24–25. On
-# 2020-02797-F p. 5 omit the reporter’s text and retain the Air Force reply.
-# For earlier publications check former 17 USC §8 and incorporated works.
-# https://www.copyright.gov/history/1909act-1973.pdf#page=7
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
-# exceptions, authorship and separate rights in enclosures. Disclosure alone
-# grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
+# Official US government works are public domain in the US under 17 USC § 105(a).
 # https://www.law.cornell.edu/uscode/text/17/105
-# Hold private letters, press, uncleared third-party material, personal
-# contacts and mirror inserts. Preserve redactions. Publish cleared text and
-# scans. On mixed pages omit restricted portions and link the scan only where
-# safe.
-# Credit: Department of the Air Force, originating office or author, record
-# title, identifier, date and page. Credit copies via The Black Vault or
-# Internet Archive where applicable. Transcription by Still Alone.
-# Select only relevant entries from the histories, excluding unrelated chronology and private testimony. Keep Twinkle pp. 2 and 23 held.
+# The Internet Archive uploader reportedly labelled the identification guide
+# CC BY-NC-ND 2.5 Sweden. This label is separate from Air Force rights.
+# Credit: Department of the Air Force. Copy sources include the Internet
+# Archive, The Black Vault, UFOScans, Air Force History Index, the US Air
+# Force, Project 1947 and NICAP.
+# Transcription by Still Alone.
 id: us-usaf-ufo
 kind: collection
-title: "Air Force UFO studies, unit histories and public affairs records"
+title: "US Air Force UFO studies, unit histories and public correspondence"
 holder: "Department of the Air Force"
 language: "en"
 translation: false
 unit: page
-unit_total: 1465
-holder_units: "Roswell volumes, Twinkle, identification aids, two histories, a message file and three correspondence releases"
+unit_total: 5066
+holder_units: "77 files of Air Force UFO records, 5,066 pages, 57 hidden and 5,009 shown"
 famous_cases: []
 state: draft
 gate:

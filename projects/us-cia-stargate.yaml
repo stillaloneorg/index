@@ -1,44 +1,33 @@
-# CIA Electronic Reading Room, Star Gate remote viewing program. Fred's C36a
-# decision of 2026-12-19 includes the full program, regardless of UFO content.
-# CIA describes the joint CIA, DIA and Army release and its CREST provenance at
+# These CIA, DIA and Army records document Star Gate, a US government
+# program that studied remote viewing.
+# The collection includes records unrelated to UFOs. In one record, page 1
+# is a Washington Post clipping and only the president's statement on page 2
+# is shown. The scan is linked at the source.
+# The collection has 12,432 files and 92,564 pages, with 90,299 shown and
+# 2,265 hidden. Omissions include unlicensed material by outside authors.
+# The CIA describes the release at these addresses.
 # https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers/
 # https://www.cia.gov/stories/story/cia-posts-more-than-12-million-pages-of-crest-records-online/
-# Sources are the original PDFs in https://archive.org/details/stargatefiles
-# (12,065 records, 89,461 images) and https://archive.org/details/ciareadingroom
-# (365 supplements and two transfer records, 3,103 images). Gross catalogue
-# counts include held pages. The 31 topical additions stay in us-cia-ufo.
-# Rights checked 2026-12-19. In the US, official-duty federal employee works
-# are public domain under 17 USC 101 and 105(a), subject to statutory exceptions.
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://www.law.cornell.edu/uscode/text/17/105
+# The copies used here come from two Internet Archive collections.
+# https://archive.org/details/stargatefiles
+# https://archive.org/details/ciareadingroom
+# Official US federal works are generally in the public domain.
 # https://www.usa.gov/government-copyright
-# Underlying rights survive translation or inclusion in a federal compilation.
-# https://www.law.cornell.edu/uscode/text/17/103
-# CIA's site notice applies only to CIA.gov. Check authorship on mirrored copies.
-# https://www.cia.gov/site-policies/
-# Publish federal reports, tasking, session notes, drawings and administration
-# as released. Preserve redactions. Hold private letters, personal contact data,
-# press, third-party publications and unlicensed contractor or foreign material.
-# Retain separable federal text on mixed pages with scan: holder_link.
-# Hold 2,265 pages and publish 90,299, including one with cleared text only.
-# Holds include Nature 251(5476), the Chinese Journal of Somatic Science,
-# the SAIC anthology, the Qigong volume and conference abstracts, and the
-# NYT clipping. Retain DIA cover forms. On CIA-RDP96-00789R000401020003-2
-# hold the Washington Post clipping on p. 1. On p. 2 publish only the
-# President's statement and link the scan. No relevance holds. Confirm ranges
-# at ingest.
-# Credit the originating office, author and photographer, record ID, date and
-# page. Released by CIA, Star Gate collection, via Internet Archive. Credit
-# Still Alone for transcription. No agency endorsement implied.
+# The CIA allows reuse of its website material unless copyright is indicated.
+# Its notice applies to the CIA website. https://www.cia.gov/site-policies/
+# Credit: Originating offices and credited contributors. Released by the
+# Central Intelligence Agency, Star Gate collection. Copies via Internet
+# Archive. No agency endorsement implied.
+# Transcription by Still Alone.
 id: us-cia-stargate
 kind: collection
-title: Star Gate remote viewing program records
+title: "Star Gate: US government records on remote viewing and psychic research"
 holder: Central Intelligence Agency
 language: en
 translation: false
 unit: page
 unit_total: 92564
-holder_units: 12065 Star Gate PDFs and 367 additional CIA Reading Room PDFs
+holder_units: "12,432 files, 92,564 pages, 2,265 hidden, 90,299 shown"
 famous_cases: []
 state: draft
 gate:

@@ -1,36 +1,28 @@
-# Swedish Defence Staff ghost rocket records. Mainly 1946, with other years and
-# some English, Norwegian and Danish material. Compare against
-# SE/KrA/0202/044:H/F 9. The copies are unofficial. IA’s Public Domain Mark
-# supplies no independent permission.
-# T7-EU-8 https://archive.org/details/SwedishGhostRockets
+# These Swedish defence records document military investigations of reported
+# ghost rockets, mainly in 1946. The scans come from UFOScans and the Internet
+# Archive. They are unofficial copies, and the Internet Archive’s Public Domain
+# Mark does not itself grant reuse rights.
+# All 699 pages in 699 files are shown.
+# https://archive.org/details/SwedishGhostRockets
 # https://data.riksarkivet.se/archive/y73bmLaohw9S3cKscxmun0.jsonld
 # https://www.ufoscans.com/feeds/catalog-1.json
 # https://www.ufoscans.com/feeds/catalog-2.json
-# Estimated at one page per PDF in the research manifest. Verify all lengths on arrival.
-# For 002183–002185 transcribe the forwarding letter once and omit clippings.
-# Keep only factual annotations from 002622 and 002579_text.pdf; apply the same §§9 and 26 a map exception check to both. Extract official annotations separately. Keep the official addressee from 000981.
-# Rights: Lag (1960:729) om upphovsrätt, §§3, 9, 11 and 26 a.
+# Section 9 of Sweden’s Copyright Act excludes certain official decisions and
+# statements from copyright. Section 26 a permits reuse of documents prepared
+# by Swedish agencies, subject to statutory exceptions and source credit.
 # https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/
-# Publish Swedish decisions and statements under §9 and ordinary agency-created
-# records under §26 a(2), including faithful scans. Credit the source and
-# preserve integrity under §§3 and 11. Check §9 and §26 a exceptions for maps,
-# visual works, research, technical models and teaching works. Review foreign
-# records separately. Hold private correspondence, press clippings, third-party
-# publications and personal contacts. Link mixed scans and transcribe only the
-# separable official text.
-# Credit: Creating authority and author as shown, date, file reference and scan
-# ID, Swedish Ghost Rockets via UFOScans and Internet Archive. Transcription by
-# Still Alone.
-# Keep the 16 private-letter holds, including 000247 and 000269. On 002183–002185 keep one forwarding text and exclude the different clippings.
+# Credit: Swedish Defence Staff and other creators identified in the records.
+# Copies via UFOScans and the Internet Archive’s Swedish Ghost Rockets archive.
+# Transcription and English translation by Still Alone.
 id: se-ghost-rockets
 kind: collection
-title: "Swedish Defence Staff ghost rocket records"
+title: "Sweden’s military investigations of ghost rockets, mainly 1946"
 holder: "Swedish Defence Staff / FOA (copies via UFOScans and Internet Archive)"
 language: "sv"
 translation: true
 unit: page
-unit_total: 1579
-holder_units: "1579 numbered PDF scans"
+unit_total: 699
+holder_units: "699 files, 699 pages, all shown"
 famous_cases: []
 state: draft
 gate:

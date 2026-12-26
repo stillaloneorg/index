@@ -1,6 +1,8 @@
-# Navy UAP reports, briefings, ship logs and investigations. 23 inventory
-# entries, 1756 counted pages.
-# Sources: Individual record URLs are in inventories/us-navy-uap.tsv.
+# Navy reports, briefings, correspondence, ship logs and investigations
+# show how the Navy documented and followed up on reports of unidentified
+# aerial phenomena, including incidents recorded in July 2019 ship logs.
+# Of 2641 pages across 56 files, 2596 are shown and 45 are hidden,
+# including a private advertisement on p. 44 of the NCIS UFO release.
 # https://www.theblackvault.com/documentarchive/navy-ufo-guidelines-and-congressional-ufo-briefings-the-emails/
 # https://www.theblackvault.com/documentarchive/nasa-uap-ufo-related-internal-communications/
 # https://www.theblackvault.com/documentarchive/range-fouler-debrief-forms-and-reports/
@@ -10,35 +12,23 @@
 # https://www.theblackvault.com/documentarchive/mystery-drones-of-the-socal/
 # https://documents2.theblackvault.com/documents/mysterydronessocal/
 # https://archive.org/details/NCISUSOs
-# Match the 2019 and 2020 forms against the two 2023 range fouler releases by
-# event and redactions. Preserve the distinct briefing recipients. Compare July
-# 2019 watch periods across five ship logs and two FACSFAC emails. The Bunker
-# Hill URL contains two spaces after HILL.
-# Review direct contacts in the Cruz release. Keep CHINFO and ONI replies
-# separate from media inquiries. Index the June 2012 Princeton message on NCIS-USOs pp. 53–54 and pacfleet-uso pp. 9–10 once with both citations, preserving differences in masks. Check NCIS-UFO pp. 42–48 for private accounts and exhibits. In NCIS-UFO pp. 42, 45, 47 publish separable government form fields and exclude witness narratives. Keep the private sales advertisement on p. 44 held.
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
-# exceptions, authorship and separate rights in enclosures. Disclosure alone
-# grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
+# The Navy permits copying public information on its site unless specified.
+# https://www.navy.mil/Privacy-Policy/
+# U.S. government works are generally in the public domain in the U.S.
 # https://www.law.cornell.edu/uscode/text/17/105
-# Hold private letters, press, uncleared third-party material, personal
-# contacts and mirror inserts. Preserve redactions. Publish cleared text and
-# scans. On mixed pages omit restricted portions and link the scan only where
-# safe.
-# Credit: Department of the Navy, originating office or author, record title,
-# identifier, date and page. Credit copies via The Black Vault or Internet
-# Archive where applicable. Transcription by Still Alone.
-# Original rows 14–18: display only dated watch entries bearing on anomalous activity, keyed to rows 19–20 and the relevant ship. Exclude routine deck activity from the public selection.
+# Credit: Department of the Navy, by originating office, record, date and
+# page. Copies via The Black Vault, Internet Archive or From the G-Man,
+# as marked.
+# Transcription by Still Alone.
 id: us-navy-uap
 kind: collection
-title: "Navy UAP reports, briefings, ship logs and investigations"
+title: "U.S. Navy UAP reports, briefings, ship logs and investigations"
 holder: "Department of the Navy"
 language: "en"
 translation: false
 unit: page
-unit_total: 1756
-holder_units: "CHINFO, ONI, range fouler, task force, ship log, NCIS and Pacific Fleet files"
+unit_total: 2641
+holder_units: "Department of the Navy records, 56 files, 2641 pages, 2596 shown, 45 hidden"
 famous_cases: []
 state: draft
 gate:

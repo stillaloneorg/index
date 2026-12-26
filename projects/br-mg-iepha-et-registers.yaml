@@ -1,31 +1,26 @@
-# IEPHA exercises 2026 and 2027 cite different registrations and decrees.
-# Source: Governo de Minas Gerais · IEPHA. 2 ICMS heritage register editions, 120 gross
-# pages. Queue IDs 230–231. Direct URLs in inventories/br-mg-iepha-et-registers.tsv.
+# Minas Gerais’s heritage registers list the Varginha UFO case in two ways.
+# The 2026 edition lists the stories and associated places under registration
+# 02/2024 and decree 12.233/2024 (PDF p. 49). The 2027 edition lists the case
+# and Varginha’s local identity under registration 01/2023 and decree
+# 11.628/2023 (PDF p. 68).
+# The 2 files have 120 pages, all shown.
 # https://www.mg.gov.br/iepha/pagina/programa-icms-patrimonio-cultural
-# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
-# isolated names or titles). Check original works and compilation rights under art. 7,
-# title protection under art. 10 and permission under art. 29. See
-# https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
-# Privacy: Lei 12.527/2011, art. 31.
-# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
-# Review: Publish official entries and plain register data. Link only if the page
-# carries independent protected material or private details.
-# Publish all cleared text and clean scans. For mixed pages, publish the separable
-# official text or record facts independently and use scan: holder_link. Exclude press,
-# private letters, third-party publications and personal contact data. Mask private IDs
-# and signatures. Preserve redactions. Hold only pages with no releasable body.
-# Credit: Governo de Minas Gerais · IEPHA, ICMS heritage register editions, document
-# number or title, date and page. Transcription or factual entry by Still Alone.
-# Inventory: 2 rows, 120 pages, 0 held, 0 linked.
+# The Minas Gerais portal permits reuse if the source is identified and credited.
+# https://www.mg.gov.br/pagina/aspectos-legais-e-responsabilidades
+# Credit: Governo de Minas Gerais · Instituto Estadual do Patrimônio Histórico
+# e Artístico de Minas Gerais (IEPHA-MG), ICMS Patrimônio Cultural, Relação de
+# Bens Protegidos por Registro, exercício 2026, PDF p. 49, and exercício 2027,
+# PDF p. 68.
+# Transcription and English translation by Still Alone.
 id: br-mg-iepha-et-registers
 kind: collection
-title: "Minas Gerais heritage registers for the Varginha ET case"
+title: "Varginha UFO case in Minas Gerais heritage registers (2026–2027)"
 holder: "Governo de Minas Gerais · IEPHA"
 language: pt
 translation: true
 unit: page
 unit_total: 120
-holder_units: "2 ICMS heritage register editions"
+holder_units: "2 heritage register files, 120 pages, 0 hidden, 120 shown"
 famous_cases: []
 state: draft
 gate:

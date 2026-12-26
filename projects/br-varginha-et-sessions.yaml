@@ -1,34 +1,24 @@
-# Council sessions from 2022 to 2026 concerning commemorations, Memorial receipts, the
-# land exchange and access proposals.
-# Source: Câmara Municipal de Varginha. 18 minutes, 1 agenda and 17 SAPL reports,
-# 291 gross pages. Queue IDs 34–69. Direct URLs in
-# inventories/br-varginha-et-sessions.tsv.
-# https://sapl.varginha.mg.leg.br/api/sessao/sessaoplenaria/?id__in=45,49,67,69,71,4929,4937,4949,4953,4965,4966,5089,5107,5165&page_size=100
-# Rights: Brazil, Lei 9.610/1998, art. 8 IV–VI (official acts, common information and
-# isolated names or titles). Check original works and compilation rights under art. 7,
-# title protection under art. 10 and permission under art. 29. See
+# Varginha City Council minutes, an agenda and session reports from 2022 to
+# 2026 show how the city debated and voted on commemorations of the ET case,
+# Memorial revenue, a land exchange and proposals for access.
+# All 291 pages in 36 files are shown, with no pages hidden.
+# Brazil's Law 9,610/1998, article 8(IV), excludes official acts from copyright.
 # https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
-# Privacy: Lei 12.527/2011, art. 31.
-# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
-# Review: Publish minutes, orders and voting records. Separate quoted speakers’ private
-# submissions from the clerk’s account.
-# Publish all cleared text and clean scans. For mixed pages, publish the separable
-# official text or record facts independently and use scan: holder_link. Exclude press,
-# private letters, third-party publications and personal contact data. Mask private IDs
-# and signatures. Preserve redactions. Hold only pages with no releasable body.
-# Credit: Câmara Municipal de Varginha, session minutes, an agenda and SAPL reports,
-# document number or title, date and page. Transcription or factual entry by Still
-# Alone.
-# Inventory: 36 rows, 291 pages, 0 held, 0 linked.
+# The council's site asks for attribution and sharing under the same terms.
+# Its reported licence link points to CC BY 4.0, which requires attribution.
+# https://sapl.varginha.mg.leg.br/
+# Credit: Câmara Municipal de Varginha, Sistema de Apoio ao Processo
+# Legislativo (SAPL), session minutes, agenda and reports.
+# Transcription and English translation by Still Alone.
 id: br-varginha-et-sessions
 kind: collection
-title: "Varginha council proceedings on the ET memorial and related proposals"
+title: "Varginha council debates and votes on the ET Memorial"
 holder: "Câmara Municipal de Varginha"
 language: pt
 translation: true
 unit: page
 unit_total: 291
-holder_units: "18 sets of minutes, 1 agenda and 17 reports from 18 sittings"
+holder_units: "36 files of minutes, agenda and session reports, 291 pages, all shown"
 famous_cases: []
 state: draft
 gate:

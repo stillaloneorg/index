@@ -1,45 +1,23 @@
-# Eight Mexican publications, 36 pages. Show 8 legislative pages.
-# Hold the other 28 pages, including the entire legislative bulletin and all
-# presidential and UNAM items.
-# Sistema de Información Legislativa. Senate education opinion (2011) and
-# Noticias Legislativas (13 September 2023).
-# 2 PDFs added on 2026-12-19. 25 pages counted.
-# Show all eight opinion pages, including the survey reference on p. 5.
-# Hold the entire 17-page bulletin. The sole UAP item on p. 7 is attributed to Reforma, El Universal and Enfoque Noticias. Pages 2–5 and 8–11 concern other business.
-# Rights. Ley Federal del Derecho de Autor art. 14 VIII–X covers legislative
-# and administrative texts and facts. Preserve official wording. The
-# expression of news reports remains protected.
-# https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf
-# Credit the Senado de la República and SEGOB, Dirección General de
-# Información Legislativa.
-# Presidential press conferences on 9 July 2025 and 26 February 2026.
-# 2 PDFs added on 2026-12-19. 2 pages counted.
-# Hold both one-page extracts. They include reporters’ questions. The gob.mx
-# terms restrict public redistribution and the official transcript does not
-# separately license the questions. Cite the Presidency and describe the
-# exchange in original words.
-# https://www.gob.mx/terminos
-# UNAM press and exhibition coverage, 2004–2023.
-# 4 PDFs added on 2026-12-19. 9 pages counted.
-# Hold all nine UNAM pages under the press rule. DGCS 355 and 700xc and Leonardo
-# Frías Cienfuegos’s Gaceta report are press publications. The 2023 DGCS
-# release reproduces the 2017 LEMA statement.
-# Gisel Cosío Colina’s La Biblioteca a través del espejo, Boletín de la
-# Biblioteca Nacional de México 16 (2023), is a signed press review. The
-# exhibition is on PDF pp. 2–3. Its CC BY-NC-ND 4.0 terms permit attributed
-# noncommercial sharing without adaptations. No separate reuse of credited
-# images or translation.
-# https://boletinbnm.iib.unam.mx/index.php/BBNM/article/view/416
-# https://creativecommons.org/licenses/by-nc-nd/4.0/
+# A 2011 Mexican Senate committee opinion on education cites a national
+# survey about UFO beliefs on p. 5, in a debate over education law.
+# All 8 pages of the single file are shown, with none hidden.
+# Source: Secretaría de Gobernación, Sistema de Información Legislativa.
+# Article 14(VIII) of Mexico’s Federal Copyright Law excludes legislative
+# texts from copyright and requires faithful reproduction of the official text.
+# https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf#page=5
+# Credit: Senado de la República, Comisiones Unidas de Educación y de
+# Estudios Legislativos, Segunda, dictamen sobre la reforma de los artículos
+# 9º y 14 de la Ley General de Educación (2011).
+# Transcription by Still Alone.
 id: mx-publications
 kind: collection
-title: Mexican legislative records, presidential exchanges and university coverage of UFOs
+title: "UFO beliefs in a Mexican Senate report on education, 2011"
 holder: Secretaría de Gobernación (Sistema de Información Legislativa), Presidencia de la República and Universidad Nacional Autónoma de México
 language: es
 translation: false
 unit: page
-unit_total: 36
-holder_units: 1 Senate opinion, 1 legislative bulletin, 2 presidential excerpts and 4 UNAM publications
+unit_total: 8
+holder_units: "1 Senate committee opinion, 8 pages, 8 shown, 0 hidden"
 famous_cases: []
 state: draft
 gate:

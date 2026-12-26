@@ -1,136 +1,31 @@
-# Former Department of Defense FOIA reading room folder "UFOsandUAPs", kept by
-# the Executive Services Directorate, Washington Headquarters Services, and five
-# packets from its predecessor on dod.mil.
-# Sources: Individual record URLs are in inventories/us-dod-esd-uap.tsv. The
-# holder's servers refuse scripted access (HTTP 403, 22 December 2026), so every
-# row uses the Internet Archive capture of the holder's own file.
+# Pentagon reading-room records document UFO reporting procedures, official
+# briefings, correspondence, reviews of material submitted for public release
+# and past investigations, including Project Blue Book and Roswell.
+# Of 1,408 pages in 71 files, 1,274 are shown and 134 are held for rights or
+# because they cover other subjects.
+# The copies come from Internet Archive captures of government files.
+# Some records appear in multiple releases with different agency redactions.
 # https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/
 # http://www.dod.mil/pubs/foi/homeland_defense/UFOs/
-# Contents: OUSD(I) memoranda on AATIP and Luis Elizondo, DOPSR clearance files
-# (GoFast, Gimbal and FLIR videos, the screenplay "Alone", David Grusch, James
-# Lacatski), public affairs and OUSD(I&S) emails, AOIMSG briefing cards, AARO
-# slides, case serial numbers, the Five Eyes meeting agenda, AARO's record of its
-# invitations to David Grusch and the May 2023 Joint Staff reporting message.
-# Two Office files: 23-F-0922_Doc_2 has one slide, 23-F-0922_Doc_4 has four pages
-# by its own document properties. Convert both to PDF and recount on intake.
-# Compare before ingest: 24-F-0250 and 24-F-0266 are two releases of one package
-# with different masks. 23-F-1423 and 24-F-0067 release the same Joint Staff
-# message. 22-F-0249 pp. 4-8 repeat briefing cards in 22-F-0381, and its pp. 1-2
-# repeat the AOIMSG memorandum in us-osd-uap-establishment. 23-F-0949_Doc_02
-# repeats 23-F-1486_2 in us-aaro-coordination with different masks. 22-F-1364_Doc_2
-# is a variant of the deck in us-aaro-briefings. Transcribe repeated text once and
-# cite each release, preserving differences in masks.
-# Contents: AARO organization chart, press briefing emails of March 2024, oral
-# history advisement, Five Eyes meeting agenda and self-reporting user guide;
-# DOPSR files on Christopher Mellon; emails on Luis Elizondo and AATIP; the reply
-# to Representative Burchett about David Grusch; National Military Command Center
-# memoranda of 1975-76; Air Force, NASA and Office of Naval Research information
-# sheets; Project Blue Book, February 1966; the Halt memorandum; two Foreign
-# Technology Division translations; two papers by Thomas E. Bearden; and three
-# photographs.
-# Compare before ingest: 24-F-0893 pp. 5-20 and 24-F-0894 pp. 10-14 repeat one
-# email chain with different masks. 24-F-0893 p. 1 repeats 24-F-0894 p. 9.
-# 26-F-2486 repeats one congressional inquiry six times. assort1 pp. 37-40 repeat
-# proj_b1 pp. 9-12. 24-F-1426 concerns the meeting in 23-F-1486_2
-# (us-aaro-coordination). dep_ba1 is another copy of the Halt memorandum in
-# gb-mod-case-versions. assort1 pp. 25-27 carry the September 1976 Tehran message;
-# compare us_gov_iran_case in us-nsa-ufo. The photographs are figures 40, 53 and
-# 55 of The Roswell Report: Case Closed (us-usaf-ufo, DTIC_ADA326147).
-# Transcribe repeated text once and cite each release, preserving differences.
-# Contents: UFO Packet no. 174 (three assembled sets of the standard replies);
-# Bermuda Triangle Packet no. 195; Naval Historical Center pages on the
-# "Philadelphia Experiment" and UFO sources, no. 953; Rand working note
-# WN-8019-ARPA, no. 968; and Government Printing Office entries for the two Air
-# Force Roswell reports.
-# Compare before ingest: most of 174 repeats itself and other rows. Its sets
-# start at pp. 1, 102 and 172 and reprint onr_ph1, nas_re1, proj_b1, usaf_f1,
-# usaf_f2, asdpa1, nasa_u1, dep_ba1, the assort1 command center memoranda and
-# the 1994 Roswell report text in us-usaf-ufo. The undated Navy fact sheet on
-# pp. 1-2 occurs once. Transcribe repeated text once and cite each release.
-# 953 pp. 3-4 are the web text of onr_ph1.
-# Rights: In the US, ordinary works by federal officers and employees produced
-# on duty are generally public domain under 17 USC §§101 and 105(a). Check §105
-# exceptions, authorship and separate rights in enclosures. Disclosure alone
-# grants no rights in third-party works.
-# https://www.law.cornell.edu/uscode/text/17/101
-# https://www.law.cornell.edu/uscode/text/17/105
-# Hold private letters, press, uncleared third-party material and personal
-# contacts. Preserve redactions. Held pages, by reason:
-# 20-F-1098: a New York Post journalist's messages, pp. 1, 3-4, 6-9, 13-14.
-# 22-F-0249: press clippings, pp. 9-10 and 25-31.
-# 22-F-0956: a freelance journalist's signature page, p. 7.
-# 22-F-1178: a law firm's and a former employee's letters and the screenplay title
-# page, pp. 3, 5-8.
-# 23-F-0010: a Harvard professor's messages and essays, pp. 1-6, 9, 11-16, 19, 21.
-# 23-F-0946-0958-1317: private cover messages and an interviewer's questions,
-# pp. 2, 5-7, 13.
-# 24-F-0088: the cover of a copyrighted manuscript, p. 2.
-# 24-F-0250 and 24-F-0266: a private message, p. 18 of each.
-# 24-F-0489: a private organization's slides (UAPx), pp. 1-16.
-# 24-F-0893: a journalist's message, p. 1.
-# 24-F-0894: journalists' messages, pp. 3-5, 9.
-# 24-F-0922: a journalist's email address, p. 1.
-# 24-F-1134: Christopher Mellon's messages and enclosure, pp. 6-7, 11, 15.
-# 25-F-1324: Christopher Mellon's messages, pp. 4, 31-32, 34.
-# 25-F-2554: private letters, pp. 1-2, 12; personnel record searches, pp. 13-16.
-# 26-F-2486: a private person's signed privacy release forms, pp. 5, 10, 16, 23,
-# 30, 38.
-# ADA128307 and ADA133326: translated Chinese magazine articles, pp. 4-9 and 4-6.
-# assort1 and proj_b1: American Meteor Society questionnaire with a private
-# postal address, pp. 39-40 and 11-12.
-# Bearden_UFOsandUAPs_ADA068988 and UFOsandUAPs_ADA034236: privately copyrighted
-# papers, all pages (1-41 and 1-25).
-# nas_re1: National Academy of Sciences copyright notice and a commercial
-# directory page, pp. 1-8.
-# nasa_u1: private groups' addresses and telephone numbers, p. 7.
-# onr_ph1: a private person's postal address, p. 1.
-# usaf_f1: directory entries on private groups, p. 4.
-# 174: National Academy of Sciences review, pp. 4-10, 103-109, 173-179; an Omni
-# magazine article, pp. 87, 91, 168-170, 256, 260; directory pages on private
-# groups, pp. 18, 28, 110, 123, 187, 197; American Meteor Society questionnaire
-# with a private postal address, pp. 17, 32, 133-134, 186, 201; a private
-# person's postal address, pp. 3, 102, 172; private groups' addresses and
-# telephone numbers, pp. 90, 167, 259.
-# 195: Sealift article, pp. 5-10 and 39-45; Naval Aviation News cover and
-# articles, pp. 25-38; a UCLA librarian's bibliography, pp. 46-55; a book
-# notice, p. 56.
-# 953: a private person's postal address, p. 3.
-# 968: Rand contractor work, all pages (1-33).
-# A page is published whole or held; part of a page cannot be left out. These
-# pages carry federal text beside a private message, address or uncleared
-# picture and are held whole: 20-F-1098_NY_Post_12-06-19 p. 2, 5;
-# 22-F-0249_PA_EST_AOI_Mgmt_Sync_Group_05-16-23 p. 24;
-# 22-F-0863_Emails_07-24-2021 p. 4; 22-F-0956_Doc_for_Release p. 5-6;
-# 22-F-1178_ELIZANDO_DOPSR_MATERIALS p. 1-2; 23-F-0010_Final_Product p. 7-8, 10,
-# 18, 20; 24-F-0088_DOPSR_Case_22-SB-0151_2023 p. 10-13, 19-22;
-# 24-F-0250_Final_Product p. 4-10, 13-17, 23-24;
-# 24-F-0266_AARO_Invitations_to_Interview_Mr._David_Grusch p. 4-10, 13-17,
-# 23-24; 24-F-0894_AARO_Phillips_Emails_2024 p. 1-2, 6;
-# 24-F-1134_Mellon_DOPSR_Docs_2024 p. 14;
-# 25-F-1324_Mellon_Publication_Approval_Process_Docs_5-31-2022-1-17-2024 p.
-# 19-20, 27-30, 33; 25-F-2554_Elizondo_OIG_Docs_2017-2019 p. 11;
-# 195_Bermuda_Triangle_Packet p. 14-15.
-# Held on COLL's stricter reading: 18-F-0324_Docs p. 5-6;
-# 23-F-0922_Doc_2-UAP_Reporting p. 1; 24-F-1134_Mellon_DOPSR_Docs_2024 p. 16;
-# 25-F-1324_Mellon_Publication_Approval_Process_Docs_5-31-2022-1-17-2024 p. 20,
-# 30, 33; 26-F-2486and26-F-2570_40PgsRel_1-26-cv-00607_05-18-26 p. 34
-# (resignation letters, a contractor's slide, and names or addresses the agency
-# left unmasked).
-# Credit: Department of Defense, or the National Aeronautics and Space
-# Administration, Office of Naval Research or Department of the Air Force where
-# they wrote the record; originating office or author, FOIA case number, record
-# title, date and page. Copy of the holder's reading room file via the Internet
-# Archive. Transcription by Still Alone.
-# Inventory totals — 62 files, 1,028 pages, 366 held, 662 publish.
+# Official-duty federal works are generally in the U.S. public domain.
+# https://www.copyright.gov/title17/92chap1.html#105
+# Outside works retain their rights. RAND requires permission to repost its
+# digital publications.
+# https://www.rand.org/about/publishing/permissions.html
+# Credit: U.S. Department of Defense, Washington Headquarters Services,
+# Executive Services Directorate, Freedom of Information Act Reading Room.
+# Additional records by NASA, the Office of Naval Research and the Department
+# of the Air Force. Copies preserved by the Internet Archive.
+# Transcription by Still Alone.
 id: us-dod-esd-uap
 kind: collection
-title: "Defense Department FOIA reading room files on UFOs and UAP"
+title: "Pentagon UFO records released under the Freedom of Information Act"
 holder: "Department of Defense, Washington Headquarters Services, Executive Services Directorate"
 language: "en"
 translation: false
 unit: page
-unit_total: 1028
-holder_units: "57 files from the former UFOsandUAPs reading room folder and 5 from its predecessor"
+unit_total: 1408
+holder_units: "71 files, 1,408 pages, 1,274 shown, 134 hidden"
 famous_cases: []
 state: draft
 gate:

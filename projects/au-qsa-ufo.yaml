@@ -1,51 +1,28 @@
-# C0028. Queensland Police correspondence, including Civil Aviation and
-# RAAF enclosures, from Queensland State Archives, Queensland's X-Files.
+# Queensland State Archives published these police files in Queensland's
+# X-Files. Police correspondence and enclosures from Civil Aviation and the
+# Royal Australian Air Force show how authorities followed up UFO reports.
+# Of 88 pages in 88 files, 50 are shown and 38 are hidden because reuse rights
+# have yet to be established for material on those pages.
 # https://www.flickr.com/photos/queenslandstatearchives/albums/72157717245824526
-# https://www.archivessearch.qld.gov.au/items/ITM291037 (39 images)
-# https://www.archivessearch.qld.gov.au/items/ITM373641 (49 images)
-# 88 byte-distinct JPEGs match QSA photo metadata. The prior figure of
-# 50 has no page mapping here. Reconcile by item and image before import.
-# Keep distinct endorsements even when two copies share a typed report.
-# Inventory file numbers follow the album. Each held or linked range
-# addresses the single page of its own JPEG.
-# Rights checked 2026-12-19. Copyright Act 1968 (Cth) ss 176–180
-# https://www.legislation.gov.au/C1968A00063/2026-04-02/2026-04-02/text/original/epub/OEBPS/document_1/document_1.html
+# https://www.archivessearch.qld.gov.au/items/ITM291037
+# https://www.archivessearch.qld.gov.au/items/ITM373641
+# Out-of-copyright records may be reproduced. Queensland State Archives
+# requires permission from the responsible agency for material still in
+# copyright, including the 1978–87 official records in ITM373641, pp. 1–6
+# and 11–27, while they remain in copyright.
 # https://www.qld.gov.au/recreation/arts/heritage/archives/research-guides-resources/copying
-# https://www.naa.gov.au/help-your-research/using-collection/copyright
-# https://www.flickr.com/photos/queenslandstatearchives/50704333886/
-# https://creativecommons.org/publicdomain/mark/1.0/
-# Publish scans and fresh transcriptions of qualifying State and Commonwealth
-# originals made through 1975. Their Australian term ended 50 years after
-# the year of creation. QSA's Public Domain Mark indicates its assessment.
-# It grants no additional rights in later works or private enclosures.
-# https://www.police.qld.gov.au/copyright covers QPS website material.
-# QSA directs requests for in-term works to the responsible authority.
-# Keep dated official content wherever separable from a private addition.
-# Hold ITM291037 p11 and ITM373641 pp7–10, 28–30, 34–37, 40–41 and 46
-# for private letters, publications, witness material and drawings. For
-# ITM373641 pp1–6 and 11–27 the 1978–87 official works are still in term.
-# Release each component on agency reuse authority or expiry. The Police
-# Commissioner wrote p11 to the RAAF. Check both the RAAF letter and
-# police endorsement on p14, and Sea Safety Canberra's message relayed
-# on p1. On p9 distinguish the 1978 government telex from private prose.
-# Make catalogue facts and source links available throughout. See plan.md.
-# On ITM291037 pp3–4, 7, 10, 16–18 and ITM373641 pp31, 43, publish the
-# official text without personal contact data, with scan: holder_link
-# while the image exposes those details. Keep existing redactions.
-# Draft split: 38 held, 9 linked, 41 for text and scan. Restore any
-# linked image once the published copy omits the private details.
-# Credit: originating office, record date, Queensland State Archives,
-# item ID, album page and Flickr photo permalink. Transcription by Still Alone.
-# Inventory totals — 88 files, 88 pages, 38 held, 50 publish.
+# Credit: Queensland Police, contributing agencies and Queensland State
+# Archives, Queensland's X-Files, items ITM291037 and ITM373641.
+# Transcription by Still Alone.
 id: au-qsa-ufo
 kind: collection
-title: Queensland Police correspondence on unidentified flying objects
+title: "Queensland Police correspondence on unidentified flying objects"
 holder: Queensland State Archives
 language: en
 translation: false
 unit: page
 unit_total: 88
-holder_units: 39 images from ITM291037 and 49 from ITM373641
+holder_units: "88 image files, 88 pages, 50 shown, 38 hidden"
 famous_cases: []
 state: draft
 gate:
