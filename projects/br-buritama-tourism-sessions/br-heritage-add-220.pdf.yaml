@@ -2,18 +2,9 @@ file: br-heritage-add-220.pdf
 holder_url: https://sapl.buritama.sp.leg.br/relatorios/373/sessao-plenaria-pdf
 file_sha256: 7cead41bdeae86a6aa6f00ede6ead393aba71dde0aa3e9d79edb32cafd131a28
 page_count: 3
-scan: shown
+scan: none
 text: held # never mentions UFOs
 pages:
-  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: 1addf2e118c5eab1f5ce3295e03eb2419ea05b26689de5d5cde4020234f65556
-    page_sha256: 3d01dd2104b301d65f715f42cea3ecbf97465f0946049166f5de75d4b8d92697
-    small_sha256: f286f1d67ee2468c837ab3a3b08abbf4a1bd4c984fc6fe19c0eeda491fb0025b
-  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: f2c5a10d63bea7ec1238cde0d9d4db78e9c527672b27de0d81200f49061ee1ee
-    page_sha256: baf7b317fdd213ae105b21936918ee3bf52896861fe438c6add93153210fb68a
-    small_sha256: d704dd71d880a6195afc94bf79cc734c50d533e9963f3f4d075d7bc90d612dd6
-  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi: image with a soft mask
-    sha256: 6d75b470b6bcc0097beadab735e793d064e432db96040bbe77ff654b4abd50e4
-    page_sha256: af4144e4db81e45dde9f6507fa7706b96a91876a19a7fb66b5b2fd7300e06adc
-    small_sha256: f24a86d1ac2a0873c6a28c58d90dc3b96d30ba78b9b04549a56f01f8938dc058
+  - page: 1
+  - page: 2
+  - page: 3
