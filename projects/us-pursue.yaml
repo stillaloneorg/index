@@ -30,6 +30,74 @@
 # 24 December 2026: pages held only for privacy or unclear rights are published
 # as the holder released them. Anyone can ask for a removal. Copyright holds
 # and written promises to holders stay.
+# 26 December 2026: 62 PDFs (5,172 pages) are the same records as files already
+# in three collections of the site, so they are read there and not here. Their
+# lists use `text: held`. Where each one is:
+# in us-dia-aawsap, Release 06 DOW-UAP-D117 to D153 except D141, the Defense
+# Intelligence Agency's 36 reference papers:
+# D117 is DIRD 01, D118 is DIRD 02, D119 is DIRD 04, D120 is DIRD 05, D121 is
+#   DIRD 03, D122 is DIRD 07, D123 is DIRD 08, D124 is DIRD 06, D125 is DIRD
+#   09, D126 is DIRD 11, D127 is DIRD 25, D128 is DIRD 26, D129 is DIRD 10,
+#   D130 is DIRD 12, D131 is DIRD 14, D132 is DIRD 15, D133 is DIRD 16, D134
+#   is DIRD 17, D135 is DIRD 19, D136 is DIRD 20, D137 is DIRD 23, D138 is
+#   DIRD 13, D139 is DIRD 18, D140 is DIRD 21, D142 is DIRD 24, D143 is DIRD
+#   27, D144 is DIRD 28, D145 is DIRD 30, D146 is DIRD 37, D147 is DIRD 32,
+#   D148 is DIRD 31, D149 is DIRD 33, D150 is DIRD 35, D151 is DIRD 34, D152
+#   is DIRD 29, D153 is DIRD 36.
+# in us-nara-uap-items, the National Archives' UAP files:
+#   Release 01 38-143685-BOX7-INCIDENT-SUMMARIES-1-100:
+#     38_143685_box7_Incident_Summaries_1-100.pdf
+#   Release 01 38-143685-BOX7-INCIDENT-SUMMARIES-101-172:
+#     38_143685_box7_Incident_Summaries_101-172.pdf
+#   Release 01 38-143685-BOX7-INCIDENT-SUMMARIES-173-233:
+#     38_143685_box7_Incident_Summaries_173-233.pdf
+#   Release 02 DOW-UAP-D017:
+#     374_141326_General_Correspondence_of_Sandia_Base_Folder_333.pdf
+#   Release 03 CIA-UAP-002:
+#     263_7381849_475_Flying_Objects.pdf
+#   Release 03 DOW-UAP-D084:
+#     319_109024_G-3_P-and-O_350-05_Section_II_Case_21_Evaluation_Study_of_Phenomenon_Flying_Sauce.pdf
+#   Release 03 DOW-UAP-D087:
+#     38_143685_box6_Incident_Summaries_1-100.pdf
+#   Release 03 DOW-UAP-D088:
+#     38_143685_box6Incident_Summarries_101-172.pdf
+#   Release 03 FBI-UAP-D012:
+#     65_HS1-117933481_100-NK-36998.pdf
+#   Release 03 FBI-UAP-D013:
+#     65_HS1-100779559_100-SE-18945.pdf
+#   Release 03 USG-UAP-D001:
+#     255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf
+#   Release 04 DOW-UAP-D093:
+#     341_110677_Numerical_File_2-6167.pdf
+#   Release 04 DOW-UAP-D094:
+#     341_110677_Numerical_File_2-7341.pdf
+#   Release 04 DOW-UAP-D095:
+#     341_278645_Unidentified_Flying_Obects_UFO_January-December_1955.pdf
+#   Release 04 DOW-UAP-D096:
+#     341_278645_Unidentified_Flying_Objects_UFO_January-October_1955.pdf
+#   Release 05 DOW-UAP-D098:
+#     072_148723_J12c_3-26-5-31-1953_Vol_3A_Memo_and_Charts.pdf
+#   Release 05 DOW-UAP-D099:
+#     319_645850_681_Intelligence-Review-No-47_Ghost-Rockets-Over-Scandinavia_January-9-1947.pdf
+#   Release 05 DOW-UAP-D100:
+#     341_120061_000-9_Flying_Discs_July_1947-Nov_1948_1of2.pdf
+#   Release 04 FBI-UAP-D014:
+#     65_HS1-100952641_100-CG-44501.pdf
+# in us-nara-rg255, the National Archives' NASA files:
+#   Release 03 NASA-UAP-D022:
+#     255_HS1-346372433_3-7-GT-IX.pdf
+#   Release 03 NASA-UAP-D015:
+#     255-HS1-903655761_Box_3_Scientific_Debriefings_of_Astronauts.pdf
+#   Release 03 NASA-UAP-D016:
+#     RG255_E155_Box8_PreliminaryGT4FlightCrewDebriefingTranscriptPartI.pdf
+#   Release 03 NASA-UAP-D017:
+#     RG255_E155_Box8_PreliminaryGT4FlightCrewDebriefingTranscriptPartII.pdf
+#   Release 03 NASA-UAP-D019:
+#     RG255_E155_Box10_Gemini_V_Technical_Debriefing_U_Part_I.pdf
+#   Release 03 NASA-UAP-D020:
+#     RG255_E155_Box10_Gemini_V_Technical_Debriefing_Part_II.pdf
+#   Release 03 NASA-UAP-D021:
+#     RG255_E155_Box12_GemVIITechnicalDebriefing.pdf
 id: us-pursue
 kind: collection
 title: PURSUE Releases 01-09 (US Department of War)
