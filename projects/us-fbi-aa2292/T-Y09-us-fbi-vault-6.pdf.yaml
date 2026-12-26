@@ -1,0 +1,37 @@
+file: T-Y09-us-fbi-vault-6.pdf
+holder_url: https://www.theblackvault.com/documentarchive/wp-content/uploads/2021/06/AA2292-WilliamPuckett.pdf
+file_sha256: 3ff9f31e6a4fb4c24fabcf1c2bfbbd8c741458ed54f4c8e6ee150ada61e035f8
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    scan: holder_link
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: f105eb7fa325ad27486dc8d65f67fd19b362181c8933b6cc839d93bd1523adf4
+    page_sha256: 91ecdafc9965f4b547bcded91b4675b4a18778313daaef5d91a2bb5ed07879d1
+    small_sha256: d22dd7cc53700722bf9495ab62aa907527eae41ad4e54a2e7a212a179e801f8c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e36ee9c84080b266765811283f164b963bfaae08d75b65149e991f34381bc285
+    page_sha256: 31c63c2f15eed06be0b17f55539f2327f7154cd11e07cdc06122b39ea46a3eab
+    small_sha256: e62d97ffa1436bdede3686a9664b1b4940d0d3cefbbeb53b43b5881f7bdd585f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9d9ab3c2d1e6a6aeb50154e9babcc413f2da1cbabe503eaf4d809e74f594347c
+    page_sha256: cb42fa67aa093d575ac7456b64854fde377e6011a6425701842c664f718b3b7f
+    small_sha256: 737ed0afb9c21d19902e43d3f50310fb67c81c94ae93b265cafcf6b545ee1735
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 663b2ecf6b3e3841bd173cf6931b0d364af43cbbc5179bf2ecda314f15730318
+    page_sha256: 39d91e2c2ed2db7d9f0c625e1add1cb734740f85b95602da8bb5df48e38061e3
+    small_sha256: fe64c78ab31001e2929bfd93658398684a04d27f0ba5e826db4f7701adc2d244
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: b03e0526341dd5879d2f9a47ee67bfc0978217052a2e227da1744e44d0914f34
+    page_sha256: 9ae6930c7b172c76783603fcc50ea38a07166a8be11bba66300504edafb363f7
+    small_sha256: 2dabbff37be84e01447dd6251d04658c46e29e8c6a8df366df693a7c2c110430
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9d79682ba0361c0f6b04ec69b8361fbdcf9cd4c7534b2a3d81b923c6b86fa6a6
+    page_sha256: 80d01da541804190b948c2994849170663f53816139189ddffdf2bf6647db935
+    small_sha256: 6b54a455e7b0c99b2af6ddc8f9f5305230a751cdad8b96762c7229b99694d3ed
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 75d4ed0c1b229719115b2081a97cddf119755f7910bcbcb2eccdc507a603ec6e
+    page_sha256: f7376629c9e546bb728bca247da92934dad405f33f366c10736fc3ab1b3b5273
+    small_sha256: bf47d3307226fc3b42e7af32c540b5843ed949efbb7768641f862269602f7172
