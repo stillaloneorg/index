@@ -1,10 +1,19 @@
 file: r03-cia-uap-017
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/CIA-UAP-017_Placement_on_High_Alert_Due_to_Perceived_Aggressive_Foreign_Posturing.pdf
-file_sha256: null
+file_sha256: 4332ebe48c3fcb1ef53e9186d90f38142e8465f553388a5d8dff277c87a92b16
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
-  - page: 3
+    sha256: 60a23c6340c3efc30cb9a794db9bd60fee3299de60915237dace9c7feb09279d
+    page_sha256: e614ffca51383f1b6945988772ee8f80477b160c9dc90d352bc03532f8cae1f2
+    small_sha256: 6b1523d583595df512528e001b2766a50754c25b3af20f9b48b9e10cfe485242
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 24c638c4a78151ce7d2b569e7fb4fde95df3c5e2995d22c9abe818329609d59d
+    page_sha256: 47ff9276e16e8694423ed795936ca2c7b2eb2105ac34a9946135bd35c994d553
+    small_sha256: a2aa359e25373eeb823d6dcb9dd61bf9bd047a7474e57bc1d51038d00e647e69
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4f721ed8e90dc9a4c3a276e2bc6e36e9c545370766038c508316b79c315a4cf1
+    page_sha256: 740cea7ad5170ecc709c1bab7ebdf5c2976fe9a646d92676ed2dc9699f8e35d2
+    small_sha256: 1b6c5f7ef54e298bba24a168866d7702eb3df3f31f8e34c856d7ae1498fc087a

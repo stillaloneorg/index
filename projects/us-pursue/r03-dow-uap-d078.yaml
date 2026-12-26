@@ -1,8 +1,11 @@
 file: r03-dow-uap-d078
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/DOW-UAP-D078_Notional-Map_Western-United-States-Event.pdf
-file_sha256: null
+file_sha256: 284e470d213a798271fd7ade00d345cd17d4d5fca154db1e3ca5a04f34cc3bbe
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 99af5230480321defda7793059a437cf43dc33ba2f19cdbeae479d588220800a
+    page_sha256: ca1a21150eb1ad10104245cf371be31554bd98236614324e1694a69a1f8a401f
+    small_sha256: 63ac438285d83a72f382c69c61ec86d203176fa7c6d441b892cc209dea5e69c0

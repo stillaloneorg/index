@@ -1,11 +1,23 @@
 file: r03-ica-uap-d001
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/ICA-UAP-D001_Analysis_Colorado-Springs-UAP-Incident.pdf
-file_sha256: null
+file_sha256: b98b58a326ea413b5fd332ba56e81869bf83e2606a744335882d0115f8d77158
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 574906085d7677217de58d57a442afee66647424246bd71402df1a693db1236d
+    page_sha256: d8f7ac872bd438cb3092fe910a1cddbfca86a52c875d681b7075dc1143c16020
+    small_sha256: 0495a643c62fa7f23b99d67f40208f2e082a6908479982d60c0db2a38e1d7980
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0772d498002a7f0845c23e82ba94db6f581a1cee4288c44ae3a74666954e2942
+    page_sha256: 9bbfa6e636b42739bb6ef444e15162e47bca217e7bc11a77b56b39c92db0fa1a
+    small_sha256: ac320cb2ca250c5ecbe7e6c12bcc7f9f30408cc79a1bce38e0cc0fa8662c6b21
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 01180c787112e7bf9e8446a464bae246b7b6d79ce86094f80dffd7c461425c86
+    page_sha256: 40b8523f85c6de2fd97840c53a275d3d076c0432b5b2df641ecec46d8c8cd8a8
+    small_sha256: 03b2adfdf3d4c5f9e9c8b68ce8ad05085c632bbd4cf4e8f48d9f4656cd3f933e
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6a7b028c4ed7e4b975de7058c08084bc398a83e405c70847a19fda736a953a8e
+    page_sha256: 07388db38118cb08d8c8c71ac81ffda94e6697bf24321c9b3ed6ed196622a14c
+    small_sha256: cb12097218086443e322e42c39e2a08e0a0c8f2808aad06e434c451771427391

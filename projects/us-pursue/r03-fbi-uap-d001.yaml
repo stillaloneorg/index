@@ -1,9 +1,15 @@
 file: r03-fbi-uap-d001
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/FBI-UAP-D001_FD-302_Unresolved-UAP-Report_ColoradoSprings_2022.pdf
-file_sha256: null
+file_sha256: 22528109268e1ed19d3a10f35d91b66077b674315c283e3ba6e3714743c41f4f
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: fbd25435e5a9a0e7f688dbb9785d7bd67722486bb95d57e993a528d77f6ef5bd
+    page_sha256: 0ceb13baf76a3545455826e05ed06f7e3e32a714a8016d377188357276200e5f
+    small_sha256: febd7ee92b76c3ab8023a189173105817fabc727372a610f8e1efe4816a7d12a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e7fd67e7a2e505adb45ec117ade5fc927379fcf2fd3ad8603a15f59fb83bec7f
+    page_sha256: 6fb5124428f811888aba0d756f809b40647b9e991d632d366938c57ec979b99a
+    small_sha256: a404ae88c26505f5925dff57ed489939fb81caf0402aed69132ef82207f1f9bb

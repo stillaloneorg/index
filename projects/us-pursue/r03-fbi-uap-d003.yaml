@@ -1,8 +1,11 @@
 file: r03-fbi-uap-d003
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/FBI-UAP-D003_Digital-Rendering_Unresolved-UAP-Report_ColoradoSprings_2022.pdf
-file_sha256: null
+file_sha256: e067ec3753f24fbe26501a3932bce900124efea19ce5f949368f1b74d95fb53d
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: 1fc8d617f8ccbd912ce16e11983a9cc47e83fd4dcaab7253d34c1deb9d472384
+    page_sha256: 216774110292d97c4effc76924125f0bb7928871fd384263cd3956fbeaa1ce48
+    small_sha256: 15007f6dd0089b0f2de3259d69f30eec2b4d2c942f4388ce6fe8124c6fe99f4f

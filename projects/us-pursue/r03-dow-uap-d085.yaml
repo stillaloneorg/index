@@ -1,14 +1,35 @@
 file: r03-dow-uap-d085
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_03/DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953.pdf
-file_sha256: null
+file_sha256: 43f3553b900cf8cceab5575edc33e14e6b6e980764ae78f979be664829efb089
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f0667c02b5ec70bbe6bc2470762c1337f757d672d54263597d2a0c352feb12db
+    page_sha256: 603ec42dbcaf966f9f30e1411778b9fd8842e7aa1944a6cd52db2f1d37b1a4fe
+    small_sha256: 4233ae5758bd24f12f349008185428d1d32cb23f533bd295385cfde54f90abae
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 65f762ee4a1973a21fb75975122526f03de4b35d4ed90c2f7b9157a23e7e807e
+    page_sha256: 8a73aaab3a59dbc2ae719a91f10e0a95ccff2e140cd3947a323c3b64dda92271
+    small_sha256: 96173b4a0626cbd74d6298a75bd7cbd0e3072fc1660e1b9ae38e52ed5002a383
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: b938839a9e350ca2c050f600e20bd7432e33c27cb7758b52c206b9f5fe4ccfe3
+    page_sha256: 11722f7591656ee288571879836b3f857221dee8d894e4ffd8fd5d821bc2da31
+    small_sha256: 6f0a513534377cae1987f4c152e404ff3bb41095d2b3e79e132ffec87b0b1920
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: d8fb613e5418141cf99664ae8f26205ab6d069ce70336f7c61e1e300ad950f96
+    page_sha256: 2942ed010cf39c8cb23acc5d8910099ac296fd603a629bcc3c8addedc5cff6a2
+    small_sha256: 04ea6754132c2b31f77b0fd6163aa406ad69158721c71bea03c33d69147bf66f
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9126671b37237987e7454773f8c20a741b9064bb1992e79c4a78ca95526835c2
+    page_sha256: 442ad7c9699b1de1d53febcf18a1ee8b21441473052798b61d4b235e534ef8a3
+    small_sha256: 2064ccb2f740aba4705f334cb793d149452a7ec500ddcd467b2d61decdb6491f
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 5a647918a30db05e64d263f5cd3b88a6fa7884d04f7daf61b2066ced80c938cb
+    page_sha256: ad3039e6312d93b6367b11702b61539baddb2f51df49591c5b55f23a33012275
+    small_sha256: c9a7c5f9d700769ed3b71c5103a6f5c7856f673bf520eab1fb7a5ed3d9be0c4e
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 48b61d514230ccdf88dd2fcdb0325884e90b0fe82cc146d0751a6af6b8d01f7d
+    page_sha256: 0927cc98a283a03feef8e0137988fac8c856f1405cea493e69b498c093c13164
+    small_sha256: 075a9dc6e1d35393ae7c64871c6d2a6c62b3a33a2f83f8b429aa10307d489ba7
