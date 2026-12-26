@@ -1,0 +1,19 @@
+file: 92-197802563.pdf
+holder_url: https://www.atsb.gov.au/sites/default/files/media/5226347/197802563.pdf
+file_sha256: 4364a294c48235ba0d7ece4c416ef8d22092311008f973f7daa13f25c555ef50
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 591d93d1f31268fd9c2c52cf61498cd322ca827d2daab11bc067fed7db3aaac7
+    page_sha256: 86d3e784e968263eaacac06a942b413f802b068b6fe6097ab3e7543b70170efa
+    small_sha256: 70603691b2056ba244b7e6e39bf6bbd5d4e7fd3dbac51a73ccdfc530ea22fe2a
+  - page: 2
+    sha256: 9efcc66dc22d8cae45356e92e9683cce36c63245ee16171040b90a21c00cbbec
+    page_sha256: 4410f2bd39bcd882b260625785f23ee274d5dbed721188647bf07cca528c161b
+    small_sha256: fa3fa0aff69f9786f00502ba2dca5caff877a176fda9a4a79f85f4360be63c6f
+  - page: 3
+    sha256: be1eaacbf18b8dcb284c65154a7b10dcdad53db4b1d06cfc750331268fc43635
+    page_sha256: 5995b2ba99f58868c4db1d5ee89967398428fe7c0ffcaa8a6abad8022bb01f9a
+    small_sha256: be2bc0d446485e7848e0851b8ff0d84845ebd23feec3884b3318e982a815fd72
