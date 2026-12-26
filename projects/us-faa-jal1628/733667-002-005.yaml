@@ -6,15 +6,16 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    scan: none
     text: held
+    scan: none
   - page: 2
     sha256: 6613480a122ca6febce9d6dd13c54caa34be5bd1ffa3d60e08277e80a4330370
     page_sha256: 903a39cc17e16698bff2712f24b720911c8f3f34a54ef816c7ddcb12162bad9b
     small_sha256: 6643a3234c4ff355f8ea7d0f68226f369e02e6e95c5dd6adeeb17726e8ac99b8
-  - page: 3
-    text: held
-    scan: none
+  - page: 3 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 20058b1307df9ff9868860f9d06360966ea49ad8c17f566651f8c93f6172dd7e
+    page_sha256: edac6e8f773aaa4c27ee5f6aafed2ab148063ede95e0f1f92d31dfce1e966ca1
+    small_sha256: 2635425f3723af779819b3136a0ec70a8b87efd7af37af63e7bb36d2fd6f0b70
   - page: 4
     sha256: 166b5940f540396110e9af093b127229ea8ee53863183746f74b1657b27a7c17
     page_sha256: a1e4f3fffda0e97424a0e269b7ca0a495b3c75ab1e30acf5a4ac0a204826f711
