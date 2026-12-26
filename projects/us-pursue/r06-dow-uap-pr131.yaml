@@ -1,8 +1,11 @@
 file: r06-dow-uap-pr131
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-PR131_Unresolved-UAP-Report-Iraq-2022.pdf
-file_sha256: null
+file_sha256: e1eb779d07e32f2ee6e8cc4b17a56f52bd373136a742130d7fae3443adca3853
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8ac9b262c476740e4d645e871582e02b8b7da59ae042db767a82088a936b14f1
+    page_sha256: c0f1d7eb45378a418d3554dddf2dcbda5cecfab1efc72f5b815997a91f8e9551
+    small_sha256: 715a1a9449cee0ecdf9fab764b34169290adf5450ddb016072b33f85aef27535

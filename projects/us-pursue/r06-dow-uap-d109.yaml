@@ -1,13 +1,31 @@
 file: r06-dow-uap-d109
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-D109_Mission-Report-Middle-East-2022.pdf
-file_sha256: null
+file_sha256: bcb2dc4da3380db92c5f0a234087f0bda0f29d1d14421c42ef3d29d5461dfa92
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d45a40e35f05e4d3ba935bae1228c9dfb95c89a946b13488c472bc569055fa4c
+    page_sha256: 72a29f0b94a4c552906498d7cf05009f482cb61bce1c1170cac419fc49591259
+    small_sha256: 3a8f7cc9fb96448e4f293149c55533a39b3da87f1b8d94b14de719cb46f69eee
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 602112aaa179b3069c1079439c7b92fd3683baef36fe0e660f5f23bc8b155757
+    page_sha256: 5cc2402b6d89c2c91edad2e84f8de11d5d22340cd92a17976106374d548674ea
+    small_sha256: 2417e1217f7a83ad68907c35a8be5c119bf035e88e243fac89576e52cf9cfc70
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c6b1dc1c07a123fa0d9308ab250c2645c650f7ef72acfa40d041b0d61f3214e5
+    page_sha256: 758e3061ccf54919fecba217f5626c351854c8240d9b0def2c22b7edfda65800
+    small_sha256: 64d16dfff625d7a805fe99db6c687e99d66738af664229ed5fc1323d4401019f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7754fa2e1accf72cbbd53b62c05d87795e775c21984dded6880b9cb06353d5d2
+    page_sha256: dc311e0e50fd1943575fae1a104bbe10c91540bf3e64f00ff171515563c34a26
+    small_sha256: 6865c030860dfab58b3661cded7cded6630a1685e4058894f82d5a74821998d0
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 47db15546491fe9f23472f80a90854d7d36e84da6a1124f02bf0c72c3b9f00cf
+    page_sha256: e15be3379033f44d628df85b0c3dbae19b3a59aae1fe2a0908c2f1c5ab252f8e
+    small_sha256: 356049c7c109deb71832108dbd60c77e94ef7322e5efb32b66984994f401a475
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 63470f4771f8c2be53724ccbabe13144fae140c6ab3b0197accf0bbbaed40940
+    page_sha256: e03cab03f17a069b927be7e6ce84b0bf141b970c0dbcbc9550bb8bb943b2767a
+    small_sha256: de9aae0ab6ef8a5213aa5e2a7c09b4d4de7c7e696902b54e385f08790425c9ca

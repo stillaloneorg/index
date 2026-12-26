@@ -1,12 +1,27 @@
 file: r06-dow-uap-d113
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-D113_AAWSAP-Contract-Modification-P00002-February-2-2010.pdf
-file_sha256: null
+file_sha256: cc0858e8869c329a26c690088f1204b36e54b10f162ee2ba36ee99828131df38
 page_count: 5
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 50a4b5e031ccd08b062e6e6edfde5f7d9178b197c4ba7ec771eba92a235f1814
+    page_sha256: 7a552f73265bbee7e9e69d248870da81928e568234beaa981c3d8d4a059642ce
+    small_sha256: f163f28c8c23407cfbf6645747f7e90a1c411dde9ecae5ba58019e925f6e71d2
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 9652c43ffefcb86f43f3e256fecbc4a8ef91c949fd18780f50e1b3dbb761a690
+    page_sha256: a7ee7a96e3df83d39487c54c881d3de15b38db23efb503806733b2296ace62b8
+    small_sha256: a63205eadbfc73e22507c22a191ccb740c730f3637ebef66ed5b152479b8237d
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: bb59e1c48768d7c6b19f9ba5bc01db05f1949aea5ce3080b52608a65a39c1665
+    page_sha256: 6d80d46931a4356dd42e301bb0bf1aaa3c2467e6e32f72497d9a8bcd7d3b4019
+    small_sha256: 105129923505e40ce6220ea562a321227cf257350a04817da1146a5221306159
   - page: 4
+    sha256: 19556463b8e754520f354c43fbf65c74410d73c00707736b8c68a304acdecce6
+    page_sha256: d40f87d31d5817cf550ed86bf3bd515cac427124ceb0d1a1acf5e287f41c14e7
+    small_sha256: d142ca2358c1f0e25dd3812ac278224a110f9e0a26cb92e2cab29cc99d39bce2
   - page: 5
+    sha256: be0e9d52fca710db98084d850580c2806e55cbcc7d63d952ba8778ef126968f8
+    page_sha256: e9f2a74e099845552afa07e94a1d3aaa99d0d4d0214f8cc17faac79d9eeb8600
+    small_sha256: 1ffc39c1ff38f1ba3572c731a09ac46a41ca2d864ad97d1425f397e045f1b478

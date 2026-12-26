@@ -1,11 +1,23 @@
 file: r06-dow-uap-d112
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-D112_AAWSAP-Contract-Modification-P00001-September-2-2009.pdf
-file_sha256: null
+file_sha256: e855036eff934384ffa6fdb044debcae5ef4758788cb318a238ebf6d2e0fe505
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
-  - page: 2
+    sha256: 3d98431ab0080e9a180368f9de13742bd2f870bb53d2be1e05649ac0ec0a8b0c
+    page_sha256: 6903722e194b984c07cd016036e796db8dec063259679793b3369eaf9d869ec0
+    small_sha256: b10c0e2374a23817e3216a410e7cff10188b08d421872d277dba98ffded46b78
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 98e7a83fb6ca81895c3b43729489886fbed88d2751abcb671c98ede14b084d06
+    page_sha256: 7cd6ef1912abc743b4b92fef1558160ab8da393df2ba32e3434cfd0723484119
+    small_sha256: 853167ad87a82acb468df7f454bef6c8d7438ed4184a47fcee906bf7b5c6cd79
   - page: 3
+    sha256: 8b5beee035497fdb6b3148ed67d6e259b2c79a14d53b44ddcf40ab5c2eb5df4b
+    page_sha256: 046ded55fd5f417aafa87f3b5f887209a0d9ef58dbdb154bc7ccac5789e766a9
+    small_sha256: 56803c30cd66a062fe9755b3573cc75d05d5a27510bd57fde36c28a7f697809f
   - page: 4
+    sha256: 858c908ed41c128388c6b262220653e9091b444d2c92accf9d49b2770e79c219
+    page_sha256: 10e5022816dd5dbf9eb8a22206a1b1920e67a71c13d90715b5324287c7263aa1
+    small_sha256: 06d9effbd769ecfe3de1b1fc3fef180b8ef5550aefeac880ac3e976e6740fd88

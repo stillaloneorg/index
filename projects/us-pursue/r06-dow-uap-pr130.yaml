@@ -1,8 +1,11 @@
 file: r06-dow-uap-pr130
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-PR130_Unresolved-UAP-Report-Iraq-2022.pdf
-file_sha256: null
+file_sha256: b79812908c2835d7ee838a9713885fda67f610233d4eb030d637ff99f5b7f0e5
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: 11bb6e30a079c3d7d306bd13b21716b16ca8cc3b095582d51679d5d8c38ec51d
+    page_sha256: fb38d344d2a6600513dcbbee8bc091baaad6845971fd2136a1b531475a0fdf4b
+    small_sha256: 9d6ab50be7e04bd2d99a6d0dae0c363df2b2b873bbce15b1e81652966c4b8c45

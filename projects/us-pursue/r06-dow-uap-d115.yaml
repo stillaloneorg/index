@@ -1,8 +1,11 @@
 file: r06-dow-uap-d115
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_06/DOW-UAP-D115_AAWSAP-Contract-Modification-P00004-May-18-2010.pdf
-file_sha256: null
+file_sha256: 26a9191f7438d2600515a5ec02f6841f5aaf8896711b3a97ad4dd399b5e755ed
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 920f8cfb742cbb0b3e3b2839c4543739a634513497be611b13e3ea5f27491121
+    page_sha256: 7f4d25a249544c76bc172783aa3a3179e41083b04b739b81cf0bda8f31991c97
+    small_sha256: ea527ea0d5d3a0bc53b4a4d123380dd015cc821f3f2cce59cf15ffe0886bec23
