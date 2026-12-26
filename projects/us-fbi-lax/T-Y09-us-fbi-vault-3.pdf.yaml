@@ -1,0 +1,23 @@
+file: T-Y09-us-fbi-vault-3.pdf
+holder_url: https://www.theblackvault.com/documentarchive/wp-content/uploads/2025/10/1502002-1-Release-Letter.pdf
+file_sha256: 697580cc8e9d1f61bba605fa358139a8d712cea163c2e9a8fcfccd03e3b42193
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: caa3ca1d4b01c59d1faf789be34198393f033d282d4965a06497f9d64f7fcaff
+    page_sha256: fe8734247fa395e87a2708920828100e2ced566e2710254671bce91a1b94752c
+    small_sha256: 8ab5d77536816412eedda71dc1b57d126b4f887d1b463e889b25b4a2d2c074a6
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: de8a1c937e7140b4179e9952f155dcdc9299c998b17d8a4d19bc964565eaf1b9
+    page_sha256: 3ec7915d87056d7123bf25d978093e2767598312d3e1231b575f6fe124cc9e9b
+    small_sha256: 93ba021729be782fd7e7c0f2eaf3402f5d20a7e398e2c44a16568d1cf81e31c2
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f1f62500410a28808c68c15d3c84ac00271bf4828121fbe4e043354bae8a947f
+    page_sha256: 42a26cd39b23e3b0d63d099f5fca329c25759c0da015867a9262de992abb7cd2
+    small_sha256: b77683ca7d91f4bc9ac7763421f5fdfc91daf952de2167e88d26de2de20e3855
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0ad7acba0542b94daedb2585fb133ac6da477718d94135fff4bcb0518a38557e
+    page_sha256: b8f7d11105b8d0dce6e274288fb0d957534a6df457e647d58c66a9a8f568eba7
+    small_sha256: c2fa9638da9a6f23a7627bc06557e259963300e457abaf952cdf0a59811ec388
