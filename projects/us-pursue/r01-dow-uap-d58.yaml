@@ -1,8 +1,11 @@
 file: r01-dow-uap-d58
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D58-Range-Fouler-Debrief-NA-October-2020.pdf
-file_sha256: null
+file_sha256: c2bd370cdadc2f17649830713d55731aa22ceb76940fd64ae7ffc86fc0559261
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: e5a897a03d23355666dcc904960dc066e859fa3780a337e1ad4b9e6090d7fa15
+    page_sha256: 59c9c01180735d2e4a72190f2bb05cde2fede7deb681b7afbf7342f5f29b0e0c
+    small_sha256: 91de64d7fb22aa62b35933214a038e32c00515a5c1ef657c0d9b958a0260ec75

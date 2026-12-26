@@ -1,8 +1,11 @@
 file: r01-dow-uap-d55
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D55-Mission-Report-Syria-November-2016.pdf
-file_sha256: null
+file_sha256: f5885b95b57a81c08f0595c02950a07c250db050562520c52fb74f2195787166
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f05ab18bb60ff4a425d86ab412405fc96f1980ed0edd40e19224f3a0c76638ea
+    page_sha256: 353bc1ce96070b56b1e8dcaaef558a1be987bf3d6b6208f0f813982ff573a91e
+    small_sha256: b92ba1f7ef11397cd15d5a1c649b205dea477a46cf68221c3cbcda31f388fca3

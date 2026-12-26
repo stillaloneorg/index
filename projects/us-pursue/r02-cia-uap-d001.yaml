@@ -1,10 +1,19 @@
 file: r02-cia-uap-d001
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_02/CIA-UAP-D001_Intelligence_Information_Report_USSR_1973.pdf
-file_sha256: null
+file_sha256: d3039ed486d8400be3263c0c438b199abfdb8ac030156baff1536f007349d315
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e12b54446e0258f348f3292ab5d604dd6f7174aceb87ebc8b78abbd89d8a596e
+    page_sha256: a90ddc153e7b510513c3e9d52d21fe9350d58098ffc131c1e77528540f5bc804
+    small_sha256: a0a91355bae0ce9b81d17a3e08be17abb9d29bfd13068dfddf498adc8a73c5f6
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: ebc8bbe76d902a77f775883f0afaf985c8627d9a4ffa3f262488150aec109497
+    page_sha256: bf997458326156c95fbb99a03c3ee1e8a4355b68bd630d41934061ae3e767ba3
+    small_sha256: 5301ba2270f554f4dce290eaa356ec8037b14fdb53c53849ff2b7ea49e20cc31
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f38df16f06ee1757e453667269fa12b17a6c16cfb351182c1e3162145e4fe37d
+    page_sha256: 313f9e5e2f792b82c10f11eba5a774bb3a3869c813d74af87be11fad1eac3f3b
+    small_sha256: d0dee9f5114848a2d31674c9c9240214dcd80107905c699aa92be2c1b8bfe931

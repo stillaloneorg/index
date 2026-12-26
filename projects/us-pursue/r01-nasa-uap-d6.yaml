@@ -1,9 +1,15 @@
 file: r01-nasa-uap-d6
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/NASA-UAP-D6-Apollo-17-Technical-Crew-Debriefing-1973.pdf
-file_sha256: null
+file_sha256: 2c874c40c55505f2348177ddde77c9fd015bf971e6e059c43508a92bc9ee6b30
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: 86a523b0612c624476ff0771b62926e6f53c52539e767be391b827f49d4c9e09
+    page_sha256: 5ace4effeb514e612d8f322c0ca9baeb01cde766ba48f48035ec1592f2cd4db0
+    small_sha256: c5946f356f32ed36494bf1fcf0e6e3eecab00c7542816f6173fc41d559c0a4eb
   - page: 2
+    sha256: ad626eec82415f9a66b70050f95480acd0cf7eb203f88e791950a82297f47ac9
+    page_sha256: c02c594b9c9c869abf46d7f77660949981235a1ea0c776a132ae62ce7113d3ca
+    small_sha256: c8a1620150717e69f463c2909d685544b865e266946752e17f6feb8c6602f410

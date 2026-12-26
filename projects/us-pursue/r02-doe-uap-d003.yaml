@@ -1,8 +1,11 @@
 file: r02-doe-uap-d003
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_02/DOE-UAP-D003_Pajarito_Astronomers.pdf
-file_sha256: null
+file_sha256: 89ecb1163e42d3e8a215033b88e87ae3befe82a8dad1db112fae7e760bb756f4
 page_count: 1
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image drawn more than once
+    sha256: 4f3bb43dff6d26cbcb25ba6582e09aad1f0cf0b00df30e2954448a657c998ca2
+    page_sha256: de758cf082e526441a28d9509b156eca41880a12b998d16333f8ca14bc4e9b0f
+    small_sha256: 1bbd82b7d8e21fc936a20c8322cc706897dc95fda4b680c8593d9a7a72ced7c6

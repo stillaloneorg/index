@@ -1,9 +1,15 @@
 file: r01-dow-uap-d50
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D50-Email-Correspondence-INDOPACOM-April-2025.pdf
-file_sha256: null
+file_sha256: 10c11e9bf4d6686159da48e3d9388e7d3afe4ae8b1e79725ec6c63ccc491e537
 page_count: 2
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7fbf3735a1cdfa8437cc9878d88da7d0a668d81f9a2248da1523959855b0b315
+    page_sha256: 7f9f241265c9beeab7986b2174944ff6dd3aa93422483f0e4a478d4c4b91af11
+    small_sha256: 8699b20a30ce2eac2cd6a1cb4582d4be96ddbeac1ecfff92e47af543276189b9
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e09a73770e7aa07a47305454bc3dca89408319d4cc24746262df1f5e6ca402e3
+    page_sha256: 034d9fc4e1dc222e576eaa6f4e4d52fdbd783788b80a5c01fc9a942f47cc2d87
+    small_sha256: ac92effdb502ad7dd77c50f5798abb42ecb5731beb59a48dcf375ea85903094f

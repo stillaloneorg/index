@@ -1,16 +1,43 @@
 file: r01-dow-uap-d62
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D62-Mission-Report-Strait-of-Hormuz-September-2020.pdf
-file_sha256: null
+file_sha256: 36708d3c6121b00c55394ac4a648fbcbe5411c8b2c00ea8f42f9ca0e502c6b13
 page_count: 9
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c01d6f6b58fa42914436112473b20a4740c68d0ff4d4549444b718f817e8ec09
+    page_sha256: db182beade1c8275cc8a13e1c5d5f526239c1d2750f8926a7d46d85035365b95
+    small_sha256: c9079a528868adf416a05ec4e2b240d82603dbb11385ec18cce10d4da4706555
   - page: 2
+    sha256: 65e6ccae974af66186d4e3c318d3eb7fbab4700aea12eef0a8814bd4d4d24fb9
+    page_sha256: a0ab462a6372347f7ac308ee7c70ce181e5e71e4ec3deb4a9047e18d05f55c93
+    small_sha256: b9f02123d326bcd9780f88c90c10a1bce6dc428bc61bb5d8a58183cdde3af7c7
   - page: 3
+    sha256: 6bd9217e2efa93edf37c279cf8a47da4491d0d2640944151360cf392f38fa768
+    page_sha256: f5e1488739220d1d7bffc89b880a7bdff8bbd5d6c66ed4e77c12204e25fa2b19
+    small_sha256: 05075b1cd4b892280915941f793e3a2cc25a51861ee52cf4207c0ee45f624e8c
   - page: 4
-  - page: 5
+    sha256: beb1f5294e365f825c29a5f7439e5f19b8f7cc55158058616e3a3acfcd428a05
+    page_sha256: a5b86d51bc2686b6ce50b17c092bf4c1ebcdba604c3fcc4bf6c69b79ecdcfe1d
+    small_sha256: cdd6f996cc40890a44d74d19bc587f49d1dca66745370b703d90d2f515e5ad38
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e9fdb79009eceb06ae406a7a42e6e83931b7d3d4b15461eab87bf685362e3049
+    page_sha256: 39c6becae0cfa9ff94564bd6d607d1bf546233f636e1a601fc46653dbd17a9ba
+    small_sha256: 04ad995a1b342d3e7d477ce79f737682ab9e6ae10e0d6de75ce1c7b0e3ebb47f
   - page: 6
-  - page: 7
+    sha256: 34b450272124718cb1e5821ca263359e33cbe1d663a896156f9104865b302c8f
+    page_sha256: 15c01b54fb163962af80cff7b21fe4116a50a3c4e29bdd8b3c3952404f08f6c3
+    small_sha256: 991620a5270da8ce9f32bcdac8bedea59a28e8b20df14a2812203e16c0051ae3
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 741236f7c4d3e6b6dd9049a6ceb7da189f5c3c9a6df992ac44fb31a23d9189fc
+    page_sha256: e91064945c3c5ff457e4d4515ee084b919d65ce9c37842dc407e485437683a64
+    small_sha256: b7379c9deb0b4979f58f2531111ffc1a7b47c2217a7352caf16ff38e4dc68d9a
   - page: 8
+    sha256: c5131e601116b75bf5169f209d3ee1706032fef963b5c5a3bbde2cd32e2ea82b
+    page_sha256: 62c7677c5fc44c709d0a09c5808ef9049b3bb0dda3b91d656e0e5b26b298118b
+    small_sha256: 206e3572a183c0c0d57a603d72d67de2d44fe672e66b38ba44c0eb475072f642
   - page: 9
+    sha256: 857b34b0818fb0336717ca6b28ed7270cd468224576d2135399476d2ae49503a
+    page_sha256: 86099fecac3636ad5c4c7da2238d48eaec1277fd2e4e2ff80569e69d7f484a13
+    small_sha256: 50cfdb9aee870d3571cb9326fa09e205b516856b326d7b7078b4c3be23710dfb

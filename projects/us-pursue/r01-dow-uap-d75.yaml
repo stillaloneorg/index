@@ -1,15 +1,39 @@
 file: r01-dow-uap-d75
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D75-Mission-Report-Gulf-of-Aden-July-2024.pdf
-file_sha256: null
+file_sha256: 672b79390fe6595828c71e1f3df8cb0a2290f0658c36ed724e17ea167233b771
 page_count: 8
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5ce9e6c278c48d98f1870eed7cdba41faa3ad63039c48dabb72ffee3591c6b08
+    page_sha256: 76554072652a01553e40afcc6d7a6364f9712812968808fc807b35df8accc393
+    small_sha256: a230879c4be32c7393c454460ef632c5ecb5d2f1c4be829ee6f2aa11dfa3846a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 38a08581beff637ecb05bfa301e6084de42e54cc118e13b2d221b6c99191081f
+    page_sha256: 32a4d3b9d0923aaf877904ba432dea42f1c0b4ab12508359f354365e89580e36
+    small_sha256: 9b3873474b17b2e62886c6274762cbaa8b53e83b836ca6bf6b3c34036fa795ac
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d8f17aa0b0ec705af859130d1f3e309f97fbf185070ed088249d01d47ee83979
+    page_sha256: 98bcebbe211ce1064211db21c8a376cf13797224dc58daf475384058e8a6bfcf
+    small_sha256: 4786e5d5673a9edb6be235cb12880b1662d71eb511aa42271dda436afcefb77f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 99bf2321f39693d7d5776dc3c696a48d367a8f9962b30a843f2b549eda4b43da
+    page_sha256: 79ab8aa9a72fdd3f76e0039adf7a82292155aba127ad002facffdaa84f83dacf
+    small_sha256: fdddf83880e1980db5a8aa9e19b72a5d4d0002dc2d4e1afde34735f696713c1f
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 293ee71513c9394a7037226279d0477d646c50ba6a767094f1a511637a68f9b8
+    page_sha256: 024440b4a4ec431644e342493db408775afb79ff212139ec3a9fc0f3577430d1
+    small_sha256: 31d1ae1a47b1abccc53b3b8f32cf6b7c3f2293f09e36215a37d0f9fbd8006e90
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 50df284a59d65faf6b433d6dcdf32dd9e2b502a0ee13f4419b27588d5cdd02a4
+    page_sha256: f59b3641034eae64f52e2f220bc5e3c7773c296932ef3304043e65657c63a37e
+    small_sha256: dc42e2d80ed8bfc2d7a8908957cedc237f797543441e2181fa22e75f94b28229
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: af63d3fb942d1c3305c53785ba5897207476f2f9d52bc52739f228b76ac3ab61
+    page_sha256: 0e49f1262103c995af1db37c8f4e2bf002a923cc2df0c6a3c7a1b31e61fdd435
+    small_sha256: 1357540dc50bf799c47e7819f47051eb17dca151307a4b9116ef69c7ed3d5a28
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 06d96b6f5525607925103b2f1ed3b1fce0b11c41426f7e4a365af9082fef2bf7
+    page_sha256: 9e17a4bb258928126facae81dc6cc15b1b224e3a280a0e27e35e2101d3bdb33c
+    small_sha256: 1764df7e849b9a54eb431f7939b5eada185ce9afe3095413cb7ec9abb77ac8bc

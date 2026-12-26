@@ -1,14 +1,35 @@
 file: r01-dow-uap-d64
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D64-Mission-Report-Iran-November-2020.pdf
-file_sha256: null
+file_sha256: 8422fceb10b2eafcab525690cc9aff6827fc78d5ae5e34b44174d9cc78abbb7c
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c1c57335b41d285deb0b8be9ee85b2b95949017c3cdc7c7c12009cd9ca192d9d
+    page_sha256: 8449eedf8992f6174fa2509d6f6fc9e418e3ec38e2a2917ab1fe599002133562
+    small_sha256: 840b8546945ea551a8e95b9b38799e732f4885c26a74ffb9237617ec935b571c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: cd97839549551bef55ba8326f7dbd1a2fdbf96dc38e2f265d14406d932facea4
+    page_sha256: 1a4f414659057b4d5cdb14d925ac7cec62764417c662c80c70b38c7e424948b3
+    small_sha256: 2b2ecc532065277ce8c9bafa736312f545f6d3ba852a5b5d8359b2c4e930ad67
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 50db7e9e7e7e813eaf3386e2a6a3baf91ea88bc41c6fe388f226ba3a14be10d4
+    page_sha256: 55052afaf08b554359821c3def1f01264576fb94601dad93e82c2755f3279813
+    small_sha256: a7d9c4ccce33470cba6aff5b4c98c1a37a971840513e525bc4913d2edcca173d
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 72d096b2833a4b2ad73edb1323dd6d4fba246115c20fdcce9ba40de55209965a
+    page_sha256: 16cf02284d91e5a4cb91bcd7f46ca6874be004f3b351839d189da1cbca26983d
+    small_sha256: cbcfd21f7799058c1bd87cc054527ead948e0ba1b4995be0111fd5722c831d03
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b0cfb041c55daf9f61a869e73709742f37b6cc20e0901360b173e03b27d120ec
+    page_sha256: dbb3634f5f415af5fe98d1c6a3f3788d8597e94cf2d8dbfa7076138116d0b52b
+    small_sha256: 29703cf6c7556bcc6f9826062f898124c8768d04596d298c98003cb8add92f3b
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f126994e0a98f17eb0f1b0e8e6ddfe5d5087170422f7c7f99b6f87bec62b220d
+    page_sha256: 105bb88f73d6296f3b70651718966b1135068597d0ecf814dbae12b4e57ad34f
+    small_sha256: 6b1ab6444295e328e5f7adf0b27269181f5f04f8cc87001fb5a4d9577ad2b84e
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 5686951685d997f6d945cf6a2e72cfaf1a996c44299c919e0c4888e7a2a7768f
+    page_sha256: c41e6b084f52379bfa46353be9449a54912e30e53b70a06683d324b46f347ef8
+    small_sha256: 7f0a6cd6a32745095b5974eef870e15950cf67407a654280bdc5b014d6fa4b20

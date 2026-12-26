@@ -1,11 +1,23 @@
 file: r01-nasa-uap-d1
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/NASA-UAP-D1-Apollo-12-Transcript-1969.pdf
-file_sha256: null
+file_sha256: 74dc1a19ef09d093ceba4a0ab082bf3729cb19218c0c3481d8b71f814740c9b3
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
   - page: 1
+    sha256: 386c200c11d8896da962dca6979f3f12ce22733598c93b7750d1b740e60eb73e
+    page_sha256: 6ce3e24352ca47f745d7b2783431fa5694e0b9e38283dd4380d0913f5f75633d
+    small_sha256: 0c81253d1ac10936d3d55f4a3ef5b461eeeb9ea23d6e247b05d25f96c7cc644d
   - page: 2
-  - page: 3
+    sha256: c89e2caffeedfdc44d99d2e6e3093eb4f483d62d1190287a20fda1dd7e5ec6f7
+    page_sha256: 3f3b42f57930efe3f50580cf28222d0b4efdd6f730c043a24b53290604f4d26c
+    small_sha256: c39d856333f67ee6528395ff1c7522f1bb0e4d17f9299f496c3c6c2984dd0729
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c077ac2a1b89aac9a27b59c17154b96789dafb33e2a059f65092f182f8c10453
+    page_sha256: 8f6313c7675e05bc47856e29147a4d66818bc8ad6f5cbb01646464258cd6385b
+    small_sha256: 304f51e24969d265e45909f2886df4793d6a277ee1829387419924880530fc7f
   - page: 4
+    sha256: 82a73c7a61779049e90710b33ca66a120bcab069183dd3b1450367e5b122e6d7
+    page_sha256: 83d40981c165621c6e10e85d1ab32b45ee42330b579fe81fb7971aa7cab991e0
+    small_sha256: 726e24cb97e0fd118ed1a10e156c1f4e97cd66fce374ef15bf398dbec9019bd8

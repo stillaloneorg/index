@@ -1,10 +1,19 @@
 file: r01-usper-statement-redacted
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/USPER-Statement-Redacted.pdf
-file_sha256: null
+file_sha256: 60c1239f7a6bad9655cb66e7b3a82c7e582762f8b4248bc1b614cca9a82d6e37
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 256e4608707924146ed9cd3d2540b89fc1357226b264857923f71cf320b8fa8b
+    page_sha256: ef0cf9269435ea1ea057af20af3ad85c472e0c1c8922e0888adab3aabd9544f7
+    small_sha256: fcb5e705231c900270123426b60d1b73a38e5fc866a2e77d861acb21b4983332
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 885dea7ad28c19725824330f63bd1bc27ca045bb7136741b96b33f52a124d4f0
+    page_sha256: 24e5fe8cfce30b6d999c7bf7bb56d4ef040592e0f12bf04f35bb680195c7f8f5
+    small_sha256: e901d8f2f2da8a5bea507a50655c766052eb67ef6d0d9e513ac80a9cfb72bcf2
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: a2d1c65a5712ba329b6ef7388d04d29ab691299d9e5d96b43ef6a4f33f4b0280
+    page_sha256: c0ad7ac6d386866f91262c03242f1346a94ae33255e208b0ea0ec7f4903a03e3
+    small_sha256: 1ec36205c482eab0efaaa2bab6f078fad03c5564d7ac28271e3a2c83609b2382

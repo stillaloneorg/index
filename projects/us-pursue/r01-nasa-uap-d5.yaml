@@ -1,10 +1,19 @@
 file: r01-nasa-uap-d5
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/NASA-UAP-D5-Apollo-17-Crew-Debriefing-for-Science-1973.pdf
-file_sha256: null
+file_sha256: 23c76f92be6a04417373771a12229c0a6857b9769086989c1b5e459afb5c3e52
 page_count: 3
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e14674c59eb9d2e09838d6f544aa70ff2b1ea3d337a0248eb39642c8616f616c
+    page_sha256: 26ee8a1aab7c683583ad29ca49d2aef5b294889341a07c7b63db07e2fa552214
+    small_sha256: a4dd41ccb2e09c5b54d47ea0db759bf3f2508846faea2f07e4d0ec3ef5db7170
   - page: 2
+    sha256: 7c883a8080d74e5b67750d57dd0bde10e1c0dc6f2016c1e79aa1cbc40538a20b
+    page_sha256: a614a239235e944927fe7e8dc0a3ce8bd602b77a2940df0339d430cdd17abe0f
+    small_sha256: 68932a170e70839747fcb36d980c33688e2fae7bfb41a3018f80dd4d76fd5fdc
   - page: 3
+    sha256: adcd9d7615a159a8132be4288a28527915c665b820e216fc54e8fc9eb174b0b5
+    page_sha256: b3ffc9893cb63505bf1732ede53065b29e7b6d25cd17a42379d54372193b3b2a
+    small_sha256: 720d6c634fff4dd04aa1422179891ffd3d84b613c87ba6f021bf49decc479097

@@ -1,15 +1,39 @@
 file: r01-dow-uap-d63
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D63-Mission-Report-Strait-of-Hormuz-October-2020.pdf
-file_sha256: null
+file_sha256: ad3b37eb9fbd20e6dc75152e486514e58ff8a1edde3d32615887ea0d19727884
 page_count: 8
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
-  - page: 8
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 9e08fd54ad8cef6f56ff1381d3994d144013ebef0d7fd2d089dd3d64871d545f
+    page_sha256: ac43b42b5f7558ef51399f251adfe301f30d36607606fbff27b8bb369f48b531
+    small_sha256: 9273a57e13a35a12a16700f31efba1980f768165c551c7cf5a82c9ef02e104ec
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 732c03eb1a2ba6612c8499a992fdcf7d452877237fb432464fcbaeda0aa94c15
+    page_sha256: e0bac152205d4b11bd7cecc1da6fffe2dac666cf5610fb68cb45ee8903151d0e
+    small_sha256: 4f0aaad743afc3a06d4d7b0e9f7a6ee2646575a5563c8f01e53b6a263c1098f3
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: f48788ed846081abb48748cc8fdf0706fb0fa6e05ac89da60813c379f1b7fee8
+    page_sha256: 31e248fdee544c1728f07ed11ee6dc1e61fb4435596b9aefc00095bd634780ab
+    small_sha256: 3a0eb646f41495cf38c3fe870b150f0d3661a33acc620d1d4d1837b354bdf842
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 3a062c5c853dd65dd36c455ff1711c23bb24c6a7fb4f627df96fe54c46264fd5
+    page_sha256: 17554e823acf2f7d1ca0ed80f05365c2765ce1ca9151faf06e4dd10799bb368a
+    small_sha256: 56a07ea169f1731f85ec79696e0a0099a81bc9bbb66eb36c908425aa324b1370
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: e711fab2fa6f11ac1ee6ae8262f7f86e8a76a6abf786a8ef1c139d684228013c
+    page_sha256: d5b2d44979fbdf4859f552f759923d49dc2722762630e81af220612d70f2a9ae
+    small_sha256: 0c31a89a2073efddd9db7fd6cab2493dbfd939f1b1b6f93625c686a7c7603c6d
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 4301f44e872caf39b934ef80da04bfd02d26c9a5e615089a8d1602adc2c1fca4
+    page_sha256: 93a2fe0bbbec7d0da64d8fbf363607a6f6ee7d6d9ebebde1ec2811d766381021
+    small_sha256: 66fb3dd9b9b4a554d46e0cbe836e55bc5eab9d4e54506d6e5f25c7bbd394863a
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 085f70d8bb65d71c9cf6e1a6c7e6155214d53078b0754c92bfa5269507e443c1
+    page_sha256: 7d32c7a41c433455163ebbd23f44d701b42a8f03aa10b6eb4966f9f9eb16a6e5
+    small_sha256: 9825cf8154c71fafb67dabdbeb6f63213f952336e29fb964dbe96b4d27402571
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 0f35e392850ef11764b0f588e6b78379a6bca4a6a9861523025b6ad704386789
+    page_sha256: 55794a398152ff9c17edff6bdafc651192228df4b2a97a84f5a0e7b77d4c8cbe
+    small_sha256: 0d1413b1a005d9c934cbc4a786a2281a32ab4da2b714f724d79531106014d7c7

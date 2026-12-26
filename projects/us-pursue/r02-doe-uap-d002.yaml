@@ -1,11 +1,23 @@
 file: r02-doe-uap-d002
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_02/DOE-UAP-D002_JamesTuck_Correspondence.pdf
-file_sha256: null
+file_sha256: 324a9795356cc793ede04a2494fa2eb18be10847baa490f605a22572c75f51ec
 page_count: 4
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: e519325d105b1576e462e894c6138b7d7f6ec197e38b0debbce07e80d74acf4d
+    page_sha256: e9cafec5c2e51cea2037afb7b1b08c34e560e14a6ce650414618224fbe9f9101
+    small_sha256: cf6449f72625bdefc3f3643a8a0a21968d131de69815647d856712745b7d1594
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 116f140f178d0ddb24b01d40a306b425b5a97e3efb03a53d93d26bd1b051f99c
+    page_sha256: 95ef9fc2992a40362093fd6393d3b60b92f483ec92b2eadbf0259478f1014842
+    small_sha256: 4be2977fbaeea5ca19c7f553198b7a382f00fed4124e69be1483020134cf68de
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: bea451488298ab33aed43853b17f13b3fee750ed169d3b2c3a7dba3bcfe89c6a
+    page_sha256: b5f8ca3fda268b1cc1ce362581310792a3e1e5a04d5db1309ab083a5a43ab888
+    small_sha256: 17fa368d93eecfa29b6ca43982a490c5ca41b39f55280a469e74e453ee2ca85a
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 30a976543df67a86a0a56d718f91c11cd72411462fc67f82e025487989643d1b
+    page_sha256: a6065fc392dd4c90761e1dcf233e26904c3ac107329846c7a7250bd8ef1add98
+    small_sha256: 0974604fb9520fc4de9b1967d602c972687b455404d515b4565569774c7cb306

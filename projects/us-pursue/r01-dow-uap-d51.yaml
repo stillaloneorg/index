@@ -1,13 +1,31 @@
 file: r01-dow-uap-d51
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D51-Email-Correspondence-Pacific-Time-Zone-March-2023.pdf
-file_sha256: null
+file_sha256: f21f4ae91e51810bfa8a6fce6c422f2bbf99c6277871846c642f987954c042f6
 page_count: 6
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5c26d565e9261fccf56766ce9c04f6788833daf0c18339b5839e6912bad6b45b
+    page_sha256: a0f2e78277f91bdc7e0dfe5b6455fde51aece87670ac805f01211fa0abb8a6c8
+    small_sha256: 05401ec0411e1876df5cad56adc1b9124ddcee2306773246e307b024140ede9c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e69df10c7585c95c6c9d4ce7e99a8b907e0d9246594920daea78e5b214757525
+    page_sha256: 08fcac60e69a0aeb0972a969553762b1b0330c3e04b3764fb88ecd562a6121e4
+    small_sha256: 49d3ebd0e3e7c60b9fbef09247b41ad8ae2ef3247f3838d653f17127b6612a04
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: cb61e99dd3b5ad22127190a647acfc2e9c8522ce605667cecb359b178b3e4713
+    page_sha256: d3ffedea0121e93adfac89f44408140eed6deac61c9ccd2cb5dfd292ff0d966c
+    small_sha256: de5d15d45612a595534cafdaf5a6d50e9aa3fd8ed189e027a9837c28492932b6
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1661f1f622d955a0a52925e487c4aa6966e28e1fd9944d99b96010fcc625236c
+    page_sha256: a7f35363aad5c4f4b6fd4c712839e221beaa747979f15c6c634dc36564e6ea8f
+    small_sha256: a74f404aee4c94ee0c7b6bdb6eb5a051e6d9c85249a4b42a3344a72ff2202e1f
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: dafba18ef07bbdccdd987eab5341f4c1dc835a595bbf8d828f71c138f8ccf123
+    page_sha256: 461887294ee53c017bf695d0286d18cdca2754dea949fd227b8d64fead39c9f3
+    small_sha256: 9e28a09fe028653a41c1d23ebb22dd24d7f2f99db5fdee18505d8a5ab9586b11
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 8626f33c0e9a63ea1385b537b7f140cfba1ceabec04126cb07fb4df27962bf23
+    page_sha256: 2eea364ee5e0dd7ba039afcddb405bf7fdbc852534533245d5bd8b86148b87a1
+    small_sha256: b0132c6b7917e633c93a738149c33a01eb018a4a02d42a245aa1b3038e240c29

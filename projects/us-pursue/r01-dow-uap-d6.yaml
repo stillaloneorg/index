@@ -1,14 +1,35 @@
 file: r01-dow-uap-d6
 holder_url: https://archive.org/download/pursue-uap-documents-2026/Release_01/DOW-UAP-D6-Mission-Report-Arabian-Gulf-2020.pdf
-file_sha256: null
+file_sha256: 0f898352417d0447b3720c6eda131ac0cbe7e4cf90b8d1ceab60a431fa835457
 page_count: 7
-scan: holder_link
+scan: shown
 text: publish
 pages:
-  - page: 1
-  - page: 2
-  - page: 3
-  - page: 4
-  - page: 5
-  - page: 6
-  - page: 7
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: de055fb101c087ba304a3db051f65717b64b10c61cb2e4700842601d34da3454
+    page_sha256: ba86f92da6e9fab6cfa973b95655a0ba5a2064955ea8c28be4c57c05b7ec6e18
+    small_sha256: 6eab014b66332596907dfd46915960f41eca228fa2023039ced16f588340d5cc
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: de055fb101c087ba304a3db051f65717b64b10c61cb2e4700842601d34da3454
+    page_sha256: ba86f92da6e9fab6cfa973b95655a0ba5a2064955ea8c28be4c57c05b7ec6e18
+    small_sha256: 6eab014b66332596907dfd46915960f41eca228fa2023039ced16f588340d5cc
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: de055fb101c087ba304a3db051f65717b64b10c61cb2e4700842601d34da3454
+    page_sha256: ba86f92da6e9fab6cfa973b95655a0ba5a2064955ea8c28be4c57c05b7ec6e18
+    small_sha256: 6eab014b66332596907dfd46915960f41eca228fa2023039ced16f588340d5cc
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: de055fb101c087ba304a3db051f65717b64b10c61cb2e4700842601d34da3454
+    page_sha256: ba86f92da6e9fab6cfa973b95655a0ba5a2064955ea8c28be4c57c05b7ec6e18
+    small_sha256: 6eab014b66332596907dfd46915960f41eca228fa2023039ced16f588340d5cc
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: de055fb101c087ba304a3db051f65717b64b10c61cb2e4700842601d34da3454
+    page_sha256: ba86f92da6e9fab6cfa973b95655a0ba5a2064955ea8c28be4c57c05b7ec6e18
+    small_sha256: 6eab014b66332596907dfd46915960f41eca228fa2023039ced16f588340d5cc
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: de055fb101c087ba304a3db051f65717b64b10c61cb2e4700842601d34da3454
+    page_sha256: ba86f92da6e9fab6cfa973b95655a0ba5a2064955ea8c28be4c57c05b7ec6e18
+    small_sha256: 6eab014b66332596907dfd46915960f41eca228fa2023039ced16f588340d5cc
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 253970b3540361a55eb56b1e397018cc0593a61542766add536e381010750116
+    page_sha256: cad035cef032e80f8726c6c7e43b7081d7671ad0eb87cd0ac181f3eb9bc52295
+    small_sha256: 8819c32bdd3863c258cecca32d4b10c3b484ab5fcf37b4efaf45842156bf652e
