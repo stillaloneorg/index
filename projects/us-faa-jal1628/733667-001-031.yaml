@@ -6,8 +6,8 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    scan: none
     text: held
+    scan: none
   - page: 2
     sha256: e40e9bd288eb74ff71681bb6eac60e38bcf2b733bb9e51dfe22fb9e9405e8ca3
     page_sha256: 93788e2dd243bf6efa8bd27e8bf1a0cf9c0a7c19748a8dcec8fb27c3029b8c8a
@@ -107,9 +107,10 @@ pages:
     sha256: 8f721a7e26575139494520bc325bfee573308f4226b4a7e313be59c3860d1d2a
     page_sha256: fdb303628bcf170042978c8a82763b3e9a1447037ab4b328dc316bdb7611e2ca
     small_sha256: 16c872950cd03f7323a21f5569df7a932cf982b1909e551e1516eeb6d90804d7
-  - page: 27
-    text: held
-    scan: none
+  - page: 27 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: a9914b28d6da4d4962ae79320b274adee18d9591429aff1bada658f77b0d9347
+    page_sha256: 8ea351dca60585f8074a48c8f35a8ce4a6068d13d3626e2689d536afeee70fc8
+    small_sha256: d6c698c83ec32c29c8375ee09189e71523fa9f2a0c5e06b9dcb1c515e4cbbcce
   - page: 28 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
     sha256: 133b60ea717afbf7446bfd076f4a0fcafb032b23d9853071ddf7414107bd0810
     page_sha256: bb0776a7635703d1ca052dc03b794463e08e4c873d3f570bee39673ff857af79
@@ -155,12 +156,14 @@ pages:
     sha256: f20c53f6dbe3e64458fb539cbead50852a46c1c5b26ddb401d19b2a3418e34fc
     page_sha256: c31e0f1bf76dfe8527fbacdb64b9c6a8691c9730a3346e9a3326445f23cb8a10
     small_sha256: 6bd518f62497517bb391de643faf87db8c1f39228780c1fc6b9d2cdc77dd2340
-  - page: 40
-    text: held
-    scan: none
-  - page: 41
-    text: held
-    scan: none
+  - page: 40 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 2336fdaa3759f9255a5a91d44e48bf993cc206761aae2aa1ad045cd8b670fb40
+    page_sha256: 8f165b5c38052ec3970b8224c9f57fd5d5a6ea2b7c4a74af9d0264c04c5d2d78
+    small_sha256: c8b43b588d7f5d0da8e93dbc5a0eaeea18ebd0ecbad7350fb570a95fb59d0449
+  - page: 41 # rendered by pdftoppm 26.06.0 at 300 dpi: tiny stencils of at most 16 samples
+    sha256: 612118a870b453fb61e8084c2e5dbe2d07e2565ceecefaee4052e3cf0e61daee
+    page_sha256: c91bbed4a9fb4f71ec111d324cd99cf42d56f48de38945d6c53e1bb084973514
+    small_sha256: 238f15f77aecc66ea09549d17f28b7553d74420e8b4e9ed1758d4c7d09baa3fa
   - page: 42
     text: held
     scan: none
