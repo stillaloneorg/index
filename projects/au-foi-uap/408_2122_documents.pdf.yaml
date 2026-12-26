@@ -1,0 +1,39 @@
+file: 408_2122_documents.pdf
+holder_url: https://www.defence.gov.au/sites/default/files/2022-06/408_2122_documents.pdf
+file_sha256: fc5522b369660837855782a0149dec1a2ac29d35325c7de0ada07a7760639f2f
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 139fc1f781c445223bf357068e897a9b68ce1782e538e9eb1b6965e0cca75011
+    page_sha256: 012f7dc67700a9bc0cbb9b44f04537bfaaaf1d40d943235fc9e94eaac8392f81
+    small_sha256: 6c1fd01386a5f68388419d2e8c95ef5e8633909747114cd2aeee6e1b42add2a4
+  - page: 2
+    sha256: 4313cf2532bb52a35bd9e7229f305090886c293c562c6e833ea4154fdbfee061
+    page_sha256: 05e6a926ec0ebd39ddaabec96e3e7aae645d5b3de0f418fbade8c1d3a0ef08cf
+    small_sha256: cc8dd8c2ea5d6d00a2882c5a651df60def8d0462e61a17654cbdb72314226afc
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: bc1346edff47d377f24d9e946697c87737c9da74c64ad64eea833e0b45714ee5
+    page_sha256: ec2adfd6a216f1a138e40102a67cc8aadeb97c44fd4db156d316ec45e566e5d1
+    small_sha256: c43f77f91aa3bf5d530ac3902c693a34685eb61c6bde30f4723c316b8d13b0af
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 5bcaf7add95254ea8cd55b8a4271932a230de245007fa6168c31763129ee984f
+    page_sha256: a9c7ebd4217006447b92f01a8c0908d06eed4aadb97dc51ccd14a18a6b4e4751
+    small_sha256: bd5ac2f26624e0666243b07bcafe29be17e4e8794a38a10b383882fe7006af80
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9e885e15f01b636ee20229ac727767185d62efa2fc4c7cd2d68cac36edeeb07a
+    page_sha256: 33d0a2cfc8e3d4eca6c5b64f47bf15fee12cf206641ef3daea8bd51094bcfc0e
+    small_sha256: b76edfa0482e00867e28c631bebc28da785b1ada1075bb65e0fcbb9da9e648bf
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: a735590b391819667b1217aed8dc41f73b1db096d84bf4cd9d0506f195e23280
+    page_sha256: cfef486028f3378263040421221ec4e45da230d5970b98a2949cdaf6438f7b01
+    small_sha256: 7e3f2e03399eff9c7fc54d55cd4cd684a17e7828cbeff4cf7e0bc7f2447e1ca0
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 0e8992064b9a6267e57e75cef4487e1fc1ff5b623d2d6313c08a8c998464892f
+    page_sha256: 91772add71520d2ea2f62620b8413c15ef116221eacf2e013da1e14cdb2b1a75
+    small_sha256: b781678ff108a50857015e54f7e4bfd35f06731c1ed01a8675a47047c90df34f
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 95038b008ba8b313c0aea6f64c80f3810af995da1e3f6f93dbd427d0e14bbb30
+    page_sha256: 55f94987cdc6c5e32c60400451d3c161f3b67c7c0e98e96d0196c8ad12d38808
+    small_sha256: b0e4bcc307f12979f51a73e09273ba42af8313f8321bbce7ed2d1fdea973c377

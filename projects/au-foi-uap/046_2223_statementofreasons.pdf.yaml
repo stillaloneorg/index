@@ -1,0 +1,23 @@
+file: 046_2223_statementofreasons.pdf
+holder_url: https://www.defence.gov.au/sites/default/files/2022-09/046_2223_statementofreasons.pdf
+file_sha256: d45a49a2c53f8468f8132aed2f5e699e2b1194542a979d4b67ea08f0e24e9a5d
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e043418726c171f4441ec965d2af83f9f0f467949186dfc4b90af759ebc92b48
+    page_sha256: f2642f6599732e8bb0039264977f0ba2ed030c1b86837fd14f5111163f2a78f9
+    small_sha256: 110765fe4ab431328ac2956934afd3e71e56a720ec27757c4279fc021edfbdc1
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 434c1bcaa46624dc435bee10a81368a5ec17b761fc20976d1ef80ee73d76cea3
+    page_sha256: cca6c2e73066ffc96688a8814b72fb6da7d4a32b219a4a204cfcbfca23dfefba
+    small_sha256: 356967257e9b51113cca59e3f311470691eb3036ac73b9f82e109d5ce9bbacd8
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: eaa55c4f2899178b7a2452d533e67d2dde922833eaedc0cbf7116f34e5babf01
+    page_sha256: 28792f43116589ca4d6b5426e474907b46c4d2af173623eb6593ff9893752e0c
+    small_sha256: 01d0258575ff6938e3849c79ca71704a3893cbcf0f39e35454ef724fae073b4e
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d540a979a19e1cbe8aed699cdaa6b7e42509809ddc88abd29701541658914a69
+    page_sha256: 8b58249d21ce9240d7c1823a7a80b38eb1026fd1ad408d8224c6307baa755a7f
+    small_sha256: 8e6bd198c6633c39130d3620f034fde74fda30f4cdcce802b17e94bfffdff922

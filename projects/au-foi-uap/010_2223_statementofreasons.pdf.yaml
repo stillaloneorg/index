@@ -1,0 +1,31 @@
+file: 010_2223_statementofreasons.pdf
+holder_url: https://defence.gov.au/sites/default/files/2022-08/010_2223_statementofreasons.pdf
+file_sha256: 9590f481584f1f31e8d82f7c5b21fb67f9f85c330eceb9448e9840493424c343
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e85e8ce7698452c2133fa7d6ff8d13f39c8411e321c27b730e26a9ce6cddc468
+    page_sha256: a83b1b1f24c0ab354646028de6a834cc37aa475ad6cfb6f0d6f76451a1172986
+    small_sha256: 2ba12647b6dbb8204a813ac6d951a2f17dadd47e4268b903d3c800dd07ca7743
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3d2f32ae0ef2e7a522cffd4682e1bda918cf3e993a8e1655e3ad6685d4351e46
+    page_sha256: 16d5648511688a92e7ecea782c9cd00003587d8e78e36b06132722e6af7d8e06
+    small_sha256: fd2e2b783ad2d975ae58164579d2d7289917e7b547a6d654ea9355eda2fd9aa7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 80168a04ea48e86294151f0f116d24b9f01968523125cd94c527666cdd3385b6
+    page_sha256: 4e6c695b114385586e21d979a8e01b10b7fed4e8eb0bbd397909fb6ab0d81ccc
+    small_sha256: 502a8263a2b73bef71a8cbf45bd2a9abd762ad430aadce93b5af939f6654b8de
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f72d2cd57b62b24c2d9a3cac3651c3e008a0a08522a4a3e612ebf591863a3907
+    page_sha256: 5fa38e726a2db9cd0aa07b75a4fdf9dae173775f672bd52d81cf8bc238fd4812
+    small_sha256: 7377998aa5a7344b4a82020c898a04279fe81fe04b83b62e4db99617f75bf3b1
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d6c9a4b279808403aa1e87dd7da5fcaa23287795061d2ca9e7f4fe0ba030e35a
+    page_sha256: df31d9e8514c72aef079c4a29b11f54acf0dc0df71a5bcba0a4196d7b34df895
+    small_sha256: 4f5ea39d5300e4a4f77523ced77da858d9cca89a12b958ee1c6ca546c1fe79a1
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 84b5426cf93165ec8017d87ee5461075c255989cf4573019a388a41e12cfe162
+    page_sha256: e3db023c7f96062ff21cd568eab23d8600f2a7a19df4e5910c7eba2055f23e93
+    small_sha256: b2f372e20191bf2f3911f3a79aaf5132c4fd176fea409bdb491e93ec42b95fe2
