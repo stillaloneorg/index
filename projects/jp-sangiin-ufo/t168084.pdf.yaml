@@ -1,0 +1,23 @@
+file: t168084.pdf
+holder_url: https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/168/toup/t168084.pdf
+file_sha256: bc1dd37f201bd7429ee8854d9a654528cec897590c6c4e02d870683e0c791cdc
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: e24075f6f4b5c953c470870ca7cb05a2bbde562cf4651900b98c59b75e9dbfbe
+    page_sha256: 2dbe031bcb2b741cecd05b9c8a3aae6b0ccd1dd41513fe83c9e9a32c124cebae
+    small_sha256: ac4cfbe69524ac4f3472cd9874fff9093d5c0dcc9e4f5324c9f0437088e7a3fb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9c9f1521c0995d60bdd67513bbf3525734d912901c91e82f451603974a103080
+    page_sha256: 2b6b49f87f4ddeeca7e69b3d912f28b8d9fe8921c215bb0238e66992b5992104
+    small_sha256: 272652efe54e14c432adb9b591a89a82a1ec33ec27d600cf5ceedb3fb2f3f4c8
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 115c3ab96c82d230c883f2ab64f59d711b59813382c642ccf155ec8cde730b2e
+    page_sha256: 246e513221636fa3bb61895272a65640f76587093f82375fd297dd01be3b4784
+    small_sha256: 45cc55e3fc9249cfc62ce4a17d094b1988b724bac75c1911953dda53a885b111
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 0a7c22948e00050abb09e82e572f661e8bb2c5406c5e456f9bab672f95495fed
+    page_sha256: 2a29ada1db2e6653b9e3a8237fb5dc5c45fd1cb5030621616524abdfc1c663c2
+    small_sha256: 0831ae44dca5936166c130828b91faca9774adba22eb251a1ac3c8d8279fe1e4
