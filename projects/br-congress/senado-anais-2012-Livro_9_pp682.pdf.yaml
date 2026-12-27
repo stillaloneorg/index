@@ -1,0 +1,15 @@
+file: senado-anais-2012-Livro_9_pp682.pdf
+holder_url: https://www.senado.leg.br/publicacoes/anais/pdf-digitalizado/Anais_Republica/2012/Livro%209.pdf
+file_sha256: 75fd5eb610990b6582f825cbd10f1be9f066f04ae705790f0d7459d220efbb7b
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a54711831d8147fd905b62498b8f1ebb7f091b4c58b0f4cefc2309534df42dd1
+    page_sha256: 512c898b41700b3b0347b4a4c111eb3b9da0db92e8a4a6a1456e3c0280716ec8
+    small_sha256: a761f0cbf286fbbdd3095fa75cec38066705ed48f879d3531b4b8f6f8be12231
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3e13dc66cddb8da040486bb28311d4db12ed0b7c5e602503a12d9bb4d04d0cbd
+    page_sha256: 287c59f0cd132d278cdcc71a1072d66c406dd110c2e9c727648f4d0c78e92bce
+    small_sha256: 14dbb1fd7f2050544c6c38c085dfc485a427842c47a32393a22bac26b87cd027

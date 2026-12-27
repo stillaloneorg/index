@@ -1,0 +1,15 @@
+file: DCD19FEV1955_pp26.pdf
+holder_url: https://imagem.camara.leg.br/Imagem/d/pdf/DCD19FEV1955.pdf
+file_sha256: 60662f902a0debccc3d4eda4f927e79fc7a851de0760aa1cf0f47e254ee117f5
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6bca3c4ce520fb2e044814e979b409402fe5c42a50eb0167707b35223934297e
+    page_sha256: 9e231b589a580266a6f7f47bca1d5222f96697b3e969749ed51cb5ba725a6fe9
+    small_sha256: ef98373cf1a9137f06a829848cd2705ec0e970e8b3d496bb2d859c1a7cc62f4d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9f4487da33b6e4e5d7b8cff849352ba23542b4631f7a254ec3386732347a9c13
+    page_sha256: d258944db1c583143323facf19b292d11927dd6b33f9beec1de3daa62be31414
+    small_sha256: 0ada9b7334a9373635136e6490b8ca249f30decfcb97103a1923fed2b8c8b474

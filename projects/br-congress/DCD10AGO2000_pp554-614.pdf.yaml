@@ -1,0 +1,27 @@
+file: DCD10AGO2000_pp554-614.pdf
+holder_url: https://imagem.camara.leg.br/Imagem/d/pdf/DCD10AGO2000.pdf
+file_sha256: 761651a11522aa76338ecf887164b3945470ae1d47fba70d30f291e6d40c3ca3
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1dfeb509169bfaaa85afad0833a7c752709939fd8763000dd4fa9a0ecf6e4599
+    page_sha256: 4df61cfbc6560e2b65187f9583992775d78bb17944ae4c8f52c23cfa78b8b908
+    small_sha256: 652cbc064e60e200cfae4f6e07780a32401245d5fc8e89e59f8bdf3c191acb7c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 07fb1df7140ae0fc7e07c1111d27a18233780613a559d06e72af7f9457307c78
+    page_sha256: 6ae358174e3c66a63ac5858b2023b53923e42c8c8b9e6a9a8157e06441bc4d3e
+    small_sha256: beafdb950e08eff6e360f9d1335bae86aee2da898e005d30d7642fa9b2773984
+  - page: 3
+    sha256: 40278e5947406e9ec271d1e666977981492cac965d1c158710f13ec8b7d49376
+    page_sha256: ba7a5c254c128a5fc38e518aa882b2a15a606d8286cdb713d8d16fa7ba57a183
+    small_sha256: 6ad327a25695731a80fdaf427692e366ec298aefb44388803f729303cd28f82b
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: edb1b745cf1145f351918d64b5548c44d58fa80340ffc408acb95bea94998354
+    page_sha256: d3a8aea5852de2186fe244d909d82d722c1e447f125c8087e477314f5a62794f
+    small_sha256: b540a4385f60f16da149c2acfb99d38d0f70083bd7c46164fc2d1d333ff73a8b
+  - page: 5
+    sha256: 410e9dcf0732d387edda71f5c5f436d41bffa50c57ac9a49a2993c58f1be5736
+    page_sha256: 0607dedabd7b94260ee1ad7db46d493dd3b32e2922f611bd9f7b6d016b17a588
+    small_sha256: b9fd4bbee24e16a42e4284c6b38d4e15306f73eaa0093f0f5c790121f8d1547a
