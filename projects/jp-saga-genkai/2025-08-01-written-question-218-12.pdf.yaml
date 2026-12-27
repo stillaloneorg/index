@@ -1,0 +1,15 @@
+file: 2025-08-01-written-question-218-12.pdf
+holder_url: https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a218012.htm
+file_sha256: 37b880a2fd665331b2b76d116e02da4028a1fd8116bf9b769e078c810f7775ef
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 21bcb913440031dd56f32ccd067b52f6b1f4769cecc05ace4ca2e119c86a0164
+    page_sha256: a70da3d1ebc81227919ee2c24e5b4bd6722dd8a2f5193e38bc049d5891ab7a62
+    small_sha256: bd14028eaaeff73fceb54c98ac31ba5787f054ac44261f5bf8e5b39ff8fd83d5
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d18f10f83bc3130c3d8616f1a4e9dda313bed8f60233d55d853cbe72c1d0d69a
+    page_sha256: 52a12c0c2b0a24308f751f721ab8ebae56c54e40a40272a4040a276a335403c2
+    small_sha256: 72c832ab81ae1d87dd4849ec888ae7915ac4009026069e3883a9ca122060b2dd
