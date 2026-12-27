@@ -1,0 +1,15 @@
+file: lv-defence-ministry-2024-09-17-unidentified-object.pdf
+holder_url: https://www.mod.gov.lv/en/node/13123
+file_sha256: 0a2086a9214b55cb84f8a7543351d716fcbbeebb86153a5749eb653e71c266d5
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: e0354aa9f2865d47760e6c25c71c87371c9e098d142b702840d189e5296ecf02
+    page_sha256: 4ddad395dc56e1ab5d782a1968c29749f4283076e5a6ad6cdad1bb334a000eee
+    small_sha256: 5779b36cc6e71778a5cbf38e984b3a973ff8cdc78f8442df77f6924c296e686b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: c5d0ad9d5966ddacef9dc0771bac055181e0aeb9accf04fea8e6c8f382e332cd
+    page_sha256: 5d26403151b964f5229f6fdf26dcfc28fcf4415d79079f545084f9cc8dd1bdcf
+    small_sha256: d105d72c977ab2106cb195956115cf4661fb65fff8103aef5dc372bb5701aa67

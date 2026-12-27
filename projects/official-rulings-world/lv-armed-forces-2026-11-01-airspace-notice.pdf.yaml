@@ -1,0 +1,15 @@
+file: lv-armed-forces-2026-11-01-airspace-notice.pdf
+holder_url: https://www.mil.lv/lv/zinas/apdraudejums-latvijas-gaisa-telpa-nosledzies-7
+file_sha256: eccbede9bf59c29d21508e691594eed295cd684a72d1c68e6130ef544fa4b7a3
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: d6e218f00c9c5c602da732d7f7000b7802c702dfb93b42c1f8d4b5a39736f835
+    page_sha256: fbcd2e3fe721923c8fa0d7639b09d4218aa020eb1f8ae78221f84825c817ef0e
+    small_sha256: e49026141cca015c456fe754124a5aee45a8386eade313e37e405cd0cf0decc8
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: be94e1c00d2465fb19ef5df66c3ed03a3bcba6fe9145fa4f15daea532c69ff8b
+    page_sha256: f712c9ba5c1987ad0eac9ae5208dbd95fe1310e944644cf3711c2a059874dbc8
+    small_sha256: 6c91948d50d76e6d2b727669048ccdb258769881fa5020bfeda8fcbde8d645a3

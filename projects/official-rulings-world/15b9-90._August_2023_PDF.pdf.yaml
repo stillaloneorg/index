@@ -1,0 +1,34 @@
+file: 15b9-90._August_2023_PDF.pdf
+holder_url: https://www.justice.gov/d9/2023-11/90.%20August%202023%20PDF.pdf
+file_sha256: 937c9d50645f3e2dc09fda3fdf3935888ef859780e7c27bbd55767a683a1c455
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c040d75ec4a3b273ba323ce28d3a533b5fe1eac46379de8b4fb575e77451a7dc
+    page_sha256: 2c3e4272dd0cbb96eb662300cc21ab3846a27036fd85e01f77bfdf4e3099bc23
+    small_sha256: f82bde2ddfc02d5fa7dbe031da8eba5da47203fb3224382938f4aa63a37a369a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0e0b9bdab1f75a3d10568bdf3d766c0a30cc10209fc74b44260f8f933b1ab9b9
+    page_sha256: 7c1f6a937933219d527423836080d29247d2e22cf13a30c697184c918c2fc431
+    small_sha256: 4d09c3ac8b513f0153e59c70edabda903aab489317e9ab5acee9f069715667b8
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e3f5fa68aceb41072f84d46dab8495458aea70f517fb3b58e5f2051a6380d466
+    page_sha256: 858f3456b80f518e61245449406a7e0698d0df4ffc0dadd56d240f9afccd039a
+    small_sha256: 4d2c15df4121d06883826d0473b51cd560d3bb31e5a8b0e98670ff4ac09889b5
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none

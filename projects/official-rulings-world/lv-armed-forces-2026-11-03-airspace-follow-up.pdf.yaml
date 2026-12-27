@@ -1,0 +1,23 @@
+file: lv-armed-forces-2026-11-03-airspace-follow-up.pdf
+holder_url: https://www.mil.lv/lv/zinas/nacionalie-brunotie-speki-sniedza-papildu-informaciju-par-1-un-3-novembra-incidentiem
+file_sha256: 5093ecb288fdbd999bbcf97fb248ca673089e2793c5a8f566afbca7749516498
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: c8569ba0eccc03665a1442269799ecbe8b6abe4367df3d4d9933fa45c43ca9dc
+    page_sha256: 72fd2f22984e08aaef35631d62640f5713ce75651598cdec75eed0acf43feabf
+    small_sha256: c81a7b55a65b1f4f35292a85c0a6d9d4a200829277bce05afc3828033e1ddd26
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: ca3e91d6109b8d86251895b7389dc95d5650cf30ea965429c6f195f06bb1be24
+    page_sha256: ea982bec624ac8b0ef6e3d16d1d0ba61233ed3783c5377e3b5da23dadb217d4f
+    small_sha256: e17ba978b3b668b06d79c8e12e82e9849591ecbd8355911ba8b08414e6cc56ba
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1e8e3e356e0707e3f30eb36eb0028e8195f968d8ee275d0f65430196be1a83ad
+    page_sha256: 61b095932c8d4d755257bfe82792ce5a51e7ac04e2c15dd736b6e0c6967ad39d
+    small_sha256: a168733e1e8bd4b46bcb40034ce4f406924a24ccef29e1b20cec642e8f49b926
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: ac3af1321978055e0e8e5c6460ed2fd72ee48414d11db5cdc00a31f556039501
+    page_sha256: 55f2a16369520ac5b83ad8573a1288f896e68933794c52ece5617fb42fe8a35e
+    small_sha256: 00169a4a4f137eaa9600bbb6c437bce21438701de21f86069c99a443a5326379
