@@ -1,0 +1,15 @@
+file: e-petition-5178.pdf
+holder_url: https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-5178
+file_sha256: 94c3394daa16c5f168c481a5a1da20977aa38e1a48e25e6d9c24741a9f66e22c
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 668d46c20122f2d223f8562544abc1b216394608242049e747e28731b1978331
+    page_sha256: ec01eb5dded7f0d85180f3ff2184e1b46d408121c6c56ef32b1820cc23d65e41
+    small_sha256: e18b0f4c316382994ef0d1f376027e745d47537bdd2edfc70a3698f3a2f0ae06
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 6380e5f6b0d6e29435619648e5d1cbd094892d9159da41b7fa117a532db6b85d
+    page_sha256: 7d6b0303d0c687f0ae498a053fbfe56e6f355da71f9bc753a70e1c64158b624d
+    small_sha256: 79b2a6018dac4dedda137f9a730882b7e89d3ef44dcd72c89c9b7dabdcfa5512
