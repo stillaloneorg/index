@@ -1,0 +1,19 @@
+file: sejm-10-8-2024-03-21-10.pdf
+holder_url: https://api.sejm.gov.pl/sejm/term10/proceedings/8/2024-03-21/transcripts/10
+file_sha256: 88fbb997901ba5697719aff83c1121368abcc453d9ca1c19024aed514f2887b7
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2980d63d067981f2c0a2d098e5e933fd918aebc336ad4ec76cec115c45e76c34
+    page_sha256: a804cf329106e7cd728a32222e8d8cde36a3ad02b1fc1bac09df13f7a8998ea2
+    small_sha256: 7eda308d6683a9aa2617984ea180ba03eefb7547862967a5dc377d9eb80ff65c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 8d503895f7ce4c1377c35bf3980211d19afec2ea31f5ffd55632dd936b04e862
+    page_sha256: aab102df7ec67e29c5eedb87b682099db862293455c9b76774e0ab6a49be0ba9
+    small_sha256: c8e163529990be3f7ee70cdeac62defbeec719a60c4fcaf0c9f2795e4f9e4242
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5581b8b634b43fd44b421a0ba24ea491470c2c5da2e5323dc52d1f0bb4d99f0c
+    page_sha256: f0fa77540e7bb4d906f8fe64c977ca5d2fb86c58d1ae8841518f6ae314a87ac1
+    small_sha256: 02dd33adc990062b184f56977eee1e916113616b427f2a2e53b89214b564b3b7

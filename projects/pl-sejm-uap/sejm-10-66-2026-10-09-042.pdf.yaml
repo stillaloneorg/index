@@ -1,0 +1,11 @@
+file: sejm-10-66-2026-10-09-042.pdf
+holder_url: https://api.sejm.gov.pl/sejm/term10/proceedings/66/2026-10-09/transcripts/042
+file_sha256: 2818faa509fe169c87c77b860593c7e65c9de28090df9fbf712ab415960a4055
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: a9990b518c2ef399ac1fb4db2669eb38b05cab1f1e2a46f024cc31f426f77fa9
+    page_sha256: fbc9ff67699227c9db6a5507b3309f04c1a0341df7c2e78a2b95f2b0a2545f54
+    small_sha256: f8aee1eeb7c19e4a2d31d0a53930705c0547df13e1c7d46c3b3e29b3d18bfdc1
