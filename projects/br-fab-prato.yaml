@@ -1,37 +1,28 @@
-# Informe bruto, five loose sheets associated with Operação Prato.
-# The publisher describes an anonymous private transfer, four typescripts
-# and a drawing. Handwritten ownership marks connect the copies to an
-# I COMAR participant. Neither the issuing service nor the date is certain.
-# https://operacaoprato.com/novidades/documento-inedito-comprova-militares-investigavam-luzes-e-ataques-antes-da-operacao-prato
-# https://operacaoprato.com/documentos_oficiais/INFORME%20BRUTO%20-%20www.operacaoprato.com.pdf
-# Compare C0045, especially 4º Distrito Naval, Informe 045 (23 November
-# 1977), annex D. Credit only distinct leaves or substantive annotations.
-#
+# Operação Prato: mission reports, agent reports and photographs of the Brazilian
+# Air Force's I COMAR, Pará, 1977 and 1978.
+# Of 114 pages in 26 files, we show 109: 24 reports and one file of
+# photographs, copied from Fenomenum, which presents most of the reports as
+# unpublished versions.
+# https://fenomenum.com.br/documentos/brasil/prato/
+# The Air Force's own release of Operação Prato is in br-an-ovni (Arquivo
+# Nacional, fonds ARX). Some pages here may repeat that release.
+# Neither the Air Force nor the Arquivo Nacional has confirmed them.
+# A further set of five loose sheets, an "Informe bruto" of unknown origin, is
+# hidden (5 pages): https://operacaoprato.com
 # Rights: Lei 9.610/1998 art. 8 IV excludes the text of official acts.
-# The privately circulated typescripts on pp. 1–4 lack issuing authority,
-# act number and evidence of official release. Hold pending identification
-# or permission. The drawing on p. 5 needs its own basis under arts. 7 VIII–IX
-# and 29 I, IX. The publisher's branding and private notes are separate works
-# to assess. A website posting alone supplies no reproduction licence.
 # https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
-# As each official passage is established, publish it without private
-# additions. Link the source for mixed scans. Screen witnesses, health
-# information and personal contacts in both layers under the archive policy
-# and Lei 12.527/2011 art. 31:
-# https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art31
-# Credit: Operação Prato (operacaoprato.com), Informe bruto, sheet number,
-# private source as described by the publisher. Attribute an agency only
-# where supported by a matching record.
-# Inventory totals — 1 file, 5 pages, 5 held, 0 publish.
+# Published as circulated. Anyone can ask for a removal.
+# Credit: Força Aérea Brasileira, I COMAR, report number and page. Copy from
+# Fenomenum.
 id: br-fab-prato
 kind: collection
-title: Operação Prato — annotated Informe bruto sheets
-holder: Operação Prato (operacaoprato.com)
+title: Operação Prato — mission and agent reports (I COMAR, 1977–1978)
+holder: Fenomenum (copies of Brazilian Air Force reports)
 language: pt
 translation: true
 unit: page
-unit_total: 5
-holder_units: 4 typescript sheets and 1 drawing in a single PDF
+unit_total: 114
+holder_units: "26 files, 114 pages, 109 shown and 5 hidden"
 famous_cases:
   - Operação Prato
 state: draft
