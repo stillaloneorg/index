@@ -4,7 +4,8 @@
 # sighting of 1964. The case files keep the Air Force's redactions.
 # The 23 yearly indexes of sightings, 1947-1969, come from the Maxwell
 # Air Force Base microfilm and show the observers' names.
-# Of 136,570 pages in 11,758 files, 136,567 are shown and 3 are hidden.
+# Of 136,570 pages in 11,758 files, 136,562 are shown and 8 are hidden,
+# 5 of them a second copy of the same case file.
 # US National Archives Catalogue, microfilm T1206
 # The Catalogue marks series 597821, 595175, 23857152 and 23857158 and
 # the five records of series 23857159 “Unrestricted” for access and use.
@@ -23,7 +24,7 @@ language: en
 translation: false
 unit: page
 unit_total: 136570
-holder_units: "11,735 catalogue files and 23 index files, 136,570 pages, 136,567 shown, 3 hidden"
+holder_units: "11,735 catalogue files and 23 index files, 136,570 pages, 136,562 shown, 8 hidden"
 famous_cases:
   - "Mount Rainier (1947)"
   - "Maury Island incident"

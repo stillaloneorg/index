@@ -2,12 +2,14 @@
 # orders, findings and reports filed by military and other public bodies.
 # The records document how officials investigated sightings, including
 # those covered by Operação Prato.
-# The 921 files contain 3,594 pages, of which we show 2,686 and hide 908
+# The 953 files contain 4,038 pages, of which we show 2,784 and hide 1,254
 # because of copyright holds and repeated copies of the same record.
 # The archive serves the same two pages for dossiers 0031, 0031A, 0031B
-# and 0031C, so we show them once under 0031.
+# and 0031C, so we show them once under 0031. Dossiers it serves both
+# whole and in parts are shown once, as the whole dossier.
 # https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/
-# The copy of 1979_tatuape.pdf came from Fenomenum.
+# 1979_tatuape, 1982_anapolis and 1984_sao_paulo came from Fenomenum and
+# Caso_Parintins from the Internet Archive.
 # Brazil’s copyright law excludes official acts, blank forms and their
 # instructions from protection under Lei 9.610/98, article 8 III–IV.
 # https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
@@ -22,8 +24,8 @@ holder: Arquivo Nacional
 language: pt
 translation: true
 unit: page
-unit_total: 3594
-holder_units: "921 files, 3,594 pages, 2,686 shown and 908 hidden"
+unit_total: 4038
+holder_units: "953 files, 4,038 pages, 2,784 shown and 1,254 hidden"
 famous_cases: []
 state: open
 gate:

@@ -3,7 +3,7 @@ holder_url: https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/03
 file_sha256: ccc068d0108247d0679d72f69b08093911128e86a44dcbff44006f2fe9d20555
 page_count: 5
 scan: shown
-text: publish
+text: held # the same pages are in the complete dossier ARX 0354
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
     sha256: 21a68dee1a881f0c9453824c96d23d2555ad9f48d40c2615f2dbe73e0d66a095
