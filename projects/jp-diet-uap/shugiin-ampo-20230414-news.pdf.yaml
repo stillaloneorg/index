@@ -1,0 +1,19 @@
+file: shugiin-ampo-20230414-news.pdf
+holder_url: https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/News/Honbun/ampo21120230414008.pdf/%24File/ampo21120230414008.pdf
+file_sha256: 58c670d462b50a354fa5b708b0c08aff08da12cfc4849e16a2cb5d52589d34a9
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 213d6fe26fcb824c48df178d16e227691743a6ddad4a5f9f4d456f035f2563bb
+    page_sha256: 1b2213c3d867d8d1b27e81edc32c0144fc2c9b5ea447132ec70d02de95cd15c7
+    small_sha256: 970243e29d38149b68ffae65e299108dc7541c117147a363230b2487e9d653b4
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 8eef3784715dfa4fe9d9a13b0f67fb822289fff932d319384409d2485bd012b4
+    page_sha256: d0aa530d5b574961002cf0426cde005904de09d68fb8ce6fa0fbd1dbac47e118
+    small_sha256: 8cbcb529a335150f09fe846a9678dec2b7f2e7fdb89b1d25871712924c690fdb
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5b6a64db116c5072483ce9d9c095dcec03abfea12edd6b1deeab2a54417366af
+    page_sha256: 580736ea8f538506684515665730e91bea4732ddaf9375987fbf6f710fada4bb
+    small_sha256: 29885133df88ad51afa3838d93213e365e9594e7bd72c2510395a12be8331afa

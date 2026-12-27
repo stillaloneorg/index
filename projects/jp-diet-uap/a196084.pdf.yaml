@@ -1,0 +1,23 @@
+file: a196084.pdf
+holder_url: https://www.shugiin.go.jp/internet/itdb_shitsumon_pdf_s.nsf/html/shitsumon/pdfS/a196084.pdf/$File/a196084.pdf
+file_sha256: 190cbf28d45225f98e9d1c72b25ce22d27546e928a3403ef482e7f58e7ab13bf
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1ec6fb27c66941695df26c9871457a492dcf549a98b7a3a402d41b7ce1b89439
+    page_sha256: 64949eba1ba38a9d0b0804192dbc9d25e3096bab7fe27ae8089e739a5e1b2648
+    small_sha256: 5fc62c308ddb1dc564de6a474e10cd7f7db1cee49daeafe00d31b02f0126a10b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2b87d0bd6e53c33c067f53e7dda7e567710a8786c299291db3be641bd617c0cc
+    page_sha256: 502d3b7a70612a6ba0e283a859068beb77583d21618d3e24c1a4cff4b099c061
+    small_sha256: 91d98aff1fe76254de23eec372a79c97fe741bd9682d5eff7db892eb1cf34026
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 765b0f47bcaea567ea0c0f2b4c9961c52da29d22a082b59abb7378a11ef94105
+    page_sha256: 76f144b398f523020df91ea6cc8def7a7c7a2f468acf47d72e25499a3d07ab03
+    small_sha256: 1ed3cc2d79f6fd2c0658fc1a12e8a68e14bcf866e82119580cb8a74559a21f68
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: cf93f0ff34cd3151c84c5e6402b938e5647d3f3169c4d3e2c8355dc650dd8699
+    page_sha256: 856e3ff7facd21e1971e3a33ad959e756af63339a926a8b2f3b2cd255b3d6757
+    small_sha256: 30bcb5d9ae3c3e6d5a33209d6f5dfb015d74ec2bff6b7e347b0c32fb08f54dd3
