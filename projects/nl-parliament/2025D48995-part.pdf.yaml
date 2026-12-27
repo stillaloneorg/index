@@ -1,0 +1,15 @@
+file: 2025D48995-part.pdf
+holder_url: https://www.tweedekamer.nl/downloads/document?id=2025D48995
+file_sha256: a90fcaeea113c2fde0b2b8387e291d5b263337ef328cb398f66e116cb65f1e79
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 070bcf44223116981bbf6b186a5f96bd8387c57da3084e4063faffda734cf4ef
+    page_sha256: a97091bbd5e9ffc694fd6ff77179971624ae214cdc5a22482f3dd16096db2114
+    small_sha256: 7f8feda50d38ef391d8956b3b1e99017ec5272a03fe10e9fa1bf74972984cf0d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 90b0c383d81dd8ad99482ca55de7aeb900944563e55d922d2c8b6f9d73056cca
+    page_sha256: 841d1d2cc0006ef5004f7d6d505109f05734240614dd1c98d6737047b7ca540b
+    small_sha256: e23d21874c4b05ecba34eb0b719078ff238a26492486918d0f799b1e691fa2d1
