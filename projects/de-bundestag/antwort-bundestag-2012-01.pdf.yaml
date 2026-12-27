@@ -1,0 +1,15 @@
+file: antwort-bundestag-2012-01.pdf
+holder_url: https://media.frag-den-staat.de/files/foi/842/antwortbundestag.pdf
+file_sha256: 4871fd1cf6b51abf80819ab9dfd41c88f357c875f3edfa0872a4dc2d208df048
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 3a232375df91ea3902ffdf4861c00380bd435f58a350cb41111f4261c727cc4f
+    page_sha256: 7067c78a90e71b141cd5c08c904e45f1731b48c2a0fd3399970d601f617e072b
+    small_sha256: 0969aba5f02cb9290e1907fc89ee5360931c15784ed8854cefc9810758b536a3
+  - page: 2
+    sha256: ad816d9cc3de5817f1e8a7352e72e35f8cbc3cf831fe9b64947cf99731d04dec
+    page_sha256: 6f351109214bbdeec3ce0093942460768108258c7789bc64ae6b35b96a8b46b8
+    small_sha256: 123ef7c02902ba3a01ea048aed5ec8f4b12608b413223157898e8aa51be44918

@@ -1,0 +1,23 @@
+file: BT-Drucksache_16-12009.pdf
+holder_url: https://dserver.bundestag.de/btd/16/120/1612009.pdf
+file_sha256: e3528fef25c7d48e71455aa311637b90e9f5c354305509992fc8f99ee0719949
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7dc440cb3896a39a97c93ef53d13c2b726f6e0c7345325b4afd1a792ec6e05b2
+    page_sha256: 571fe7ad1e69804b39aa763dedb634b623e754ad20154d04dc27ed6716e037c3
+    small_sha256: 1738dbba8633d09c2a0175360f72a8fd9decc923cce502a53ef4d438932ec0bb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6038dc415a3c7dfd759b65afc45b8d1ab467a50f87381762992e0c696461c9fe
+    page_sha256: bb93167aa5d47b5f03cb78c5c46cdafb47049ae78fb477276b47e0792a08ee1e
+    small_sha256: 5bfdcfe091d4c57daba507524824e59b198dc3a6d9f3869a795462df875504af
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c5effb9b9852c2474aa7d96574bb4cf1d803a7a96c49210a4e10c5d89c0565b8
+    page_sha256: 15a59f519a35ab439fc25ef9584bc28346150b7f905dd955cb951ad7137831d1
+    small_sha256: 5cf338b154cbeb443446bdd08c362d4adb4d4a464546550a5affecc5f0a9b1da
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d115749468877c40ca593c4c9f0f62bef7c07a04ebf464102e1528876af398d7
+    page_sha256: 17fc902549ad42d76d80e136b3be6957201801c70bed623b27b8849f1d93717f
+    small_sha256: 8fe99a6240320773e874797b690878bec95ee2c70fba6fc862be9e8a7f9afcbd
