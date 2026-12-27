@@ -1,14 +1,18 @@
 # Project Blue Book was the US Air Force's investigation of UFO sightings.
 # The case files and administrative records show how the Air Force handled
 # reports such as the Washington, D.C., sightings of 1952 and the Socorro
-# sighting of 1964. The scans retain the Air Force's redactions.
-# Of 136,125 pages in 11,735 files, 136,122 are shown and 3 are hidden.
+# sighting of 1964. The case files keep the Air Force's redactions.
+# The 23 yearly indexes of sightings, 1947-1969, come from the Maxwell
+# Air Force Base microfilm and show the observers' names.
+# Of 136,570 pages in 11,758 files, 136,567 are shown and 3 are hidden.
 # US National Archives Catalogue, microfilm T1206
 # The Catalogue marks series 597821, 595175, 23857152 and 23857158 and
 # the five records of series 23857159 “Unrestricted” for access and use.
 # Federal staff's work is in the public domain. The files also contain
 # material from outside authors, including clippings and photographs.
 # Credit: NARA, RG 341, T1206; scan by Fold3 in partnership with NARA.
+# Yearly indexes: U.S. Air Force; digitized by Isaac Koi; copies from
+# the Internet Archive item ProjectBlueBookIndexes.
 # Transcription by Still Alone.
 id: us-bluebook
 kind: collection
@@ -17,8 +21,8 @@ holder: US National Archives
 language: en
 translation: false
 unit: page
-unit_total: 136125
-holder_units: "11,735 catalogue files, 136,125 pages, 136,122 shown, 3 hidden"
+unit_total: 136570
+holder_units: "11,735 catalogue files and 23 index files, 136,570 pages, 136,567 shown, 3 hidden"
 famous_cases:
   - "Mount Rainier (1947)"
   - "Maury Island incident"
