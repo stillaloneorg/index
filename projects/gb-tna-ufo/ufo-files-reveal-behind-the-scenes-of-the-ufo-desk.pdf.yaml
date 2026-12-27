@@ -1,0 +1,19 @@
+file: ufo-files-reveal-behind-the-scenes-of-the-ufo-desk.pdf
+holder_url: https://cdn.nationalarchives.gov.uk/documents/ufo-files-reveal-behind-the-scenes-of-the-ufo-desk.pdf
+file_sha256: 88db4c269d1382430fc7cadda83b55e65a9f5e00f093873a1d9d28c9f7f6b2ba
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 54ba5d75f50780bd838aa445dcf6c06fa275c2f2c9b500c09bdc24a89b8995bb
+    page_sha256: 1b53a4ad1e5dd74dc541bcff9735915116748e1737ba06b72c73e655ade94084
+    small_sha256: ed2e43330a8e98c25a4b2b9d526cce1f7f454136248734d8581541c3b7d43977
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 22cec35b12611e9fb1bf313d1b61ac1ce4b9576c2d900b9a303a7ff8650f631a
+    page_sha256: f7107a5159813c93c050efd6fb50f91fd7272571af1a65892e08c16e51bf6189
+    small_sha256: e107a52821220bba4fe897b1583e7d156489813964f6273d7b81bb9f724c8aea
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 76b5ba1475e05b9a0b74ea3aa18e450f79b157c241096fcc1f7723751232daea
+    page_sha256: 04778c7c4167c661ec6e31a65ab6c19fb9a7754fc6d38d625ad9b82f5feb9a08
+    small_sha256: 7a7b8b588f9f5666e9e4675f8cb8c10d4a2bbc839c20407df576f5273aa42c81
