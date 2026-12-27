@@ -2,7 +2,7 @@
 # objects in the occurrence tables of its annual civil aviation reports.
 # The tables cover reports involving actual or suspected drones.
 # The Olbia sighting is entry 33 on printed page 72 of the 2023 report.
-# Of 450 pages in 3 files, 3 are shown and 447 are hidden because they
+# Of 906 pages in 6 files, 16 are shown and 890 are hidden because they
 # cover other subjects.
 # https://ansv.it/category/rapporti-annuali-sulla-sicurezza-del-volo-in-italia/
 # Article 52(2) of Italy's Digital Administration Code allows reuse of
@@ -19,8 +19,8 @@ holder: Agenzia Nazionale per la Sicurezza del Volo
 language: it
 translation: true
 unit: page
-unit_total: 450
-holder_units: "Agenzia Nazionale per la Sicurezza del Volo, 3 files, 450 pages, 3 pages shown"
+unit_total: 906
+holder_units: "Agenzia Nazionale per la Sicurezza del Volo, 6 files, 906 pages, 16 pages shown"
 famous_cases: []
 state: open
 gate:
