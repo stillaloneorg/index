@@ -1,0 +1,15 @@
+file: CAM10016.pdf
+holder_url: https://opendatastore.camden.gov.uk/FOI/CAM10016.pdf
+file_sha256: 5f606018dd8158b0a0601f76918557079285806ec90939ad3afd7bd576b0a61d
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 34e814308a2b2152e665561615c39d84e0a5cbab886b3696046d67174e26980f
+    page_sha256: e543cb0c4c3ac326f7f9d0f53a33638071af1bb1485dedc8de2d4c90f6a6c499
+    small_sha256: fc2ca19c3c30cb757d07f073c37f941abdc1f8cb3410d3e784e9232e90f135b1
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c44d3f7913e31d83bd5424881f72bfd5b5b8830d3507c0a1eca9e8356f245df5
+    page_sha256: c3af94c17097babf76590c1af7e0d0ce669fcbf675753995f4413933f3d6ab35
+    small_sha256: 68bbf8c0c5e9e840adfeda9051442da25b652deeb0f591faec305c2a934ca7a4
