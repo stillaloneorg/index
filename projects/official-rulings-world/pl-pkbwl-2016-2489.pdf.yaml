@@ -1,0 +1,27 @@
+file: pl-pkbwl-2016-2489.pdf
+holder_url: https://pkbwl.gov.pl/wp-content/uploads/2024/04/2016_2489_U.pdf
+file_sha256: fdae80c19d81dd2260aef4bc9ac6685665a6bb21ab7d09ebf216a59fe9110ac5
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6feec6c45aaff1b0a227bf39eea751e5fd4fda88b110609911e13069fc30beca
+    page_sha256: da793d330080a9c9a4948599b030f6e4d1b768c421d291b5ae94c8f2f56e6842
+    small_sha256: f365a6401494d37912bb4c050dc64017e3d04c5e991ff190c86afc170dafa3c5
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 5ac1aa9f403e220cdaaaa014dcc6efdb2ed08516d1e92f0f5160d6695b1f468b
+    page_sha256: ea249956b285d1c9d856934ac488096e4c9bee570518293af5971e68491be322
+    small_sha256: 2258b6e342120a4198457c8e46fbbf5ffd3de0076bc1c812ddfdf6707fd32eee
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: e0cbc1a11704a33c5853885037d53e59dcf08107d8eaf68b682d8bcc4edeb6e1
+    page_sha256: 52b950a9b419a068e898e243a9480ac3efe76373c3632ae65a6d8ae5252c411c
+    small_sha256: 418f0b34e865c75ac939a85b7d1cd8c731bd46a6ac8afb7785b6982aafc102f7
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 337e13187f4580f1da9968fbf4af0307cf277988f5e0473a4f9a31f30033776a
+    page_sha256: 26c5d259cd4a85ca3671bde3c757a03dc22a69897bc7c2dcd95b679dcfac453e
+    small_sha256: e017cff315935cda759a7b2d62f120e4c3dcbce0cbb4c69438917c912b529234
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: bafb0dd9ce5f598fb3b3efb82121518cd9a265e412548bf44d472bf74cab9b68
+    page_sha256: e3c5113d087dd749631d808ceafc811ac49ff7a0eedb3867268d28e947c88ef9
+    small_sha256: 5d40dd60daefea675400d13a2954d510154a50d5fd12358095533d9bca30d7b1
