@@ -1,0 +1,19 @@
+file: e-petition-7920.pdf
+holder_url: https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7920
+file_sha256: 84b60018b4c6affb3a9c7aa0616c0dbbc8f55349a93fcf44c7f2a90ccd7bdfec
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 1327c6fc9cde13f8200ee1a5b04fc8e2bc4e878162099e969673c840eb826355
+    page_sha256: de550901f9a371a7ed95c5cf2064f57683800a533c48b23fc42ac4f6cecb3f61
+    small_sha256: e410d7ba3d8321b666dc79a6eeb585a48dcb07bc39b12f5e2fde4fb241905db8
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: c3e072f64e9aa2e666bba0703b371016837d2ecc4d4ff5f3df66b938b2b0c56a
+    page_sha256: c24b034172b4b7cab71682630fc2007254af7ba971cb85b920d0da449099c79f
+    small_sha256: 90f7acb9fa082259700174d2937b29a867d0684f31ee9d6d8c2c1b897a409cc7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 043d3daa049435c0d41f4d25d51e62c057a71dfc41644681613e5b73e8be378f
+    page_sha256: bcea4a094fcca3507fc8f8853869a9955bce5cb0875568edd2fa797aa98e98cc
+    small_sha256: 7c0dee152b0d34ed1d4f18ebcaf0ff1902fb2bb8fc242f8fb0d6feee1a8911d7
