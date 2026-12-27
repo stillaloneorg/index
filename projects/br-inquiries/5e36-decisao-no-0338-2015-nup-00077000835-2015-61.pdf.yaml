@@ -3,7 +3,7 @@ holder_url: https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos/recurso
 file_sha256: 46291f8cf0a8ad521b538934ceeea46fe0bf78b2237f559936d6566325ba8053
 page_count: 3
 scan: shown
-text: publish
+text: held # the same decision is read as decisao-0338-2015
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
     sha256: b5165703baf6d8888f8db9c5cfa92887bccb74a6ed7e2299d7b92198b8b67d19

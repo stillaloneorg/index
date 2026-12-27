@@ -2,8 +2,9 @@
 # Library under the Freedom of Information Act. They include letters from
 # the public and the Government Accountability Office's report on Roswell,
 # listed once.
-# Of 2,623 pages in 134 files, 1,999 are shown and 624 are hidden because
-# they contain copyrighted books, articles or independent artwork.
+# Of 2,623 pages in 134 files, 1,778 are shown and 845 are hidden because
+# they contain copyrighted books, articles or independent artwork, or
+# because the same pages are in another file of the release.
 # https://www.archives.gov/files/foia/pra-notifications/pdf/bush43/rn-plgwb-2026-107.pdf
 # https://www.archives.gov/research/topics/uaps/presidential-libraries
 # Official works by US federal employees are in the public domain in the US.
@@ -19,7 +20,7 @@ language: en
 translation: false
 unit: page
 unit_total: 2623
-holder_units: "134 files, 2,623 pages, 1,999 shown, 624 hidden"
+holder_units: "134 files, 2,623 pages, 1,778 shown, 845 hidden"
 famous_cases: []
 state: open
 gate:

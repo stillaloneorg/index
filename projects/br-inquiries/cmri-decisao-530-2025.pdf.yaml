@@ -3,7 +3,7 @@ holder_url: https://www.gov.br/casacivil/pt-br/assuntos/colegiados/comissao-mist
 file_sha256: f75b0b4db588f479fda1c827493f813e73bff5e6805cb80ca7b7c9b1634c6744
 page_count: 6
 scan: shown
-text: publish
+text: held # the same decision is read as decisao-2025-530
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
     sha256: 4964b37f6db12d7602cb238241a98cd3f2cc9cc533e47a3620857b67fbb8773f

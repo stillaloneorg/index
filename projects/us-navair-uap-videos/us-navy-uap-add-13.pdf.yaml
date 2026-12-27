@@ -3,7 +3,7 @@ holder_url: https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/docum
 file_sha256: 37b45486bfd9ff546f43e9f073d9fb1908d9167ee5a2a830238948ae797887f7
 page_count: 3
 scan: shown
-text: publish
+text: held # the same pages are read as us-navy-uap-add-14.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
     sha256: 5a96cf913a6d1769b49d68493532967e0502e0a8543f6f3e72abe70220cf6722
