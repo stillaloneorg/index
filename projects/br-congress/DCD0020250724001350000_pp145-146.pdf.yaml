@@ -1,0 +1,19 @@
+file: DCD0020250724001350000_pp145-146.pdf
+holder_url: https://imagem.camara.leg.br/Imagem/d/pdf/DCD0020250724001350000.PDF
+file_sha256: 9bb1036b61206342f2e4998360d8e2da0376786315b6f0b6402c1bc1ef4bf0b5
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6adec9eacafd2206540935aab44eb09dcab5df06dc40eefb55c283ba1bd97817
+    page_sha256: 20e31ac5b255faaea119b85925538af953234864abf13ae3570e680d1bcd5f7e
+    small_sha256: 9166223c789f55bb0a8eaabe12ba7e9ad1b7bd934f591aa1ae89a564d34afbd0
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a3e703abf92381bb63e85d962af7ddeb556b208929020294dbb8c9f825cd3fdf
+    page_sha256: c1367aa2280c943fdfce8349e94fca777846073ff8780d961cca294c90481fcb
+    small_sha256: b80bdf4228d07436d9e257664a1289c214168b3564da4adef4a7dd2d3d48c014
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 4c9856388b6b2767356e8a3698e2b9672275df15299d1d29fd72c7bac49fabde
+    page_sha256: 673fad47a5efaeb1c62e4c08557cdbe8cc6df351a1c1970a4deb225a3fc2ed77
+    small_sha256: 5555821254b703fcbc5c746241f1b773398f20e270fd969cc03d112af58385ec

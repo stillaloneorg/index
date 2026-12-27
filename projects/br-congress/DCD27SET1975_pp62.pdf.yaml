@@ -1,0 +1,15 @@
+file: DCD27SET1975_pp62.pdf
+holder_url: https://imagem.camara.leg.br/Imagem/d/pdf/DCD27SET1975.pdf
+file_sha256: d8baaf5361637f006bfd34bb28fde10a856e050145a97739bb91fc261d0fcf90
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 58a229de04ca5f7a898e17ae692e39c069bfcbe8735f48668205fb7b4a8755cb
+    page_sha256: 25897a53b50f6dc399cd59d608a11c5072669dcadb3b444b40aba2b8f7e409f9
+    small_sha256: f87b8d02ccf588f7a9557ade4e1c8eccb722d38bab4cc22ef8904e2ea307804d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 050121601fb17b1cfd0fcfb2caf28490541edeefe9c6c981b48413e1c17ad9d1
+    page_sha256: 86c1467566d41555d46f13de83fcbba5a3fba8bd933dfce745cae4730970d1eb
+    small_sha256: 1bfe6bde4ad895981caa3989e0ce1ee58dafb22f3b8726d7f2b5b9f1be91e49c

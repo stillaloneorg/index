@@ -1,0 +1,15 @@
+file: DCD0020161028001910000_pp71.pdf
+holder_url: https://imagem.camara.leg.br/Imagem/d/pdf/DCD0020161028001910000.PDF
+file_sha256: 365c06f02f4a9ee55fff679859fe004d2dd9753bc87f468bb4ce508e1c94cc85
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 50f37a6e06cef94d27a8e0a069dd1e1812bff2a2de952891b69cee6f92f8bc51
+    page_sha256: 47d52a3d8f4fcbb5e4469d86c72739c19d544b652e762f73852d5cf4c84cc782
+    small_sha256: c9449f62e46937cf3e566499e07c81f895d210154826061fe3df21e0614e601e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 329e1cae8a04338c8b914123fec46e6ff69cf47b949b2b0f3f2cc4bd93b09ffd
+    page_sha256: 76e33f4ace716010604263f8cee153efcca95a6f53b5ccfd4eff0e0496ea787f
+    small_sha256: ab0f1b11056b9f615b021607b6a768961e25f0e78a54c7faf351b774366b7cf8
