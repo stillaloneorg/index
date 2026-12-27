@@ -1,7 +1,10 @@
 # Hansard is the official record of debates in the UK Parliament.
-# This is the House of Lords report of 30 June 2021. Pages 8–9 record an oral
-# question on UFOs and the exchange that followed.
-# All 92 pages in the single file are shown.
+# Both Houses discussed flying saucers and UFOs between 1953 and 1982. The
+# House of Lords held a full debate in January 1979.
+# The Lords report of 30 June 2021 records an oral question on UFOs and the
+# exchange that followed on pages 8–9.
+# All 143 pages in 12 files are shown.
+# https://api.parliament.uk/historic-hansard/
 # UK Parliament material is available under the Open Parliament Licence v3.0,
 # subject to its exclusions.
 # Credit: UK Parliament.
@@ -11,13 +14,13 @@
 # Transcription by Still Alone.
 id: gb-hansard-ufo-debates
 kind: collection
-title: "House of Lords question on UFOs, 30 June 2021"
+title: "UK Parliament debates and questions on UFOs, 1953–2021"
 holder: "UK Parliament"
 language: en
 translation: false
 unit: page
-unit_total: 92
-holder_units: "1 file, 92 pages, all shown"
+unit_total: 143
+holder_units: "12 files, 143 pages, all shown"
 famous_cases: []
 state: open
 gate:
