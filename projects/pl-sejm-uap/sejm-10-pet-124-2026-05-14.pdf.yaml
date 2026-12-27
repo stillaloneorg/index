@@ -1,0 +1,27 @@
+file: sejm-10-pet-124-2026-05-14.pdf
+holder_url: https://api.sejm.gov.pl/sejm/term10/committees/PET/sittings/124/pdf#page=7
+file_sha256: 758625bc08139a695c07b16054f7ef954b54b5b5598166f00e1b9f5743d202c0
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 037238359e1de920300134d5b8ffa77fc315adca62fe17eefeaf93a6beae0ade
+    page_sha256: 24a6d76324f89767dabf52d978719667d7153b3c35e779bee54c26182373a121
+    small_sha256: 1c40b980c5cde48cf965d65626e3dca82dbf937d05de1a7d9bbaa11dafb8e173
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: eb84aa62261335136ee9add4481ec046d34ac774cbf7ec5464d8524b586832ba
+    page_sha256: 162b96ece4dcf99e9e56786955c1c15aa68272f8260134098349bb79207a2bb7
+    small_sha256: 79f3472fc987c0afb96e4ef2e7f25f71a89b480aca5311caabc4c4fdb4c6a0c7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 208c3945b46e88a220492d681f859d049577fd68a7f7228a9743875d294a4240
+    page_sha256: 376c85256adb9b4505886135220b1a1ec286e00a28b2d152f92b45036e71f47b
+    small_sha256: bdfa51b4b4d9d13535919628e75e3bef327bcfb86b54bc1f73b2d235639c0507
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9bfd42e6277ce5d0884c36e7c7ab8f267167ee15fc4ffa7547f91e706fabd1b9
+    page_sha256: 84f3918d830d9283168f4d9da53f9d86104933e9101b1dd5de5ffc817d4c4f4d
+    small_sha256: c1d429137e69f7124c90448b80da59fd2520b0000fcd48128cd950e8419d1932
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e9f1d36bedd164d12dcf07df52f791b3e189e533d1398d52fd50d01e0b6748cb
+    page_sha256: 30bdd04613985ad21d397293c6363d60082b8ba9472ac2912a301547bb173049
+    small_sha256: 89eeb79dc93e4809e3e20db077ed3411f117739878be6af7783ecae86c8f4cf5
