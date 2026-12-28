@@ -1,0 +1,26 @@
+file: 19-15.pdf
+holder_url: https://www.theblackvault.com/documentarchive/what-the-u-s-military-now-says-about-ttsas-anomalous-artifact/
+file_sha256: fde78ca693f758cfb2a59a135d70b22034261521296309927b0d9bbec5ee28e0
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d81aa52912b2fc8dac4cc0f3421c73d1245d15e781ffba6d98445cedeb3ec533
+    page_sha256: d1205364c9a178c3522435c2280818b7fb3571a8cee647a416f148c55f5a6583
+    small_sha256: 2a442d601b6dad59da0464bc36ce62085f712990e40a111bd5f2bb7f85211a52
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 48baa73484b4477f5c3c98fc1957da30053c79c65acf831426e3c353c24efe5a
+    page_sha256: 6e35aa005cc0fa81ec13b980b280012b813faffcc1b30be8609e2c44ce733295
+    small_sha256: e5222107a0586bc108bd095b110879e38338d3d0f16e7b7780e7e2e6a86c4857
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7611c838556f52a3ba4ce807344733041d2ae07e6ddb54b089859e91892f4074
+    page_sha256: 434487ee4bab74194989b7a28ee3422f32e62f84715bb4f96cec3b0549986dd4
+    small_sha256: 2218792d7bb6501779ce930b7401377575cce668edbe8ddd37a4488e2df20a31
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 67eb0708382f85adf19a11972e9dec0ea08c65bcabaeb4af781913d7d9465dbe
+    page_sha256: e4411a95bb622036ebd963082a4eeeb8f5d6674db07215c09adada82ae526bfa
+    small_sha256: a2f34582c04567f04bb850a1ad921d4b94b06f2f41eb783a2915aa78018ed415
+  - page: 5
+    text: held
+    scan: none
