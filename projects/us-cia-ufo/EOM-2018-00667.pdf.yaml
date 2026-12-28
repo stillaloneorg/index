@@ -1,0 +1,18 @@
+file: EOM-2018-00667.pdf
+holder_url: https://documents.theblackvault.com/documents/cia/EOM-2018-00667.pdf
+file_sha256: d3fa2d00f1808c506c0f2ddbb469ebd8b1ce7c4f1e0449a03222fe2fd9d181ce
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    sha256: 4fc79c6026d8f82700f222a867d91a06181b0913e3f3ba5fb394876b5bf94052
+    page_sha256: 1ee99da374cfbc57cbb2d4ba7177d7c1f37a5c65ca95413311ca28ea97af6fb1
+    small_sha256: b290c824250220cb9b6bdbc97ad2254dd312b90e7b28cbdab0f7b2b9f08443d1
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7cb4e3bcfdd99fa96065d6aa851b127444502c409da5024fe57b3e0b0bc56099
+    page_sha256: 70216bb5104cea30dfaecdaad7722df247f393bc057fb264240ad9475783c428
+    small_sha256: 6a1e4c9a56cb918719afbf8b0776e46d2000eb46bb723a3eb827542947ed66ea
