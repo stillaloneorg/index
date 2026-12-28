@@ -1,0 +1,15 @@
+file: podesta-2006-0492-F-inventory.pdf
+holder_url: https://magonia.com/wp-content/uploads/2014/06/john-podesta-2006-0492-f.pdf
+file_sha256: bb6c243e25de008a7ea97b627aa507f9c67fbbc971516fd1385a9777430cad8d
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a83cbe8ed770bf32e6cb7e7ebfdb2de1aca79246637c701763363cc9dfc01bb3
+    page_sha256: 2516352b8a816d203d3ef0af63eeb3d669d58a98eb3452f9c5c5b2c7dd53b10f
+    small_sha256: 0791c64511360b592fd369ed47a24cd0f51dee613fe83b2728938298e1a86504
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7ef531a672c5972a6e27b4301e2b1749087269ee758a167950ee677f34a3fffd
+    page_sha256: e376db821d2bc07b90dc67a5c4ce3acba55fbc87e0c877088984b30eed2a8376
+    small_sha256: 39bc51caf177f2b862ea0404adc605dfbfc5023060d5f8cdc1f0f2be5805b928
