@@ -1,0 +1,19 @@
+file: MD-60000.000026-2008-45-folha-de-encaminhamento.pdf
+holder_url: https://buscalai.cgu.gov.br/
+file_sha256: 6a62078905a738894cf6b68653ccd3fc68b1312062e80c613ae81af15a23a2fe
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 47522bc0c6382b9b11e8bc7cf85dcd4dd0e56c87145d242620ab21e53ced87b9
+    page_sha256: d2377cda77a2bf6ad97579bb86b5933defcf2924a75c3c4dc190226649aa4289
+    small_sha256: 8b83a5b8eabe5d27fe132a59e0d98679011c9db49fbdf24f6354b6df7e066192
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: da339ff3561e1ac8c81ca9876e2dc0fa545edb7c34d6cb1cc880316c8a9bb5a1
+    page_sha256: 5a6fb95c9401e623672afc3db88d2b396029691cb2a82f6df45e2ac972e632ac
+    small_sha256: 7bcc8996278a35034cfd1ad2f41f461ced830b1d6d92cf2a11a15e3372be19bf
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d1af67c84b610f58406940b86849a2c6906250dda791f3a08086294c87ab057d
+    page_sha256: 65ac1b464d34c48d377ab71edb37e017b5ddb7f298f58434e0693d662af62b40
+    small_sha256: 2521d6037ddcce7c8e3f7df10b4c2de49b5e7b6b7e8285aba51b74e6288a0250
