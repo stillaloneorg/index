@@ -1,0 +1,15 @@
+file: SEI_80162769_Informacao_52.pdf
+holder_url: https://esic.cge.ro.gov.br/
+file_sha256: 00c3fdac886eacdc12f7dab04c8e37817bc1fb82fec93bb34ee033d1e0e1ec43
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: e0bcf9ff3efc262fcf7b8721da6b1571e1a335cbe57e6fcf57e3bd9ecdab8c7d
+    page_sha256: 982ace7b430aa3ef3be166c0455b675381c2106979d4e97e8a2d0596e4929d20
+    small_sha256: 1aeeec1033bec290d771000373f232cd0ec107b4b33aa0120a8d48971fdae807
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 0763b1eaba8fb936ee2c61e1cb071bf591ef6088afafb7947c9eb52b79a7f91d
+    page_sha256: ed589f10d893fb605d2bfd7a949f76d36c39da5fe782385ba9602b7b40863b1d
+    small_sha256: a2fc62092a1c449b8e37fbfa55bda000f9a6bfc2c0e544c41a92c2795430fcdb
