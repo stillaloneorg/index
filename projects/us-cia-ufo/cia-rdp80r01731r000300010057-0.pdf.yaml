@@ -1,0 +1,22 @@
+file: cia-rdp80r01731r000300010057-0.pdf
+holder_url: https://www.cia.gov/readingroom/document/cia-rdp80r01731r000300010057-0
+file_sha256: 6d18986f36cf25a5ae5395552650bafca40bec963b50d19d8a1ba262d4dbc0b9
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 8d8257491768a2f74978c5c00211446947ca2d3cacf3343e973669801cc9d9ac
+    page_sha256: 64ce7a802317640d22379c7c38b7c0105b0f40ac1ccf775bc5ff6a2cdad07e73
+    small_sha256: 5301ec7b856e3cbda582f89df7eefa4aa8f5a6e4785325195ff1a9593054805f
+  - page: 2
+    sha256: cd5919ce54b37e116e400c6f9587cb716252c7ba54980f8ed9664c91a3ba7091
+    page_sha256: 44801f841e85316ae083ac4592051f991813f1b05b9ddebec108c6c238fac7fc
+    small_sha256: d492f34ccb2c36d83ebf71fd2bd04e2612da14db83eb91774827caa15caee90f
+  - page: 3
+    sha256: f8b15c74ce5ecd4bdf9d79abc87e87487061c91187df823d7d86784b7540bb3e
+    page_sha256: 85498e72870aca375b2990cab9c23f55c29ce8e2875d2b1283bde825ede97d77
+    small_sha256: 5d07fca383233cb125c86732d432cfb14e18684c8cd62242b37ec3f3eeef2954
+  - page: 4
+    text: held
+    scan: none

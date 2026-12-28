@@ -1,0 +1,15 @@
+file: cia-rdp81r00560r000100080003-1.pdf
+holder_url: https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100080003-1
+file_sha256: 1bdee6cb63b99caab7726b270fbc221087941d8914d939df3d434b175dfc4aaa
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 0a7aecbd1b08ecdad381a9422349dd24cdf35039adec158f9c5e274eb696d70a
+    page_sha256: 2ee4a67fdea7955acf1859bf5b75ee8f3bbe1df70ea719b759d62345aaf08a68
+    small_sha256: 6d075bdf882ab56e726b099200de33806de15816860476851948d0413abf9ced
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: b2919b55585578ad5f7c4b5929c2084b20ba4218d0d0ab2a38faa756052761f6
+    page_sha256: 2aeb3596cd804939f64368830df3b11f18b211fb3cc28c6b42dcd394fcb4833c
+    small_sha256: 7aa2aea2d6b80aec052a50dadcc4ea50b3296b00fb62c3ae01e07bd2114ca1fd
