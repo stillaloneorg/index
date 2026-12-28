@@ -1,0 +1,39 @@
+file: cia-rdp81r00560r000100020005-5.pdf
+holder_url: https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100020005-5
+file_sha256: 3a1362b51f2b583fa0d6d0142ae7d85855b8acd875db94eda28a0e2195ef5fb8
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: ba718944d4582aebc4240a082882bc2026a8e05f579e922a2bbaadf05140ff41
+    page_sha256: 805c1695cb83533080e2a1a2a70581c31d3b9920eafbeab0918d057c7a8af080
+    small_sha256: df86e42d48c5c71a99ae261292287f12b2b6ffcc3fac7cbe151841c7fef9149e
+  - page: 2
+    sha256: ccf619aa07ce9abee1421c4112ef65158b0bf94ab26bfd360cf19bac4f20af3f
+    page_sha256: 82d3a860d2115dd917045127174c19b57c298873d57fb96434d4599c7c1c8e0f
+    small_sha256: 14485888f3dae567b2214f6ebe139dac8792469c93994541548e1d133caaf24b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 080e31996fcf2de0cd255300fa12bc0db0579753a380e1ec1cebe91300b881eb
+    page_sha256: 6910b76aaf00fbd7cd84ca746c5b1d12dc3795b4bbb8b1c0e8879b7905c05f6a
+    small_sha256: 3e2e3736bf7701fc81446dc5914928a463d24ccc22f41bfe3f7c47c7a712427e
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 5f78da3b736c840e67dae8a218765e88a24367ddba9e081acd5616ccd59fcbae
+    page_sha256: 88fd02a9509b01981a432d4b1b77c32c1bf497c60fa0c948d99c43cb3d4da039
+    small_sha256: 851699c652d6df146409d7567310b79498ad50be0540996fba82efc074b13235
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 4e896a9bd24ef5b8f3bb9b4c401ddfac96b02cc5ba5c422ebf3b517e3536ca52
+    page_sha256: daa4ddc0082929f9159d2507d0b8e1f42629251f7b3e306407452765f86a2f0d
+    small_sha256: ee2b6888a6ee8b96ef0524cfe6883b98290dfcb9feb1fd2f60260dbb3fda1bde
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 1ccd540b61f7b9bfe3fa7236938376e7302e0a00c6fea8f2d46c126cafdfb8a7
+    page_sha256: 38ff1fe5bff9908f79ff56f6c8f7291bab1c2e5f2ebf27856614a95bb8b3280d
+    small_sha256: 3e9290b218019eeeddb2e44a09cb3e2c08c0b9d4690ba6431e4d573edd868b2c
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: b64064b168c52990f68c6d414c2a6da415c6c87a677089ec3794ed72e042a78f
+    page_sha256: 55dcce4b79384904ddca207d1755b7f7cfb53cdf7b39065fb363c98126af0450
+    small_sha256: d827f9e8c1dbdce91bdaef76d691f209760fb33086bbdc0ff861f02d72432ac6
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e4c39e80a70df793583239773368daefded786cbf9e944d8d93ba0aea3d0b569
+    page_sha256: 2c82a12326e9c2ff2f47f708d7cfbc29396a8e2eca9cb5a5e373621a9c30f6bc
+    small_sha256: b520ff54c9d46ca417d33216e78a11813314abb7581d42602e4352fa2ea490d4

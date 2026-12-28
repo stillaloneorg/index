@@ -1,0 +1,31 @@
+file: cia-rdp81r00560r000100080013-0.pdf
+holder_url: https://www.cia.gov/readingroom/document/cia-rdp81r00560r000100080013-0
+file_sha256: 9516083bd9be2b1519d367e1f21879f748fe030ac920880ec29c1e8c77b7e74a
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 68cc4e9c6516def7b92a6e6abfd2bb3c53796f691629f72e7ac015e0d25ffa14
+    page_sha256: 1865962c93ad026b4b4298070ac942d73a5fb4222b167cbc354aaa97e95a9bf0
+    small_sha256: a1fd095a095d89a03298911614880f8075802dde649ca19e3329a7ca6cae61a6
+  - page: 2
+    sha256: a00342a946557d1ae5fcd4cf4b38da848c85b28a845e67c8447991fb2f34a799
+    page_sha256: 1299ad25cae0efaeec2ff1279a5a98a124eb1900c45a8cba34d4e2cd1ae55d2c
+    small_sha256: b8764571a35c44f3c4947ff8f6ed4494d889621cf6684f01c3b15c822035c344
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 349fd60ca7482f6d571517514a1bc62b8b83cd902307866bcf322664fa0b0a9b
+    page_sha256: e95509bf4b5cff9ad76382d1d5c121a5ddfc5316f845a391ccf564720765d48e
+    small_sha256: 019150ddc25a0b83fca2167841af4db65a5ebf70a04046133bd2b2e401290fc1
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: f1219909e605577d79efbfb296c7656136ad6a3e1b1adbd30f44b6193cbdc3fd
+    page_sha256: 3edfdbde6271afaf76097297e89ef21fb3c8d094b060f8c4f791057ca98cba8e
+    small_sha256: 9b9e0efbc98822f28d484fb5ff9631b923532017e8cd2b248c585051d0bc3e3d
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 54fc21976f3c8cc88aa8dd62e4e0364bb820d5caf09e1f57e9fb8f1bdb218cb9
+    page_sha256: de9e6264495309dad75811f9c0f58e4347babf3ee8d8c5c6f4828dc2f8068870
+    small_sha256: 7c3af11d640c160084279d5367e9ed10a079b905dd0f71f78a3a7fd4ae26b0d6
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 2401615ebd2967c1dfdb275aa2d000682781d798e049cd24d2f51a53f7f6e0aa
+    page_sha256: 24d772c0c86a02bf012db582c726f0c6485ca5e2f1e4bedf87cec1895b6a68a4
+    small_sha256: b17438e246b01b8a2ff38dd59e80238d5ae31ee7356d7dba3b69550ae49c032a
