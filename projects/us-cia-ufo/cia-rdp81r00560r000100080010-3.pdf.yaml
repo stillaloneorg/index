@@ -1,0 +1,15 @@
+file: cia-rdp81r00560r000100080010-3.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp81r00560r000100080010-3/cia-rdp81r00560r000100080010-3.pdf
+file_sha256: b418cbe6de3488bdcfbb404ac98b3da7c78366a1261112c1a1db1185b979a1ee
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 5d5d793e43052de39e5a6e6e7a268405bfe24d6c3b2736d94098495634f23e47
+    page_sha256: 50503d64edcd55fc6029465bc11fb2d991b46e0ebdd5d4425b0e8ca61e75aa91
+    small_sha256: 56edf2436af683834ecf987a534b2e93c28778bc4fc7b6799710e9423c8b7577
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: fa410bdf88a8b259c3fe196ef9165e7ad4dd9d6018434fee641e70f8d3ce8898
+    page_sha256: 0ad1643b9e0f04127040f564f8b10e23a56e0b265de4ccd75ea55d5d2983e18e
+    small_sha256: 98eedbb0791ed883679502b82feab36bc59c96e137fe38724174594e2d05be63
