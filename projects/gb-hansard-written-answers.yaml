@@ -1,7 +1,8 @@
 # Written questions and answers from the Commons and Lords show what the UK
 # government told Parliament about UFO reports, investigations and records.
 # The collection includes answers dating back to 17 April 1957.
-# All 104 pages in 96 files are shown.
+# Of 140 pages in 97 files, 105 are shown and 35 are hidden because they cover
+# other subjects.
 # https://hansard-api.parliament.uk/search.json?queryParameters.searchTerm=%22unidentified%20flying%20objects%22&queryParameters.take=100&queryParameters.startDate=1958-01-01&queryParameters.endDate=2014-12-31
 # The Open Parliament Licence v3.0 permits reuse of covered material with
 # attribution, including Crown material Parliament published before August 1989.
@@ -18,8 +19,8 @@ holder: UK Parliament
 language: en
 translation: false
 unit: page
-unit_total: 104
-holder_units: "96 Hansard files, 104 pages, all shown"
+unit_total: 140
+holder_units: "97 Hansard files, 140 pages, 105 shown and 35 hidden"
 famous_cases: []
 state: draft
 gate:
