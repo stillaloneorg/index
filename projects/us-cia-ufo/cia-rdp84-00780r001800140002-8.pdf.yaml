@@ -1,0 +1,35 @@
+file: cia-rdp84-00780r001800140002-8.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp84-00780r001800140002-8/cia-rdp84-00780r001800140002-8.pdf
+file_sha256: 39c9116cb887280e4f5a06eb9909307778613116e2fe3f65ccf82936f105ca84
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 33535ec4713370ba01c1fba6012d9372174f32ad9edf82e70bcedc4f36ca809f
+    page_sha256: 3d99cf9abe936bba6535a7aacb84ddbfe5f42a2dbb460c2454cd6a734350294c
+    small_sha256: e42e2af0ae8ae52c7e27190e107cb943d839d3fcc3d08bc4166533f538b32591
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 532ce7ca30887c97e89aad0ea71e68fc69a122ef897e2815a6d1870227c17ec3
+    page_sha256: 9c7ac1ae444e88435249326e73b7cd3cbfea46f9454a1a53836f57dc8211683f
+    small_sha256: 117a7f0fa8e784df9b566e1f66fd240161737abcc051488880c0f7ad995ed654
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 6385e0651837164eeef010ee3f76a78b54c678d8a309d454728bf60e053c1028
+    page_sha256: db6c18f3fdd6f80e5ee56054260bbbb4ab68cbedaf18b933ade4d9bc1cd1397b
+    small_sha256: 42dc8c39f32c12dcbd8b2b9f0ce0616c335585289a55397b418d6a8652df8f76
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: b50d465fed31b39b43e97b862650dc0300cf78c3656d2dee1b5283acdd1f68f8
+    page_sha256: 7819af74df0eb102fdd5f4e9372df972a70140e267ac82d47f2d79e8434b0752
+    small_sha256: 9fbd6026179b8c5312f460ecb76c6192428c6f68c3b5aa8c64822d27f2a9ad1f
+  - page: 5
+    sha256: 7b6dc1d8bfc00e510d881812fc1e9085cdc0f65e3022fa85ead388d53aee459a
+    page_sha256: 3356ce161e5607c4309b7c1c4f04efc389b66cfa6a1110b29ab3db9386e6c70d
+    small_sha256: 37b0b621fe2f35532a18000b55ff14253ea18fb715eab8459bc15ad350d4cbe2
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e058aa5a9322222b82000f899d55c03ef510a12a74ae8474aec0be752deed7a6
+    page_sha256: 64a916be164da13fe8482b914256bf31eaa3cebcffdca8ab45ae64c82b2857bc
+    small_sha256: e5a6259488605dd33da25c6d65636f716f030f8ed4ecb81305589a0cbe6c1997
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: dedd9a232ebe769c53d42de406e6e7c8523ea1d63dd4c2ce1f5756e02fd0a6e7
+    page_sha256: e292f1f6c57cde581e5dcff74ac077e609824f8ef4a059724f0c94ba3bdbf089
+    small_sha256: 408f818302e237d1bb153746321e807709372818a3fd5e8683eff5030d3b0dca

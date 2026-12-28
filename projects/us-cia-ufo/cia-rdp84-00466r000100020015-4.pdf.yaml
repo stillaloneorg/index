@@ -1,0 +1,23 @@
+file: cia-rdp84-00466r000100020015-4.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp84-00466r000100020015-4/cia-rdp84-00466r000100020015-4.pdf
+file_sha256: 07ce6968df75170ad35261c229131e8c1be41cac0df03b78a90f3ae9b9711af4
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 4cbcb1282953a83a0d85d51ea01e7a3a6f9eb2cae612ff17d1929417fc5523e0
+    page_sha256: f1b39bfe53d6f805bf835762263d6472fe0f98facf30f03d8ee1e24f7b09480e
+    small_sha256: 7e5a086e18bd8e7dd79cea4dd38471ce363b735e1d25fd8289a38e4a792d868d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: f325957d50210338b803a1c09de25873a691528dda351f964bfb97faec9f2449
+    page_sha256: 7e29a623a84dc2fd39e360458b0964979a41b82199b70dc41b46e0187d91d4cc
+    small_sha256: 0d156a8bc0225b68e61a1f260767a7ecfdb9878c448bce71409882f498c6b586
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: e7052a7d31c044b93bbf0c9490318bffc61dab4f9c08ff27262d232eb11318ba
+    page_sha256: 9b5ceb735fe86251ef80b766e1f130f5e468b7e6a1e0133b33d454798b9e3b64
+    small_sha256: e2f25a7e0348b767352e265d014a662c2de453a590d2b26ff72953404feb4698
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: dda6ffe03faa309aec9101303277597ac80a998a4f5858492861ff1459ae57cd
+    page_sha256: 334d3514aa3ec99b108e6e8bd2f1af0e2343356302fd6c46b4c7c6c294cfd158
+    small_sha256: 99e221ce57d63286a228843ed3395af4daa0b47a2e6c5aed3ff6a37fb2ad163e

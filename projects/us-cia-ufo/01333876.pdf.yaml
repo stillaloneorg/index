@@ -1,0 +1,43 @@
+file: 01333876.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-01333876/01333876.pdf
+file_sha256: 7b3476ff0f66dc6b31ba0398fb2967ffcb4778c2cf68e564f7ce6f96a2eec2de
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: c285283ff16c8f42808b78a2b0eb8d2928a47921f685f5d6ff414a2068350c9b
+    page_sha256: 4fe8c432e515cd67717975c561827d298a2a54619550f840e666a1eb6b9d5ff7
+    small_sha256: cdf35821aebe06e82ff80ace48a371c4ccc127858ffad75fd2848c8f5bb6104e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: a6c9cbabb0ad33ab8d2a992a3c43a0a171ab4dcbe963c88ff73cac28508e9a65
+    page_sha256: ed9ffc2f7b579382cf3aaaa9ab74ef2ed2534a5f1366c3e846569997ddb48ed1
+    small_sha256: 946fef04b62062c0497355c9bacbc5c74e864d3b6509c158375d90d2c2da9858
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 606fa54d8d5ef028ce5dd0ce53eca58954d0a2c2848790244efae027f0bda78f
+    page_sha256: 9307e31ee73620aa253813906a6ceb9652a90ff5c26e1b2848483d684075346e
+    small_sha256: 8d512d6d8ed01831800602147d228016e7a87f01b67bfb1b88d237358e014dec
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: d40a3342b12512aefd57d7191d3b846d80967205206f84d1eab815bdf3be7c17
+    page_sha256: ee3419e04056279f8abb10a8ef6774c853bfa2607a50c3c29294d593654800b4
+    small_sha256: 9b73f79857d2d8486e13d98b6b5387b89f515141ce002c421bd7c96d566eb129
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 6557b4e2bee9c3fde05dc77d607b87917a7cb173b9f760cf1199aa1970138858
+    page_sha256: 1329994310dca6b7097c294ef6549c0ab729e19cb2e1f97923ecd833520715c4
+    small_sha256: b26a245d2c1ba23556135a8e83f1b1796935874324e964776de30ea75c582e93
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 74f26bd7166bcdc852bf70306dd989d46763e4da2ae53907b63152d5951bd69b
+    page_sha256: f52e734f33ff9795cccb9266458bcc8bad318fc6188b8582bd2a3d5c5a5e3d02
+    small_sha256: 3fc8e0bf6a9b3df06602c893898ffcc0b0c8880d6769034a28b0f2cce7c06bf8
