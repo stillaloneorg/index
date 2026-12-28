@@ -3,7 +3,7 @@ holder_url: https://documents.un.org/doc/undoc/gen/n78/209/88/pdf/n7820988.pdf
 file_sha256: c3da6ea83693f0f2101a9f371d77da62d4f40a67998568bd41cf8a84d3b1e8f6
 page_count: 9
 scan: shown
-text: publish
+text: held # the same pages are read in un-grenada-ufo/A_33_268-AR.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
     sha256: db00ac5732b640be1943e000a1b52315fd1988ee583cd9b06fd9acd4ebdef6f4
