@@ -1,0 +1,15 @@
+file: cia-rdp69b00596r000100190086-2.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp69b00596r000100190086-2/cia-rdp69b00596r000100190086-2.pdf
+file_sha256: 11e1412fc19a267ba2807db65f4aadc7b12cf5a70168e6489ebdb56e8a7ee1e1
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 341fa648590f3bc8830e050dfc314bfd75e6829039d6d957d748706e75bfa7d8
+    page_sha256: ce89ca6cee4f3a296132c2293174be54614875e9b714c2e84d066b019896837b
+    small_sha256: 930be3f4a4571b5d7e90caabf4b705c35bc55788fff9815a12ba8a8df3909a4d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 7238769730cf5b4ce44bc4196490574e851fb5307fb43db36d2a799a776e3cb4
+    page_sha256: 88eb83f2dd8a13cb2590f9b85c987c263c59a49afa499e04957141c695516876
+    small_sha256: adc3690a17227c39e1ed784f225ba281f121af95370a5f1c12dbbf3593f9388f

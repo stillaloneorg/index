@@ -1,0 +1,19 @@
+file: CIA-RDP81R00560R000100070028-5.pdf
+holder_url: https://archive.org/download/CIA-RDP81R00560R000100070028-5/CIA-RDP81R00560R000100070028-5.pdf
+file_sha256: 81687d534e0849dd52bb6d51c67cfb79a2a5226d3563ce02707489d90c39188f
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 1cc3f15b84031ff69a2893c6ca10819cc1dd9a012059431ea95991aa1d28c855
+    page_sha256: a66c86dd952b07c39185562967a7331f61da6d978061839356f604c22e327915
+    small_sha256: 792348587ba79766036beffcea51ac3e430c8ed93000ca39aaa49dfea0154b16
+  - page: 2
+    sha256: c6ac6592047fe2e45395ab8874d2e359909dfdd4971d185006233d26d4be5e2b
+    page_sha256: a9849c0016ee3704eb82c90232dc27fcd0cb1b89fba14b414e11868890681df6
+    small_sha256: a4722a1c6e36f59591dfb6e1c1944bbc58f9796e875fa18395fa287ba1613360
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 0f86a4e501c3fa4522477491d50a3e9caf25c493164bb5e37454db43003a67f0
+    page_sha256: ad983247f59481b1042c936498003b6aa95c7d4f328256144d942212269128b8
+    small_sha256: 63008c28e8a9643788407f4e81cb4d4f438649ac63db44513d2fe257deebe484
