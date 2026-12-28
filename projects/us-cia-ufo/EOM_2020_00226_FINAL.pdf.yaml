@@ -1,0 +1,26 @@
+file: EOM_2020_00226_FINAL.pdf
+holder_url: https://documents2.theblackvault.com/documents/cia/EOM_2020_00226_FINAL.pdf
+file_sha256: a3358bc56600681de4ca5a3598a8ae91b907497a52b2e4eb49b828d1d3b27fad
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: a90825ebea7dee7d0ae5d35dfdc49f31e31b0198f98bdf27785a2d750510942b
+    page_sha256: f5c6191b2c34e1c11ae69a18216e6de53b22d1a276e591bbe7bfbfa4675cbbe2
+    small_sha256: beb9a7211d6c38bcd35afbe2e255b5182b1ac9cf7c800034f3fd6c11e2d66de5
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 44b5372384dbfd46fa08fbb844017cd9ff05c25ab95d7c0459ecc19e118f6946
+    page_sha256: 1b42fea9466c53526e2185dcb0e27d00804fc8f868e17cd958a627098d25b00f
+    small_sha256: dd17a9b4f934bd5f2edd72acd016b9f0f6a93cc891922dc5a8271ab21ca1b15d
+  - page: 4
+    sha256: 19f5a5cdddd0bd0c98d75c49f293175c8095f3d90e01ba1997f6cea0cb4dd29e
+    page_sha256: bf36fce3ac56d284dd3bfc573fc270b9f5b316b44073ab6ee85ef9df42ad3561
+    small_sha256: 978734a180ed2f2e6735411fe912a736b583aace3c18a8b24867e0441e7c55c9
+  - page: 5
+    sha256: b2a1ed67a063d8ce0ccd79b42800ab851b3ee6e0194facc04966654587c5808a
+    page_sha256: 463c80de50347aa5b69cfef61566a347e6eb0f7223051bd957e7aced9af4aa62
+    small_sha256: cddd7e8ff1e88cee97dca3f1c7826cc79dedf8e87283109eeac04bda441bbf1c

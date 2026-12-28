@@ -1,0 +1,26 @@
+file: CIA-UFO-TWEET.pdf
+holder_url: https://documents.theblackvault.com/documents/cia/CIA-UFO-TWEET.pdf
+file_sha256: aa95ce1717aa2e4c8b19b18aa39f5379b94a179441d0fcbff6d4632f50983e73
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 3b2ec99efa8e332932919dab792fff0dc4fa73ca929b12c55f5e4f185a9f31e8
+    page_sha256: 2b65a7fa2573c39c382369bcd41163e2a7d7efc0f8912113088d8beae38521b5
+    small_sha256: 89b9e7933f34cec1eb7cefe76d75de352d61c0f576273535d6d7fc327261b70f
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: f769334e2185e03045ae0865e24f7c8d5d92580d50ec96e888e39d61ec4d6841
+    page_sha256: bc3933fbdb02dd93e62048517708412bef533855a4428250bc8655b82b15f6e8
+    small_sha256: b2c811c939d365c11e9c25019fe06a30cd5ea924655c0d56d45a94ac1f605ab6
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: ba01f753ff872c80e1146141f4229c6dc5518ab34c9182e294cfeddddd6c64c6
+    page_sha256: 954728a1f2beadd2bc6789ce45f1399f5084a61db33718c21626822683a8c424
+    small_sha256: c9be0ead3ee1154fa8764c5757224cb1ad75c32c44ea1878d1b844ff8e238062
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 0450de6d3bab821c62bb38e56599904e1ccb11f6eba8b1b38431ea2065f2f946
+    page_sha256: c1572dfd44eb8c9a179294d2c6d4a6cd62c79840feb3063408c7fbe8235fefe0
+    small_sha256: a6e484532269cbdd18b050be6b603b9708f9251373f2b608b7a93ebeb6f17c6a

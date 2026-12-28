@@ -1,0 +1,30 @@
+file: EOM_2019_00293.pdf
+holder_url: https://documents2.theblackvault.com/documents/cia/EOM_2019_00293.pdf
+file_sha256: 803348ed17ad2c0abcaf16509fdb0b7098abeb59e86d079a131ec8cc50095e54
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 7afed8ef2ff36386375e75ac5dc5e6a726444aeb369dab275df1368d575b9d63
+    page_sha256: d4c16357e77e44e3b71e095a302d5053969c64b434433774c2febff80819fa49
+    small_sha256: a4fb652ca2d1affc7b1a1e3f53c5f454d6f19de81557d51059cb099c56a2ae6a
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    sha256: 4e4be18dd93f75ee1217083741c07f8bcbbde4a125e7e142b64348ba62353c2f
+    page_sha256: fa02fc04f4faa94d06badc53c9d5eccdd950811ca7cc8d08ef1cdd911ec5e837
+    small_sha256: c92e98e7b9636420f7cbc1ce08e253904f5a464cf715964f4ccc8984ccc2256f
+  - page: 4
+    sha256: 5b0b96b0ce3ffc1e64c30d812e3980aedf87230f1d20822729ff9efd118ec0fb
+    page_sha256: 7bc93cf4fa012e65a965bd36512501676e18a6295fdfa1fd10f628878dfd282b
+    small_sha256: ca42c8f6fd55f8a540a5a7b561f1c38ba15856eebf9e519f5dfa9b2129201891
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 7000340ceb9fa9903ecd69cadcf0e10517f9cebb344c8906a43d4da75edad8fd
+    page_sha256: f6b627db058fa3687e9f1e51217ea44c90babd6e2cf9be367e578d734252aed8
+    small_sha256: 2ae344958ff20f2c788b34e5cb1243cbc730ccbff01a80511bb3fe553d0c3d70
+  - page: 6
+    sha256: 90005a732874a4e01ab8e23b24ae580e5d4614a687e45098b87fe27667f3585f
+    page_sha256: 4bf94aaf786f05a3bebaf889f9d37b57d1666b6a696f46563b3acabc7c8e4f88
+    small_sha256: e308fcc353a0e7a12c89aea4fd072a022893d1c54b0c05e2653004c1bc7250aa
