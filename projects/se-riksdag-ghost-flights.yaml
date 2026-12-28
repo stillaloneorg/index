@@ -1,0 +1,31 @@
+# Record pages on the "spökflygningar" (ghost flights): unidentified aircraft
+# reported over northern Sweden in the 1930s, with one 1954 debate on foreign
+# aircraft over Sweden. Interpellations, ministers' answers and debate.
+# Selected pages of the Second Chamber's printed record: 1934 nos. 3, 8 and 24,
+# 1937 nos. 4, 10 and 32, 1954 no. 19. The page range is in each file name.
+# The scans come from the National Library's copy of the record:
+# https://weburn.kb.se/riks/tvåkammarriksdagen/
+#
+# Rights: article 26 of the Swedish Copyright Act (1960:729) lets anyone
+# reproduce what is said in the Riksdag's debates.
+# https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/
+# Credit: Sveriges riksdag, Andra kammarens protokoll, year, number and page.
+# Publish as released. Remove on request.
+# Inventory totals — 7 files, 42 pages, 0 held, 42 publish.
+id: se-riksdag-ghost-flights
+kind: collection
+title: Swedish parliament debates on the ghost flights (1934–1954)
+holder: Sveriges riksdag
+language: sv
+translation: true
+unit: page
+unit_total: 42
+holder_units: Seven records of the Second Chamber
+famous_cases: []
+state: draft
+gate:
+  criteria: []
+  thresholds: {}
+test_set:
+  sha256: null
+  size: 0
