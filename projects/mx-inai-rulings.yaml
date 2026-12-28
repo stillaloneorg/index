@@ -3,9 +3,7 @@
 # ordered a new search. In 2024 it upheld the responses of the Mexican Space
 # Agency (RRA 1031/24), Navy (RRA 4380/24) and National Defence (RRA 4551/24).
 # Each 2024 ruling comes with a one-page official summary.
-# The 7 files contain 119 pages, with 89 shown and 30 hidden. The Mexican
-# Space Agency ruling (30 pages) is hidden because pages 22 to 25 copy a
-# newspaper article. Its one-page summary is shown.
+# All 119 pages in the 7 files are shown as released, with none hidden.
 # INAI’s historical resolutions search page:
 # https://resolucion.inai.org.mx/
 # Article 14(VIII) of Mexico’s Federal Copyright Law excludes official
@@ -24,7 +22,7 @@ language: es
 translation: true
 unit: page
 unit_total: 119
-holder_units: "7 files, 119 pages, 89 shown, 30 hidden"
+holder_units: "7 files, 119 pages, 119 shown, 0 hidden"
 famous_cases: []
 state: open
 gate:
