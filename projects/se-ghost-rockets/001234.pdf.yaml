@@ -1,0 +1,11 @@
+file: 001234.pdf
+holder_url: https://www.ufoscans.com/raw/Swedish%20Ghost%20Rockets/001234.pdf
+file_sha256: 9c7c52748904b78bdb1beb545f3f9bd1d3285870113526d27efbb12b59bb9132
+page_count: 1
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 1c854309cc29a53196c0c57336759378df6b6d43749fc899d5ae23a978a8771a
+    page_sha256: 8d2b97d8f451cb0640b928af8fc51246f50f586c9de84eb242d9b0391d48c9ae
+    small_sha256: 9504e40383cb586425f0aaf5f96fd2c96e71c3bd863f249ef3f8efb42ac6f5ec
