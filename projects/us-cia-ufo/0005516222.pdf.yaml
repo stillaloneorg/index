@@ -1,0 +1,15 @@
+file: 0005516222.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-0005516222/0005516222.pdf
+file_sha256: d66480c8f8487fef67532d2c2a4b5f26019982aeec4c6dd7cc9820ffb5cde3c3
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 804a8389f25e0d64e0eb8a834c25b0e9b57bdd7e53b141ed19cf7d8274ca985c
+    page_sha256: 1042369cb0b40752d8537dd5290150cf3e39bbdbf9a7acf9758f12dcb9abe6c9
+    small_sha256: c5c200eba71a26a589e8504044f30404c3431f19b4233d2394051f3b947d6d6f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 93202774cea86cb48507dcf2f9b4af86facfdbddcdb133a7e1669e88c4609a29
+    page_sha256: c1c9cd8f8024ddf9b6649ed62ef6d9adf8eb6e4e5494486111d46275f3222213
+    small_sha256: 5a0cfa085a106ef98cf9b6e9dc667e3d120b7d9491f86090eae2e1d13603e996
