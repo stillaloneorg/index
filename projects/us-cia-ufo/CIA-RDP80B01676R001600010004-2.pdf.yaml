@@ -1,0 +1,15 @@
+file: CIA-RDP80B01676R001600010004-2.pdf
+holder_url: https://archive.org/download/CIA-RDP80B01676R001600010004-2/CIA-RDP80B01676R001600010004-2.pdf
+file_sha256: aed403d789dd966967e4a7b733676a13e71ffd3c571e02752098e74e20451516
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 16b0f4d04fdae3729a36957a741cc1f7ee2ec9c019a9dc630a039feb548e4f83
+    page_sha256: 6a2e474f3ceaf80f2b1b27deb0fbbc2014a33c60d7b1a7a7151309dab06adba6
+    small_sha256: c809062edfb6265458946c8185ec48a6691c53c00c5d53225dbcf70538d89312
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 45fe17f0e7ecce7c111f1ca179ad3b073ca6fb28e8945a2de623f91c5af6ff3f
+    page_sha256: c800baa48824339b8014c199595f1eb1fd655eb696b260de32cfa501ae1c59a4
+    small_sha256: 7380f2459d01d256bf088ea06266a98082bec89aec92e3b07cd3ef283aa8e6c8

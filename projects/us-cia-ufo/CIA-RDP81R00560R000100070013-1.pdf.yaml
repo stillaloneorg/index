@@ -1,0 +1,31 @@
+file: CIA-RDP81R00560R000100070013-1.pdf
+holder_url: https://archive.org/download/CIA-RDP81R00560R000100070013-1/CIA-RDP81R00560R000100070013-1.pdf
+file_sha256: f17ba73e8d6a5310f8ed6cf89d130a4ede0a4ba5828fe67c29e577994a34269f
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: aa6f36e3144ae66ec7d652ecdf84bf5fdab8cbc9c8294391843eee6f8b60736d
+    page_sha256: d911ed936aee2e8bd8c895ee79868d363b60239cc65c028ec0de293f5697aef7
+    small_sha256: 67980ad2eea646d101f7896afd084d94167c6274a09cdd2666f68b3c339603e3
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: dae96095e6832886e1589a31257d4dee8ad3e6cb3de06d1f4905f95111cd5aa1
+    page_sha256: e7342b5d395798a22b6df46a40a216d4315816b3da5d5c854754b23f3d960730
+    small_sha256: 0317b6e9ee882be9aeeb557468aa7ee7779dd27955b5eca57f2558df5accc87b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: bce157e6dd62c679c63c149f52d662f8e105cb6393ac3e444996060ed47962ef
+    page_sha256: ef9d3a3e0f177235c38d2a10b4ca18131c89518d25d2ed3e1e273ae77f748555
+    small_sha256: 911a1d30f9bd12acdbf3588e6ad31cd007121ddf14becc00f8df5ca254b7568a
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a7dbfe07616f1cada7ea89c11f7ee387272f3428491828216de9864cd97508c5
+    page_sha256: ee56882a9c8d1018dd7a9b3bb8747955376cce2a4829a8b426ae1a2b8f145067
+    small_sha256: 20723c3d3023304f12c2437bf9dd7cf3eebb8e346dfbe3b9ec156a66e87fa481
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 5d264822820e1cff735cd1f8485a74e883dbba890d30d5d4d6021ed80cffbc36
+    page_sha256: eb711ec1fd03ae22d4e50f5de15cf66e6b7dcee3cef16f4ed8c9729dce88ab70
+    small_sha256: f5d3ac6d7fe5b1d9c3133b2807e64fc97a1ea19c645ba0f92205a9c75c48023a
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d3385d4312f659f2b86d4c3276e0cc34bf7b9097e87d3cd3d90174a9da9fc97a
+    page_sha256: bc20fc61c2a587e72f9db6880ce1c07eba8a4a8e9f15615500793e10424a6b8e
+    small_sha256: 29359f623524ac51c669fb8d350b0330ff4837b2d06828ebf24613f7affc4563

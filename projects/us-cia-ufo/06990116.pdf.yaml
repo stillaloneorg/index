@@ -1,0 +1,15 @@
+file: 06990116.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-06990116/06990116.pdf
+file_sha256: 5a0dac5f9e0eef7b8ed19754e9d67ca0718760706c1f9d96c0757551d711546c
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: ec2828c73aaedb400187863150d7720fe030e8bab69e218d046e8090aae574de
+    page_sha256: e69dec715add59146c957a4195aa67565419becc67396c162acb616cec976093
+    small_sha256: 18f392987a399cddbcbaf739b6be3992c6e37bdd40c57c4de48784033822b76c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: b334f95a2011f6158223af8fa2f131ff942be29780a22e6023d36c6cff367b9b
+    page_sha256: dbbf5163ddc045a7ce5f3aa49eba31d8eb5f061bf43bf34947d905d1b8ee9ef1
+    small_sha256: c2623a4611483a37387cfd4843855d411038e7c227f54ca0cf3ee8fc8836e980
