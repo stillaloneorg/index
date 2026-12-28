@@ -1,0 +1,22 @@
+file: 0005336670.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-0005336670/0005336670.pdf
+file_sha256: c00e188507c6105c98f717c2d1a14e1438677a05166d54f5aaec7bf5f329d3c9
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 6b554b466a4e050ac8e55ab61220305330fa81c3eebdd4d7c5c2af5c26d28482
+    page_sha256: a3f8002ca394d46f0f6d7f54392567300c0a1df36089729461f5a58253ece7a6
+    small_sha256: e3623e11c28b7b2dd11886f78c3b1f8faafb3c717eca2103c1556c280b0b41a5
+  - page: 2
+    sha256: aa5f65bae6cc6fb25ed1f66d6fa44fc6bd73ec66aeb78ee806d2468d80d3dac9
+    page_sha256: 75919c7b1d981b75487da880d5f4f1dadb61207283af9462b1eccac788df468d
+    small_sha256: 0e8d7e544c8ce5251028d8175813feb82bd31e3939bd0b1a88d9c264f5671dbc
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    sha256: 4642c602aaf211651fb667c673519c18fbb126e71d9b4671a21a4d4009ba7a1e
+    page_sha256: 05cbd6f045f5bb87b61b2759ff4834383aa330f41722649e97b7623dbc2d71a6
+    small_sha256: 34f37357b3afe0f83c399fa4aa0871f0e3c313a47e36a51015057aafcef940fe

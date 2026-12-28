@@ -1,0 +1,15 @@
+file: cia-rdp79b00752a000300100009-6.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp79b00752a000300100009-6/cia-rdp79b00752a000300100009-6.pdf
+file_sha256: 45a7dda6b4395c605a677a3a7c2d4165c16627026ad4349838d524c4a08311ab
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: b7f10b3146381e8360b1c1d386346361ccfc9d334bdeb1ab8cf794649ae7e05e
+    page_sha256: 50fd1dca2d70c5dbd76ce8f2290f74118355fbd12cd15b36954dfb9cbf7ba9ce
+    small_sha256: c1c23747602885fd9e5ad38d08faefa854bf0dbce9f8aa473df5c2baca12c7fb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 5eca062a25b67709acdc15443e70d97e216f8b5288348b2c67105a83380ef144
+    page_sha256: bec03f5a2dec9ceb44e67ecf7975c0faddaf1622dfd83dab364d1fccc8e99431
+    small_sha256: d66d344549c8cb4aa2e07ef674b7ad4bde472dd65b4e9db33526db98e81cfd81

@@ -1,0 +1,30 @@
+file: cia-rdp81r00560r000100070007-8.pdf
+holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp81r00560r000100070007-8/cia-rdp81r00560r000100070007-8.pdf
+file_sha256: d1c78040bd38a6a05397543201c916d180d93fe865f362a22ffab3f26563d37b
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: ac640b87efd51ab67f76570ce69ae45b1643f87c383380a85468525bd766676c
+    page_sha256: ff1375c80b4950142c88f031c5cb49df67f5880d920bcd626acf8001e495dfdc
+    small_sha256: d5765a61227c2f7acc70a6164d7d60326003f2a0583c8ef670f702e30a03a95d
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 01940e9c4b471dc97bf2c132096ac2ebde0ce5d65af2b658b581a15fedb60129
+    page_sha256: dae77582ffbfb75c843ea293e71b46ab7a4e1a5ba73fe2b5838daa558d90147a
+    small_sha256: 623ec53fbcb97fca201a81108a535ea1fced357b23b18d64b5af0b6f0a4106ab
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 4e447b928744c636620ce205af82a7bcf71bb0db333685eae05d9c9814022ec1
+    page_sha256: c76fe2cb9c1a94405d2f4a01d9ea7b61fc59cba9c16262503c4a1519c1f64667
+    small_sha256: 3fe8bb0992a12e1b1f9d41d76c051bcf2ad27dcf831128372063395e67adab4d
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 84c9338a544cae1017b81c4e557e03af0c4b04237c08d19d14b9de94d3529c6a
+    page_sha256: a78242352ae22f3c8c6d8e5961a8f44f830efb718b8b80ebac142c78a9722eb3
+    small_sha256: 2bf338064fef6d6bf1b8d178969d09ad06c2ac334478c8edf4bfdc5ea27d0fe5
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: f0513d080b670441d88947aef628a2432d9641b4fdd17c431261de1b6e0dcf3f
+    page_sha256: 9c2b7ed2f43620761a8c6ef6f3bd618083ee65b430560d24fcd32ee4fd6e9a0b
+    small_sha256: 7311573ea7b71c306b97ad7cefdb8822954d5d51f0848e200c7c004e858ac092
