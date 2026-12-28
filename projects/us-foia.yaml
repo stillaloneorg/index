@@ -1,7 +1,9 @@
 # U.S. Freedom of Information Act releases show how federal agencies reported
 # and investigated unidentified objects, including a security incident at Pantex.
-# Of 870 pages in 76 files, 644 are shown and 226 are hidden to omit duplicates,
-# ads, press coverage and outside works without a licence to republish them.
+# Of 893 pages in 77 files, 649 are shown and 244 are hidden to omit duplicates,
+# ads, press coverage, outside works without a licence to republish them, and
+# pages of the Defense Intelligence Agency's 2010 request log on other subjects.
+# An entry in that log shows what was asked, not what the agency held.
 # https://www.energy.gov/nnsa/foia-21-00211-r
 # https://www.energy.gov/nnsa/foia-22-00098-r
 # https://www.energy.gov/nnsa/foia-24-00120-lb
@@ -13,7 +15,7 @@
 # Works by federal employees on official duty are in the U.S. public domain.
 # https://www.law.cornell.edu/uscode/text/17/101
 # https://www.law.cornell.edu/uscode/text/17/105
-# Credit: DOE/NNSA, NOAA/NWS, NRO, CBP and named authors as released.
+# Credit: DOE/NNSA, NOAA/NWS, NRO, CBP, DIA and named authors as released.
 # CBP enclosures: DoD, DIA, ODNI and Senate Intelligence.
 # CBP pp. 352-362: Kevin H. Knuth, Robert M. Powell and Peter A. Reali,
 # Estimating Flight Characteristics of Anomalous Unidentified Aerial Vehicles
@@ -25,12 +27,12 @@
 id: us-foia
 kind: collection
 title: UAP files from energy, weather, intelligence and border agencies
-holder: DOE and NNSA, NOAA and NWS, National Reconnaissance Office, and U.S. Customs and Border Protection
+holder: DOE and NNSA, NOAA and NWS, National Reconnaissance Office, Defense Intelligence Agency, and U.S. Customs and Border Protection
 language: en
 translation: false
 unit: page
-unit_total: 870
-holder_units: "76 files, 870 pages, 644 shown and 226 hidden"
+unit_total: 893
+holder_units: "77 files, 893 pages, 649 shown and 244 hidden"
 famous_cases: []
 state: open
 gate:
