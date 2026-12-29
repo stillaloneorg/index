@@ -1,0 +1,15 @@
+file: N7110.800-2025-09-12.pdf
+holder_url: https://www.faa.gov/documentLibrary/media/Notice/2025-09-12_Notice_N7110.800_Unidentied_Anomalous_Phenomena_(UAP)_Reports_FINAL.pdf
+file_sha256: 59ce8e826411964c6165bc75add9ace2598e2a40f477824a6d23ac5e0ee0f60b
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9e44076a937dc9f7825f9186cc936866b1b58d60ff222d22adb38122b3f2a628
+    page_sha256: d6c28d5463e75d6571b60100fffe19ea3c7d577c3813e464d778fab6f8379e2c
+    small_sha256: e7c9495bafbe93f229a0c929edeefc35ff6796f1e26c04510b71614b52e65a50
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: c363ed6a8e82c27f34ca9b1c2941b6aace51473dca256596b8cf7e4e6cd89dff
+    page_sha256: 50a72e0cac86cf3b5f260dbc6d6285fb23af9f1b14383457f04340307ebdd012
+    small_sha256: c1febda209b7788d9e6fde9100ad6530d8c373be58723848f8026c67f7d60c8d

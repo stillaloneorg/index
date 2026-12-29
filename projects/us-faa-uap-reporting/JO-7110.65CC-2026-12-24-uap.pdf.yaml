@@ -1,0 +1,23 @@
+file: JO-7110.65CC-2026-12-24-uap.pdf
+holder_url: https://www.faa.gov/documentLibrary/media/Order/7110.65CC_Basic_dtd_12-24-26_Corrected.pdf
+file_sha256: 6672251084fcf1903c3738aef7ad8e4226fd0eb083a7f2ddfae53ce3bf1ec4f7
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 94df79a031f63d26573bd705df9da74c89d0760f7b8deffe3c4d830dd5f1d65c
+    page_sha256: ee4cac39472fc0d24d27521998bf1a110acae3cfe1750bd8ccd31eea7dc2dda7
+    small_sha256: fe50d54e4326a888fae070fbacfb01bc657f359172c0742d717308ac4677fe3c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 240a5be3363e65308f49511105887ac9c5ff46d0342d7640ed1d56a9d9c7cb22
+    page_sha256: 4ef84bf6a61d6925442e3bb83ade43ba9d7b02644b656d58b6a02859d8af80e2
+    small_sha256: ed04f8f1c4937e77d2b2c1a93fa9184732fd1d6f4599b294e9399080c54219fd
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: b4f991205841bfdea96428976ee028cdfd2608f78d288e4f9a501588195121a4
+    page_sha256: 4e5f73b96a559341ff283c521dbcb437b960b1c29585fe82e6e35ad1fe8e526c
+    small_sha256: 7ea81da4023fe7d0a8a6146ee688e7c0e588c2a9e40983eedd32578ec5d1715d
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6cc286b63e3952464b2ce63e2506ef575c9c2873e7939222a2bf6a1f86313205
+    page_sha256: 4a6829aee505eb698bd89ffbc4766ef5057e64f21b745363d8384131c9569b84
+    small_sha256: e9fb92610999c862a2dd7a5b234edffed0131fcbafd4bd8c7b82c00226b1e9d7

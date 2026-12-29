@@ -1,0 +1,19 @@
+file: JO-7210.3W-with-changes_pp15-147.pdf
+holder_url: https://www.faa.gov/sites/faa.gov/files/2022-11/facility_ops_admin.pdf
+file_sha256: 6e4644acfde1450b1fbd4b4b7b5c7b653cab0d702fb2711088c3ca046abc2954
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 2362e78586540da5f43bc47c62aa6a2f408dd4d1a1cf5e668fc0d6ccdb5f5b2f
+    page_sha256: 59ccc5be6d5577a238f3da88886006788f4e59aa60109ca8a2d5529ee55106ef
+    small_sha256: 0e5a7d61b9fad01a90eef182a759fe25e3bb00b422e16be1f42eb354a4294a26
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7c9f117e91a49d0d5f4c4d27e670ac4bb35ec1046b557eda6b179f9e4c134fef
+    page_sha256: 4440c24a0601cfa794dd517d2fb25c3abb971051ca541d7c03709f75425252f1
+    small_sha256: 21e1d7e43f992e4b4a8a30e139c8d481befc9f724e41aa75186af47b8966c3b3
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6d612d7fcbd30494629e6100f316630ad17e98ac51bdd7462c52fdea3732a3c3
+    page_sha256: d61e3d7bfc4ba9e86f751e895adf185d6e64fb90e7c1d66ef6413ac32b9db974
+    small_sha256: d3fe8901a991ce6303b0589bc39ca7de8e171fbfb2d74508c6494a02237da360
