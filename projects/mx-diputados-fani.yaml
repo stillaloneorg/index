@@ -1,6 +1,10 @@
 # Page 2 of the Mexican Chamber of Deputies programme for 12 September 2023
 # lists a hearing on unidentified anomalous phenomena (FANI in Spanish).
-# All 3 pages of the programme file are shown, with no pages hidden.
+# A bill of November 2023 would change the transparency law to declassify
+# information on these phenomena. The federal digest of legislative news for
+# 13 September 2023 reports on the hearing. Of 23 pages in 3 files, 13 are shown. The other 10 pages of
+# the digest cover other news.
+# https://sil.gobernacion.gob.mx/
 # Chamber of Deputies original PDF address
 # https://portalhcd.diputados.gob.mx/PortalWeb/DireccionEvento/2021/8542fe5b-706c-40e5-b40f-2e135cdf0fce.pdf
 # Internet Archive copy used here, captured on 15 November 2023
@@ -19,8 +23,8 @@ holder: Cámara de Diputados del H. Congreso de la Unión
 language: es
 translation: true
 unit: page
-unit_total: 3
-holder_units: "1 daily programme file, 3 pages, dated 12 September 2023"
+unit_total: 23
+holder_units: "3 files, 23 pages, 13 shown, 10 hidden"
 famous_cases: []
 state: open
 gate:
