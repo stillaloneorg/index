@@ -1,0 +1,19 @@
+file: ct-state-drone-update-2024-12-16.pdf
+holder_url: https://portal.ct.gov/despp/despp-press-releases/2024/12-16-2024
+file_sha256: 1a13474378aa34c969dbe4f04343ddaaae0b9dad7ffec3c0371bff8294da3c12
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: bb2dff67ba60441cde67de54a66c28c2c8b1940e84ecab04d7bd9ae11930a37b
+    page_sha256: e1f6b82bf83d7b51d988d4844528f4c3454d6bf997b68c422c578a983c565636
+    small_sha256: 425c9ddb8dcfd499f7235e2e497e8d6bde1ff6ce4e66c99a6c3785d485287577
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 08133490c2828c991b34547f9c959292d75670670934f421e004d3dc72810bd8
+    page_sha256: 257ff34f4094ded606b7926b589e628750e4ea472080db95a6eceb6ae8f69ffb
+    small_sha256: 83e0086200df8c5ddf2fe81863638eb927bd027f41cac1084c49185019a1087b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 78c31a3b63c2af788cb9baa261e3b7e2a78b7f1b8d096088517f698a85d90cc7
+    page_sha256: 0d79d3862b8a01b092e35cac43bbc665766be7deca2189b4940d66afd0d537c3
+    small_sha256: b1d509ad928591afe94a938a0923f45ce5317636d20809b5011563ea14a9381e
