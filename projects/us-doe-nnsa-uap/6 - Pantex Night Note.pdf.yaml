@@ -1,0 +1,15 @@
+file: 6 - Pantex Night Note.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-09/6%20-%20Pantex%20Night%20Note.pdf
+file_sha256: 877f4592ef0ca91e9c2d5f2d9b141386e71484c9e2d29fab05ac549f202394b8
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 57010adcc1fb3065271d5938c2aeb661de30601a5763502c5062dc2fcb2d2ba6
+    page_sha256: 74bd06fcff635a147bbf695bd06324cbe0c4d8f2d13b7a71df87c69973172d09
+    small_sha256: b279ff3b9c38ef14437d4929a1964594f7c84aa25a090fa252e6452125c3d225
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 73a69dd541eb2b18a5ba9565ae92c0fa97e1aaea30316d22321ce12a75fa6461
+    page_sha256: 70d7874ff1e5a1d9ef25d6b741235a73d6042909a22e4d193021d516e2705598
+    small_sha256: b03015b6d15dee5254ed71348d86429082ddc93e523fcc2aaaf9824014510c87

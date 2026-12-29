@@ -1,0 +1,23 @@
+file: c055-FOIA_23-00131-R_Final_Response_Letter_Redacted.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-09/FOIA%2023-00131-R%20Final%20Response%20Letter_Redacted.pdf
+file_sha256: 23d76a99cf75b9240c0d5d39ccc900d27b40527e5a236b50ea00053c39121a2b
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: af1010efc18f3506c0130bdae0178febe0bb5a2ba17c3531d31f74d589781bab
+    page_sha256: 06cbca10a756199ebbba2c4b9a22a234ceb30f751b3ceeb64da36cb09650ce5c
+    small_sha256: 6940f0705fec12b8a9b7a92787c3230cb0fe4c36df1c19d27c7fe26af34a4e3e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 74ca36c6fb21fb1ff193e6d00f0261684dc304795c8d2315cb5e5608806b5307
+    page_sha256: c79314820fb0ba4bac387792a37d3358f480a48491b1d3cfbaf5cef2cfd89320
+    small_sha256: d3c31dce5cf025dc4197eea02c81545d6f506253adeaf0bce5320b57682e48be
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 795e876b29768a74026f859e66ab66bc7a1f80418bb0e6f490eeea65f669c9dc
+    page_sha256: 922d38e81cf779d2e17e3b6c5c92fd67e3e74e9f617cb9cde0f376a6a60ad018
+    small_sha256: 3f8267fd26c98d321da72d3815cffc84d2ab24d9e89374b8248fb756a8e0db0c
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: cbcdd73757b5280be7e6fcfd702e6a3a1e21a644a365172cafc47e1cec63544e
+    page_sha256: 80ae83bd4360db66562ffcd3caea4f61c765513670ae7a33048b65ee629606a8
+    small_sha256: b568ab0379bb195648325bf5e2dfe9ed140a509f52eca1d4b7f41d547b12ebd3

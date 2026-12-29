@@ -1,0 +1,23 @@
+file: foia-21-00312-m-frl.pdf
+holder_url: https://www.energy.gov/documents/foia-21-00312-m-frlredactedpdf
+file_sha256: 0bf9d85fc6513cc308a04890fe0718ccc9f380d92af3e61c67983eff787c814a
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 1bca7864def490dc5d7d2ed5ed6a1551d4280adaee7de2809793544bf29f9655
+    page_sha256: 1c1a273c03eb63574f75842c6a7a8a2f47e2d0e5fec5ae6de5769bed4a89df11
+    small_sha256: 65b0391bd4d1dd152e92be2aba8c01745914ce4b08f2da0dd1b262da14ee2c34
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: a8004b57efdc5858caad5cf43f7a2713c9483d2a3086be946e7a0bd943d379a3
+    page_sha256: 1377f54adeec5d531797aca75958fa3e2fe1c622f423d574ff78b72c13e54a4d
+    small_sha256: 35b7a8ec77801999f2bb0b5f91d697885fceb6b46656cc22795949ab4ac950ed
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6a39c6e183b27810e555facfea8b351f24603d756b42b6d2a4140a0ff5017222
+    page_sha256: 652e605fc0088acaf38406c599b51cdb8f26b35c4b68cf92562ed119adf015a4
+    small_sha256: 1a61308b8d050e31f16ff1f57b988e57c27b0cf8bb13510e7dea775cb965b62e
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e521ca0ab6ed8759fe8e825bded2d8bc2f0c709fed7b1599a30b75cefb310d3e
+    page_sha256: e72e3b6bb107c82f5cd02de1a221d806d4bd6a17670895b38bf003fa80701c44
+    small_sha256: f8d0da93c853602f0f714315ac239a723e94aa771081d024ac05725c0a979dc4

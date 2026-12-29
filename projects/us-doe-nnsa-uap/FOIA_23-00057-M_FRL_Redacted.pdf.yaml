@@ -1,0 +1,19 @@
+file: FOIA_23-00057-M_FRL_Redacted.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-09/FOIA%2023-00057-M%20FRL_Redacted.pdf
+file_sha256: 0612541bda25c9fe3e0ffc0a1386d70e3abe61b3c10d94773ecce4fd4fdc5116
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: bdd8986e3bbda8929a2e89a957757fa33fac6b48c4dc008e30c4fb420943b0fb
+    page_sha256: 96c07bf74c510d12169638711a20138cef2fee0568cdb1e307759eaeee589cee
+    small_sha256: 9d93b2b7268a995475955a0ded000fc274b21b7fd2dd7678dc42365711977108
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4141bc4a8924548dc267a5b98de0d8c0513f73022e8d5acfc6ab28afba41543a
+    page_sha256: 15eb070525213659212fa0ee3a1653bdd5c5d3d63f05661968f5436240715f39
+    small_sha256: 0bef855c8119146d200a201207d5d19c6202a8dff50fd8be6369ef9d5bac9aad
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0212b42bb1a33ba6f58a8efdbb33e6c94327a78cdd373dfc2cafedf32ce27599
+    page_sha256: d6dc1058c61e9b3cd6d22811fb215001ae45422d859b06693420db263f406a43
+    small_sha256: cb36b1f0bd00fbc7e27c2916d2371c487c5b41d026e7b04acdf6abc05d487b27

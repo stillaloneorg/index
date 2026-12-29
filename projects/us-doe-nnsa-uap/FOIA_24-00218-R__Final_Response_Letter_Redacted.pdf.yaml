@@ -1,0 +1,15 @@
+file: FOIA_24-00218-R__Final_Response_Letter_Redacted.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-09/FOIA%2024-00218-R%2C%20Final%20Response%20Letter_Redacted.pdf
+file_sha256: a7d878526ee0ee427ae79ca1a64587268215aebee003f9eb3ab39eb5c3b8a81a
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 61c82d3f44072ade02d864f4d506ecb8f322ec5829ed798375034073a7bec319
+    page_sha256: 303e6f02fce15380c3491ab213195bf27c0641f247c91b4343a07f332e1638e5
+    small_sha256: cea262348af16fea5033262822db26a2ceef801df7a28d64143b407c1a023fda
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 107e958a12e8f84999ebf94dbdd90fc45849f5e9d125f3e3bce3439969963721
+    page_sha256: 3f6eace665add6e45d798ec3ba77dec5a1bed29952909718a52bdb3514e02a0b
+    small_sha256: 4b048de3b7198ff8e053a9a253351a57c5ded173bda98718f6f9eb114e14ea3b
