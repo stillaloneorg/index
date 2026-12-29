@@ -1,0 +1,27 @@
+file: WHCF-OS5-executive-official-pages.pdf
+holder_url: https://www.archives.gov/research/topics/uaps/presidential-libraries
+file_sha256: 840afecef4f1133e16d1dd33330db4ac4699e4a540f2de22b0b95ea8c1a5d123
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3814097435d7ba42e7485b03a95b4ac2a7199947fc035587d888a1ad5ad3dc8b
+    page_sha256: 5eb7dcf16113685126d7d839f19d2d8b18feb87a7a5eda75bf1b2c37c6773a53
+    small_sha256: 51664bf0cd5dbd656f2c6460b75dd10a01e20bfeb121129650124cbe49d707d4
+  - page: 2
+    sha256: 814565b6313d264e34f37e34036eae8ed26cb6c3ec81e236a3c627978cd0e4a8
+    page_sha256: f9146d90cbc345ffc1e8a639f1045b52ffea8a783f4eb20a3677a88e5022a579
+    small_sha256: 1af75ed6c9b4d18cff3cdd61b031677d6921dd5ab816b52cbf9f7304784858eb
+  - page: 3
+    sha256: 13eaaf6d6664f51a1cc5872d9a9d17716aaabb12f2cc969f82e6b19b558dd2f8
+    page_sha256: 6eddd5a646c422284127e47fb3b4e86f312a0985f57f3cab8a6f57c11b767556
+    small_sha256: abf413efbb2e7d7f7fb17cf74876832b502d4377ea90e7003fb9692dce016de5
+  - page: 4
+    sha256: 55abeaa9faf6e20f6f1a455753d89b5aae80f1c4a963d7e5c7ef6ee390123ab5
+    page_sha256: 75e9baaa1211129b26e96bf31214c909d0f1a1198f65c9ca94b2a38494394f01
+    small_sha256: ef930a4d25fead519d64a698000a8eac25a390a589651a36ee14786cd894c580
+  - page: 5
+    sha256: b465f1f72612b8df72e14974bb7bafd0e9667c31e058147a26805235694c394a
+    page_sha256: cca28a268cbb334efdc2aa4df8684e2fc495eb9a468d6f522a0f4106a0de8a03
+    small_sha256: df338921512e9dd2783eb76f143d8f21b83584e4dc81b04d9256aa21913398dc
