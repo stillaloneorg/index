@@ -1,0 +1,41 @@
+file: b156-24.pdf
+holder_url: https://catalog.archives.gov/medialz/presidential-libraries/ford/grf-0054/642045/Batch0001/b156-24.pdf
+file_sha256: f70803fece24d911caa3e9a6ad8d2af5b20f33c58a3931c7470a8c54857edca5
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6ec35dd1c4157856471d12469d4ece2888ef51adea0969bfce4f325e11116b7f
+    page_sha256: 4b0127c07d728741d22424e94791cf806b583a007c6eab71f4214782a875443b
+    small_sha256: 49df04a47323efa0ddea1ebd1c584a26478c88239b19ed3b8f3148ec8555e847
+  - page: 2
+    sha256: d13c0a712521968adee818300e09d884077de46c41a9a7a9a38c38c656158306
+    page_sha256: c743d74a987bb51acf3fa2fd9951adf1cf8a1b01508c06a195e5c12c92600a5c
+    small_sha256: 0d54258edf108e551f19d86a4e08f2999a2fbda22f4f76739f83d0621f550936
+  - page: 3
+    sha256: d5713e684e06ef65d068489b2fe31e50c4ca1c8bf6c0f539570d3aac21ce0fe8
+    page_sha256: 69d165e50f09f1f647e5e2d0719538ca3739e8be187af09aaed83e9351af3157
+    small_sha256: 675cf3b2583a229af29e2e1dd69d891d9a1fd3a6a2fe9967431704f5f5423663
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    sha256: 561d045b81ace686f644ec9d6956d6a632c9fd22711e67dbc4dc67b0af4cb7c1
+    page_sha256: 71dfa7c7e55905773e31032e8a8dbf05b668b390a11aa05277518ffd72bca027
+    small_sha256: e5093cdca532bbd8bd72eb6eb351d75fe1553cff0932ee341cd2d7f765749a05
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    text: held
+    scan: none
