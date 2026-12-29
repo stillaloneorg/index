@@ -1,0 +1,19 @@
+file: HHRG-118-GO06-TTF-GruschD-20230726.pdf
+holder_url: https://docs.house.gov/meetings/GO/GO06/20230726/116282/HHRG-118-GO06-TTF-GruschD-20230726.pdf
+file_sha256: 313dd3ae099fe3f3a2400f44c383e399cd2657fd6be408eca82e4524ee47495f
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9b8b546ca9ba2e9f223fb915807d8d8703988f809b7febba22d69d4aa5c290fa
+    page_sha256: 3911d7896421118c8db1db370898a24bf82bfd4fa1da5724e14d93d531ddd2a3
+    small_sha256: 654e105a93b313e005a3130c4d11bee505fc7803bcc7abc2c294464286437a26
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f1ded75ec43426f7022e49ca36843910b4ed98df5ebe758894cdb7017824729b
+    page_sha256: 34f7f578011868eda8d979d125289277c55952bffdfdfa5e7c250fa6ccb2bb14
+    small_sha256: f7ebf0e8c3875f5c94cc10ea0476a4569dd6830fcc5c5c4db6fd5d3b2762fb15
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 079e47ff7eb1d10d780af5b2a0691723d10e5b322641f7a61a4a145a8cc03d82
+    page_sha256: 38ce849e61184f12b19c62dd19b9ded65c06821734a6e895e9fbcc49e3772312
+    small_sha256: df23ccab89486d09208f093c53d91d8fb3847c708ef96d58eb40ba99a875fd37
