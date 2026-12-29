@@ -1,17 +1,14 @@
-# Digitized dossiers from Brazil's National Archives document how the SNI's
-# Belém office compiled reports on UFOs. The other files are copies from
-# Fenomenum, including records labelled Operation Prato whose provenance
-# still needs verification.
-# Of 254 pages in 5 files, 197 are shown and 57 are hidden for reasons
-# still under review.
-# The National Archives requires a use form for requested copies of photos,
-# video and audio. Its application to these files remains unconfirmed.
-# https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/reproducao-e-transcricao-de-documentos
-# Brazil's Law 9.610/1998, art. 8 IV, excludes official acts from copyright.
-# Credit: Arquivo Nacional, Brasil, Serviço Nacional de Informações,
-# Agência de Belém, BR DFANBSB V8 MIC GNC KKK 83003252, ACE 3252/83,
-# and BR DFANBSB V8 MIC GNC KKK 83003370, ACE 3370/83.
-# Additional copies via Fenomenum.
+# Brazil's National Archives holds a dossier on UFO reports compiled by
+# the Belém office of the National Information Service (SNI). Three copies
+# from Fenomenum include the Aladino Félix dossier and two files labelled
+# Operation Prato. The provenance of the two Prato files is unverified.
+# All 245 pages in the four files are shown.
+# Brazil's Law 9,610/1998, article 8(IV), excludes official acts from
+# copyright. The National Archives requires a use form for requested copies
+# of photographs, video and audio. The copies here come from published sources.
+# Credit to Arquivo Nacional, Brazil, Serviço Nacional de Informações,
+# Agência de Belém, BR DFANBSB V8 MIC GNC KKK 83003252, ACE 3252/83.
+# Credit to Fenomenum as the source of the other three copies.
 # Transcription and English translation by Still Alone.
 id: br-sni
 kind: collection
@@ -20,10 +17,10 @@ holder: Arquivo Nacional
 language: pt
 translation: true
 unit: page
-unit_total: 254
-holder_units: "5 files, 254 pages, 197 shown, 57 hidden"
+unit_total: 245
+holder_units: "4 files, 245 pages, all shown"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}

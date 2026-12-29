@@ -1,19 +1,17 @@
-# Library and Archives Canada, National Research Council (Herzberg Institute
-# of Astrophysics) "non-meteoric sighting" reports, microfilm reel T-1741,
-# 1,760 images, catalogue C0108. Digitised by Canadiana (CRKN):
-# https://heritage.canadiana.ca/view/oocihm.lac_reel_t1741 (IIIF manifest
-# https://heritage.canadiana.ca/iiif/oocihm.lac_reel_t1741/manifest).
-# Holder files are COLL's lossless PDFs of 100 reel images each, in reel order;
-# cutting groups the pages into reports.
-# Rights: LAC's published terms allow non-commercial reproduction without fee
-# or permission when the copy credits title, author and source URL and is not
-# revised or translated. Hence translation: false. CRKN says LAC grants
-# republication; FOIA asked LAC Copyright Services (21 Dec 2026) to confirm
-# reels T-1741 to T-1744 and whether an English translation of French pages is
-# allowed. CRKN offered to ask LAC to digitise T-1742 to T-1744.
-# Hold personal contact data of witnesses where it appears.
-# Credit: Library and Archives Canada, National Research Council of Canada
-# fonds, reel T-1741, image number, via Canadiana.
+# Non-meteoric sighting reports from the National Research Council of Canada's
+# Herzberg Institute of Astrophysics, on microfilm reel T-1741.
+# All 1,760 images are shown in 18 PDFs made by Still Alone in reel order.
+# Seventeen PDFs contain 100 images each and the last contains 60.
+# The pages are grouped by report for reading.
+# Canadiana digitised the reel held by Library and Archives Canada.
+# https://heritage.canadiana.ca/view/oocihm.lac_reel_t1741
+# https://heritage.canadiana.ca/iiif/oocihm.lac_reel_t1741/manifest
+# Library and Archives Canada permits non-commercial reproduction with the
+# title, author and source URL credited, without revision or translation.
+# The images are shown in their original languages.
+# Source credit goes to Library and Archives Canada, National Research
+# Council of Canada fonds, reel T-1741, images 1–1760, via Canadiana.
+# Transcription by Still Alone.
 id: ca-lac-nrc-sightings
 kind: collection
 title: "National Research Council non-meteoric sighting reports (LAC reel T-1741)"
@@ -22,9 +20,9 @@ language: en
 translation: false
 unit: page
 unit_total: 1760
-holder_units: "One microfilm reel, 1,760 images, digitised by Canadiana"
+holder_units: "1 microfilm reel, 1,760 images in 18 PDFs, all shown"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}
