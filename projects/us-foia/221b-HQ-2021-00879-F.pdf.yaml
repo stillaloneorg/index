@@ -1,0 +1,56 @@
+file: 221b-HQ-2021-00879-F.pdf
+holder_url: https://www.energy.gov/sites/default/files/2021-08/HQ-2021-00879-F.pdf
+file_sha256: e02862ba53f78704ece99e909d83c4b4b61c1b98b1c8c1db6c5154b36ed1717d
+page_count: 14
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 3f669d5bdedd9eaa26192d9c1ed90014924950ae018d83c80ad7106cb20b4610
+    page_sha256: 5ce844454414b8b5b8571fed8408c8785724920a908a2e3f32410d0b39e7cab9
+    small_sha256: 7708ae06eaa382bc21bd7adf7c8cea199999fedce0979989b21190abd4a945b5
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9c424a3f129f6235d00b68c4caaa6f80c511efcecf46610ff50cf7afff04bd8c
+    page_sha256: f97e2a87cacfce57051921c8822f71a63936c5ae4dfe9240963a57841ba74a02
+    small_sha256: abf26a8438a5f9cb545aebfbaa9c42ad613c70ca80d6eb51db6097ebb31ced9e
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a146ea06c1903fd83d00b8988663c58d1491c69223692a7fe070abe52ad82b4b
+    page_sha256: 1e1944d66bc1756aee744862318b2c1ebcd9d0ee64297ed843b2626df0948de8
+    small_sha256: eeeafd54854692da3ec8dd039944042f7945405904581deb46768b6986a5a6ea
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 095610998da32eec2113ee73f06373806fc8c4ccbff2bb4c9eed0f02077f8e63
+    page_sha256: 0c627a8c90ffae7c8168001e6c95e6483889664347d3a08eb0580f125f6f8c11
+    small_sha256: 75ab6579674cebe249c51c3fba0d40f2252d282208d4fb7817ad5da6ae32fb55
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    text: held
+    scan: none
+  - page: 11
+    text: held
+    scan: none
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: bdf035ae148ad808eab149b2cc5cd756b3efc94cf7820f1ffa7d48ab73518343
+    page_sha256: 26b21fd5080e035fb8b840a9ffa29fe3778da6ee0937135996d5ada45b8bd6b9
+    small_sha256: 45f4c458a0b2a6a189b7f39f3c0fda7908bba27066ac63a9abf0040af56a5426
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ab0f8e043cb57c05710de991fa6942128ba1aa66c500ee83445198dbb83e4962
+    page_sha256: 9b00637a96d9bb6819c14558b0de22de5d89d437d0abacd5ebc0d8fefe1b2bc1
+    small_sha256: 406fde947544adf21d14de42e79e72309b0a4bcc9587d80c99c9808f8e0468ce
+  - page: 14 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d5627404863c9da954c32c24f51e928ce117bae9099336d09720ce43117f7925
+    page_sha256: 81868b31cfe4bfb7a40f736fb8d7320dad0335fe25bf5027f542edf0e8e28f1d
+    small_sha256: 6e41f2573fbc956ccdb5f290081feef62bd42c4203013e2e82157dc95bb34e9d
