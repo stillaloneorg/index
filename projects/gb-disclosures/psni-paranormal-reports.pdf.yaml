@@ -1,0 +1,15 @@
+file: psni-paranormal-reports.pdf
+holder_url: https://www.psni.police.uk/foi-disclosure-log/paranormal-reports
+file_sha256: 556a15237ff5f7d9d340b60a8818cd11fafd85889430db1e0f75df60020b6eb4
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: b264b93446ba8dd04ff7e697389482cb759c4cf21837e6b98215c3cf6174137d
+    page_sha256: ec4234d5a582d3e556615fddb1217b5cd5e5e545e391352902fbaab63705ff07
+    small_sha256: e5d9b0b9ec5eef6bc4b937e7e03fb6b60a6c93edd4b6d7a35ae42bd45f952934
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e78ca7011a1320e1dc8c9ac6545f4f30f187d8f4d84a5d34272904bda38c8159
+    page_sha256: 933176b1276a9a2e73e32a4c8d83b7ab7f4aa167bca818892d91d9fd27bf6f29
+    small_sha256: 838b99b02adecca416ebc79f7d52dcd8b156f27b0ea2be59ff467b06f5eac5e2
