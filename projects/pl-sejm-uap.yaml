@@ -1,13 +1,14 @@
 # Polish lawmakers asked about unidentified objects in national airspace.
-# This collection includes Defence Ministry replies to questions 5052, 18970,
-# 20472 and 20630, and extracts from Sejm proceedings on 21 March 2024 and
-# 9 October 2026. They record what lawmakers raised and the ministry reported.
-# All 8 pages across 6 files are shown, with none hidden.
+# The Defence Ministry replied to questions 5052, 18970, 20472 and 20630.
+# The Sejm records include debate extracts from 21 March 2024 and 9 October
+# 2026 and a committee record from 14 May 2026.
+# All 13 pages across 7 files are shown.
 # https://api.sejm.gov.pl/sejm/term10/interpellations
+# https://api.sejm.gov.pl/sejm/term10/committees/PET/sittings/124/pdf#page=7
 # Article 4(2) of Poland's copyright act excludes official documents and
 # materials from copyright.
 # https://eli.gov.pl/api/acts/DU/2025/24/text.pdf#page=3
-# Credit: Ministerstwo Obrony Narodowej for the replies, and Kancelaria Sejmu,
+# Credit: Ministerstwo Obrony Narodowej for the replies and Kancelaria Sejmu,
 # Sejm Rzeczypospolitej Polskiej, X kadencja, for the parliamentary records.
 # Transcription and English translation by Still Alone.
 id: pl-sejm-uap
@@ -17,10 +18,10 @@ holder: Kancelaria Sejmu, Sejm Rzeczypospolitej Polskiej
 language: pl
 translation: true
 unit: page
-unit_total: 8
-holder_units: "6 files, 8 pages, comprising 4 defence ministry replies and 2 Sejm transcript extracts"
+unit_total: 13
+holder_units: "7 files, 13 pages, all shown: 4 defence ministry replies, 2 Sejm debate extracts and 1 committee record from 14 May 2026"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}

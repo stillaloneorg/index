@@ -1,32 +1,23 @@
-# A transparency decision, a budget excerpt and a civil aviation resolution
-# show how Chilean agencies handle requests and official work on unidentified
-# objects. The decision concerns flying and submerged objects and does not
-# establish that sighting records were released.
-# All 18 pages in the three files are shown.
-# https://extranet.consejotransparencia.cl/Web_SCW/Archivos/C4824-21/DecisionWeb_C4824-21.pdf
-# https://www.dipres.gob.cl/597/articles-279848_doc_pdf.pdf#page=127
-# https://www.dgac.gob.cl/wp-content/uploads/2025/07/RES.-EXENTA-N%C2%B011-00350_IPACO.pdf
-# No republication ban was identified for the decision or budget excerpt.
-# DGAC allows unchanged copies of its website documents with credit and
-# without implying endorsement. Its terms do not expressly authorize a
-# translated edition.
+# In May 2025 Chile's civil aviation authority renewed its licence for IPACO,
+# software by François Louange that analyses photos and videos of unidentified
+# objects.
+# All 10 pages of the Spanish resolution are shown in one file.
+# The original is Resolución Exenta N° 11-00350 on the DGAC website.
+# DGAC permits unchanged copies with credit and without implied endorsement.
 # https://www.dgac.gob.cl/condiciones-de-uso
-# Credit: Consejo para la Transparencia, Decisión C4824-21.
-# Dirección de Presupuestos, budget excerpt, PDF page 127.
 # Fuente: Dirección General de Aeronáutica Civil, www.dgac.gob.cl.
-# Resolución Exenta N° 11-00350.
-# Transcription by Still Alone. The DGAC resolution is in Spanish.
+# Transcription by Still Alone.
 id: cl-transparency
 kind: collection
-title: "Chile’s UFO records request, budget excerpt and civil aviation resolution"
-holder: Consejo para la Transparencia, Poder Judicial, BCN, DIPRES, DGAC and Universidad de Tarapacá
+title: "Chile renews its software for analysing UFO photos, 2025"
+holder: Dirección General de Aeronáutica Civil
 language: es
-translation: true
+translation: false
 unit: page
-unit_total: 18
-holder_units: "3 files, 18 pages, all shown"
+unit_total: 10
+holder_units: "1 file, 10 pages, all shown"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}

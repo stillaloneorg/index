@@ -1,16 +1,16 @@
-# Mexico’s national science and technology surveys from 2005 to 2017 show
-# how INEGI asked about belief in UFOs and documented the survey responses.
+# Mexico's national science and technology surveys from 2005 to 2017 show
+# how INEGI asked about belief in UFOs and documented the responses.
 # The UFO item is on p. 13 of the 2011, 2013, 2015 and 2017 questionnaires.
 # See the data dictionaries for 2011 (p. 8), 2015 (p. 28) and 2017 (p. 96),
 # and the methods reports for 2013 (pp. 34, 97) and 2015 (pp. 30, 41, 91).
-# Of 616 pages in 13 files, 192 are shown and 424 are hidden as unrelated.
-# INEGI’s free-use terms allow copying, redistribution, publication and
-# adaptation. Keep the original metadata, credit the product, edition and
-# source address, and identify adaptations without implying INEGI endorsement.
+# Of 479 pages in 12 files, 55 are shown and 424 are held as unrelated.
+# INEGI allows copying, redistribution, publication and adaptation. Keep
+# the original metadata, credit the product, edition and source address,
+# and identify adaptations without implying INEGI endorsement.
 # https://www.inegi.org.mx/inegi/terminos.html
-# Credit: Fuente: INEGI, Encuesta sobre la Percepción Pública de la Ciencia y
+# Fuente: INEGI, Encuesta sobre la Percepción Pública de la Ciencia y
 # la Tecnología en México (ENPECYT), 2005, 2007, 2009, 2011, 2013, 2015 y 2017.
-# Selection by Still Alone. INEGI does not endorse this adaptation.
+# Selection by Still Alone.
 # Transcription and English translation by Still Alone.
 id: mx-inegi
 kind: collection
@@ -19,10 +19,10 @@ holder: Instituto Nacional de Estadística y Geografía (INEGI)
 language: es
 translation: true
 unit: page
-unit_total: 616
-holder_units: "13 files, 616 pages, 192 shown, 424 hidden"
+unit_total: 479
+holder_units: "12 files, 479 pages, 55 shown, 424 hidden"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}

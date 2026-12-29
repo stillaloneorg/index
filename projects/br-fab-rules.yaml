@@ -1,15 +1,11 @@
-# A 2010 Brazilian Air Force order sets out how UFO reports are received,
-# catalogued and periodically transferred to Brazil’s National Archives.
-# The collection has 4 files and 16 pages, all shown.
-# The Ministry of Defence hosts a copy extracted by JusBrasil.
-# The other three copies come from Fenomenum. Their official authorship
-# and any additions by outside contributors remain unverified.
-# The order appeared in the Diário Oficial da União on 10 August 2010,
-# Section 1, p. 101.
-# Article 8(IV) of Brazil’s Copyright Act excludes official regulatory texts.
+# Three documents cover Brazilian Air Force procedures for UFO reports.
+# All 15 pages in the three files are shown.
+# Fenomenum is credited as the source of all three copies.
+# https://www.fenomenum.com.br/
+# Article 8(IV) of Brazil's Copyright Act excludes official regulatory texts
+# from copyright. Official authorship and the presence of any third-party
+# additions in these copies remain unverified.
 # https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
-# Credit: Comando da Aeronáutica, Portaria nº 551/GC3, 9 August 2010.
-# Copy hosted by Ministério da Defesa, extracted by JusBrasil.
 # Transcription and English translation by Still Alone.
 id: br-fab-rules
 kind: collection
@@ -18,10 +14,10 @@ holder: Comando da Aeronáutica
 language: pt
 translation: true
 unit: page
-unit_total: 16
-holder_units: "4 files, 16 pages, 0 hidden"
+unit_total: 15
+holder_units: "3 files, 15 pages, all shown"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}

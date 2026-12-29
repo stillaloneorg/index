@@ -1,15 +1,15 @@
-# Selected proceedings from both houses of Japan’s National Diet record
+# Selected proceedings from both houses of Japan's National Diet record
 # exchanges about UFOs and UAP and the parliamentary context around them.
 # The selection may omit later pages of an exchange.
 # All 64 pages in 51 files are shown, with none hidden.
 # https://kokkai.ndl.go.jp/api.html
 # Article 40 allows reuse of public political speeches and statements except
-# in collections of one author’s works. Article 48 requires attribution.
+# in collections of one author's works. Article 48 requires attribution.
 # https://laws.e-gov.go.jp/law/345AC0000000048
-# The National Diet Library explains reuse of the records in section 10.
+# The National Diet Library explains reuse in section 10 of its help page.
 # https://kokkai.ndl.go.jp/help.html
-# Credit: 国会会議録検索システム, National Diet Library, House of Representatives
-# and House of Councillors. The original records identify the speaker,
+# Credit: 国会会議録検索システム, National Diet Library, House of Representatives,
+# and 参議院 (House of Councillors). The source records identify the speaker,
 # chamber, committee, sitting, date and printed page.
 # Transcription by Still Alone.
 id: jp-diet-uap
@@ -20,9 +20,9 @@ language: "ja"
 translation: false
 unit: page
 unit_total: 64
-holder_units: "51 files, 64 selected pages from the proceedings of both houses of Japan’s National Diet"
+holder_units: "51 files, 64 selected pages, 64 shown, 0 hidden"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}

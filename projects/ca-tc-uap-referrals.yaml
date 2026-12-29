@@ -1,25 +1,25 @@
-# Transport Canada’s records show how aviation officials recorded reports of
-# unidentified objects, referred them to other agencies and briefed government
-# staff. One release covers incidents from September 2008 to February 2024.
-# The 6 files contain 249 pages, with 248 shown and 1 held.
-# The Canada Report supplies a copy of access release A-2023-00619.
+# Transport Canada records show how aviation officials recorded reports of
+# unidentified objects, referred them to other agencies and briefed staff.
+# One release covers incidents from September 2008 to February 2024.
+# The 5 files contain 204 pages, with 203 shown and 1 hidden.
+# The two briefing notes come from the Government of Canada register.
+# https://search.open.canada.ca/qpnotes/record/tc%2CTC-2022-QP-00005
+# https://search.open.canada.ca/qpnotes/record/tc%2CTC-2023-QP-00006
+# The Canada Report supplied the copy of release A-2023-00619.
 # https://www.thecanadareport.ca/transport-canada-ufo-reports/
-# Release A-2025-00402 appears twice from the same third-party source.
-# https://static1.squarespace.com/static/56b18bdf2b8dde9255717836/t/6a67c925809f88127d831428/1785186597617/A-2025-00402%2BRelease%2BPackage.pdf
-# The May 2022 media briefing also comes from a third-party source.
-# https://s806c897295ee295b.jimcontent.com/download/version/1663949968/module/12018746893/name/transport-canada-uap-docs-may-2022-for-ctv-1.pdf
+# Squarespace hosts the single copy of release A-2025-00402.
+# Jimcontent hosts the copy of the May 2022 media briefing.
+# The official provenance of these three third-party copies is unverified.
 # Federal works may generally be copied accurately and unchanged for public
-# non-commercial use with attribution. Original redactions are preserved.
-# https://www.canada.ca/en/canadian-heritage/services/crown-copyright-request.html
+# non-commercial use with attribution. Redactions in the copies are kept.
 # U.S. federal works made on official duty are public domain in the U.S.
 # https://www.copyright.gov/title17/92chap1.html#105
-# Credit: Transport Canada, Access to Information releases A-2023-00619
-# and A-2025-00402, briefing notes TC-2022-QP-00005 and TC-2023-QP-00006,
-# and May 2022 media briefing. A-2023-00619 via The Canada Report.
-# These are copies of official works published by the Government of Canada.
-# Still Alone produced these reproductions without affiliation with or
-# endorsement by the Government of Canada.
-# Transcription by Still Alone.
+# Credit to Transport Canada for releases A-2023-00619 and A-2025-00402,
+# briefing notes TC-2022-QP-00005 and TC-2023-QP-00006, and the May 2022
+# media briefing. Credit to The Canada Report for its copy of A-2023-00619.
+# Unofficial reproductions made without affiliation with or endorsement
+# by the Government of Canada.
+# Transcription and English translation by Still Alone.
 id: ca-tc-uap-referrals
 kind: collection
 title: "Transport Canada UFO reports, referrals and government briefings"
@@ -27,10 +27,10 @@ holder: "Transport Canada"
 language: "mul"
 translation: true
 unit: page
-unit_total: 249
-holder_units: "6 files, 249 pages, 248 shown, 1 hidden"
+unit_total: 204
+holder_units: "5 files, 204 pages, 203 shown, 1 hidden"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}
