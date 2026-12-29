@@ -1,0 +1,23 @@
+file: FIA-26-0026.pdf
+holder_url: https://www.energy.gov/sites/default/files/2026-04/FIA-26-0026.pdf
+file_sha256: 95786dcdc28f04a65073e2d7c1a03b8daab444bafaee886a313c99890f4a379c
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 50203badf406d0558139a097b644b312451ee402fa607fe1522d2b148084c523
+    page_sha256: cfaa87636c1cbb4141e30bfd82be3cfccfbf541048bcff2b9e4c985bdbb037bc
+    small_sha256: 6c964368230f0612d3306fd86c3fb3f0f7039b261ff87384231df4c116451558
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c7771b7029127a6404c94818ac59f355c8877fca666a26567cb971c56f2d5280
+    page_sha256: 3c8dc526f23cf8cd5dada44e2b63246f55e9242a16861c616dc8420622aa04ad
+    small_sha256: 1a08fb24390fb01b86d3eef419fb4e4af796098568fa8ec10ae67781b230f638
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: b2b428653732efa4bd1fbe1fa74f8ab1e9c056279e5b04bca477e619b2f73caf
+    page_sha256: b9da46da00fbabc0870df9e415658d601322df0ca41af31762725a0ed6a494a6
+    small_sha256: 2de493c726a04a131449a0081a275ef06224e2c5d7c3dc4fbf8499dce2140fe8
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0c32af602f1f6baf5f6af34be6f6d04fd559263529245a94625109ef13bf9996
+    page_sha256: af41aec23fa7d4304ebdd71d3f35a59397c4ea88e64b964cc7ac78642334ae8a
+    small_sha256: 7335753836038648bee9e0fef55f39b087f3d0420b7b8192a872c7c30070f4ca
