@@ -65,12 +65,14 @@ pages:
     sha256: 854a63200e106712461d1c04df581cc2a8a312d53f39e07de1e368850a27b32d
     page_sha256: 898bcd40358bef15818adcac927d24bcf3f64c83fa9db0547aab4e73a7480061
     small_sha256: 2f6f055c8b0ce226eecb2636bfde74b0b42e17c70f3d41915572f9474bd9a411
-  - page: 16
-    text: held
-    scan: none
-  - page: 17
-    text: held
-    scan: none
+  - page: 16 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 0e8f234935d646b4cd5b93f1e2c82d25bc8217a68b5b5751707a8d261c99f5c9
+    page_sha256: fe376c462525b0efe4793410b379a1682bfd24b2f064475b39afa031ec0097c4
+    small_sha256: efaf2face14fa258a7c4cc3f515e522e8d7f4e3b751bfdcb2d529bdb8deff5f7
+  - page: 17 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7c75bcafa0e1a6e09a6093e2b42778b787fadb0329c9118b98e4d299adf61864
+    page_sha256: 6b3887c550ab3db5e8ec749de2a09c7e7d65c7395503c9da04f728d568bdc898
+    small_sha256: 59845ae5db147adce93202127ee2c38267198d094d43ef22e241b84d3e5c76ef
   - page: 18
     sha256: 73f077a88252596210f446e2d849ca9857d72236d03179a45b16b74df8460cfd
     page_sha256: f2a94dc6b01cbddf2f7eff2a282cf779d9947e0045ff27809552d2596fff2e67
@@ -79,8 +81,10 @@ pages:
     sha256: 275f1e824af034913c9fba168664cc79f09db8430348d8330a8419e5f8a39d61
     page_sha256: 0cb187290c2992efc11fe96ee9086e22346d9fec5f25e37121f10e61a867364d
     small_sha256: eb3d66e468c3f298f245ef136b791fa047dc61236901335a88402edb0b300765
-  - page: 20
-    scan: holder_link
+  - page: 20 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 59c6c5d23462b654038ca65f36ab233b9bcf0d9f2a7ed5978afd7041f0b24775
+    page_sha256: 6674f52852fdcf76b3b7cf363e32a13a7c0e3b80ba1ddba2bae0a5f7d84b57ae
+    small_sha256: c56fe91f2d93c03c62df0015131960f21e2e36342c89b759a5c1e0acaaa527bb
   - page: 21 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
     sha256: 1859268d3d85d4abc4cde226c66d3de2252878bd39c39a9bf3655754a52bae58
     page_sha256: 2ffd4a931722eea751cdffb442dd6c93629ae0ddf48ba89c6f7ee8b5a562ef00
