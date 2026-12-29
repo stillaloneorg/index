@@ -1,0 +1,30 @@
+file: 105-HQ-48584.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/105-HQ-48584.pdf
+file_sha256: a692299dfa0cb41b20541506f6c37509edb85d0a966eb6baad5555f7e7d1cef3
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f0866cc7afe86cfb901bbc02a11e34a8fb6d55eef9f0235c3a195189a45e441a
+    page_sha256: bd136e0ff9b312ade75a96a47fe2b8bee4b428f49f31efe066392921ca5d21b1
+    small_sha256: 0745a872c0293a017b241e61a9341e0e40a6f41a86850a4736b784bdcf42190b
+  - page: 3
+    sha256: 243f3e2fcf83f388614e5f585db558ac846e07ebc4f228430bba4dd9afdc2e27
+    page_sha256: d4de5c947a7b420bd86933dfceace9ae16acbf1d429b4834d3e82229da9cd571
+    small_sha256: 7e726a173ccfb9380ff111fc588f38192327558a2ec75db909c6d37248183007
+  - page: 4
+    sha256: 9303fbf272e4a17b9ecb35bdfc89ca9f3f6cf765fbae546e3501303f1aeec368
+    page_sha256: b3f27851acb7f78f921eb73f3b2b0bc2b2fc4b6ad6599bc97cd58fa02e949424
+    small_sha256: aba763619bb68c8d028cc0b503e898889bc55b761cc76924c5b38338c1ff86db
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 2e05506236fcba8a1dae2eb0a0b949c45350c95ddb3bd5198b344ed4c10c6c00
+    page_sha256: 59fe8da4e271bdf5b34a6525fe512d62ba0e77fc487ec61d2b9abfc27e08b6f0
+    small_sha256: d6b2736a0f188856373acdbb7ea0412beda2607499934a76e958056371ef0240
+  - page: 6
+    sha256: 66a6c6652da5b946be05b98680e8a827d1c8f85bad571f87c8b68563ffd63148
+    page_sha256: 31c82f112b6cd53e1c4f93ee1258e34e86c0a01d904fb42b887c320b996be42f
+    small_sha256: b07e929a4ff90c58360f110c3775a8b44375fa0b7303cc3e5333ffab752c5bfb
