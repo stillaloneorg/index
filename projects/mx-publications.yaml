@@ -1,6 +1,10 @@
 # A 2011 Mexican Senate committee opinion on education cites a national
 # survey about UFO beliefs on p. 5, in a debate over education law.
-# All 8 pages of the single file are shown, with none hidden.
+# At the press conference of 9 July 2025 a reporter asked President Claudia
+# Sheinbaum about unidentified flying objects and whether we are alone.
+# Of 58 pages in 2 files, 16 are shown. The other 42 pages of the conference
+# deal with other subjects.
+# https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-09-de-julio-de-2025?idiom=es
 # Source: Secretaría de Gobernación, Sistema de Información Legislativa.
 # Article 14(VIII) of Mexico’s Federal Copyright Law excludes legislative
 # texts from copyright and requires faithful reproduction of the official text.
@@ -8,18 +12,19 @@
 # Credit: Senado de la República, Comisiones Unidas de Educación y de
 # Estudios Legislativos, Segunda, dictamen sobre la reforma de los artículos
 # 9º y 14 de la Ley General de Educación (2011).
+# Credit: Presidencia de la República, stenographic version of 9 July 2025.
 # Transcription by Still Alone.
 id: mx-publications
 kind: collection
-title: "UFO beliefs in a Mexican Senate report on education, 2011"
+title: "UFOs in Mexico's Senate and at the president's press conference, 2011 and 2025"
 holder: Secretaría de Gobernación (Sistema de Información Legislativa), Presidencia de la República and Universidad Nacional Autónoma de México
 language: es
 translation: false
 unit: page
-unit_total: 8
-holder_units: "1 Senate committee opinion, 8 pages, 8 shown, 0 hidden"
+unit_total: 58
+holder_units: "2 files, 58 pages, 16 shown, 42 hidden"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}

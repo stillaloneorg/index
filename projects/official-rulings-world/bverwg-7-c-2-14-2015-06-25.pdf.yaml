@@ -3,7 +3,7 @@ holder_url: https://www.bverwg.de/entscheidungen/pdf/250615U7C2.14.0.pdf
 file_sha256: 0c4dfd1dc2358cbdf90c8687804cd4d4f924d2fd5846a2abf0ac320467d735b7
 page_count: 20
 scan: shown
-text: publish
+text: held # the same pages are read as C0163-bverwg-7-c-2-14.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
     sha256: 2341793b66c5294ffde2189982b9f5174ed12acf28dbe88b10947938ad3d1e1f
