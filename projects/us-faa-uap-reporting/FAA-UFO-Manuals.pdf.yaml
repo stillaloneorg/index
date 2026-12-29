@@ -1,0 +1,38 @@
+file: FAA-UFO-Manuals.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/FAA-UFO-Manuals.pdf
+file_sha256: 4741dcecce3db9565acad57c49ea7fd80b4aea3248afd3db0a715cee27f3f56a
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: c2bb09358fb865d090c7c0652fc45fe461c137b6f9c37343e5a91ef156c57291
+    page_sha256: d5f65905d226785902f0aa55afed6d49f7a835e3a0cfadd6a8c03e2c78359261
+    small_sha256: 329cf1bd5494775246d85e223938ea455cd2a4f673a05ec322646a06e5c2ecaf
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 4a6928aa7ec7ef3a3f62c64c64804d8ad9e77debf6db0f3ece33c0e7942d6da4
+    page_sha256: 23f3669ff827678e3693cfb9b44ceb5c1038042730c0b36789db94d8d61f5044
+    small_sha256: d82727dbb0b3eb676ba31f4e793c26183798104ee86ced605832c5dbff4f76c7
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 6ad460a795fe7e89f45649671f8225d5421cde5c3ba817917343ae6e253e2113
+    page_sha256: 6f141073a807dedd5822a9aef18c37ab605187bef49a85318bf83bee45f4bd7e
+    small_sha256: 979997092272bb557c4ee2966b49fab9fdfbbe707cb624734bb9fe72fec639e8
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: a817edf9e22bf51b533cc5e02627a869f41f83407610cbb0b2cafaa84d9dfcda
+    page_sha256: 7db2410abcf857fed716b667c21c54b32aed5987aaf9b02cd807e8d0438f8c92
+    small_sha256: 2515062b43e94bd7cfeb2a20bbc712234f0307f1e883fad0f61d72752dc9762d
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: bfcb9c12c4dbd1ac1514d012036f97d4faa6f5cbea031e6c4da20c6875e79fb0
+    page_sha256: 389cf013eb985f803196390bcaf7832d3cbd540023d607a1fbdc493c3313f374
+    small_sha256: 13045d66e3fe07f6d8ed0caeda1999e81a845a587e44e172312403655d9c7966
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: bae5c08e6ac0723ce1b9fc4f466330c2c92801a1ea818f3fd72f51a098d6c63d
+    page_sha256: 415386fb87c7be2b1e5e4b84aff2814de19d9ce6f78f92244c3a355cc8c5f8fd
+    small_sha256: 40d3453fccd27f2b25896e58a7f25927e208e2b7ea55f005f6678c47e86ab59d
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: bbc7ff009b2a32bf070f181c50dbfb4c54459f46cb63caa9bd1397e6e44f2b5f
+    page_sha256: 8008b6a2785133203a9d5c3bc2a73e98104de215276db3673b850da0d9ba371f
+    small_sha256: 4c0204f5ca4c9548dd7a7b0a0c3055ab9e1433e72ae53ea12ccc7e2e13cbf0c2

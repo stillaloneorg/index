@@ -1,0 +1,15 @@
+file: JO-7110.65Y_pp417.pdf
+holder_url: https://www.faa.gov/documentLibrary/media/Order/7110.65Y.pdf
+file_sha256: 8091c623ea53bcda0ec0447384ea9c6ba4911b102e425c3a23d79f486bf67e74
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: f2e5a0ba386f74a1f7ccc5ba05d669ece6f735bc765f97d4dc325f75ab690111
+    page_sha256: 3343f597dad08935f5ab659d7658c36331daed2dba224f3490d79310956cf376
+    small_sha256: 042bec7cbb8dc5c8c1a657072486182f8b69d78e56e5f7f857673250ffc34f8a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e466f13e7169cd3412b5d6063d0a9c058f722b02de120890a05a335e54d71c8e
+    page_sha256: 8514c30996e38a85cc8835d6ab760ebb19877424f54e8a1f250e80384d1021d7
+    small_sha256: a1db816c72fade58bb6f32a2bbaa1ffe3119f47f9f51e96822281ce959b79427

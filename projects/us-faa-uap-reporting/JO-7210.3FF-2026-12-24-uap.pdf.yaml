@@ -1,0 +1,23 @@
+file: JO-7210.3FF-2026-12-24-uap.pdf
+holder_url: https://www.faa.gov/documentLibrary/media/Order/7210.3FF_Bsc_dtd_12-24-26_Corrected.pdf
+file_sha256: 2cd19b8fea52b884e7cd77f51dc2bf79c0bfc1d78ed8890e3f61a849f42d743a
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 13e0b18cc8e67711625e5d126ebef40800a23f3ce7044d253d76d3762b569b38
+    page_sha256: 396d7900ff38f1749e1bfeae38a608c2e137f1dd63ffa5fc9b9488b50b97d59a
+    small_sha256: 62c415c22a922fedb1714c15c405885628b4020d4c7b6509130e5da966b54bee
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5ed5139c31adba26f20619bacca2e6c2d8f99bdc3a06d16125b294aba686670a
+    page_sha256: b8580a58e52e4883a3102d0190cf77b1b1a23768ddea2b1e1493773e1b2bee58
+    small_sha256: 2c953249c304884505f60788d5ddfea25ef796c66276eb91e861589014bca8d2
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5df0412c5e885438ca809eacfe9e1f9f6196bc121bd5b80e4476c36daab99afe
+    page_sha256: 71c6ceff3a5c5ffa5c3362382a69e6a2481ec09e8bb704ec80ea18580b075016
+    small_sha256: 008b0ce9e87c0143254ead72240be3754bb48c1429423b72b78ce5b72c739ba6
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 990254e0ecabd37afce94e1dc089ee4ea22405818b46b2c3564ec55ac752e54e
+    page_sha256: 078118a0ec28fff0bdf281773220edc36b2aa0642b8b573c12f13e155167184c
+    small_sha256: e56bbe6e55fb81df965036e4700fdb604ea3879c5730122b669936fb4fa81ea1
