@@ -3,7 +3,7 @@ holder_url: https://www.govinfo.gov/content/pkg/CREC-2023-12-13/pdf/CREC-2023-12
 file_sha256: 1782ce55cc1efb7170e8dff6a27d0478a7ca60a77bb668c96589359a3e0ae897
 page_count: 2
 scan: shown
-text: publish
+text: held # the same pages are read as 4da0-CREC-2023-12-13-senate.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
     sha256: 9500f1621fb756158d82d05cd76da49058dfda2803e9555414b7bc43aa8867f6

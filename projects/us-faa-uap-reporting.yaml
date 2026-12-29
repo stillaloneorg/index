@@ -1,8 +1,10 @@
 # FAA notices, air traffic orders and Aeronautical Information Manual extracts
 # show how the FAA instructed staff to report UFOs and unidentified anomalous
 # phenomena, including changes introduced by notices N 7210.970 and N 7110.800.
-# Of 48 pages in 13 files, 47 are shown and page 1 of the historical manual
-# compilation is hidden because it was a cover added by the source website.
+# Of 1,251 pages in 13 files, 77 are shown. Two complete air traffic orders,
+# 7110.65 and 7110.65T, show only the pages on UFO reports and their context.
+# Page 1 of the historical manual compilation is hidden because it was a cover
+# added by the source website.
 # https://www.faa.gov/documentLibrary/media/Notice/2025-09-25_Notice_N7210.970_Unidentied_Anomalous_Phenomena_(UAP)_Activity_FINAL.pdf
 # https://www.faa.gov/documentLibrary/media/Notice/2025-09-12_Notice_N7110.800_Unidentied_Anomalous_Phenomena_(UAP)_Reports_FINAL.pdf
 # US federal official-duty works are in the US public domain.
@@ -17,8 +19,8 @@ holder: Federal Aviation Administration
 language: en
 translation: false
 unit: page
-unit_total: 48
-holder_units: "13 files, 48 pages, 1 hidden, 47 shown"
+unit_total: 1251
+holder_units: "13 files, 1,251 pages, 77 shown, 1,174 hidden"
 famous_cases: []
 state: draft
 gate:

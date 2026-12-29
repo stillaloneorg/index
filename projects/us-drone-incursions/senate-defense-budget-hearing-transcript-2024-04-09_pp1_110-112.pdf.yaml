@@ -3,7 +3,7 @@ holder_url: https://www.armed-services.senate.gov/imo/media/doc/040924fullcommit
 file_sha256: fd36baf55aec19f328a66c3c20580dfac488c2ab0191e2261cee500b26df0509
 page_count: 4
 scan: shown
-text: publish
+text: held # the same pages are read as sasc-2024-04-09-budget-hearing-transcript.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
     sha256: 6e65b7fce876a0a1ff0e7023950e992555befa64250b2e69335a44374dfd172a

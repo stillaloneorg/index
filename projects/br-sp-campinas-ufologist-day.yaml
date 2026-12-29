@@ -2,7 +2,8 @@
 # Page 1 of the city gazette for 6 June prints the law and Ofício 114/2009,
 # the mayor's explanation for vetoing article 2 of Bill 211/2008.
 # The collection also includes a separate copy of the law.
-# All 21 pages in 2 files are shown, with no pages hidden.
+# Of 21 pages in 2 files, 3 are shown. The other 18 pages of the gazette
+# concern other subjects.
 # https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/404008530.pdf
 # Brazil's Law 9.610/1998, art. 8 IV, excludes official acts from copyright.
 # https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
@@ -18,7 +19,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 21
-holder_units: "2 files, 21 pages shown, 0 hidden"
+holder_units: "2 files, 21 pages, 3 shown, 18 hidden"
 famous_cases: []
 state: approved
 gate:

@@ -1,7 +1,8 @@
 # São Paulo's legislative agendas, a committee opinion and a state law
 # record the Assembly's work on ufology. Bill 519/2010 became Law 14.606
 # on 26 October 2011, establishing 24 June as State Ufologist Day.
-# All 83 pages in 12 files are shown, with no pages hidden.
+# Of 83 pages in 12 files, 36 are shown: first pages, pages on ufology and the
+# pages next to them. The other 47 list other bills.
 # https://www.al.sp.gov.br/spl/2025/08/Acessorio/1000622615_1000774922_Acessorio.pdf
 # https://www.al.sp.gov.br/repositorio/legislacao/lei/2011/lei-14606-26.10.2011.html
 # Brazil's Law 9.610/1998, art. 8 IV–V, excludes official acts and common
@@ -17,7 +18,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 83
-holder_units: "12 legislative files, 83 pages shown, 0 hidden"
+holder_units: "12 legislative files, 83 pages, 36 shown, 47 hidden"
 famous_cases: []
 state: approved
 gate:
