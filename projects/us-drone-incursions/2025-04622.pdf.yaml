@@ -1,0 +1,42 @@
+file: 2025-04622.pdf
+holder_url: https://documents2.theblackvault.com/documents/faa/2025-04622.pdf
+file_sha256: a59e4507139f30a0b8e2750c86b7dc3b0faef43993c8def376dd14cf4b4726bb
+page_count: 9
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 8f76e48eb47962c3ddbdec36ce884ede8ec4616dac0e8cb2fd096e2edc02f59d
+    page_sha256: 760e924d1b18a852c75ebaa591c6236999cc0a49587db665e5833daf7c8399f9
+    small_sha256: 98f4f5425bbfa6fd7fd82404ca046e4ec4a7e229f45b960d0bdfae8d0d361c0b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 69c6a67e935d00bc353a4f7e3825dcb531ec4a4e9095b60092669b0ebcca4e81
+    page_sha256: c38be1936763ef3969ede4cca05725198b6f8b5faa4348f9e905642f0564cfde
+    small_sha256: 5169e4c82ee0d9c09a1ca5ce3b2bfe5f2b728c015c9510411d64c3cf72cd039c
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ab2f4df4092d73b02d2988473d7f4511cf92cfd274ea02862db6393010bd5c66
+    page_sha256: 89949944c1dd6a277e0430614d73581293c0c500b90ac4e995e2afe9803a17c2
+    small_sha256: 5ab08bf13e67619f0c46c551247ede01a120c86e43508c7e2710849458950623
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 845e8448012dc5b861d21c35a382690158b04c650ba3b26536af5f5ea4e5a289
+    page_sha256: 56903c8911345f68e6b9a983847ee9f38607cf22cf40e846acc790c16400fc21
+    small_sha256: 23848c16572aeaf4606882f6bb2fcdbc05ccdd143b55aa9883e666f9d34847b3
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 612d82d74aba4cdf660887528cb2a5338b100073f34e7c2ca463d0184d23360e
+    page_sha256: b75783ef3d2855998efdab828d4d0f912f0f7cc2d78f6f2a5d6e86cc13ec43fa
+    small_sha256: 44a9eaade211f708d743efcc0098facd2faafa50fbada3530a08ee8ca96a3f4c
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1bef3ccce97dca9b8e529cb1c4bf1ebad79c135140118eb0ac3e7790b756bc1e
+    page_sha256: e94b594d32e728edd46da55a800ed69b0e20f1069ff6b74b31ad531bef209a58
+    small_sha256: a02e84ed09714134ee13437d6e0422447fcb4c33dcb219889339f62a12a592c8
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 147cc061b18a42d31ab87eb4f3784ecf43b22a8abc2b59aaf6cc9c0d82434d60
+    page_sha256: 63a1c4075128ae59081822155682cd9383820a0cf8e478af11c934e23aa04e6b
+    small_sha256: 340238ea21bfc296f43c7fc426d11809384c858c574ca08c611f4bf756691773
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0a2275341b30f1dba13868eaca7a4857b4f71e80a552a5e20e4235f7f7f49c9b
+    page_sha256: ea49350f66601c3e1ef4e141347b54d695e47409c926f980a7e3502feaa55378
+    small_sha256: 57e40ae19fe356ed4d0e35b2728e72db590228a32cc95b4bfa678c2fccd2df58
