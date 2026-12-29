@@ -1,0 +1,23 @@
+file: wiltshire-foi-2025-521-sightings.pdf
+holder_url: https://www.wiltshire.police.uk/SysSiteAssets/foi-media/wiltshire/2025/05-may-2025/foi-2025-521_sightings.pdf
+file_sha256: ce038c0dadcead9099d67942de415d51285f5c21cf398c7bd8e82b7d93895b5d
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 285b1e6cf447cfef6e6a9241b87491da850b922e9ea56ab3f7115d28e1972154
+    page_sha256: 03c44b5a4286fedb8836830bfb63c423a647238c2bcc72a3aac0d2b7b1d4a9e6
+    small_sha256: aafa48a3128cea9e4c69ea3b11e2258e1d567226838fd79e2db4b7dc623c03a7
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d15aa5fb3501e05e405f8815d79fb0940fede5591607c50a1f1aedb469388a92
+    page_sha256: f107895b01ab32df10f79a0947e7ad8ebf36604a1874f3bff11e52f2931407f4
+    small_sha256: fb90a9d585e5d307ac9a575602460eb60aa8012118fea159458546460d9763d7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 94fa546ef782aebc510870c2137f4fe38b91d768b2cd100302fab9962245d67f
+    page_sha256: 1ea0db4ef43eb0293472429290285040554ef77923aa7262b0e0f050ef4dd3b1
+    small_sha256: 44c501fc22eb8591882661e7082c7823d9493afb1802429cf800ff348be6fabe
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a5f0626af87d05a3dceeca36b557b72a39f38b0303727be78b48330333d5f2ce
+    page_sha256: 3188129da8f8b8c610e7cd2c36692a762ba06c7702a1ed08620342813ecdb058
+    small_sha256: e3f9f77fe64a1f35d323866dbeac75b942712a7377baee6d344d2a1bb5395edc
