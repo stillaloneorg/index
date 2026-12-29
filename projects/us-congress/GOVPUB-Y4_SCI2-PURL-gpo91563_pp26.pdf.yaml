@@ -1,0 +1,15 @@
+file: GOVPUB-Y4_SCI2-PURL-gpo91563_pp26.pdf
+holder_url: https://www.govinfo.gov/content/pkg/GOVPUB-Y4_SCI2-PURL-gpo91563/pdf/GOVPUB-Y4_SCI2-PURL-gpo91563.pdf
+file_sha256: e6c5bbbadf52e39ed7136f7b0e704b12b5203fbb068853649d6d3e9034088df2
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: aa9e7536c3629abb6eb8c36695385288d46bbefb0e1df0d66c37cebc0b36ebbd
+    page_sha256: 9eb578f1a45b859f17d6a25ad0a38fcef9600d1a5fb90b28d3c48cc0518fca03
+    small_sha256: 535b598d7d51bc77543649a0a435d5c4f964ba4e62446ad1514af4549683cdfb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9772040da30851417919b3810d3649a8af0f50f96d9613f76546a56f09e44e4d
+    page_sha256: 49b4e985688e74f831d6532fe6aaab70a977ff254efe5d1d66347a01f130002d
+    small_sha256: a37a0335b1a2d88cfec9d991956634a6262e2751c046134823f601c574dd53bb
