@@ -1,0 +1,21 @@
+file: E2003A-1980-85-1048_Dokument-13.pdf
+holder_url: https://www.recherche.bar.admin.ch/recherche/link/de/archiv/einheit/1848296
+file_sha256: 115e83a803edbf072bc53ce284ae754447332e3d2b6ed255685dc542ed9c9373
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: c056387fb81ce33bfda79697bd618d2be3cc360010fa5d201e7ddb0240d82d19
+    page_sha256: 792e650735d7a2023cd74b8eb297330a2aec07a014082f3d15aa2f717e2e76e8
+    small_sha256: 720f9f2e940864578d3eb946fa0d3ef8d219a23b3341f30dcfeaeb0e7da8d1bd
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    sha256: 711d81c951925ec42b688b778af1e7ff8e3bcaf391c4dc3d7ca94617f2cb8100
+    page_sha256: a9befa0ea051b7d8d81c55cd2e9c28926b29a539b611a5a28df69726c6e837ec
+    small_sha256: cd596529efc7dc5240075f9199ddbfce340c71df97bc06767f39183aba64f971
+  - page: 4
+    text: held
+    scan: none
