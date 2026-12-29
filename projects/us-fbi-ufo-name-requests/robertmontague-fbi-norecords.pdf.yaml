@@ -1,0 +1,15 @@
+file: robertmontague-fbi-norecords.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/robertmontague-fbi-norecords.pdf
+file_sha256: b3d466488f8263bffe32364212313e99d298ab35b64c47a7e5a4398e975f874c
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 7a89f25cc248421ea73925bb53ba12b2d813117ca4ef5e9024bdb355052f05cf
+    page_sha256: c2d8dd26b6c52539d7a0c8eddb1dc82419549f52f7b9176b6f6d259b1ae7dab1
+    small_sha256: 12c8b36aca2d3fdb614206c438483761cb8d3d02a69d8d42ad93a06dae80a680
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 1f63b29d8b1d26b29f1c593552f0e8e06e61c8e5597a80dbf8ec7104fd7a16e4
+    page_sha256: ac5f196679fae6055bf5efb9d953103988337285854ae5aaeed6e9cc97d025cf
+    small_sha256: 47e1e8d1ffc2aabddcc13a5d60c439986a863e3ddcb54ac1fe3a4d6617f790e9

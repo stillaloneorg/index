@@ -1,0 +1,19 @@
+file: jeromehunsaker.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/jeromehunsaker.pdf
+file_sha256: de0a2e07cca6ca5e33ee0535d7fadf7d23bd1e9571b76bf9dcee89c76992efa3
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 88f83e21d7c590921f9aea63de9c4aec6bcc8521094cddd73d0ca79c7b44dc68
+    page_sha256: ad4e1ffcfa06b7722c2ded8bed4fdf8e21488e0ece60e43f81de2c9cf6f68738
+    small_sha256: 34b6ae5254bd6f13be1f426851542fe197b83e38c190c4ac83bbd23be0bb43db
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 3508d0f9a76c9a81bdef9c9df465c6cb38a9d5c626bd60e28122d44fa0170fbe
+    page_sha256: 10818bf596c64150b25e8d0af61752f59de11c21b69d24737282eb0c7753b8aa
+    small_sha256: faf879fe9032600f55b6aac89ea068709a2563dfc37ea309c23dd6334e7262df
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 5cef6a03b5e7625d12532b057dcbbf40f9cab95aee27f1d97eab881845f04b12
+    page_sha256: b9cda5e0e3f8f951b1693d40f59f7834575acafa5e790a411b6bc3a4ef142f5d
+    small_sha256: 47db8a7d84056656f30b00b44b5865e0a0306b9d2ffa70c104bddce2c0d2cc16

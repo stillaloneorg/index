@@ -1,0 +1,23 @@
+file: robertfriend-fbi1pdf.pdf
+holder_url: https://documents2.theblackvault.com/documents/fbifiles/military/robertfriend-fbi1pdf.pdf
+file_sha256: 21bedaff747867a48a9e6715801f59056e7975178a8fe633ea1d3e6c9cc9bba7
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 72a0f06d07a480c01d66c025bdc15d777facceef0bb5b02c5ce101b8b8e8676b
+    page_sha256: 94d84a3da23fd7e4dd2fb7ad85a7454b2079a6afc993ec32a0a5b596ae7ebd9d
+    small_sha256: c05fb8f96c85472914d97af03b380d52fa825d1d6bbc45f56af3dc42a8cb0838
+  - page: 2
+    sha256: f2b31b3d1c5058cc8d724812a2f074fc057f075b9097844a0384e72d3211532a
+    page_sha256: f1a46763d74ea1e58388c71f48d327699f4b26214bc37ad24a42b554f932f156
+    small_sha256: fadc94b03dfe414884520bb4317d60c6917fc94314191d7aaef2172056057491
+  - page: 3
+    sha256: fdbf9581bdb57db8ad1578adc702971374cb72f61a4447b57300cdeacd9115da
+    page_sha256: 56c49acf00314e2e26c391996ee06ffcfff99c0f7f4a113de0ee90b20aa8eb7c
+    small_sha256: eb096b55ceed1e02f78f16fa1cea7790a344aa0a452bbdb321696f30afc66b46
+  - page: 4
+    sha256: 316b28571d5c00e91fbb8956fc0c3de34f77f488fa585a755317b840b139ff9d
+    page_sha256: 4c38162ac6b0e9a119252f3474e1cfdb1a406622757de1d4fc95fac55e605d18
+    small_sha256: ef2a0f06a46cb8c66f45549c6adae74b4cdf239fccbd761ce28292a6e10f28a8
