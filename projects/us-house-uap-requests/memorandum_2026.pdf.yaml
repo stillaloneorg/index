@@ -1,0 +1,15 @@
+file: memorandum_2026.pdf
+holder_url: https://burlison.house.gov/sites/evo-subsites/burlison.house.gov/files/evo-media-document/memorandum_2026.pdf
+file_sha256: f57768b4f679723f680a492aaee949267d23e313cdf7b26a0bae97ee574c110c
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: ce43a161f14b0219c37830e2fab78371adabf72bdef5a46114b3ac0fdde12989
+    page_sha256: 0aa014d7b476134c70cd9713bab65ea64aa3b10856b23619818a16608c81d7d5
+    small_sha256: f8459289e4a164753bd8c850e93e15ea07f2b6802982f89fc39ad8e80c06fa27
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 82ffb544f9cf2f2b612dbcc628a288683dd4165a24810987c9573d37d9058498
+    page_sha256: 2be09500c14c94bfe0323298d4babbc2fa2962ceabf51815b3addd11e0a02817
+    small_sha256: 1ae8b5d9d72f8cd25f61de6b156cdf0bacac578cac1815f15fa05b9b6294a31c

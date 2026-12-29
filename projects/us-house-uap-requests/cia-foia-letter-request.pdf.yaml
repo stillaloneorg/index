@@ -1,0 +1,23 @@
+file: cia-foia-letter-request.pdf
+holder_url: https://burlison.house.gov/sites/evo-subsites/burlison.house.gov/files/evo-media-document/cia-foia-letter-request.pdf
+file_sha256: 56a2c52df53db42f2acaa6d999b8866a9e8c6aa8fc5c57be49b3aea81d25b13e
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: ab525caec9a991e853694bcf550825d5c54014535af4adc85656ebdd642f22e1
+    page_sha256: e2a3789ad1ae2a61c3fc2fa4d383879f1401ba9b8f2485e0dfbf28f6ef31d33f
+    small_sha256: d9c098da119b682ead4067603d530143d4743b29042db7c639f286ff46f9cd6f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 26e18f906d722375f5d76fdb92411d31c4d7ebeee95849b0fcf0eb2615253843
+    page_sha256: 66d49c5387a524d6f2b64582ea7b9f43521e75018f5dd3f3d96ec3d4d554c7c2
+    small_sha256: 74c48416c44ff74c9bcbf5f72a083cf256568c72d2807c4d7c01bbcc256b64f3
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 1933eb45366932e7d0ad45f3adc6c5cc454a3698ebbce56fc5e6d82966125609
+    page_sha256: 94aca25e4ef8f391258e27cc64d75ddf9c811c3678b3621bd714fddfeaa0409c
+    small_sha256: 03c0df049df0843d08d5a254647f398016f2665d98721e52c8820f6f9ad17aad
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 92f56d10820bd220fdd9ba29a0dbf1718704e40aa27a5e8f1f38374f49666d09
+    page_sha256: 9453fc0ecb031a63813673b4d8dd5389469fdc5c777b74209c29a9fc6d08ddeb
+    small_sha256: d7f3622b78e9fb901106238e646aa4f44b10f581ab7adb57cfa55bd483f5d2d6
