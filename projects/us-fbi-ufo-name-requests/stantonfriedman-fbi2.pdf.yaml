@@ -1,0 +1,44 @@
+file: stantonfriedman-fbi2.pdf
+holder_url: https://documents2.theblackvault.com/documents/fbifiles/paranormal/stantonfriedman-fbi2.pdf
+file_sha256: bebaf465f2f06e434fe5b0f027e5e7ef8a76fd1d6aa27950de200e080faeaf64
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: c4737c06ae171a4526fbc369c6a2f0bd2597f027870142fdbe087248e066881c
+    page_sha256: 72f0acfffd79271986cbfe7411a70702d83e97ed13955dac9e595bfb3f69377f
+    small_sha256: 7d99aca4cb1aff22f86dfe5e8eabf948e55af072435ed00a513021887c2bd624
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 75923630f505169fc86e3b48003a823d1b4a6f01203d247999a6121faed2f0f3
+    page_sha256: f053d35cec95ac3faad852f3fcc2cb7a0092008b3d7f415d9290d962b68842a1
+    small_sha256: 80b0ef3cff4bf3bec8c623199c61aa88ad5ee5b94cb6376c415379562d8ce835
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: cfc3e9492c28e3ca0923ee70db2c4448a5075ef92bd5aa5e069d0a176d3e7d0e
+    page_sha256: 3342b27b9b1af9d4b92d1e62241fb4aec1931a6771af90db564336cfcdd54312
+    small_sha256: 432744c1c50232e89b6be5347522bacaecf5d31a8ffc0e986e5c6a441842033d
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 089d772e6c24e0cc09dddfb4c52de3103a8e6991ce36ce612838d1301107794e
+    page_sha256: 925978ea0e15a8448d3c656dc96e689b4f5844e20c1491b6658fe0e36dd97cda
+    small_sha256: 2a43f8f79d5fa7f25d899e80b0e6f424a83a762df6fde85ddd0ba7d6ead3bbb4
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    sha256: e2fce02cd360f6f5af0df044ffe136ec8ef186c18fce374ac6ae9db3928c50ba
+    page_sha256: 5dff30d61a0e767e8d21865156f48131f50b2c298c82508b9b45bcb0bb3ba7f8
+    small_sha256: 89f177f418b9c24731bd45fd312b584c246c9822f77249736aaaae13f6e6b399
+  - page: 8
+    sha256: 354707c4d2b2617c79a4381d3eb5a841558687ef242cf93bd26b4f8da14c4058
+    page_sha256: 671f867c826c623d827ef977b1ba6b246000d56ff555e8c3a2a9b5c389129d80
+    small_sha256: c0121f29c318f217607f8faba74a6712505b689b6e2d6466551eab03535ac7a0
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    sha256: ea2b8ebf23a9cdbc1192e8721579cd9d682ee0b72e66f9afc31f42fb0787df68
+    page_sha256: fd2a45f832f591697137a02e9bd88588305d71376ab86a2b80567286cd3570a5
+    small_sha256: 5895ef97cc24e0073d1c083524d310977db68d7b012564d10f82438e4ca6c1f1

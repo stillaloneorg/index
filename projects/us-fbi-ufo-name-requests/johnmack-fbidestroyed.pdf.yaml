@@ -1,0 +1,26 @@
+file: johnmack-fbidestroyed.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/paranormal/johnmack-fbidestroyed.pdf
+file_sha256: 775a6c06eaa8ed36d2f1de21910a9c123b9957b0dbd06a9b43255ee7025a5c80
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: e12106263354b53938a3e0e428aa14a6aeffb1d83f8aebe59156073afa81c0fe
+    page_sha256: 25eb20e0531b5dfdac25e60fd09a8c13bd9c350a744e18ddd24cc6316f245399
+    small_sha256: 6c508bed350c8797eaa997531edd401f5742f7efbdfcdd6dfa1200001a46ff3a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 92d36e37210f7a6318b7ac6598a5a909f2a3cf619cdbaf94b9409919adb89232
+    page_sha256: 90542d194990f83f381f5d457f20621494ef3248180895465cc85df90a2a5d2b
+    small_sha256: 0b0cbe110302fa5c4452e0da75cdb2232a4ec0e219434522c451de761cab549b
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: d29797ab9bb891f2b8ede2a233a8d90024bdd25fa8a4c4fccb302d44458c694b
+    page_sha256: 9a3b4a6a4dbcab6c58e3eb3f45d4e0827dc14b2c41aed54f80b74407b18fb469
+    small_sha256: 8ac08fe60601472a959c4bf0c9f68ed63a722e5dedc6701550a18dbd9b6f791e
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 6718acb764d02a3ebd0b9ce1cac39dd4caf96583653c57b48f6ee0ecb6349d7e
+    page_sha256: eed5e96b70a225cae77650aa17f37865729abe371c1fe69f4a494da677eb7ffc
+    small_sha256: 3cf13895bb743a623dc003d96e9fc2eb17c33a35747d65fe71fef20f44665278

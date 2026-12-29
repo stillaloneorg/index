@@ -1,0 +1,26 @@
+file: thorntonpage-destroyed.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/thorntonpage-destroyed.pdf
+file_sha256: 383ecc0c63c4acefcf5a7a93cf7f7be23d4f00a4af70dd716ab603164d7d442c
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 861c62fd5959d12a0f3889f5f2c79a0f1bc74ec8e0a0792785ad6082315c6f4f
+    page_sha256: 95ab1228df4f753fdf1cd572425f5c16a64e485158d37024121ac7f4791e9474
+    small_sha256: 880309970f69cba89f3ca7b2333adc1f73428c439ccd70499c4799c7444f2e7c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 2bfc9e5b92499981a42d1af9cbf319282feaaa0f671f388011122894c335b141
+    page_sha256: 8d2534b96ab1f9420c758c61fb9bcb6c750021629824f0af1733076210465db3
+    small_sha256: 6fb50b369ed19dcf01ab2df273ba959d8fc92f386891973458547f59e20ef359
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: dec990b2f0bf527ff8cadb4d06357e90466cde137d088599cc575cd30d786bb2
+    page_sha256: f37eb8bcf879627d18cb32bde6fb0b209eec33275cbd7c8e810500d758be51e5
+    small_sha256: 0a7dcd7dde77af9a4e7cb1f6c609fd71df1cc76bc2298b51699f1dddb1bd85f3
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 8af3d2b55e801028e6407da7ca0e11a2d9952bef56f32bc8c53200754a13dae6
+    page_sha256: f348cc26923fb53dacdabe6137c009ed4b2529e7070c344b3c2cd937385debb1
+    small_sha256: 09a63984055d645879518d92ce5f82a4417a3ca5f27aaad2dac411008061958b

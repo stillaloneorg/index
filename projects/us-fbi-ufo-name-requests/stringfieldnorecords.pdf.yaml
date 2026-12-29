@@ -1,0 +1,18 @@
+file: stringfieldnorecords.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/stringfieldnorecords.pdf
+file_sha256: 0f8cac3a8a05e7c842384f8b4d12af5daeecd65da6c5b8e7a986e5574b6706a5
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 99dfde949fc71f4ceabaceb3e087f83308c05cc54bc86f2348ee4758c11502da
+    page_sha256: 56419aac35b1d06806c1d66da585d466179c93051903ad11080d76c68a7126d5
+    small_sha256: 05c64c165acc7dfb039f13a7b560e9910aae1a6d400302fc015b80baa50c62e7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 139f2957069e57b15d3c6db7932b4cb70c19520cc96eaaaebf350c0a7e31f5a6
+    page_sha256: 62f636a494f242c726c29db3b437528e4af55b316fb7391cadf86145a506e857
+    small_sha256: 3b22309329b94cc1734d9399218af5c2db65693e152cfc0923e4fa709db30192

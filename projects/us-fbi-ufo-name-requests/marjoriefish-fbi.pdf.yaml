@@ -1,0 +1,19 @@
+file: marjoriefish-fbi.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/marjoriefish-fbi.pdf
+file_sha256: e80f5d654ed1f3c5a0c092cc010677267acc028575f862337e4943c7e8793db2
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: c9fa52fc05de783767d989db4da4eecc00ae11b7444dd48cfdd4a7a098c5315f
+    page_sha256: 6089276d5551d0528e62ad62225ece91ad42782e4a7721abfaa7adfb6b463723
+    small_sha256: 2029bd448080038e311249349613f6b962916a133b715a308654a5ff6cb6ef43
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: b0168885d901addd24151f6ac4b347af4dcb8fefd6f8d73632fc5d1fc78da35f
+    page_sha256: 5264b5266d36df84cf271aa5102192523fb650758b06dfb1406b627f035fe036
+    small_sha256: abe7e3c2b44fe7a516dc853ef3b337ee7baedcedc5955737ad2e29604553aa39
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: c6efe1be0e86d96ccd0d21628177fd6e7acb480d729fb2cc73cf7d2115757422
+    page_sha256: 6fc9dbde41355cfbb387da568fa278dcc80361129bfedfa48899023cc556d1ce
+    small_sha256: 94d9b09eeff0563f82d5a89c3c9678ec37a4b99264b54832d614ac44d778cc45
