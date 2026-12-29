@@ -1,0 +1,22 @@
+file: BushmanFOIA-Response.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/BushmanFOIA-Response.pdf
+file_sha256: 684957dcb35630d4c8e5b6ad7996fe9f05cb1b7c5cb4b0f276139f31d2adeebc
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: cdb5b6a91a335b1dbdf76f6ad4a4abe508612098de311389d459eabfd56294c4
+    page_sha256: 925a723c407d705a70e094415c99b01f60b4d3647d9f746e5d06ea80baa2c4a8
+    small_sha256: 963e4c70efd578085ecf6c1e8f604da4a7d7f0290ef99e26c386d887bfd82cbe
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: c82b902d673f6ec24f8a9ae71e812d469af1395de05a9a75dbcd3dfc24928331
+    page_sha256: 3d94408bcddc40da4d539521b429f90efaacb1ceb9395f9f7c2e84cdab0a8f1a
+    small_sha256: 58bc360fbe33bb30a18b68b9e2045b9ef5e1a3e5a0d9fee8e23537aa3c95e9fe
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: c14396b63ed4b48e73db69660ff985d89c5074aa35f89d4fe93dbe57d611821e
+    page_sha256: 3f7fb56428ec3ce347f444bb48d13114b4f94747a6551c1e12ef1a98e4fc5816
+    small_sha256: 631129a3283440fb7002aba1a927644db85832bf81db7cf15c309a121bdbc776
