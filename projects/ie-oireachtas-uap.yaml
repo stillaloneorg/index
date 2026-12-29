@@ -1,7 +1,8 @@
 # Irish parliamentary written answers, a committee debate and a Department of
 # Transport letter show how Irish public bodies responded to questions and
 # petitions about unidentified aerial phenomena in 2022 and 2026.
-# All 18 pages in 9 files are shown, with none hidden.
+# Of 55 pages in 10 files, 22 are shown. The other 33 pages of the question
+# paper of 1 June 2022 list other questions.
 # The written answers are from 1 June 2022 and 13 January and 4, 5, 12, 17 and
 # 19 February 2026. Still Alone formatted them from Oireachtas XML records.
 # Page 5 of the committee record for 17 November 2022 covers petition 42 of 2022.
@@ -19,10 +20,10 @@ holder: Houses of the Oireachtas
 language: en
 translation: false
 unit: page
-unit_total: 18
-holder_units: "9 files, 18 pages: 14 pages of written answers, 1 committee page and a 3-page letter"
+unit_total: 55
+holder_units: "10 files, 55 pages, 22 shown, 33 hidden"
 famous_cases: []
-state: draft
+state: approved
 gate:
   criteria: []
   thresholds: {}
