@@ -1,8 +1,9 @@
 # In May 2022, Peruíbe invited bids to organize its 15th UFO meeting.
 # The city revoked the tender in June to revise its scope. In March 2026,
 # Law 4.895 listed the meeting among the city's official July events.
-# Of 64 pages, 12 are shown: first pages, pages that mention the UFO
-# subject and the pages next to them. The other 52 cover other business.
+# Of 64 pages, 15 are shown: first pages, pages that mention the UFO
+# subject, the pages next to them and the rest of the acts on those pages.
+# The other 49 cover other business.
 # https://www.peruibe.sp.gov.br/
 # https://www.peruibe.sp.gov.br/portal/wp-content/uploads/2022/05/BOM-1109.pdf
 # Brazil's Law 9.610/1998, art. 8 IV, excludes official acts from copyright.
@@ -19,7 +20,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 64
-holder_units: "3 municipal gazette files, 64 pages, 12 shown"
+holder_units: "3 municipal gazette files, 64 pages, 15 shown"
 famous_cases: []
 state: approved
 gate:

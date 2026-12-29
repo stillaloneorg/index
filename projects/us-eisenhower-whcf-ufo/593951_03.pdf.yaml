@@ -1,10 +1,11 @@
 file: 593951_03.pdf
 holder_url: https://catalog.archives.gov/medialz/presidential-libraries/eisenhower/dde-whcf/593951/Batch0002/593951_03.pdf
-file_sha256: null
+file_sha256: 1b5e045aea88371a49f02f1701a4171b445794b9ccaa6ce365b08962c4f05864
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 1bb586b5c8e09f710aa3478704277a821d56961442533d6c0281f2b96f6997e9
+    page_sha256: 8d52797b3853cfc8ada4919c56732f5a26349dda70a04aadd0cc1112eb42332a
+    small_sha256: 3191afca75192f01d1095d969a180e19b5a0b21edf0c0314c4c95d6b1d53dad0
