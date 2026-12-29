@@ -1,0 +1,38 @@
+file: FAA-2025-03957.pdf
+holder_url: https://documents2.theblackvault.com/documents/faa/FAA-2025-03957.pdf
+file_sha256: 00aa5d4769cfe0362a1aa8195e06d67d0f3fc082c67e4d53b61b613452e1f854
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: aa1f763f3f7fe3fbc76fb80be419506ac7ec54fa724cfcf6c6a68419edb84f92
+    page_sha256: 59b7af89e88c845f182393d1cda1ee9b6a5a1826df7add7f2e47fb0aa3e9f1ab
+    small_sha256: f9ef646a505f9970ac9aba50edd94e80b57725461e60a9ee85475a8bbf6721e4
+  - page: 2
+    sha256: 944f5a7a91ef6ff1de92f7c6e41a238414eee6613daa8ae740c17dac8e47dc21
+    page_sha256: 1f40325978dc7c784bc4fdcf04841a6a58619a02dafd71faf55535fe6c3aebb3
+    small_sha256: d12cf080af8d2249faa2efc4d330478ce1ecb306ab7bee9c50ae8c03db79c6a0
+  - page: 3
+    sha256: fdff2553775c6eece58b947654808697989be58394e8b0c6ca41d1ae4e6c2fa6
+    page_sha256: dbbc74ebc669809fa2d1f7ad27b22c5af960d486f179a9ff50727579c222528b
+    small_sha256: 44130a1d5b2094c6d0e0b2d8bc2cb8238a3816713f8bf77444ae26e8d23dc855
+  - page: 4
+    sha256: 705e4ed080be33412efcfb9e86c9a18362f0dd55edfab3fcd8ee29f7120b86d8
+    page_sha256: 1ebade9ae2ed9728416978dd905c26d6e3396f6ba486113a39d66982cce445cd
+    small_sha256: 71a2766a343008fca89660a2c19429069ba6c0852dd60fc90f00704f43df3858
+  - page: 5
+    text: held
+    scan: none
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 115ecd287e552cbb040689e5e18244cfcdc6e7cc9b7e19d39b9c0496a96aeb44
+    page_sha256: 6602b115e0dafca31f42ca7943fc450d96e185e3c9157665ed5a3d9412d2b608
+    small_sha256: 50de11cdf2dc92e4381a93476ea07bde188264ccbeb2e3252ace37686d82ce13
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 34bce71770745dadab0277f79f7a5521bb97f0edf1504b362aafb037354f4a38
+    page_sha256: f8baa74b4ac6168d3e641bc3350555a0e71807c49159447d50d1c9592ce22aa8
+    small_sha256: c531649898046c42d61cbd59415f00126cf44c182d7516471306a7691f2e7d89
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7de8b207798f9f6f857cbdd3535d38de5e50eaa4cc23fa2bb5da1169e1dd1f0e
+    page_sha256: dddbe83e72239e9f1d8b3b347d778d83ade8ccae29ea1bf62bf4b6496e4c3ad9
+    small_sha256: 115432199c02d558987b4e9d1652f121dc5765c00ce47cd9e51ad8f5706080a4
