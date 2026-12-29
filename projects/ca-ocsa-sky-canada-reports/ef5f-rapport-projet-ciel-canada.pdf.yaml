@@ -3,7 +3,7 @@ holder_url: https://ised-isde.canada.ca/site/science/sites/default/files/documen
 file_sha256: 58c3d0ffafe8b383e5981fcf75e55873d12707391144ff6acd535f375ca12bdb
 page_count: 31
 scan: shown
-text: publish
+text: held # the same report, two pages to a sheet, is read as rapport-sky-canada.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
     sha256: 67792e4027fa2ebcdf1c3aa5abdfc9cf01fa0e8ed5fede624cfec3777cc88c27

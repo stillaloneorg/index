@@ -1,7 +1,8 @@
-# Essex Police, catalogue C0225. 1 HTML disclosure (one web page each). Source
-# URLs in the inventory, including
+# Essex Police lists the UFO reports it recorded from 2014 to 2025, by year and
+# district, in the callers' and officers' words. One web page, saved on
+# 28 December 2026 and printed as 14 pages without the site's navigation. All
+# 14 pages are shown.
 # https://www.essex.police.uk/foi-ai/essex-police/other-information/previous-foi-requests/ufo-reports-2014-to-2025/
-# Each response occupies one holder web page. No print pagination is supplied.
 # Publication 1379, data as at 6 August 2026. Essex selected and lightly
 # corrected comments from Command & Control entries with UFO as the final call
 # type. Preserve that editorial notice and the district headings. Only the
@@ -22,7 +23,6 @@
 # separable official text. Show clean pages.
 # Credit: © Essex Police, disclosure reference, date, source URL and page where
 # numbered. Transcription by Still Alone.
-# Inventory totals — 1 file, 1 page, 0 held, 1 publish.
 id: gb-essex-foi
 kind: collection
 title: Essex Police UFO reports by year and district, 2014–2025
@@ -30,8 +30,8 @@ holder: Essex Police
 language: en
 translation: false
 unit: page
-unit_total: 1
-holder_units: 1 HTML disclosure (one web page each)
+unit_total: 14
+holder_units: "1 web page, printed as 14 pages, all shown"
 famous_cases: []
 state: draft
 gate:

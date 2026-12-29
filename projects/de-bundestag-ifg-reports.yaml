@@ -3,9 +3,11 @@
 # The fifth identifies the UFO study in section 2.1.1. The sixth describes
 # how the Bundestag began publishing parliamentary research online and gives
 # a resolution urging state parliaments to do the same (pages 64 and 112).
-# The collection records 2 files and 300 pages, all shown with none hidden.
+# Of 300 pages in 2 files, 9 are shown: the first pages, the pages on the UFO
+# study and its consequences, and the pages next to them. The other 291 cover
+# other business.
 # https://dserver.bundestag.de/btd/18/087/1808700.pdf#page=16
-# https://dserver.bundestag.de/btd/19/033/1903370.pdf#page=61
+# https://dserver.bundestag.de/btd/19/033/1903370.pdf#page=64
 # https://dserver.bundestag.de/btd/19/033/1903370.pdf#page=112
 # The DIP terms allow clearly marked extracts with source credit. For
 # commercial use, state that the documents are freely available through DIP.
@@ -23,7 +25,7 @@ language: de
 translation: true
 unit: page
 unit_total: 300
-holder_units: "2 freedom of information reports, 300 pages, 300 shown, 0 hidden"
+holder_units: "2 freedom of information reports, 300 pages, 9 shown, 291 hidden"
 famous_cases: []
 state: approved
 gate:

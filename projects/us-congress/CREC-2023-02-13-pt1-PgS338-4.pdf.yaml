@@ -3,7 +3,7 @@ holder_url: https://www.govinfo.gov/content/pkg/CREC-2023-02-13/pdf/CREC-2023-02
 file_sha256: 7f057a5b06f0aa642e8ff323f2858441193604e0022220bae4c8a4f2ff57b2db
 page_count: 1
 scan: shown
-text: publish
+text: held # the same pages are read as 2520-CREC-2023-02-13-pt1-PgS338-5.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
     sha256: 3cf286d271cfad1785f3680044edbd05528c9b77be3774773ceeb6f50e3313ae
