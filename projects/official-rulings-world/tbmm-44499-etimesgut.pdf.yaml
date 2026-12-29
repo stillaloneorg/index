@@ -1,0 +1,19 @@
+file: tbmm-44499-etimesgut.pdf
+holder_url: https://www.tbmm.gov.tr/Milletvekili/UyeKomisyonKonusmaTutanakDetay?tutanakId=44499
+file_sha256: f694ed226dad9fe5cd68474bc06a8758c4496bcf2405402ca5552e83f3de2ab9
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: e32b002d1afadc4244a7f6045c2e044b4cb47a4f0f52b44f0a3a8a645056c3be
+    page_sha256: 9eb80ec87bb150acd2d632723e5676524dc9864c6ba8425a3c69fa5b04ee45eb
+    small_sha256: fb3eb964ff22272f0ef783493e6487399b8e92d552354eecb91d423c93f9a15a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2aad7845ea94f80b2b643d2d48b6a8a9451f834be2c6aa7b881125f50abd6cec
+    page_sha256: bc43f2a463aee126d68a19487f41093ee4a01ff85e4ab32ca4414c214e286901
+    small_sha256: af3e700fd386d1a5016f5c502532fbee1aa8ff8d97ee29b1cd0288e50e949c60
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: d93a9d193cdf721c7de05d330d7fa84061972b70fe80582c3c5035a3510883e9
+    page_sha256: c737ba9b28b43348edc17748c2da580a4c58e91c308dfc63b74d1088a324bb18
+    small_sha256: ca274d5c4ddc76b091dc97ee36dc129aa7365104f7d87fec8b3515f8d77ae9f0
