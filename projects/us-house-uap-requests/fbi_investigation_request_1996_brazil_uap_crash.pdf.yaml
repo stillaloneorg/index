@@ -1,0 +1,23 @@
+file: fbi_investigation_request_1996_brazil_uap_crash.pdf
+holder_url: https://burlison.house.gov/sites/evo-subsites/burlison.house.gov/files/evo-media-document/fbi_investigation_request_1996_brazil_uap_crash.pdf
+file_sha256: 1b98b34610168cfc5c9e5bec41328c6e1a4796b223bf40334e7472cd25bc2b55
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: fc0231388ac7f460185854974d7c09a38cf38bb22eafa3914c15dd35d8abf56f
+    page_sha256: 4aab1bb7e9a2c436df72f11185e05f1a763c5f1d5ccc377664a48a7388ace851
+    small_sha256: 4f9443bc57c211802207db0cc494427f9e19d7d3f85cf3fa7b2ce95c895a892d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e9da40e1d17f916fa375bd17050a3c64d5f7969e903d2b158ba9462b788d2c13
+    page_sha256: 1d1d0edd9b3643841b26d5a1785245a2cf566734c1fbbedc578f4d461aa8bc06
+    small_sha256: e173ec1bd62e0dbeaebb111ef5e94ea44ebf6c9c124190d94ff886301ecfa6d2
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 228f7c130b42639d7da9c5291c0d48bc959376e2dae5e9bd9322f652fd43de5f
+    page_sha256: fd504019e2d09ed348e6f61fd4136d5d670cbeb60997b4eaf1633d6f38bdd3f0
+    small_sha256: 3d3ae438f236d821334f985ce3c4567873126666028cc8f5cd78da7a85f3e1b1
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: b63e2bce16300ac731c0fc6a04188dc50fbb43a8f9ddb3d793499b32b9ccd7d6
+    page_sha256: 413c6fb3e9d71b7cc95a05f055819c29a498bc87107aeedef774893214c6b13a
+    small_sha256: 729bb87b9e4d74d49175456d1513731bbd62ea4e5730101e777a24eddf5aa430

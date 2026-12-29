@@ -1,0 +1,23 @@
+file: luna-release-2026-04-01.pdf
+holder_url: https://oversight.house.gov/release/luna-continues-transparency-investigation-into-uaps/
+file_sha256: af198cf4149165ba3461a8da1b8c934d4a4830b08142f8475a1349412fdbf0e9
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f61ccd61285dd6e07ebdebd0d56389781955529ed155325d237161f3cb90397b
+    page_sha256: 48a20bddeab68bc15fab9daceb73186a175246c5e9f6d27d8ae54d334796dd6f
+    small_sha256: c457b34174625616c438195ba69091a0f8c6b8fa208a9ce8a956dcd26eaf546b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 60eb42055d5fa9c3e2f1006d9442a11c192912192d0afb7a965a043c830f17b9
+    page_sha256: 9c8293e871c468a681e748fc2d0ccba1c07517c73815ebfa0853d52f951df811
+    small_sha256: 087b2dfec6d225582dd917f274df1531d8d9b6480946dd94e5fea00c28246ec7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 3f6b7557cde45cf55e3a5dcf53852b32efd07261175b2f78882036b7a43c8b53
+    page_sha256: 835ee169029c8bcaa51b363da840b4f2140afe7db25f13cb729ddb9bbfc1201b
+    small_sha256: b8035ab397c8a73f6deea5395134d056d17ab99b11ad04d00dbc6b814f3df685
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 77e9e3490ba2dc5dcf18cd07bd203f8a7e247e263041a0e8db9f23a180ba2205
+    page_sha256: e5c332356331136a7e5debf91fc7313172e966b989740f0a6f0adf98db66075b
+    small_sha256: 2d08df86bf8745fedfec9f0798990400bc825cbd3d562916f4c8df63f790fc06
