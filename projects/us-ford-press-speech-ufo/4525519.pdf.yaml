@@ -1,0 +1,39 @@
+file: 4525519.pdf
+holder_url: https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0054/4525519.pdf
+file_sha256: 3582b05e701e274fec3201b2961b3767be10c9c3f4b8b30c59a1675bd24ef016
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4c2bc172281ec0dce0ee9f9c573427bcf199b7fd97ff3d5e6f16e71f96b9a536
+    page_sha256: 67ac51fd4164a7c0e0fa6e170be23e57df8f0e52bfc7566f1a8eec2307e42361
+    small_sha256: f17c3c6a146b534f612c634f9c7f0aee9401998fb43d0ad0827074de0b667b46
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: f2254badcd411fe466bf19cfc86ba879a8f6f9ceeba8b361324fc1cf21369e1a
+    page_sha256: f81b95c365ba6a3a446ea78ae5fd6449f07f55ee51c0e7404334f7582d78f2cd
+    small_sha256: 933e4bb855cec8b957369131583ee747fca59f1ac8215c03157e4c59cba04360
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 03150ee0246589d4b4cbfce7931f66d8c1c4d0fefb433c426f99237a0948f235
+    page_sha256: 895f520c5e39f9b3ca9bd8a8108b73647072d98c22142d9741fc93165c6990bb
+    small_sha256: 4cd38428d8a139967b28f27a081cc40499024b2b4b21ce8772c24a6dd841b138
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 945f83dc4f675a5e1a3598956b4b6ef0026ba12744345bda52e840ec558a7059
+    page_sha256: c25740e53bffb93af59b7cfdcb790802acc74800b6b8b714ed38abc92e367435
+    small_sha256: a66e06fbab591ffdca52dbd9bc477fe33970f072d575bdd5e80a1ab80b08138f
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: fb827b404d3d50220d3d00f9826f15906c78c36a0faaafe29540546b8f9bcb3d
+    page_sha256: c58b37d0760dae24186cd6a0ecd2d892a31f06d0070ac467b287ecb8e6993b73
+    small_sha256: 1060fd2a265f8831d163bdba987c7bcdcaead3f30bd45368b001be439e85b8f9
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 0eef100c71953eedb284df6c67b579acfa5eb2d4556d0a90e70ae07f80703ab4
+    page_sha256: 81906175adbc16071c5f425a29f310d47bc7a10c516a92703cb5fdf4b19309af
+    small_sha256: 558dc46a38ac889c0e227de0e4db27a30e7ab586227b39661dc0d45e7f73703d
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: dd18ea41745d03dd00762d64076d3ad6cbec17ec514f6d2ad9437067ecee4ebe
+    page_sha256: 5871731ddf81146d02207737553640d678d7272495338dd543380e5f7b909580
+    small_sha256: 67c120591dd3c3a704a1068728f49fc65b3040a4bac2f248c0fcb696451475e5
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 099292c7f6857836000d38e69b44c1b78efe555aad860ee52e09ee7dc0f1f18d
+    page_sha256: 89f1ad1e61b93281bc6058690e9afcf3e930cc7a4a88e22fee92276ed313a4eb
+    small_sha256: c864ab3bfbc06dd1dc54be7f9491fe926cb2d73a1c06dbda85476a777379dac9
