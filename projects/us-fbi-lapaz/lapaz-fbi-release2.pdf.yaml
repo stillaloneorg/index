@@ -1,0 +1,30 @@
+file: lapaz-fbi-release2.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/lapaz-fbi-release2.pdf
+file_sha256: fb52963b540c6d2a434fecfd8d44e14562647901c435a16a0ce0ee67619048ef
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 661e88db48e2e0c7af194950f2b53dea8e188997ba9afb13cb115602d974c538
+    page_sha256: 7db02428069829484014ecd004ff4e07668277aae723b962333d51f218dc1cac
+    small_sha256: ea2fb875f8abc07e3f4ccefb4d82ec16b02423c3d6015a5329e7f309476a95c6
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 1fe9848522a1eef18ce8049ce9f807346134e5b6e1a526ac951fa60f8b781814
+    page_sha256: bb9d33b740b729ac8e152a3c058d47c4fe8648744dc21619dead0e18000dd1a7
+    small_sha256: 114cb46c0be30b423ca7307e7d26f2d6b76ceee43626a4690d3728fdd608d4d5
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 9857b86c7e96b2917b64d35c594d6da400e86b23c487053ab6e8acf400a04b8e
+    page_sha256: adc33917265b5966380cc1274313381f3830afbaab9444a9fc52b9287b2bc303
+    small_sha256: 7ba84750efd34305cc5ffe80aca00c0aa0e0bdd2714a51cc1c07cd962b0a0c54
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: baaa2b8000dced59e2dbb8a91c905e8bb26f9a4b61ec9ca1f4e6394dbd38d4bd
+    page_sha256: 42fc1670c1a7086665167782cedbc0198464cd208ee756fe45b21a421fee91da
+    small_sha256: 1c62e8d382b9b270db79e65616d242ee43c52fc1cbfaaedb566ed134a42c56c2
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 92702a9364a2ababc8f361c49e420ffd628b10ce8158bac80b14e87054444740
+    page_sha256: 264d330533b7b9c4bc21fd979343bad39faa5ea95efd137ce92f9b705f69d2b8
+    small_sha256: dac2d96449c62254b5cb00e90bc9f5790dc8243e70ddeb1827f9138656bf7ddd
