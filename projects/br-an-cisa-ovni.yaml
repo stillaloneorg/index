@@ -1,13 +1,12 @@
 # These 1978 records show how the Brazilian Air Force forwarded UFO newspaper
 # coverage to its Fourth Regional Air Command. They include an archive slip
 # that cross-references coverage in A Tribuna.
-# Of 13 pages in 3 files, 4 are shown and 9 pages of newspaper clippings are
-# hidden because permission to reproduce them has not been established.
-# Shown are page 1 of each file and page 2 of item 14395, the archive slip.
-# Hidden are pages 2–9 of item 14391 and page 2 of item 14392.
+# All 13 pages in 3 files are shown, with the newspaper clippings that the Air
+# Force filed and forwarded.
 # https://www.gov.br/arquivonacional/pt-br/acesso-a-informacao/pda-mgi-2024-2026/Dibraq.pdf#page=25
 # Brazil's Law 9.610/1998, article 8(IV), excludes official acts from
-# copyright protection. The newspaper clippings carry separate rights.
+# copyright protection. The newspapers keep their own rights in the
+# clippings.
 # https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
 # Credit: Ministério da Aeronáutica, issuing units named on the referrals.
 # Arquivo Nacional (Brasil), Brasília, BR DFANBSB VAZ 14391, 14392 and 14395,
@@ -22,7 +21,7 @@ language: pt
 translation: true
 unit: page
 unit_total: 13
-holder_units: "3 files of Air Force referrals and enclosures, 13 pages, 9 hidden, 4 shown"
+holder_units: "3 files of Air Force referrals and enclosures, 13 pages, all shown"
 famous_cases: []
 state: approved
 gate:
