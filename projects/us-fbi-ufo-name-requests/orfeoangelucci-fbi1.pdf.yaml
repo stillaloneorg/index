@@ -1,0 +1,22 @@
+file: orfeoangelucci-fbi1.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/paranormal/orfeoangelucci-fbi1.pdf
+file_sha256: 586e6337deec9b75e094749bda801206f188232ed5cf6dd44b32328b71c9f4c7
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 02556249f6b398b12db063e084eaa2bf606889587fd55c0026f748946c6982ba
+    page_sha256: 9811c1e737a0a4b11b39fe76f2e688fe64260c83b857b5143e465fd620bc8077
+    small_sha256: 65d418eebd862d642013ef957e9bbe9d5f9067762fde52bcdd0ad835403cf901
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: de69bab888348f953e9e4bdafa5024a14fcbf9c15e48edad780763ef296c04db
+    page_sha256: 31b4e4c214d756f6839fdf8bc933baee4ebf7c2e9a5ae98f22abd059067da1e7
+    small_sha256: b67f218c535a433bc9becf0caf2f6a4a53eebf6a5ff60937e675e0197e3d505a
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 66315de6a6e71351924725a29bcd1fe69e67da363cfb1dccd8b5c60ca35c3ab5
+    page_sha256: 11c39f222543c9e19f3aae08abfb83e1e5a1d9903cb9f2abed41f6e72121adb2
+    small_sha256: 7d8a1f896003611fd042360c8e6f0bfa1ec7710f071eaec086a7a78450502acd

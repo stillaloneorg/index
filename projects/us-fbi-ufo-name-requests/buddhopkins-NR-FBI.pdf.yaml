@@ -1,0 +1,22 @@
+file: buddhopkins-NR-FBI.pdf
+holder_url: https://documents.theblackvault.com/documents/fbifiles/buddhopkins-NR-FBI.pdf
+file_sha256: 72442aa758046ad6d9006a78d70e8894832dfc20bf35e58d4503cb886cc149ae
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 17c12f3a28f1a082cacaa5b5951e0ad453dbbf028f01c446846a9ad42cd7e00f
+    page_sha256: bb5983e9ad712791f6000cc5b61e7667d639165fa6789bf78fbb0a2b34ff1edb
+    small_sha256: 4beec6f1e962c656d55f6d726da3dca76d1980bdd4480db7750d8565d3b00325
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: b573bd1c3c4c0e9df00d5aac0a93541f0b8f1700292e6eba8328934a2edc8ffd
+    page_sha256: 5efffaad7c4518ad2e0662c3d80cda7ca0e73fb3fa2b97bf875599daeedfe8c1
+    small_sha256: 1588a910d994f92cbdcfb012ed3b0d444f5552666de431df29eab846c657deaa
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 7e10073cf1233face3c6501388547f2ac270ac2a089d7881cdb8eabe9e60e50e
+    page_sha256: dbbc9b9377a37d1a51dcb8a2fe5fb03dd05f9b95342a7116d3d0bcaf1f6d54a4
+    small_sha256: 9be30f18cd1a07aa248b8f81aabaee51336139d3908f81464b6e2e7cf70f12e9
