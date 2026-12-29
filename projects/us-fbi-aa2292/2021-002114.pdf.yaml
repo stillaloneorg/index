@@ -1,0 +1,34 @@
+file: 2021-002114.pdf
+holder_url: https://documents2.theblackvault.com/documents/faa/2021-002114.pdf
+file_sha256: 42e8a1567df1fa27f6bd1fde0545e4becfff25d4abc3e8fe870bc093bbba52cd
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 61fdde69b088b627e204aa3953cd1d88bed678c9d28029ea7ae43481819f8941
+    page_sha256: d58d0efd24d4ffa0bb22123a932cdc685ff69f3313a10c2e95497327ab0726c8
+    small_sha256: 7e81c277a4113e7f0c32a887af74deedfe282a852c9b0e560ce125bfffdeaca9
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 92fa6b0afbe09d89b5b2f4b33d7a3e242636ea0298797c5dd0f0e6bb6bebce39
+    page_sha256: 40e60f75039cd7bd2a251ae1404036cdbe147ca1d2166fa9c67e746516329464
+    small_sha256: 2f36e8fe685fdd40f6aed08d1bcaf580112dda1e744465e0cf10d6c82d014668
+  - page: 4
+    sha256: b8fa6c59ad527378857c92fb1700521e9998b66be8a3fc9e180ee165d580aff0
+    page_sha256: 3c225c28e17dff00e824319418027a3ebd5a4d1288c0fe1582b854a1466361b4
+    small_sha256: 0390f270df66df05d3c6ac0954f8168404efc726ad26b221b29fefb9fc8acf9a
+  - page: 5
+    sha256: dc4ca36f80b8e8198105697991a6910555d919bd5f5d402daa3ddc8ece58f7dd
+    page_sha256: 513ca67990ce3bdbcdeb94140f3f19aad49c4cff99b8f8fbd9595732018175a8
+    small_sha256: a9bc2177757e0d7ac3932c78240bfe0217c204b7eb962b4003dc1b1f05857590
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4498cbe09df18c4b9bfaea86ce5d6800f517ee809de0ce32aa41c08ef835705f
+    page_sha256: b31b4f1b6dfd5685cc5351026670c32a685b5bf937c26cbdd3b95c722f248762
+    small_sha256: 7d46341fa966e352bda5fc1edcb930d93924cd14fa4c190e9b6f76e773a87d19
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2818e02c14246e582323be5711f7c1733b3423524ebaa2e0706d3d44643527e4
+    page_sha256: 8352a57180ad37d2bd5404316ed35729ef6941fd440475a5d7a6105aca4dce4f
+    small_sha256: 6d3027c41a1406265e046937c286818d5bdb9c5a2c5ab6962fac3c06de11ffe2
