@@ -1,0 +1,62 @@
+file: bluebook.pdf
+holder_url: https://www.theblackvault.com/documents/ufos/bluebook/bluebook.pdf
+file_sha256: 46c440cb10930b4de433d441f55d67f8ee04c8e4ff8667c763aad99bb41a48b2
+page_count: 14
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: e5ddd816bb903e743e5e0435387e2c42ddf0e2ad47bf8f2d9c16435f0281ded6
+    page_sha256: 32f56a8ee4e91892b9af212059f978a0b5a5f4b9bb3dd9bb7332bf7eab3c7039
+    small_sha256: 44f5ebb0c01886d46e9cc272a8e7e545fd53c1ff211248fe0ade71cbd59d93cd
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: ca6cac3f34d78a53989d49c04db37d6b79e12f33640744c63cd7f143ad7e3409
+    page_sha256: 2c2e46fb4f2be616877902d54e990a5234a20a4e7dd70e77578b04075da37577
+    small_sha256: 851d6fd6ed7aebeaba0f3aa508d837107caafbceca7eba2e120501ef6ea15cb0
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 87ee7ca6ceadd81d09e8a5fe518383561b1df9ff6bb62669aa581d2a01929e7b
+    page_sha256: 754ef48d850d181f620662c3888e9391b899525240490026bc21f23491c12a58
+    small_sha256: b14e11ae42c1900449fadc6a58f08a1b82f5ab80b687b52f254ee1fcf5787079
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: a7f7d108c435e4a0aa4efcea947044a5ba5b7fc7464ef4668e21fcacc6efaee3
+    page_sha256: 5f73e2f1bbd3a719f2c80dcc7daf3f96b3f5791ad0bca1eb4ca149446fb8217d
+    small_sha256: 99a58e86884923bd1a5ed454881ac41630b3d9ed31d95865b952f26fdbf4d273
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: df930fb33c740a59a6ecbedded2ac487847149082906126b9255f90948262bb9
+    page_sha256: 46569f5706b932c18c30f14a05646ab0950d338baa5b26fe2f7a424250167875
+    small_sha256: 6d1faa444bd0e7ab920d350ce3413caf9fec4388cb55b743f90d5cbdc592b9b0
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: bceb7bd8e3285eff8515d7361d61c8ffabe9ef0bd1687bd2680c8e8bedd34dbe
+    page_sha256: c6c0d4b048c7300d759036bead78475c4f300151bc6f8d3a7af539c131280da2
+    small_sha256: 4d46bd52d6104cf429eb9d907fcf9ce7aeb98efbda00f8929d4050bc41098c40
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: f4269d00b05902ba645e490fe508be7777f048b16eeeb4b60dc09b5d9c581a82
+    page_sha256: dc5aa0868805eba0715f4c1956daea03fbf110635237089866451a3a923d140e
+    small_sha256: 377d1ff10fdc2893a52b4e0daedbbbf9e41593f4a2492a2d0a10bf39cd61489b
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: cb7a9dcad0c95d87598b147b4ba7c1bda92bdd2202f6517bdb83bb3470fc4f43
+    page_sha256: 877538775bf775b71127dcc5ab435b4b38548b5df57121ebf39bb6f6112ca787
+    small_sha256: 785042824213c65cfd1ef21fbbcb6ef2cf86ab37a5083f40326a44c653a9b2bd
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: bf78f44eb8e7740df618e2b26d494207fbf194271a1b27492f39533400e21494
+    page_sha256: b216c3049de3f7de1362f859ddd0d29bf9d639bc9e21b752adf751e17853debc
+    small_sha256: 28dc1ab365da065cbb4b386d068736b8ae8c30daebb16d9fb90b55a9c68ea5ea
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: f6bd659057bcae84b7ac0759c16fa308aca870542d490f954325b7d232c6e232
+    page_sha256: 4bc981481249145eda7fc6acebf2d24365c8197f66450ec8cb45623e69b0d10d
+    small_sha256: bfe4bf8eee7da9874879ea72237d200da87c80ff111a85ffc34abcba64c9e732
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 60e33a3ddf8837719ffa6fdbf64a698e1b4c1102bcde776ad7ebd0dd005f49b7
+    page_sha256: 2cd8a27ffda4314107b11b87c87acb4170ac2f728a0c62df0f2042fdfd208610
+    small_sha256: 94cd55228783f24dd5c3d4cbef78d525f1bc0dbe5916e902501564b7887941bb
+  - page: 13 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 6efb9cebda7cd25392cffd9d4973721725f37dd4a125a7fe71cd687d09fc60c9
+    page_sha256: 06df102543c9d68853299ea74a14c989c07261feacea29c9e67ee0523a1e50ca
+    small_sha256: 2facd2ea6045023e9a815bc07d0bf600b091205d14a78224ae504749d6a92fc3
+  - page: 14 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 4f9396d62ed30195509e7378790c6265312dacca97e692f2252cfba6e358313c
+    page_sha256: 1c5bce15df850e9fbc7be97c4a1c9a19a46703688343cb8ebc31b8b168360ff6
+    small_sha256: ed346c472ba48aafdca1bc339205b8fb08ebb546d363398d0cd3c33b9fcf5109
