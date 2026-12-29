@@ -1,0 +1,21 @@
+file: E2003A-1980-85-1048_Unterlagen-06.pdf
+holder_url: https://www.recherche.bar.admin.ch/recherche/link/de/archiv/einheit/1848296
+file_sha256: 05bea51fa22b8bd2e6da326b5ad7425ccc39c42f1661d1f12b43ed06358cf88c
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: daad5daccaa7ba5b28918b635d6fb08ceb8a4271a9826e915632709ac9f19b55
+    page_sha256: edf4965573d2d2e97b48c3886492227e21b5e04574aef67fbdc938093881fa1e
+    small_sha256: 67a94007416ee3d6cd87746cfe7c086f5b4e90ca4dc05f364905110e541a7000
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    sha256: 31e17f0176517c6656a7afb285d29093fc8f0d98ab8e793d87be101214517dab
+    page_sha256: 9323dddaf3a345158a7365e3fd04049950c7e3c4e6f4bfffc73845ba03427500
+    small_sha256: ea2319b486f10680ad235acc85d548506606aae17dde5183db888c41c9957d9e
+  - page: 4
+    text: held
+    scan: none

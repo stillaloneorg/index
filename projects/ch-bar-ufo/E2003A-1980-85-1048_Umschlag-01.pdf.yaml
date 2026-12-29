@@ -1,0 +1,28 @@
+file: E2003A-1980-85-1048_Umschlag-01.pdf
+holder_url: https://www.recherche.bar.admin.ch/recherche/link/de/archiv/einheit/1848296
+file_sha256: 9c8fa09e2a085099554352e2c12ea5b40eb0895e4a6b9e89a35dd515ef1d1cb4
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 0e0c5881e53e40b1c2ea38d32ea9a1fcec5489bd0ee212decb049df27ef18d39
+    page_sha256: a2afca4a06e196ff7d5cad7707d0864add057cae6d9eb18bd5538481efae2b66
+    small_sha256: 2c4ce16984971e78a57acf3e890cb1f3658c8c7233eed46138e1b85047af6117
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    sha256: ec64c2349cb9e21952a146092f8c7ccb4972e20097b237ca742bdc7c0def0690
+    page_sha256: 6998dc031ce1fb19e4f4dd01bec1bc3171680848347bb3044c25859c18f9558d
+    small_sha256: 695c12a2d3fba306efede80a1e98cdcd931e043002550eaf98cdd2061d0bf890
+  - page: 6
+    sha256: 75ef831e30687294a04f2d0405e25b520a1d714dc116fa81db75f836de5e595a
+    page_sha256: ac840fac6d5a0763addb572fdbce1cb02d718744aa1cd4a2b415189e6bdd64ba
+    small_sha256: 4430e83f82ade70665f4c225a6438ab8f9c60c3a9983ccffbaaeecc7e8df3ba5

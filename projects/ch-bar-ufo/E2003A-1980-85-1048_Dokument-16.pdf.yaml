@@ -1,0 +1,28 @@
+file: E2003A-1980-85-1048_Dokument-16.pdf
+holder_url: https://www.recherche.bar.admin.ch/recherche/link/de/archiv/einheit/1848296
+file_sha256: a9753c1746746e4de9048ae3565288e113c521cb463159867b1e8a9d43cad95c
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: a78a57a5211fbcbb6dfa5c2f8dc58bd13a4abe0f107d645f79974271f01de3d9
+    page_sha256: 29020e60c0bbbe2190cb0a06a58cf99e9e86b80092677fd7222d3b98456e4b16
+    small_sha256: 6079a11a5c8d446feb035ffa2b3074434e1bac237a9fc1d4842f7b69aae52cb7
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    sha256: d19a80967cfc9688b6e44dc68645f32409f7366c401be1e5224afa11c402f980
+    page_sha256: dc29b4b33898dd28d63f3e92b149384e94e285491ebab146ca210440b262363f
+    small_sha256: 26cae31ec7d52dc986ebf6dc57a8d98864201dc1bbae26596d0bb6a3c1208745
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    sha256: db2bd2b26e25330317d8d689deb42ad9280f7e47e59a09a50d957d53ccdda07b
+    page_sha256: 23fd5e428ebcfbf7f2d7f36e6943c0f9d3d72ed8522e804092a7cb99a59426fb
+    small_sha256: 06288343b947aa4e007878588a455809395293fbf65cdd5d3b863434caf2d6f1
+  - page: 6
+    text: held
+    scan: none
