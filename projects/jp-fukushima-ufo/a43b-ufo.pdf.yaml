@@ -1,0 +1,19 @@
+file: a43b-ufo.pdf
+holder_url: https://www.city.fukushima.fukushima.jp/material/files/group/8/ufo.pdf
+file_sha256: f88a148ed061b6773657c00ddf30fab61e4054ef17aac0fe34a211a275ccd6cb
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: bbdef4b410db1c09577be036651f6dcad3083fe21ea38faba82e341f86b88590
+    page_sha256: cccc1ba2cdad5843fa39effc527b57822a339d716ad99e41456aab42bd1a012b
+    small_sha256: 2532461cdce47cc7ed050c2039456ca824b12e59686aafe348321e8a69058730
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 248bedda951550ff8b6251ab2fd62cc9ac6b6c92dcf0480f90806c8d8beb050c
+    page_sha256: 2680b50f663a25b606ceaabf28dcb642bd8fbd8e97012ceddd8e2caed7f56b9f
+    small_sha256: 08516b75a1a0dc7e94f528bbb657c33404ddaf4005a22d22dcf023b2cc6c4911
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: bd294d17fe17c517c8f822cadc2a729fc41e9dff76cd9177a352ea7fa6ea93be
+    page_sha256: a6359fb1910ea5d0af85f34b98ed7f8d300f03fbce3a3b2aa803bc105f06790b
+    small_sha256: 6a0031b84ab98b2a3c413c27201b2c167d2a20bc8524073ee0d6bb7ed80db67a
