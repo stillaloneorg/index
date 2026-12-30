@@ -1,8 +1,15 @@
 # These Canadian military records were released in response to requests
 # about Immaculate Constellation, unidentified objects and recovered material,
 # and objects numbered 20 and 23 in February 2023. These were search topics.
-# Of 2,886 pages in 3 files, 2,885 are shown and p. 1324 of A-2024-01251 is
-# hidden because it contains an article from The Journal about Cold Lake radar.
+# HMCS Granby's report for 1967 says that residents of Shag Harbour, Nova
+# Scotia, sighted an unidentified flying object on 5 October. Navy divers
+# searched the sea from 6 to 9 October and found nothing.
+# In October 1967 the Canadian Forces Council noted a marked increase in UFO
+# reports and that the National Research Council was asked to study them. In
+# March 1968 a colonel told the Defence Research Board about the year's reports.
+# Of 2,886 pages in 3 files, 1,125 are shown. Release A-2024-01251 has 1,835
+# pages, most of them base histories and meeting papers on other subjects: only
+# its 74 pages on UFOs, with their context, are shown.
 # https://search.open.canada.ca/ati/record/dnd-mdn,2026,6,A-2024-01251
 # https://search.open.canada.ca/ati/record/dnd-mdn,2025,3,A-2023-01307
 # https://search.open.canada.ca/ati/record/dnd-mdn,2024,9,A-2023-01298
@@ -23,8 +30,8 @@ language: en
 translation: false
 unit: page
 unit_total: 2886
-holder_units: "3 files, 2,886 pages, 1 hidden, 2,885 shown"
-famous_cases: []
+holder_units: "3 files, 2,886 pages, 1,125 shown, 1,761 hidden"
+famous_cases: ["Shag Harbour, Nova Scotia (1967)"]
 state: approved
 gate:
   criteria: []
