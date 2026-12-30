@@ -1,0 +1,35 @@
+file: uap-study-page.pdf
+holder_url: https://science.nasa.gov/uap
+file_sha256: c509420ac01b406dddc4d711524c068d0462e945284d9469588a66609a483698
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 7ff32b7cfc53dffd530199d09eb7e5d363fe783f65d19e73d3a50f90226dee2a
+    page_sha256: 626c2c0d49d3e551f748e70a01f5594ae207c66141843f137b4902ca40e7bcaa
+    small_sha256: dc97640f37618e1b15f07eda181bc8a8d4635167817e58c812ff9edda7d397aa
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 35e8ebb9b78b61e29ff7b72c7497e0e3416a2525a742e1461fea470c8817f8c7
+    page_sha256: 878de5f58608d224101902902f6dcdf4d2cfbe53a3f191d8bf704fef52987384
+    small_sha256: 4aa8b9deed0ea173f87eacbacedbde4fe74e3064c6083dee1d81c7d26611e260
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5265c65ee925681e3fe0d4f39e7d0fc449d748a89d50dd1160faa66f2681c972
+    page_sha256: 337d59e41d12c11766ec8145b4d105e3cceb122d10f1fb41408e7508677ae0f1
+    small_sha256: 6206e63293253aa429edc267d01cde2ff5951146d3978bf3f68b8a92f14fc73f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6c6ab7815f74c4ad6d3267ee1a54ec3ac4ff194b868b96c8f8e59d5096ae651a
+    page_sha256: 5747d81df69298569f76fa95f4ba292f55b5b1fb3c35184c0afd612043b05cbb
+    small_sha256: c980cd50432e519769f07d119d639fb841b3985041aad1340ba4128160f39119
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3c3779c2e59c90456ff3f57c119fbc787082fa73780f65b3f590fdf5516fc13d
+    page_sha256: 09bd83d3ca652adca773a8a20f74da463a25ecb1bb460357554e0f7cca880062
+    small_sha256: a92535578262b56947d72f7554b44f22f48d584c2506fffbd960ebc92f548a0d
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: a485df7afce1e18046eb64528a04b83c042a2b9c26e1a40d88c15ee6abfce402
+    page_sha256: a34e78a06b90497421c7321d2cfc93978de7ce983afb0584974da7727c0f42e3
+    small_sha256: b2886ecce5ec756e2d413205f03f425dddf2b4d68536dd61285e53dd2ace1959
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 740df5459d422606a324bf0e9d1f8fcdb70387d8cfd992ce448cca76d15d1502
+    page_sha256: d33745bb86c7b70457a4f0692624b03e973c3685e4596e72f061d539556eb9a9
+    small_sha256: b383e79eefc444526bc2affed88546ed35f79b80e65583b35b788a5c2e5094f8
