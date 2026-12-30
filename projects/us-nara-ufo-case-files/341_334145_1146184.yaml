@@ -1,0 +1,27 @@
+file: 341_334145_1146184
+holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/18252386/341_334145_1146184.pdf
+file_sha256: 0fd1e821337139ed7b0ea61290ae2569c53625a845d29707c883be7be24dea24
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: f7fb661fd4d946085337e851215ff3871b54d7760b6fab1c80b3c8dc2341a404
+    page_sha256: 3f428bfec969ecc0f1a035ae89a1d94f4d30a635ec0a7dd88b2a88bef9c008e9
+    small_sha256: 0a07f92fabc3d5c258fa4d6bf8ef5faac25c4c4744cc243588e53ff593112087
+  - page: 2
+    sha256: 4cabb95cc8116ebed8c84e2af61c59d33c26ccefe4f6b7bbc54f190ed53959d7
+    page_sha256: c7a7c70b5938c94ebc883ab19772f4d0bd1e74455db2ab1680e745e15affd365
+    small_sha256: 2a61c3b291666ee57ba7999110b364e6b6979f3e50f6d405c7e545ff1badb773
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
