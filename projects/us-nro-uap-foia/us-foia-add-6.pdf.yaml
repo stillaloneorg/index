@@ -1,0 +1,34 @@
+file: us-foia-add-6.pdf
+holder_url: https://documents2.theblackvault.com/documents/nro/F-2020-00092.pdf
+file_sha256: e25109b1158ecda14646aa3dcf399a45bd3051c18e9875260580d15146d075ac
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 35afaf247413863af83c0a89f617a37917ab6883086f85d1a88045f4d4c56aee
+    page_sha256: 87ae5c92a7997ebb20418b2d570f9e3eda3e7c882cc0cc5cce6db9a593b37333
+    small_sha256: 6caac01fc779a783a7ae2c5c97ded7182c1f9d724fa06109396dfea7f5902b90
+  - page: 2
+    sha256: cc8ea2d87178642cdbe10e0581857de366d62b7b5661a7d0936e83c8dba09fae
+    page_sha256: b49a7f94fd87d59d17f9d0ec91000fec1f563fb4339a3b2e3fce7b8dfc0b6070
+    small_sha256: 4b194d1c1ef2183addc71acedb04b62b13ebb96da902c2f509be726365208524
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 9ea8fe8ec4783a338ebba2e19fc2f9d9fb83002ccde6336e5a3652a3cc0aa079
+    page_sha256: 1d2ecff14128e65961cd5e8de1532d8c87ab5205a397b63d8bde07b77e9033e0
+    small_sha256: 1746f50469a0ac86e1553397d50434437e3bfc36eda441b6fbe2e9b276b74c5b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 92187e1b4e0d8458b0c28dceb589e476c2f9829c1c0ed23a6c274a5721b90637
+    page_sha256: d1c1e9d56a86cb936c2681980abdf442d03557e317d9dfb332c274f070570cae
+    small_sha256: 68c9ebc5470a3044ad393765559eb4f962a2bd20d94bf64cca56019ab2e23629
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8c12547c277aa4a3367a14ab8c515006e6b79dcdb3a2957dbed8dad9e55b6e66
+    page_sha256: 204ff5745baa9637a3592839b363186180174a3db52f6728f2831b6a88b9e99b
+    small_sha256: 6646bcc09fa0166c8afe9363e6c9f84002d8923861c1f228febe05fd442f18d9
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 3f9fe146c192015bfb37f675523d9cfe4828e1c34a8519b1dfc46dfa032f24c6
+    page_sha256: 0ca8f16487c2d150c40480cf7c391147e218c3e04b40859e9e6f3138e033de13
+    small_sha256: dc25bb66d81eee4cb5da6fc4d37c61d0430f05f0f9edafc3b20ae38dd830a5ce

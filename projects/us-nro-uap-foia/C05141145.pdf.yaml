@@ -1,0 +1,28 @@
+file: C05141145.pdf
+holder_url: https://documents2.theblackvault.com/documents/nro/C05141145.pdf
+file_sha256: 379d085dbfb1dd84b65cc9ab8924727b4a2562ea64096468d5f91196697933c3
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 862dd36173d282ff9bc65a81175df3b14d999363950383a74d029dd4c2757a51
+    page_sha256: 5dff07c7552da0d82180a440a114955963c1938f9ad8a5fd15719bda1c28272a
+    small_sha256: 90c437647ad7e61bee2013c607116625c66606c7c0660694aede71a8910775ec
+  - page: 2
+    sha256: cedadba4857df2f1f1b1fa138bc2c81ecfc8978af5b5717af04d2fee919598a5
+    page_sha256: 6ddbae0754df80e177c6816f7cd3a6b34825bedec35c552db0bfe157de281fe5
+    small_sha256: 1a385771ea2c19a451a86170b456e66471aea6c73b68fbe7d4b81562f52caa58
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 03462fb9f53fa25d92a196f0c6312ba3ac32ab50bf60ae98326ba5962524e7ce
+    page_sha256: 9bfab9a19fec6437006e1b5fcc5ffcf8688284db6042d2ac6592d231eafcbfd7
+    small_sha256: d4e44b93f540a8fa9967bebffb7ef94e517cbedf0459b776d7fa71bc3b8a96a3
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
