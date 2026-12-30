@@ -1,0 +1,15 @@
+file: 295136712.pdf
+holder_url: https://catalog.archives.gov/id/295136712
+file_sha256: 34ad079fe025ba56bf4d62b1139e083344763b50188d5a729d0005bf091e46bd
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 4e29c13421074aa95057ac0b716a509483f4930f217e21ba93c091345ee2cfab
+    page_sha256: 9922163bf69ce343aba893a6651aab2d70b4a8aa73069295e8b030f9d29015d5
+    small_sha256: 8a31a52bee564643b1f934e4e3b444fa02369ae8ad3c0799b2938edf94ce84be
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 8352a793e11ad5107b450fc747cebe6c6520b661fbc98279725e2eeca7de2dd1
+    page_sha256: c8e4c8a2a140e0d7481dfb084aefdaae236add76ad461388e1d22980b4ce557d
+    small_sha256: bba7f174844deb278f3554af2994e0861dafd87d8014d45d869ef06ad7d3c722

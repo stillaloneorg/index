@@ -1,0 +1,15 @@
+file: 218517910.pdf
+holder_url: https://catalog.archives.gov/id/218517910
+file_sha256: 67f7fc5818f9e31bf3e20773fe9847b50d44761ca6a01931163b2aaa4816ab81
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: cc5475ec989f8c670925283b6d191f3dab5ad0a9140e8b3c6b12d2e2baf72fc4
+    page_sha256: d3e699f519a58d632ae78cf963d26ff3cbb68ca2137860d31c27b7ce05863e94
+    small_sha256: f2853aaba3c584bbe7550e56a80797b01c91adb78f89f123895a6cc4e822ff62
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: de80497fbf51c77bf62c972a9cc7037d7a42559cca1819ef271749b49cac4c4a
+    page_sha256: b5439d63fe6a815fb1510866cc0e4e3edd0264bebe4b65a612840de76e8f1880
+    small_sha256: 86934cd627ad6924caaf52f697b5d457a069e683e8e81b8666f8dcc4cf32fbb5
