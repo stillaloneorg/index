@@ -1,0 +1,30 @@
+file: nsa-78914A.pdf
+holder_url: https://documents.theblackvault.com/documents/nsa/nsa-78914A.pdf
+file_sha256: b450bfeb248c9a6a9b26675d852dc1d6c16cb8e2dcdf2c298427ec00e75fe600
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 42d81cf1cf7ceeba145450a64349867d78dd4262781ebef45ec24b971cf689cb
+    page_sha256: 5537b8d4d349643d643ea3bdf1a6eafaa75f1a50fed0d89d969f6e7c0153b1f5
+    small_sha256: 4ee82fdfd82ec5dd3c7d2ef554208af4573bde0d9d2d9936ebfcc31f58aab513
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 72cb972ec99e1574d456d8d6320995f6f705bbfea5430396538d96a219e9cb5b
+    page_sha256: 5a116a64858aef45d5c293489aab15dd1ad6d6dd5ff470c773486a47561839c8
+    small_sha256: 3c66185ef3d728c46f6b093cbc7b1bd7513d8a3f6f87eff076506e6edcd0d46c
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: c990f7080cc1d4244425302b1965bc6dffb108bcf53a24c85be8064d1806aa79
+    page_sha256: bea4c92d25b103f6a0802b09b0595a922407febc1d1388b102e69d5d6feb393b
+    small_sha256: bc4312dd3b52d4bf7fc3f554884c49f2e63823579206550cf4ab9c58281a87ef
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 8e1376509af97c4305cc12551572362e52534ababb6a2a9335520457cb2f897f
+    page_sha256: 7f0bfeb0dc87504ebbf0b4a6511fe4d51ae2d17bf76d7a3b96f665cf9729d10f
+    small_sha256: 2d70ea28a11fadcccb92daa6b626fe84b7acb3f3de34fcc2ff1ed42957ae88f0
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 227c4cd57cde5b3fa4645c198ec5f1b6e5d3f2fb7e036bf0aa92e1ae26766be6
+    page_sha256: 9a8222915ca3e48f37f8032c45c7f25838016874cb056e6748817e937560f316
+    small_sha256: 71fd057ef33260cc112632229a774130c99dd3269100d2bdd9fa3022cb51479e
