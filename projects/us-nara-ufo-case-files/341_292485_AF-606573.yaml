@@ -3,7 +3,7 @@ holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/7284008/341_292
 file_sha256: 1a277dceeefb5b51d8fd32a65f9ea0dcf9a4b58f7a42c67e481f2c05d3a5f95a
 page_count: 3
 scan: shown
-text: publish
+text: held # the same record is read as us-pursue/r07-dow-uap-d163
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
     sha256: 276ee0cf0177c895807f42ae9b1b23fa24054db488d20e3465881fe424d1ae08
