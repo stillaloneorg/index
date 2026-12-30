@@ -1,0 +1,19 @@
+file: mdp-foi-2021-07919-drone-sightings.pdf
+holder_url: https://assets.publishing.service.gov.uk/media/61fd597de90e0768a2b28b86/20210916-Redacted_reply_to_07919_re_Drones-O.pdf
+file_sha256: 0df8994ea2df648b31dd98c47feecbb6d683eb89a243b46ce13bf15c02955763
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: edde95347a0619de36b34fa04ac9a166d23edae2ce09d4035300a733b811c52f
+    page_sha256: 62ecd24c2e085cc6d284b4f0d29b292689b9d13052c5459352178595834b5a8f
+    small_sha256: 5143ce04927607848e06bccd899ade64770ced6713d472ff47e8debaaf2a6805
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 11b1d8816dabf5d94a3749a3cf49af17580c963a1ed7eeb0356203dcaa014b9b
+    page_sha256: 84dd64c5fb2c7cf20c36d54a81a1273e170b0e2d00e08cdbc27ea963fc740d15
+    small_sha256: 6bd1bfe90f2151704600205d09106812cd5fa9f62a20e1b1f398a806dba42888
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1e107d9777fe8e170c838bc156042cac748c5fa7e53b9bfa32595f09e2c1306e
+    page_sha256: 8f42fd2af7c99302bdb80606aace4f694f972787989e86e453f096efe648b64b
+    small_sha256: e6126819bc1cea755c888f326bfdd481d6bcf53d90bb9a174a3dba05df3d33c2
