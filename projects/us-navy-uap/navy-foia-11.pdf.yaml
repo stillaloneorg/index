@@ -1,0 +1,19 @@
+file: navy-foia-11.pdf
+holder_url: https://uaptee.com/downloads/originals/navy-foia-11.pdf
+file_sha256: 776d3dfbf2dc10ed6fe3055a684ec50ba767864525b3711bee4fd978ed2a9d19
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 5e329563c874b7e3c7ae17307f21ee859fe58c75b4dbc5d9c358bc2168242dd2
+    page_sha256: fad9fe7e17477554b8df74578d1d301a8fd8afe44a3166810f0fa008e7b247d7
+    small_sha256: 049a14b72a14101b84e86a583aba8f99f66a23acd5cf54d6e8e067125cccdc60
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5f5aac5fbf2cc0f14a2584292db3e1480078d30cca806dfbca31b4ac93e1fe0c
+    page_sha256: 583cfffcc87f88e1ae27d12d8ff628aca051af32b91e9615b84b7a85959c7829
+    small_sha256: 89b43541d42cc800ccf3cfe9ffdd21bcab5a0841d4dca19a9718d262f59418a7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 78720f97962a8ec7f45a1c78be67c19fd1daeec31b08a07d9991f282b1877cd6
+    page_sha256: d70c57c2383c6c9e6c5ca4f576cc64e26877fba53c6bf9d19b2bc1e4de2d40e9
+    small_sha256: 98a3259d27819ba0509f285668ad58c2a1613a9b53eb967721dcc186b4ab5b76
