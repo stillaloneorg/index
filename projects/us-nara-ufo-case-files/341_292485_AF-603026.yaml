@@ -1,0 +1,15 @@
+file: 341_292485_AF-603026
+holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/7284008/341_292485_AF-603026.pdf
+file_sha256: 3af8141db056f2f1f5a1833f21dcd9aef55d7005129a0d5dd0d921dda630c408
+page_count: 2
+scan: shown
+text: held # the same record is read as us-pursue/r07-dow-uap-d159
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7d54b8779fac3fdb57614aea3db44220757d85b00d20e94d642388dd459f6680
+    page_sha256: 92461cffa7d728911d621def7a5aeae29e3961045773f21a2e27a574dff510a4
+    small_sha256: a641d17ee393a9ae733366ddce87669533169cf28d235213f23806b50928a37b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 57dd75c451fff7daff63075c3f2fd50c1d212029898f67d1ace4f41e0faf2355
+    page_sha256: 9b2b717dca1fd74542679b81635b91d3f0cc32342d34689fc433ec235492cdf3
+    small_sha256: 27d016066e783c08bd579ccc650838909fb2e2ab4d9a09df087fab79394f3463

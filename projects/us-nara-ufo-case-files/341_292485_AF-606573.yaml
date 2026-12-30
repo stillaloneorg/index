@@ -1,0 +1,19 @@
+file: 341_292485_AF-606573
+holder_url: https://catalog.archives.gov/medialz/dc-metro/rg-341/7284008/341_292485_AF-606573.pdf
+file_sha256: 1a277dceeefb5b51d8fd32a65f9ea0dcf9a4b58f7a42c67e481f2c05d3a5f95a
+page_count: 3
+scan: shown
+text: held # the same record is read as us-pursue/r07-dow-uap-d163
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 276ee0cf0177c895807f42ae9b1b23fa24054db488d20e3465881fe424d1ae08
+    page_sha256: e3ebc6a244fef6ed50c78b0de10c0fc8778b3ff1e97e37e1db1ba4132ea19eaf
+    small_sha256: ee3695f42d03d049ec97c3cf3a20c5ed269c54590696e57316562e24d2cfd594
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 815547a90224b2c7ddb24440a50e729e18825c25f2e2ffe09fc0faf4cc4908e7
+    page_sha256: 720ea8731b1144cd872be3a3e1a32fa29683df7812cf32f9e39cba8b5ab021d1
+    small_sha256: 49c8157c3daa9a53bc1c14245df6d9fd7dc1f886f0d64c1e8b0d885881b2ee41
+  - page: 3
+    sha256: d2e766f5810c661f202d91fbec2f2f183fd0d716a4d22670df1bad7f901f50d3
+    page_sha256: 8f4ab247b0f014b076b827480e69a2409399401e31f6ef065be5af5007244771
+    small_sha256: f5530ba2c5d825d8d344bde20c24c054790e74ebb37156cd067d8db1a9e30029
