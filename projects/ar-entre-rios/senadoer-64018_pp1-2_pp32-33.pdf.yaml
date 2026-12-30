@@ -1,0 +1,23 @@
+file: senadoer-64018_pp1-2_pp32-33.pdf
+holder_url: https://www.senadoer.gob.ar/descargas/64018
+file_sha256: 442eef661b93f6eab00c0a0046ffa2db083f26f9fa6e779517c5de9343f24318
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 3a5ccff5ec7ec46c255bcf3cdd331bb1a0cca123c14ee16d4089b149491f9dc5
+    page_sha256: 693c3949b29ac252796eea4272528115012c2f19ad940a9f444f5c3c05d1db27
+    small_sha256: 20e63a5350c370a6ed18a19420108b68c451ae3b93e36444beca58f11b266a26
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6fc06e75694aa513b40b64429fb7c9e9458f75069644e30a34bf154420916651
+    page_sha256: f2a823de2f29743b635153a8dcc84b9a453ab0a49491311d90072d179375ab63
+    small_sha256: 75d1939fdbe90e103c61a995d378a1c10c9969cdc71aaf9776b490a2a46ea2cd
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 8692eb95cd0e6bb098d1aaf79a060ebe22cc6fd33afe8216cfff51c37aeaa9c4
+    page_sha256: 1bbf9249590c97c66b878b1ef96d08f91483b532b873f04889cf45b4d7c16168
+    small_sha256: 2a4f52104d6892cb33cfbf8dedf2be6217c9a6246175718632c2cf91a5f89f5f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: df3636a9aae442cab30a999c788e73aab93a71685c6ad5bbe0274976cf10ed60
+    page_sha256: 35b917dbfe173bb380d410603fb953851f3cd12700f82bb48fd874199fc7a905
+    small_sha256: 390925fbab7551064f2e4646ebf078be30f64648a4d7bafea65d64744a26384a
