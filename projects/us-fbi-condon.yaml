@@ -1,12 +1,12 @@
 # This FBI security file documents federal scrutiny of Edward U. Condon,
 # the physicist who led the University of Colorado UFO study.
-# Of 1,775 scanned pages in two PDFs, 1,684 are shown and 91 are hidden
-# because they contain unlicensed outside material.
+# All 1,775 scanned pages in two PDFs are shown, among them the letters and
+# clippings that the FBI kept in the file.
 # In the first PDF, the FBI account is on pp. 135–142, with memos on
 # pp. 146 and 159–161.
 # https://archive.org/details/EdwardUhlerCondon
 # Official federal works are public domain in the US and may be reused
-# freely. Protected outside material requires separate permission.
+# freely. Letters and clippings by others may have their own rights.
 # https://vault.fbi.gov/copyright-policy-directive-1173d/copyright-policy-directive-1173d-final/at_download/file#page=6
 # Credit: Federal Bureau of Investigation, Edward U. Condon’s security file.
 # Copies via Internet Archive.
@@ -19,7 +19,7 @@ language: en
 translation: false
 unit: page
 unit_total: 1775
-holder_units: "2 PDFs, 1,775 pages, 91 hidden, 1,684 shown"
+holder_units: "2 PDFs, 1,775 pages, all shown"
 famous_cases: []
 state: approved
 gate:
