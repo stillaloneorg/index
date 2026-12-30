@@ -1,0 +1,15 @@
+file: 330-DVIC-653.pdf
+holder_url: https://catalog.archives.gov/medialz/mopix/330/DVIC/330-DVIC-653.pdf
+file_sha256: ef08a1589dd54f9a612911f7ab6bab87c24425ad4ed3bac575592224a5a10875
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 89f0d758f889b830d48656ac77ba7024386ca03f45497dfcb9ba5edf1ea384cf
+    page_sha256: 40e9cbe430a04d195d425490cc13ccf1892c82bd583999bfaa9e4f47361e4c81
+    small_sha256: 00743e11f5de56f24b678d11a44b6e9a800d064321b482620e9c794596e00db1
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: ae3f20c75476fe03cac1b4951d98fff9b21ff3c4d5cfb90e79709f74245d632e
+    page_sha256: f1df92772c2b9095db04c9035020e64b937800ed15ffc10a40ada0198bffdc48
+    small_sha256: 21de1c943f63c7a233df92885285d7fbba851ff099f1f2299e0a0c8e068383f5
