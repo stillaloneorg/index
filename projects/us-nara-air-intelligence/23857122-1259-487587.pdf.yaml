@@ -1,0 +1,33 @@
+file: 23857122-1259-487587.pdf
+holder_url: https://catalog.archives.gov/id/333336087
+file_sha256: 2929b466a94e360f4f3e89d69aa584312c7cd6e396e72f24c4a261035afd7c75
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 85f0cfdd2487a3d72d038c206d6896af9fa0e2df626cc004fb4aa842b32d99dd
+    page_sha256: 0cd7fea5a81bd7efe7fb5dbddd60d7f22bf71f33ea6b6a123bc26191db36e0fe
+    small_sha256: c55ea9f7eae1f4540c242506ce35a47ae4aa6ef0c644896d0c969c7d35ef0dc7
+  - page: 2
+    sha256: 95605514c52ceaa08521ef24446e1a8c22fd1f7a3b9e243bbf60cb5274e19c93
+    page_sha256: cf1c8fab25c3ffe15d13cf3ed12a57bb9dbfaa448f41c84b978d60650aa18893
+    small_sha256: 0ce3fe5c47910418d3937ee66c28a13b12424ad05f9fd20efaeb2b46dbe38414
+  - page: 3
+    sha256: 3384bc1d26e8b9839061e6e9a02ad04d59029855d6a8aa2876d059b56857794e
+    page_sha256: ca259dcf784d26beda07da26eaba03677c512b13e71357a2156063f6b655b445
+    small_sha256: 35d6e0f02a9bd4166bc31369e64a4d6396e74c26ad83f23fe766f745299190cb
+  - page: 4
+    sha256: d5645f5ccc2291b0b9cbe96cc6a6474a09e056a39a0cd7f5c1c8b620e9422924
+    page_sha256: 47300b0d37d7ec7dc3d79af34ac4a1adedf87040b88daed63708acdeb7cbfcc1
+    small_sha256: 08c335b554a17a076e22fafdd4178eb36933f546985e2cb049ea7575d4cdfdb3
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    sha256: 3c4de28e9c82354b4a63a9d0be1319009bbbe92ea010e5168e590f862c3000be
+    page_sha256: 2807fb6eda5a57a0326b6c5574ce425f44b09bac6f0eac3cf9d031d960ede597
+    small_sha256: 7924e2155eccccf0ad5f8806b55dad951e0100775572b8d092fe5c37b510d327
