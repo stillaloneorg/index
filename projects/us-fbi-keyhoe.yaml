@@ -1,6 +1,9 @@
 # These FBI records concern Donald E. Keyhoe, a UFO author and investigator,
 # and include material relating to civilian UFO investigations by NICAP.
-# The 3 files contain 46 pages, with 42 shown and 4 withheld.
+# The 3 files contain 46 pages: 45 are shown, and one cover added by The Black
+# Vault is hidden.
+# Press pages, letters and flyers that the FBI kept in its files are shown as
+# the Bureau released them. Their authors keep any rights they hold.
 # https://vault.fbi.gov/donald-keyhoe
 # https://archive.org/details/Donald_Keyhoe
 # Justice Department website material may be copied and distributed freely
@@ -17,7 +20,7 @@ language: en
 translation: false
 unit: page
 unit_total: 46
-holder_units: "3 files, 46 pages, 42 shown, 4 hidden"
+holder_units: "3 files, 46 pages, 45 shown, 1 hidden"
 famous_cases: []
 state: approved
 gate:
