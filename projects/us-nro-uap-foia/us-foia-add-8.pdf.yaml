@@ -1,0 +1,14 @@
+file: us-foia-add-8.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/F16-0010_Greenewald.pdf
+file_sha256: 3d89e4f9beb1f59a48ef5eb09c6b6ffe3cb121eea8ae4132622e636915ed9f2e
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: a05103a4c7cd24d465c926dbd1a9e3af528e943df9891b2b0f667d0214d5748a
+    page_sha256: 2919eec0acf476fc7abcd640c4b4afe6c0807f0437ad964b8109181d7fa1a4e1
+    small_sha256: aee9f0350c499f9f377d42639fc48c84c3ac869cf0cf999fe4efac2af00ec60f
