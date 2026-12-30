@@ -1,0 +1,46 @@
+file: NASAthoughtsOnUFOsSpergel_2021.pdf
+holder_url: https://www.governmentattic.org/46docs/NASAthoughtsOnUFOsSpergel_2021.pdf
+file_sha256: bc77c121e222298f6dc5352c8c1f9b0bb980ccfa2e1b6bcb9d01e7bf2edb3aa1
+page_count: 10
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 9535b594a78489f494b750da1bd2acd9d87b4a02d090f11a97ee2fbf407e4bc2
+    page_sha256: 24a4c8dd6954b63e4f33a21f934748f70d14d18aa63ee1c64c604ca58c285b96
+    small_sha256: 26eaebf38d6dac0e23abf1e0c9b5fbe0135d5686dde8d53f15857066bb44b029
+  - page: 3
+    sha256: 4f8a078cb34dc02d36f7037b1d9de53585fcf8bf609db6a88160345218cf9dc8
+    page_sha256: 37243e2a96d5429743682fdbf14b2aa7f9230d4e7c877efa6c22ccacc9f0665d
+    small_sha256: 1a38a7c49d71f1e834951b2cc37b0bbc08188e4804d402e581c8078dc751cc93
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 3649242940d5567dd390313b68c34f10bba33d92fcfa302ffe8d067a6444404f
+    page_sha256: eab3d3b265934715999c36ad1e5bed2f053baa4d69cd707a48bc8e1ebaf248e3
+    small_sha256: c13982afdbc53dad8014171f06e0d2c792b320200cbcce46a8b05af8e9c2fffe
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 798d1bc3f9e5a473169c197c9134e6b330dee4aeef69b6438d9b1d26f621f379
+    page_sha256: cc86cce849570c43b581b6fdc869c8f29b2abc9f39504e902f5b14f929164650
+    small_sha256: ab122660655c19a3742e99bc535e077bb2d8a1436f92cdb21d53fc5c692d6c76
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f797cf71149a62c80eb8a09ad64dd0d1206e96b8fb37abcad42c18da4b0bc0f6
+    page_sha256: 496484794d17d92d91b90484fb7a411e2df9f745f258208647e0bdcf66ea5880
+    small_sha256: 4e6eac00c30eb2504b91f5029af921cb76b163bed4df8a7b8eabfb030edd5a65
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: b40228749ec3e884411c605459cda58e4efdf6dafdeb0e7dc849c5f9d73025f5
+    page_sha256: 574542cb3a2c2070cbe21ba25615dd95832b090b27eaf6fd6781ed786e38e49d
+    small_sha256: 501650e9d138e7e1bda5884170c681b90b4953b4bbe1a98711d381990f3cf89e
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d0d651797a4414988069945e212106850aec7bd48c61f60535e3fcf21bd55952
+    page_sha256: 79215afe6deeeecb3a6be7d7037e0757d03a03014e1680789367494e6ac3131a
+    small_sha256: 7fe1b0170be77318cd0f87e9951311ba85e3759f0b5e849b23d79eca1090ffe7
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9753c990f721ff3f7bde637d96c13b4e2200a21ca088c4138fc5662cf07bb6c8
+    page_sha256: 08293da0db244596140c45066bf8e5e95bb6c3f32201ac0a3b9b23e539fbfb5c
+    small_sha256: a0f322186508908696fd4b46ac66cf49d96d5bb9a6a050316740eb0cf859d6ee
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 81aa0011825089267a57e2cb8c3a7eee339c51850b631102e6fc36082351c6d7
+    page_sha256: eff4324a741b0e7eb622b230a5df301efa067fd5bc26492b06e9c27f999f66da
+    small_sha256: fc74f0f7f6cacc6f26b8c2b34fd31de82a2a4b86a9977f4cefb64c6829567a45
