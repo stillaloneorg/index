@@ -1,0 +1,66 @@
+file: sejm-10-pet-158-2026-12-01.pdf
+holder_url: https://api.sejm.gov.pl/sejm/term10/committees/PET/sittings/158/pdf
+file_sha256: 6039c6b6f4bc33d99b0c3fa6e73ff91fada1154817026e41c7d0c423fb4d8cf3
+page_count: 18
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: f35d8bab52e8fb5d64c1d700dfc253b4cd31d428e30fa931ee3d5b643939caa4
+    page_sha256: 929a28cdf0e17f84609a930455d2520a08ee21549648933d404fe65d2864f27f
+    small_sha256: 812b6b2fdd2399da7a2988c039c2519d2969c76d1fc891d71bc2ff51e4ca1e45
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: eb84aa62261335136ee9add4481ec046d34ac774cbf7ec5464d8524b586832ba
+    page_sha256: 162b96ece4dcf99e9e56786955c1c15aa68272f8260134098349bb79207a2bb7
+    small_sha256: 79f3472fc987c0afb96e4ef2e7f25f71a89b480aca5311caabc4c4fdb4c6a0c7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: daf6a7fae5a152ec8859c3e6bc7451ab3804ec0735b73a0bdde0118f9ce48b8f
+    page_sha256: 5947fddb71dcfaeda8c8caa0bcf2792c09f78fbfaae6af549f755bdd4121056d
+    small_sha256: 2b0e1d5ed1f642465a15ecc6e7c702df493d9f09ee533cbd2816bfad7c46674a
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: f3e46994e92f89b30364dfd32bcf7f4e2918a78a5def862a8f17823c6bf2b897
+    page_sha256: 5802427309f6535a7a23387dc5ca09583e9d16f3e5f71135c1627a584e7db408
+    small_sha256: c30220188e75aa4e8f539af43871bce5705aa3ec95c2fe1a75384f165131c672
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 61c64d184ef20aae6c990b733ecbeddd0ca3eb8c1aaba529f33398f64a6bac94
+    page_sha256: b691ff12117fcb1e2aac5a0da26e99427089a89a618347f53d7b6bb3f5c91502
+    small_sha256: 8a158bb27d302949af0ae48d84645df07378199b9066d8f417acc603b6a35022
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    text: held
+    scan: none
+  - page: 11
+    text: held
+    scan: none
+  - page: 12
+    text: held
+    scan: none
+  - page: 13
+    text: held
+    scan: none
+  - page: 14
+    text: held
+    scan: none
+  - page: 15
+    text: held
+    scan: none
+  - page: 16
+    text: held
+    scan: none
+  - page: 17
+    text: held
+    scan: none
+  - page: 18
+    text: held
+    scan: none
