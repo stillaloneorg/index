@@ -1,7 +1,9 @@
 # These FBI records concern Raymond A. Palmer, a publisher who covered flying
 # saucers. The files may contain copies of the same records.
-# Of 103 pages across three files, 95 are shown and eight are held, including
-# the publisher's cover on page 1 of the 36-page copy from The Black Vault.
+# Of 103 pages across three files, 101 are shown, and two covers added by The
+# Black Vault are hidden.
+# Press pages, letters and flyers that the FBI kept in its files are shown as
+# the Bureau released them. Their authors keep any rights they hold.
 # https://archive.org/details/RaymondArthurPalmer
 # https://www.theblackvault.com/documentarchive/fbi-files-the-paranormal-collection/
 # Official federal work is in the U.S. public domain, and material credited
@@ -18,7 +20,7 @@ language: en
 translation: false
 unit: page
 unit_total: 103
-holder_units: "3 PDFs, 103 pages, copies from The Black Vault and the Internet Archive"
+holder_units: "3 PDFs, 103 pages, 101 shown, 2 hidden, copies from The Black Vault and the Internet Archive"
 famous_cases: []
 state: approved
 gate:

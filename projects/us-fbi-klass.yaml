@@ -1,9 +1,10 @@
 # These FBI papers concern Philip J. Klass, an Aviation Week editor and critic
 # of UFO reports, and an inquiry into unsigned papers mailed to him and to
 # newspapers.
-# The 2 files contain 199 pages, with 193 shown and 6 omitted from the first
-# release because they are an added cover (p. 1) or press reproductions
-# (pp. 46–48 and 171–172).
+# The 2 files contain 199 pages: 198 are shown, and one cover added by The
+# Black Vault is hidden.
+# Press pages, letters and flyers that the FBI kept in its files are shown as
+# the Bureau released them. Their authors keep any rights they hold.
 # https://archive.org/details/PhilipJ.Klass
 # Unless otherwise indicated, material on U.S. Department of Justice websites
 # is in the public domain and may be copied and distributed without permission.
@@ -19,7 +20,7 @@ language: "en"
 translation: false
 unit: page
 unit_total: 199
-holder_units: "2 PDFs, 199 pages, 193 shown, 6 hidden"
+holder_units: "2 PDFs, 199 pages, 198 shown, 1 hidden"
 famous_cases: []
 state: approved
 gate:

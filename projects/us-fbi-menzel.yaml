@@ -1,9 +1,10 @@
 # These FBI records document security inquiries into Donald H. Menzel.
 # The only explicit UFO reference identified in the reviewed text appears
-# in a list of his books in an omitted biographical entry on p. 139.
-# The file has 209 pages, of which 198 are shown and 11 are hidden because
-# they contain outside publications or a printed portrait and caption,
-# including an illustrated Technology Review article on pp. 5–12.
+# in a list of his books in a biographical entry on p. 139.
+# All 209 pages of the file are shown, with an illustrated Technology Review
+# article by Menzel on pp. 5–12.
+# Press pages, letters and flyers that the FBI kept in its files are shown as
+# the Bureau released them. Their authors keep any rights they hold.
 # https://archive.org/details/DonaldMenzel
 # U.S. federal government works are generally in the U.S. public domain.
 # https://vault.fbi.gov/copyright-policy-directive-1173d/copyright-policy-directive-1173d-final/at_download/file#page=4
@@ -17,7 +18,7 @@ language: en
 translation: false
 unit: page
 unit_total: 209
-holder_units: "1 file, 209 pages, 11 hidden, 198 shown"
+holder_units: "1 file, 209 pages, all shown"
 famous_cases: []
 state: approved
 gate:

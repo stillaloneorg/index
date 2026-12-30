@@ -1,9 +1,8 @@
 # These FBI records concern United Nuclear Scientific Supplies, LLC,
 # a company associated with Bob Lazar.
-# The 3 files contain 257 pages, with 238 shown and 19 omitted. The omitted
-# pages include publisher covers and unlicensed company material, including
-# website pages, frequently asked questions and ordering terms on pp. 26–38
-# of one PDF.
+# The 3 files contain 257 pages: 254 are shown, and three covers added by The
+# Black Vault are hidden. Pages of the company's website that investigators
+# printed for the file are shown as released.
 # https://www.theblackvault.com/documentarchive/fbi-file-bob-lazars-united-nuclear/
 # U.S. government works are generally free to reuse under U.S. copyright law.
 # https://vault.fbi.gov/copyright-policy-directive-1173d/copyright-policy-directive-1173d-final/at_download/file#page=4
@@ -18,7 +17,7 @@ language: en
 translation: false
 unit: page
 unit_total: 257
-holder_units: "3 PDFs, 257 pages, 238 shown, 19 hidden"
+holder_units: "3 PDFs, 257 pages, 254 shown, 3 hidden"
 famous_cases: []
 state: approved
 gate:

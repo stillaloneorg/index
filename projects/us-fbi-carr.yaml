@@ -1,6 +1,9 @@
 # FBI records on Otis T. Carr and OTC Enterprises concern their promotion of
 # a proposed flying saucer in the late 1950s.
-# One PDF has 65 pages, with 57 shown and 8 held as press or publisher material.
+# One PDF has 65 pages: 64 are shown, and one cover added by The Black Vault
+# is hidden.
+# Press pages, letters and flyers that the FBI kept in its files are shown as
+# the Bureau released them. Their authors keep any rights they hold.
 # FBI Vault release
 # https://vault.fbi.gov/otis-t.-carr
 # Official U.S. federal works are public domain in the United States.
@@ -16,7 +19,7 @@ language: "en"
 translation: false
 unit: page
 unit_total: 65
-holder_units: "1 PDF, 65 pages, 57 shown, 8 hidden"
+holder_units: "1 PDF, 65 pages, 64 shown, 1 hidden"
 famous_cases: []
 state: approved
 gate:

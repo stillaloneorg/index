@@ -1,7 +1,8 @@
 # These FBI records contain correspondence and memoranda about broadcaster
 # Frank Edwards. A connection between the records and UFOs remains unverified.
-# Of 42 pages in two PDFs, 40 are shown and two are hidden, including the
-# unlicensed Gallup Poll clipping on page 6 of the FBI copy.
+# All 42 pages in two PDFs are shown.
+# Press pages, letters and flyers that the FBI kept in its files are shown as
+# the Bureau released them. Their authors keep any rights they hold.
 # https://archive.org/details/FrankEdwards
 # The Department of Justice allows copying and distribution of its website
 # material unless otherwise indicated.
@@ -17,7 +18,7 @@ language: en
 translation: false
 unit: page
 unit_total: 42
-holder_units: "2 PDFs, 42 pages, 40 shown, 2 hidden"
+holder_units: "2 PDFs, 42 pages, all shown"
 famous_cases: []
 state: approved
 gate:
