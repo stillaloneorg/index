@@ -1,0 +1,31 @@
+file: uap-study-faqs.pdf
+holder_url: https://science.nasa.gov/uap/faqs/
+file_sha256: f5127e71b85c9d1712ac64a8db34b435cee52397d24ed2a2fec2faf9c622f8e9
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 08e42619621671828b78fc31c9672ebf472070ebeebbf058c4d2755535c2c9dc
+    page_sha256: c9758a34036dfbb1c1d15f7081f1240d650d8b48d0d66e867cd2a0272ba9c5d0
+    small_sha256: 5790921b127ca2b9e63d80295c5345959eac66eefde7193da9c89b0caea175fb
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d25abda084014d448a358675afd50d66e9549ad91afffd85b354620b335db346
+    page_sha256: c29b6d650cf4d91b2ef9bd5c2f6aa8bda54db1b51af529261f06111f797b71e4
+    small_sha256: 0a4d05d2d8d684bc10b61733a5991d2e2e75d473087c6d2612f70eeca372c241
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c55624ca23e2b9e820e9f76278e49de590474c8dc5cf502de0dfeaf944198060
+    page_sha256: a86386f1e29f0e471b17254da29b7a5c832e80a9772275007fd98d69612f6249
+    small_sha256: e4edf1d507bd84546d26fd0dbb1374a1a01b7b8358b254524ee57cfb49d4479d
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 027d7718466e4be6c121dc09adc3e01599a620a69dfcfb3a07650a16157f51f9
+    page_sha256: 1a9dc88ceecc3d84d58f0f739af03c98a858a06d5d862aa8804bc7b67583873c
+    small_sha256: c9b30e100a078d336880a2eb7787b5da0609363e243aa72b48a9903f06014c23
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 5390ff597c1d42391a7d9b86e26bde7bc7eace926fd10e0bda6dc496b7312845
+    page_sha256: c02dc82587bc7a741aa15f703c49cb74b2cc1ca8ecbd6819cba6ccbbe3790f28
+    small_sha256: 2eeeb475d3923ec5e13c0b7ac69b96fcdf3395ab48c52d7b6dc6b830e2cf1b46
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 740df5459d422606a324bf0e9d1f8fcdb70387d8cfd992ce448cca76d15d1502
+    page_sha256: d33745bb86c7b70457a4f0692624b03e973c3685e4596e72f061d539556eb9a9
+    small_sha256: b383e79eefc444526bc2affed88546ed35f79b80e65583b35b788a5c2e5094f8

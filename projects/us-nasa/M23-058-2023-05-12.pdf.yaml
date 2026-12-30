@@ -1,0 +1,19 @@
+file: M23-058-2023-05-12.pdf
+holder_url: https://www.nasa.gov/news-release/nasa-provides-coverage-of-unidentified-anomalous-phenomena-meeting/
+file_sha256: ece729cd577da93dc63c79bbfe7bb451f64e1e6027c73e70049a4d38a7395989
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: ed5daac0b2255bbc79362fb649eb588b74dfa4a356e3e89b0ee7370d6c7be590
+    page_sha256: 02990480d264d5161a47a90d5cd3001bbdbf55565144896371ed971ac838be0f
+    small_sha256: f263ca1a8d531fdaef76e01734792a07180c7918f57446f1fe05bbed20fe07df
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: c11d6eb6ffc801eaca386ac1f68feb2bc7d086604654aea1482d33160ec238ea
+    page_sha256: d020877fee668a859b8eb5f4827f647fdcaba6e1b9ebb681db8f9fe53243a6b8
+    small_sha256: 8545709f2c0ba2b3293099eed3cc48d040729ba585d8f132334652b67566f73b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 503f1b34198d1b6debdec1c482e7c61f85b16844357b0ccb6db8256769adcdad
+    page_sha256: a01858470017dd02f8a0fe91ce73b565290f56c9518fbc6bb6de7660bd93827a
+    small_sha256: 3416a2085fd97944039352bf4c58f526bbcdfc328f4eb50e63fecb268eec9fdf
