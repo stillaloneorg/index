@@ -1,0 +1,26 @@
+file: NSA-UFO-WeatherBalloon2012.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/NSA-UFO-WeatherBalloon2012.pdf
+file_sha256: 1b66101537fcd21abd33a56a97f814636ec7446a7595d631a55c5a12e1961d12
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 2da7055ac50afeabffa2448b3a15de79f4c5b32749c63aa04fc528720773bfbf
+    page_sha256: bf5b180f1a990ebbb80dc30977c2ce11da33bd857f6af7678026abf9eb89a397
+    small_sha256: ba045b7e6fbfbe130b2d8eb61eb5f9a86d6b947aeed639cdd8d9e5337b334bff
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: aeb1e377efc9a4d6b1c1ea4d9a4077cc4d8d92b022b61016baeaa4b8b5431113
+    page_sha256: e1c6a354d184c81d76a5b8043812fa3e2b1cfa8f3585237855b597bc97628c83
+    small_sha256: 8b443c134db8edb21d4f6c7635e130d1fcdcbd11dc33fe1902ae018f6d2cd8b0
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 944953fced58b737ea982141ade9ee8ba6a0ad8702b68c15ec6b23504728df73
+    page_sha256: 24264587eb7e990036d5580080396bd3bf1925a60d1c23fdd44e66b7c3136e6e
+    small_sha256: 8e6b2b5a34c0f131e4e3cf62d7ffb4d48250b0933ad7c00d9cf0902ed55d2f4a
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: c0ac14a048de4ce0494c99137c38baf693f3c2262f5b348d28b24e0e59360898
+    page_sha256: 564264b215ae99837e675b2717e75a769a57a3d73cff418b37d73213384b30ad
+    small_sha256: 4e2834ef591ac006c74229c8f4b786c5f5ae2363d173580e09ebcefd9261f077
