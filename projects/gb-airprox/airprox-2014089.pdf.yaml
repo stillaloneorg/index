@@ -1,0 +1,19 @@
+file: airprox-2014089.pdf
+holder_url: https://www.airproxboard.org.uk/Documents/Download/1718/bd8a91f8-55d7-4573-9ba6-f8272a7c55a2/1122
+file_sha256: c6dcd4635fe4cff4a2c6bfc3992e0d32d7a3cd29f97b3bfb8d0d92b64fce53c2
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 6ec63b9c71e57b5dd62d302ba4ed602a4b9d29ffddd4ddbe1b22b2663aa55e1d
+    page_sha256: a6682bd2d43191b4fb3876f0af9268fd9c0adf0ce7af8f005fe2d20ed7b44b0f
+    small_sha256: dbab0172b22b783450fbc1086407b5ccac7a7d6f5af494f867986b641bed6954
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3bf19fd6ae374da7687df763be8cabcdac47319abebd7e695f660bb057b59ff1
+    page_sha256: 7169b8a4638f9a40e5ca39226fedaa5d4eafb641d1ecedac13555c2b1c49a8e5
+    small_sha256: 037e86348b89d4985ffc5646e2121a602706c579fcf267e6a2b44dcefc2941a6
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 427978dec36565125045b44ee099150ddcede57659d89d4713d406f1acb54e75
+    page_sha256: 8f4e6083fec482b6899e4338da4bce2cc9e22e3f76bfefcecb3a7c6623ef6b42
+    small_sha256: ee173c9659eae84e4680bc56ace24cdc79cd6d3b7147df926de6a86ef6aa90ff
