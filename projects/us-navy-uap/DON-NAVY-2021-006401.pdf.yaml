@@ -1,0 +1,34 @@
+file: DON-NAVY-2021-006401.pdf
+holder_url: https://documents2.theblackvault.com/documents/navy/DON-NAVY-2021-006401.pdf
+file_sha256: b106488e8e2cffa429b8bd13f48b369b213b0ba039dbf733172c1e7c51802813
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 8f277edef7d2aa902e50e4dc91d6d3a4c8adb89089a2e00496bd4a0184f3dffb
+    page_sha256: 1b7e521e660733055b8c70b255243ebcb5949451bd7fecd39fa72f91f34d640b
+    small_sha256: 1c57c43523926690b2b891b262aa739761a51311a2c690becfb644adf86b5e4a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: eb234afffe9209850e421af743b630254d9781e78b53e996abb3c7472eff94ca
+    page_sha256: df43cf140ec50ac99cafd27dd1ff3388e579ff57f1fd5667a42e13fc08d57973
+    small_sha256: 901851981554497b99e96aadaea93fbefadedbf953848ca48981d42cff152d70
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    sha256: 1f6cc0c9241b0bf6c6326e6bf4d653959472946ec0d94fabe3bd027b66b460f9
+    page_sha256: a6253faa217eaf00492fe716623c4e9cea3c3348b4569ee97546c78ea9a734d6
+    small_sha256: a40d77416da91bf5ee609374c0215dae5f91b9fa519b8fe3cf2051d111fd7db7
+  - page: 5
+    sha256: 823fb50ad3822dcdd03298302db0616dd9a2c8f0d6548bbafa0a099f4e95b751
+    page_sha256: 4098a97a891d47cb08763a90b8432626f70b1eb95e8b141a25e5dfe8afe8baf5
+    small_sha256: 5066139a77e0cb2d6a8402518493dcf0d4911ed8dff7616d5ace79e7207bd3f1
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4f33e73ad7695fa8b6258df2095b91a93801a645c988d8a2aa51bce1567f7874
+    page_sha256: 8c60ca1ed01f34c398862b063229fea44146a0cc667ae5d5a780aa62a3900dcb
+    small_sha256: 2c133e2ea49eae7e6906424200d35775ba587eb0c4fb51ccd5f194de83bb1cc5
+  - page: 7
+    sha256: 8dcab8e580fcb041c91bf30b5deec319374cf15b161a09baf85d6be481cf7ecc
+    page_sha256: bcec1a892aa846408d2ae483ba0bc5cdcee0000e8b61a5c8b3abdaa3a49a6d09
+    small_sha256: 488ab00ff7a34c77da841087625e37b3966b23898c4250c95688633607b0b2dc

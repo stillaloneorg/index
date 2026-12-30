@@ -1,0 +1,26 @@
+file: DON-NAVY-2021-005381.pdf
+holder_url: https://documents2.theblackvault.com/documents/navy/DON-NAVY-2021-005381.pdf
+file_sha256: 35a90c0878b97773646906f47526b1d7d0d89afdd02091cb92668fef379955d4
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 070419f9308a756bf396e1a759d3c4a862f5e7d8ef0979721ee499a06606ced2
+    page_sha256: 57b469d1ff454778d1a1d3f281cfd186ce0d1b1555c9e41a85c6f67af8a08d68
+    small_sha256: 1a30c472be99890f91f26e0b8458ece8d2364e6e6d2836c7ea6e8a0730b17cdd
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 02b787e0fe5e9e1a15536820b9f3292e7c94ee6683d6a4c9eace59a8a93a2bc4
+    page_sha256: e37cf40c9e55d06133e819a902a9fdb4d4388baa6d9d21caa669bcf228daa255
+    small_sha256: ad7e297fb30c394ea3b6a803c06898435bc57ee15095d3423c1eb840aed1a517
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    sha256: fa3caf9ae57b4aeb9a09f9a981fae9a9fbe902543bf24864e1f06a9a3ac526e2
+    page_sha256: e946e0c27270055157e2e25969a6cfec1187e1156b927c744ccc9a3e09ff3a48
+    small_sha256: d36d35ab777543016ef7c3c6a561baf8767f67b274bc0ca311b09f2e97e551cc
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 77b0c066c8c9be6975941fb6dd313a917e0ad31df4209eb0249f371ddac3dc3e
+    page_sha256: ec01780ba76cd3768c0becf2db081bd40e9da91a3b9c08e48787cca3660f03fd
+    small_sha256: 9f11b81b5031b07fced81be3f94b2bf3b5e79bbb3d7c7b012e20c4ebd20328bf

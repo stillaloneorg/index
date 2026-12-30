@@ -1,0 +1,26 @@
+file: USSStout-UAS-UAP.pdf
+holder_url: https://documents2.theblackvault.com/documents/navy/USSStout-UAS-UAP.pdf
+file_sha256: 99b4a9d55d79d533dc15e4c9d4acb1375ac5c0bf3fa2041966b0af77ca85fca3
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7590d2b90e0fd128b1ccc0016147a1a14f4aa2c7233474aaf1d3670302944f70
+    page_sha256: dafb46a791085243e4b3af8f229e98946ecc46cc8454dd7a874670859fd5b412
+    small_sha256: 46dce9c682009a78dfd4430ebea09b21f7ff45fac5beb0b242c11a43b4672424
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    sha256: 4e28cfa166e05700f0c2cf25042e1d6f02049c7343e7139476738a637f4c0559
+    page_sha256: 6ec42f7ab6a20a84a0048be20373eb46d4d99d6d9708fcd0b2b16bff57314d0a
+    small_sha256: df848c88f094d6fb384b472add66d3ba4a1a1f7eb33459bf59d26ba106c4a4c9
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: e18750ab0a4437b533041633d04c8df5681388fa36b871bcd44b4459355b8834
+    page_sha256: 490c3f7358e15221eb241e4f5ba22b3cabb51bbe94f5d10f6356fc889195438e
+    small_sha256: 0e6d3124adff8ae38dd09df1a4172c55ad2a55055ae6d4890d068fe27b77189b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: a3cf7fb3e818c07cddf080fb4cfa26f987af79265ce4ea946f56557dc9d228d8
+    page_sha256: eb656c60286e7ef5b2a44678d933645f1203442ce020d5e36d91e258927d2ee2
+    small_sha256: 195ebdfcadc97e66c67ce95a01dda3ab18c3c7b9554e1c5854faf638748d9578

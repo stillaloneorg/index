@@ -1,0 +1,38 @@
+file: DON-NAVY-2022-001613.pdf
+holder_url: https://documents2.theblackvault.com/documents/navy/DON-NAVY-2022-001613.pdf
+file_sha256: f9b734d897bf36c5b35a35c2e4fce0a371b88e1dfb51027778e81e7b010d43c1
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 6ff858de04332b94b0e295f476325a90fa6e94b93f7836cd4152eab127719810
+    page_sha256: fb782a1b8e3d36d401a2f80eb48b90fedec1aeccdfea01125bffbf510230a826
+    small_sha256: bbd0e5cdc86bd0c372cce4cc3b3122ff440f336a18e7e5cd71aa2e8826019c85
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 35238bbe7f6b0f70ca3e4a0de9fabf4c8d1b126d44c729dba761d775b31f25cf
+    small_sha256: 9ed5f4bdc4b09e3e7dc780ec606742b02a6d132158a9b6d0c1a141da7afdf37b
+    page_sha256: b09cb23ab8184951392b750e8172eb9d97b0d198aff4f1ff1f1e1aaeaf4b8f84
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 36c68cbacfce5bd4afa8f911733cf91c4bf9c80bba92d7a38c296efa7ac03ee3
+    page_sha256: 0ba6efc1b3f8b3aba1c916f09994bbf49680e68218fbaed9b69e9616a2af3832
+    small_sha256: ace70e2f10b531766a834558ba7632c693a1610610cfce218d2a5fc27ec0e512
+  - page: 4
+    text: held
+    scan: none
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: cb6361f234b72f5dafc4cfdd9e20688a8979b944bcb9d4bead8769a7c6d3be25
+    page_sha256: 704244b62d8c4d9830de105bdebff50e98ef79ebe67e03e253a1262729067ac8
+    small_sha256: af5897e2e91c1825c99bef1392423d010869e41ff96bd413875883cbe69a3c35
+  - page: 6
+    sha256: c894c19a7147b38247899fcdef4d8830db176199fafc8d53129971a306babca5
+    page_sha256: 0b0b92da37f5257f0bb792b23f8a50c6c8b337901837677a42e843780282978a
+    small_sha256: bffb1cbf0bad431a4048825a5ccff8112c21b16bbbddf446215fda7f8089a5eb
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 9bc4a92b06df0a3dd1aa84638eab0d635155171e134e30650b612f42a097166a
+    page_sha256: 92e7c12aed340dd8c524be948f31e3737b085966038b504e0e7e7b36374dffbc
+    small_sha256: 4296167afc8694dfcaa6c2c4babb135f02178b36bbfa3d91c9c7e08ebf1f89a9
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 9610eac1cf9b122eccf512ad3ddb6e903561aaee35bd1fca506b8f6eb9751cae
+    page_sha256: ac83ec665e8de2b247fd33c00096fbd2deffb04e6ba119c511ce593b3c3c7b38
+    small_sha256: a00ee01565085ff4442c0b1c9b624db87ae1c527f24082a09194d6f65e812c8f
