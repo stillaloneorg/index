@@ -6,6 +6,7 @@ scan: shown
 text: publish
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    text: held
     sha256: 4682119a9e3f1cc9299cf97c53b8706d70fc5939d5ca8fda1e41423f4624b743
     page_sha256: f9c0577cabce27d5fc3f15bdad07aa32bd49ced3971bf3dc6aae066522656d48
     small_sha256: f9fb1569417e911e38af8a19340520dd6835a902489be060576c87f33878be05
