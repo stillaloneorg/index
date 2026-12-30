@@ -1,0 +1,27 @@
+file: ovnis-2018-02-09.pdf
+holder_url: https://www.archives.gov/espanol/ovnis
+file_sha256: 581003f0116945ac24574f9ede4e57a3dcb64d4e2dc3b78586eeccb33665bf43
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: b00e40c622c7f7bd7a93b69de30dcd2266dc73067398936c33134f909cc98216
+    page_sha256: 0b9a3fb7f6d71f8fce3147a0b7d41dc078827097d4c33a16a3235f6d19462e95
+    small_sha256: 9cc4c2b246e527d1c9aa30af561e73d69daebcc71a2b5ee7e25f594a7b38e56a
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e6c062e686156af0e97be5cbbf63ec64981ef6f620d31f961e872a210e8e1e79
+    page_sha256: e7f945e4ec6ecc2f0934e10ead4ec4cd9c239cf83197507e3f27ac2cbd6bf0a5
+    small_sha256: 980fd3d6a076cdc94c8dc37b004ca4e9c9e4ebd9c83b364a8af8779ed6e26c3b
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 14e98185e5e3547eef1082f163d55abf9276cb535ad93652d7e83958a154c282
+    page_sha256: 47783c32db69955f4e93ba142f165b875edbba2d7d3e00b0e87f6cb3d1c57034
+    small_sha256: d10c80ae9eb3af12da2b265731e5afbc00a2dbba5216eabbbe5e2c90eca4516f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 986216bd83f2af6b24d32108918172c364764acea369e7e242e15b63cdfb6470
+    page_sha256: 2874765721b2b56d8af1a6ca67c9518176d834587e46ec3e07649ba8b58ae828
+    small_sha256: 36532618429618aa0f7624be54d92db36081b25b28aa0da5abda47dfad1c3db6
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4fcd4237efe629b2a055e82a7a4235dd10e65f74b1dcaaac651cdf2609821462
+    page_sha256: 2502e0ba1865bd2d42574d835d60a0166eb24b4b13c6810a35933e2a2409fe1d
+    small_sha256: 71b270bb8f0e64467f61661d38cc2e473077fb091ebc3a815fbcb34a4be89a5c
