@@ -3,7 +3,7 @@ holder_url: https://www.nicap.org/docs2/1978nasalett.pdf
 file_sha256: 2a25fe175411601395daeb2c3ab9d9fbdd64d9033aa6b556cbb1a8487f4b3ec3
 page_count: 7
 scan: shown
-text: publish
+text: held # the same record is read in us-dod-esd-uap as nasa_u1.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
     sha256: 9e42cf5967e6cdcae7ae639ad4b8611a6beb043fca2a199b1708d6c15c9e0446
