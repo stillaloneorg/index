@@ -1,0 +1,51 @@
+file: pacfleet-uso.pdf
+holder_url: https://archive.org/download/NCISUSOs/pacfleet-uso.pdf
+file_sha256: 25e043516aa185346a7b4e1fcd3834187faef163631ae7b640ea6ce6936f3c7a
+page_count: 11
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: f93722a1215a705c9a32a2123df1a2ef4977c8ff2a7bb8f2fab8296bba423ed6
+    page_sha256: eca3ab47d59e28483fb96ffabc9779f29311f57f1c03b211fde80eb148d4c1cc
+    small_sha256: 3f02874b4460e4cc1900f0a286ae6fda5dc2f42686b39a08265fd8d8375c546d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 2583392daeace322b0303f21aaf73b0f11f9430494f12cb8eb6b27b4464065f6
+    page_sha256: 1c5f93e26319b8fd44baf7776ed7cc40f66ddc7bafb08c9794eef6e58d43b9ed
+    small_sha256: 3f8bca21282060f43a61b7a3a9eaff3a8cf7f78164e58db3001abff2949a7f3a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: b094cd22930043756dbab6804aa4c821f5609f19bf3b4bec8eb0b69520923745
+    page_sha256: 36c4e6ead3af3762a529dc001e4e23b41d6da3855ac80b140cdc73bdd1d20cde
+    small_sha256: 3a3a461cd1f9fb46affe1e31073e3ca579a5fd142307b133524fff228f359b92
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 39e3510728025281044727c1870769b4388312c0ec11ec79fb140aca1c7454b7
+    page_sha256: 11e867cf2828dbc4fa799963bd1e9da97d1f16803993395da85d9b0565604cd5
+    small_sha256: ae5295827d8e8c28427166d713e36186bf692f824b5b14e9ca6d24f0f0de6780
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 17e3df1271880a54a18c1e7b573f6d54ff157021a9bc1cd2c0636ef10ae5386b
+    page_sha256: 1b319f1e6a7ace8b38d29e036abb4a48f9a2312fe27fda0c2b6dca9683a9db7c
+    small_sha256: d5f8c8768487cc1da662dd14d854e203c2204bff6397b39659d970e8563f60b1
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 340b8e6f0b54742bbc192c02eb7af9e6bf5d51301cd7641d9f7633178b702d28
+    page_sha256: 91e9b75f0727489a3f0d7a3dc653bec79b8fb402eb4db505a3b3c26281cb6271
+    small_sha256: a8aa0896b2f69a017822679e2611aa7b934e17f8f9a975a301e873f74645f515
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: bcea64b56ba9043e61207084cac848d12472ffae896c066778e4bdaebbaf853b
+    page_sha256: c5b1753eb83632435e6a295ec471350ab329e1702047d74a194aa7d6c4f7af69
+    small_sha256: e892222ccb027c51469d72520e9180de27596e6419f810411d3366cea9233535
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 42865e6d93e722677dff08d6eaa3ab70506403ee62c708d828c0413b3f0f9f58
+    page_sha256: e3e9cc0801753fd1b8caa3572952693df5968d5f16ac23b730ad54c464425175
+    small_sha256: ab1135f899f57be95e187037bb5b1d6370547799364191dd90fb79c8fdeb3d04
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 0c2f48f0280e5ac4ad5d608cdf5671df9aaca2d28bef928464e3d5f651b9c4a6
+    page_sha256: 797b2ce3f8abac838bc65bd5cc9d44a1ae604b01f640e5e2da2c6187fee63869
+    small_sha256: 0a37b051805b201f5e1a4c7abf281062548dc1bc16a7603ad6be1a480bd945bf
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 07e2977ef0096e5401136e9fc7f79d5253ee0391d4b8435226ecc11f2e66f250
+    page_sha256: e68b4aba72888a0fdf981ca5ff4c6013a01fa8854237746fbb84e9efa84b8d5e
+    small_sha256: ef8781c1ca3b007f8b3c22e260aca2a0243d7e6023322e0ada97f96515148058
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 607c31d779ec1c03f40c4261d981b536f22a7c7de89014febdc3660d0935b312
+    page_sha256: 1e6c0eed56898df07459c71ccb533330fa287cc3d09737c12c4e79df5e2817f0
+    small_sha256: f14b946f6afe3e4976560b3212209e3dc196c4640a0cb227c747e4c9723f72cd

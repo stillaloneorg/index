@@ -1,0 +1,14 @@
+file: 20220906113631-012146.pdf
+holder_url: https://documents2.theblackvault.com/documents/navy/20220906113631-012146.pdf
+file_sha256: aff446372c4fa72b6dc37b74b52eda2c2d9210dbeb9bdc896be5bcbbb05d0897
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 02e237fa9f45c928af9519a22b1e9c11233683cb85f46a0518ae43ed3a307b6c
+    page_sha256: c839ac274beac4f271e7ed028dffe4dcf0d5210c6acc0cc066521c11abd43a8f
+    small_sha256: 15423aeca171bc043d1cce915e5a2b6c016ec9d8849e02a16c3c5a44cf91e709
+  - page: 2
+    text: held
+    scan: none
