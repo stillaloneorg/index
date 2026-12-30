@@ -1,8 +1,9 @@
 # These 2012–2015 Defense Inspector General logs record requests for agency
 # records, including a 2014 UFO-related request on PDF p. 46. A log entry
 # does not establish that the agency held or released the requested records.
-# The file contains 148 pages, with 147 shown after omitting the cover added
-# by The Black Vault.
+# Of 148 pages, 4 are shown: the log's first page, the page with the request and
+# the pages next to it. The others list requests on other subjects, and page 1
+# is a cover added by The Black Vault.
 # https://documents.theblackvault.com/documents/foia/DODIG-2012-2015-CASELOG.pdf#page=132
 # The official log entries are in the U.S. public domain.
 # https://www.law.cornell.edu/uscode/text/17/105
@@ -17,7 +18,7 @@ language: en
 translation: false
 unit: page
 unit_total: 148
-holder_units: "1 file, 148 pages, 147 shown, 1 hidden"
+holder_units: "1 file, 148 pages, 4 shown, 144 hidden"
 famous_cases: []
 state: draft
 gate:
