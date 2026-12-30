@@ -3,7 +3,8 @@
 # The files also cover Army reports on flying saucers and Scandinavian ghost
 # rockets, CIA records, NASA correspondence, State Department dispatches from
 # Rio de Janeiro and FBI records from Newark, Seattle and Chicago.
-# All 2,164 pages in 27 files are shown, with no pages hidden.
+# Of 2,246 pages in 31 files, 2,170 are shown. One file of 76 pages is hidden:
+# the same record is read in us-nara-blue-book-administration.
 # https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
 # US federal employees’ official work is generally in the US public domain.
 # Check the authorship of each enclosure before reuse.
@@ -20,8 +21,8 @@ holder: "National Archives and Records Administration"
 language: "en"
 translation: false
 unit: page
-unit_total: 2164
-holder_units: "27 files, 2,164 pages, 2,164 shown, 0 hidden"
+unit_total: 2246
+holder_units: "31 files, 2,246 pages, 2,170 shown, 76 hidden"
 famous_cases: []
 state: open
 gate:

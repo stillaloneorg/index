@@ -3,7 +3,7 @@ holder_url: https://www.ufoscans.com/raw/USA%20-%20Congress/1961%20-%20Proposed%
 file_sha256: 3c40a0e71cd7929c678dbbed531124fd885a424b461681942bad77a3ff484d95
 page_count: 21
 scan: shown
-text: publish
+text: held # the same pages are read as 1961-xx-12428395-_BLANK_.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
     sha256: b47a51b72787fd2b0ec90ca287f4e341badbf416dc9d60dd9de9d54fbdbe5b05

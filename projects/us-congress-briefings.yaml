@@ -1,7 +1,8 @@
 # Air Force briefings and letters show what the Air Force told Congress
 # about UFO reports and how it answered congressional inquiries.
-# Of 162 pages in eight files, 159 are shown, with a Newsweek column that the
-# Air Force filed. Three pages of an Encyclopaedia Britannica reprint are hidden.
+# Of 162 pages in eight files, 138 are shown, with a Newsweek column that the
+# Air Force filed. One file of 21 pages repeats another and is hidden, with
+# three pages of an Encyclopaedia Britannica reprint.
 # All eight scans come from UFOScans. The official archival custody of these
 # records has not been verified.
 # https://www.ufoscans.com/category/usa-congress/
@@ -20,9 +21,9 @@ language: en
 translation: false
 unit: page
 unit_total: 162
-holder_units: "8 files, 162 pages, 159 shown, 3 hidden"
+holder_units: "8 files, 162 pages, 138 shown, 24 hidden"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}

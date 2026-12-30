@@ -1,8 +1,9 @@
 # Brazil's National Archives holds a dossier on UFO reports compiled by
 # the Belém office of the National Information Service (SNI). Three copies
 # from Fenomenum include the Aladino Félix dossier and two files labelled
-# Operation Prato. The provenance of the two Prato files is unverified.
-# All 245 pages in the four files are shown.
+# Operation Prato. One, a mission report, repeats 22 pages of the dossier and
+# is hidden. The other carries the SNI stamp ACE 3370/83.
+# Of 245 pages in four files, 223 are shown.
 # Brazil's Law 9,610/1998, article 8(IV), excludes official acts from
 # copyright. The National Archives requires a use form for requested copies
 # of photographs, video and audio. The copies here come from published sources.
@@ -18,9 +19,9 @@ language: pt
 translation: true
 unit: page
 unit_total: 245
-holder_units: "4 files, 245 pages, all shown"
+holder_units: "4 files, 245 pages, 223 shown, 22 hidden"
 famous_cases: []
-state: approved
+state: open
 gate:
   criteria: []
   thresholds: {}

@@ -3,7 +3,7 @@ holder_url: https://www.airproxboard.org.uk/Documents/Download/1718/bd8a91f8-55d
 file_sha256: c6dcd4635fe4cff4a2c6bfc3992e0d32d7a3cd29f97b3bfb8d0d92b64fce53c2
 page_count: 3
 scan: shown
-text: publish
+text: held # the UK Airprox Board limits copying of its reports
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
     sha256: 6ec63b9c71e57b5dd62d302ba4ed602a4b9d29ffddd4ddbe1b22b2663aa55e1d
