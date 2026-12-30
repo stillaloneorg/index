@@ -1,0 +1,15 @@
+file: 006-23Jul2019-email_Redacted.pdf
+holder_url: https://documents2.theblackvault.com/documents/mysterydronessocal/FACSFAC%20SAN%20DIEGO/23Jul2019%20email_Redacted.pdf
+file_sha256: 298b126bf42593ef11c55cf0c6a229d0b23835b493e7f665c6312229b2f120b3
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 80494df04a919f66863f4b6fbd4b2706e217891e8f2055e8d249bbed75e10f15
+    page_sha256: d1bf695bd86840c4e030427d96208cfcc69e9188c81619f18e8daa20793cced0
+    small_sha256: 287be09cf0dc70246b4fdfec6b51d3b26cdc549e01c7f909a517c022da725c02
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: ddb7b03746499f37b58e0109a4926807ee3222e7c75211c3f3be5d3dda8e3aab
+    page_sha256: 80401421d79e326806c1c0599cb5d615722b7fda7df941ad7a95624931421ddc
+    small_sha256: 318a56b189faed0d6dad12fc3483a8e55d25c61423d4bac5796ddcd1247b5654
