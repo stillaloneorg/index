@@ -1,0 +1,27 @@
+file: MoonDustAug2009.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/MoonDustAug2009.pdf
+file_sha256: acce29e968ebc10e88920900a133967cd8ea54720e86c76ae8cb8689a69f2b89
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: d24086515e8674ec4d470f26f6abb8543c4d9be65cf4a721a1ddeedb25ef1510
+    page_sha256: e712d37f7ca48c0f54d81a477f6dfa12633361291cdd31477b6c10369df8604e
+    small_sha256: b18fcd0ac628e1d5c801f6716a3637b7dac52ed29a95e555c77864b24d0018d8
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: abeb8af779febe4f386dad432c452a644a73a56ae4e45fb8d47740d066322963
+    page_sha256: 669b5d82a38d55f16a9dbbfb8a27728f6cf9cf7a7fd59daee69bbcfaccc96e9b
+    small_sha256: a8ccee0263a55d5c5e86f8e4a4de9c646acb1a738463aa504f59599e0cd1b87a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: d770186358ff0f7d7d4118d1279af88f3a17fdae8bc3af5713e924dcda8b0f0e
+    page_sha256: 9325e3f6eb655cce8bc11b7d7b669b81f59a3100d5d7e48862152890761cb25b
+    small_sha256: 0331b966e43e1beda3e26dc1e05a45bf0314aaa6e45cab2ecadaca992515d773
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: b640965cfebd1de525092538bfff58c9519ba20f0a11ee2c79fd492666ac8917
+    page_sha256: e1b6387595c00c18e903651409e1ad46a355f5e73b4681efb590e8dbade6a499
+    small_sha256: bff9e9bae9fdd173db292a5d02d2f10d2d1785cb6b9e4c19b5345003ceac762a
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 61c00b2875e78f052771a637c9917ece14f5c517c458f08f700aaa686c791f91
+    page_sha256: e15a0342eea665259ffc57968d9e4f421da0fff7d68128c6a63b4931174bb9af
+    small_sha256: d9b130447136c9e7eee8d150fc497d02ccd0e2fe16b0777235be516ab830e784
