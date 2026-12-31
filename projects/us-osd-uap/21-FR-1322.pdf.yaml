@@ -1,0 +1,23 @@
+file: 21-FR-1322.pdf
+holder_url: https://documents2.theblackvault.com/documents/osd/21-FR-1322.pdf
+file_sha256: 83e215917e00563716532f606f25eb74259b634cc369325304c015f4f70348e0
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 40b7b961169d4aa7e857a3ad8063e0683829ee313dab5a1cbef7def0e53997bf
+    page_sha256: 903fba0df456580419812035868aee42d96e3d8c6b07142f3f9082dd6761075f
+    small_sha256: fdfb778a575e193d040660ed098f1bc9e4e0ab21be788c0fc74639fbcef3b775
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: dd0c297c487991c16be36b2e6954b8487e84688ea921e75e2d6ccfe610dca60e
+    page_sha256: 52e287071e142fbcb0092fada111d70795e837137ee9974bbd21547ff9868ff0
+    small_sha256: 7d7808977efa7be77fce9a764ee657be1463b7f629d3b51bac9c720134079c08
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: e641fc0472f6ba77653bc8279d1fb0796e90919035fb7f91b991a41b46f08460
+    page_sha256: 9bda900c73a43c109bc57459ee52420dc95e78068207ba6a8ec02befffb6dbbc
+    small_sha256: 35bf0bcd8b7859858700f42818c83d12ef4e3a9d4fb687966a6a4e31b46dee59
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 55d48e897b0b7c2fc37a941cfae76e879cd862c5d2fb9824e4d9645b3cdc2b1a
+    page_sha256: d3cf64a0aed7cef3e5ce9c72624e41b8fadbd550581f5b65cae374e8b25b71ec
+    small_sha256: 9f6fb9d73be1f80d4a8c3effc7cdc6eff0379b946544930228da62395964202e
