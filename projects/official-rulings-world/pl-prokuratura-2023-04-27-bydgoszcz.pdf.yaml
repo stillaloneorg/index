@@ -1,0 +1,18 @@
+file: pl-prokuratura-2023-04-27-bydgoszcz.pdf
+holder_url: https://www.gov.pl/web/po-gdansk/szczatki
+file_sha256: 6e49b3f813ddb47e48dc98a6ee008fec38060d9ce869d43fd32b620544bc6c4c
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 1f26f04fc633533a37507214f2c197edab40fc4e47bcfbc06fa0a4b19c3dc986
+    page_sha256: 5f361792b0ae09bf0099ab37ef2065767789e605e05b7da734bac719a015dce8
+    small_sha256: e1382802bf5e0fb4d6479deeff8a4a576dee4914d6612b972660a989b056af18
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 5a8162c6f2cb50f1063d9fa47dc719c94658d5360af5db89d3a2577a4f044144
+    page_sha256: 663c2fd909e685160d87d0b5a4d4bc288b3f94dbbdd3c3de9de2bfa64fbfded2
+    small_sha256: 90d92b6855f2bd27cc0fb554179e7698827a3ac576903e2fa84d36b888cc77e3
+  - page: 3
+    text: held
+    scan: none

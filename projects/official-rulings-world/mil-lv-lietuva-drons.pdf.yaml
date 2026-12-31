@@ -1,0 +1,15 @@
+file: mil-lv-lietuva-drons.pdf
+holder_url: https://www.mil.lv/lv/zinas/lietuva-netalu-no-latvijas-robezas-iespejams-detonejis-drons
+file_sha256: 89941e63a1d991bc59d572683dc6b2f3c2b861c803b483133bcd1ad94a613b72
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: e011231dfbcb4efe8df6e22d6eb97f724b46a893188008df86f136190362cd9a
+    page_sha256: bc9506bcf694ba11864d120efa9937350da6acf4ff05b2978f46e09ebe20324b
+    small_sha256: 384329181a4a3c4bbb1f8216a067e07aebc02d59eaac37c8adace326ad621539
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 1f22ef763be6420e2f1e1dc8aac111b870129f48bc6f1e52f4a67293ad8b3bdb
+    page_sha256: 489217837dd045b5199221746017aa7bbfbe313e44838fecb51de1ee12a5c248
+    small_sha256: cbe6fb6ad00094ea41a31ab6642376863e2e2f16bdf530570e162f1ac22f10ea
