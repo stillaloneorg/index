@@ -1,0 +1,26 @@
+file: 42-t-7585721-20060533F-001-001-2013.pdf
+holder_url: https://catalog.archives.gov/id/147873191
+file_sha256: 8991128863b662c819242eeb43038cb415efd9425ad3551476223eba1209733f
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 437bbf09f7e93cdafa9faef1f63fa4571d00b473cd733ccf9e0aaa827f8dc200
+    page_sha256: 7551294a8e534e454d4f0394f987686d19c1e87fe8fcba3a15f96152620e5964
+    small_sha256: e50993f91c9e667f726647593066faa27ee27f3b2da024ffba2873545a65d800
