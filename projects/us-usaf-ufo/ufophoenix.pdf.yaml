@@ -1,0 +1,18 @@
+file: ufophoenix.pdf
+holder_url: https://www.theblackvault.com/documents/ufos/ufophoenix.pdf
+file_sha256: 6a6b5a65b18a02ec9bfaa6bba888bbe7920f76751e370f6fb5c573632ea3b26d
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: dc8988f83d371aa50ffc552de61d2973899c314175abff6d987665e94848bae5
+    page_sha256: dde4c1865135928dfaee5fccdab55ddb935ce2f12794095cbbcc9dac61b6aa9b
+    small_sha256: b09e9d5024491b019dd2141d27fdc6ff0c358e3d5409cec30b43bdd0d727cd13
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: bf0020bca9ae22096708d27122e55e604a062f01d1e3c42e73a123110f9e178c
+    page_sha256: 7f2b7c86c98f89a125c3a801978eb92711a8930d1045390ff00781936a51f99a
+    small_sha256: 67dc6990b34e6cdd7df4d60bd644c40aede5c7565624cb4c77e257381b9041a6

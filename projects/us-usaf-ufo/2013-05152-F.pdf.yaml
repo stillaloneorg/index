@@ -1,0 +1,14 @@
+file: 2013-05152-F.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/2013-05152-F.pdf
+file_sha256: 4dd000e3f9c64c85799a57b99f46a3b4bf35feb37199db89a1945939cec6c288
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: f428f045007e2081f290a90a81ffaa5fb0e5d46ca21cacd2ac7de87c7aeb2899
+    page_sha256: 53155a7a4e836a50c70605daaed0990c569245356d1b2469fa9a0fc5f0f50edf
+    small_sha256: 5ce82ab517eeef773556c5c4b517005befabb880a6bfb5932709cc1f8a38d549
