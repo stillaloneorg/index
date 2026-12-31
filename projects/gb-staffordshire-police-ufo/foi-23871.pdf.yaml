@@ -1,0 +1,19 @@
+file: foi-23871.pdf
+holder_url: https://www.staffordshire.police.uk/
+file_sha256: 5b1515e9dff16f54dca664b9020b67d11d51f2bea4a8be826a89028db63b9610
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 7421f50551e7147090843165e9d11cc747a679c296100f40ff7df2bc697f1dbd
+    page_sha256: 739111e63dc197e6ed45f2f3b17460dfef1ae407249043e25503a843ab43b477
+    small_sha256: 98bef4f76a13c27235558827a11c487e05f34fbaa6813e6f9a39e9186cf08e5d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: da0ce2d512a729ca07a92c9023a17356b19e3249aaa93f38747593dfab9a1eaf
+    page_sha256: cb0f49fd0c4638ce3c4af1a6d0624ed01ce9dc4649c1ea7cc58edbb00670bd98
+    small_sha256: 067efe5bf7bd971bf3991fc2f035b59d0a99b448f487c9b89953f355ad2c459a
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: c73e7adb1a24747edadb6f81883f63e9508be05ed00049d34300a59e52417e86
+    page_sha256: e7f927224d89f05de250d40cc4cdc6125d26daa2e392d20f7ab0779254f89ebd
+    small_sha256: 8bedb562039eaa301c48f172199d894e9aa931a76deddded6e827740f3b9537d
