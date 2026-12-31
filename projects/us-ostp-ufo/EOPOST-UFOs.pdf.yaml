@@ -1,0 +1,43 @@
+file: EOPOST-UFOs.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/EOPOST-UFOs.pdf
+file_sha256: dbc4a621c54f9179095200f59779d4acc669d8fed8e686d577705efb56e8a271
+page_count: 11
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: bda06177f922939b122a88f805e987e1505f4f439b4ec7914f565bc90bf8eb43
+    page_sha256: 77925fd212e531756cfd58f9203bd5c06d4729ce25f26206b360bf0ce88929b6
+    small_sha256: 0a6b05b25c4fac4564738d58c24e7376aee46149494f86167a4843283cdda075
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: d94628d4e1bc4106c1db492dc741a06703e6889c8013bb9c9e6631478849cd58
+    page_sha256: 98c4a6ab393653fff64bc69d7cc0a59872b2fa03feefb7b9f8386ff491480cb4
+    small_sha256: 7fc6acaf7329eb26a03130bc45ab628b29b9d1b26d97c01a792cfd204d83c63d
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 4c66ad435c95371b1d31b6592ddbe4f1e6a4214877a5d44cc8893a14ae0c36b0
+    page_sha256: 4411754e80c98a83210aae8950c96c1c2f3565890d853a1674c54c308ea00a64
+    small_sha256: a1a24cf049e9c9c79869d49ddfd40400a88aa6fa4b66106def7676548515bb17
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9
+    text: held
+    scan: none
+  - page: 10
+    text: held
+    scan: none
+  - page: 11
+    text: held
+    scan: none
