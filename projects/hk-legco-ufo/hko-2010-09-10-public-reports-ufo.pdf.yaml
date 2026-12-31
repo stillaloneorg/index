@@ -1,0 +1,15 @@
+file: hko-2010-09-10-public-reports-ufo.pdf
+holder_url: https://www.hko.gov.hk/en/Press-Releases/100751/Publics-reports-of-unidentified-flying-objects
+file_sha256: bb42eee50a8e596cd98a93621eec77129e875af7461e821999e6e9bdfaa6f335
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 7824a9d4699802ee681aecdbe77534283f00dd7add10cccac4bbb3762f231536
+    page_sha256: 9fde37d3b899698b7ef8cfa591b87052384db0e74974bf523cbd47fcb9617145
+    small_sha256: 2649bbea26987d7bfbb386aecddc658ab0046160c0af73c8ce54c29660dc0e37
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 95153cb9482a3759aae9baf3b759ba3add4e8ab9d10ef93441bce4d8e159d7e4
+    page_sha256: 6770adee8cb07f8dc50dad3ffb599ac1b3caf50fd05525b28afb834564f911cd
+    small_sha256: 89d1a7400ea11269465a5784eeb170b198faa315396193031efe6464e477ecfc
