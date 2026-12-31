@@ -1,0 +1,24 @@
+file: 597865_02.pdf
+holder_url: https://catalog.archives.gov/id/493468603
+file_sha256: 1876a6b115d24c68fb6bf050466a37292a2c9f656b5351b49c9a1278be10a351
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 6e1dd58a931c890b2940f5c683c3a659a2d82e7d362526935a2e7c27a9be35a1
+    page_sha256: e3eba12ba82aefe71a18807a9594d9f41fc01309b758fb92c4f277a0a3e4310c
+    small_sha256: f7ec6676d674af134ff8b8551fc36adb7693bea51d126f2601a1592520536083
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 4d9222ef477c154d925d9f4853e06e7e4b800d0a4578a84fabded6f374f0faa4
+    page_sha256: f1b808b706f1d03f15fd016fff1eff49f09fdffeefad5cc13374035da3b17c65
+    small_sha256: 756a45d3b938b2c274bfacb96c207cb59b465d4380624143f4f171e21ce3c2db

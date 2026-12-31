@@ -1,0 +1,27 @@
+file: 7262140-20060483F-001-003-2023.pdf
+holder_url: https://catalog.archives.gov/id/300885580
+file_sha256: b079e20c489d7576779062ccc1bf9912a13f265142f9d637d164e10d28009353
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: f2e4fc0a0525da2d3cfd409df66bc0aaed9add671a254be8ff2b4554e0423f3e
+    page_sha256: 4b41ae2d530bfb64e34260445c57875ffa07fd3acd6d9b80ab13ff327697d2b5
+    small_sha256: d9ecd7fc21d04b716750b949c72e856646d204940b5e9482c4ee83625d61997e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: df46503dc8c83cb45bd066063219c1f8f01ab15d0e341e3907a624cbaf0ffe39
+    page_sha256: 4778e9a110d78a01df6ccc430555c5b1df81eda5a36cb1017da438c45ef36b80
+    small_sha256: 47b92ef027d4c05e29d6317eb109690246fdceed1b74f4b2130b1c114407fb92
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 14dad7d2200d1aba3856a6aa1cd67cb6f79ff8611f5e13498c8f79ea9fed2e3f
+    page_sha256: 7e84b6464fab53390fec77afdd6805b1cfc2015e12833bda2f234777058488a7
+    small_sha256: 52bba11f6aff9de355a8c4bf5782edc25cf6a206d7b0ecb5e6376976859efea5
+  - page: 4
+    sha256: 191735c84e68798d1072bdb09823756c211e7186cbc5c84e2e73706172289190
+    page_sha256: 2291428349e80f90a86e8766054b7bd9a9d3c193db76941d6107d3da8b85fa24
+    small_sha256: da2f387cc1500373a580ac67db9fb6f5a1c4032d4e029758870859e00a4b20cb
+  - page: 5
+    sha256: 9c04ee46ea482d4513786a0ee1437db3bf7c2d0dc6bab74c4ec5d8df9811f910
+    page_sha256: 337a79e347dbeda300f370a729abb9c04442981a7f804d8704279360bab62430
+    small_sha256: cf4f0b2d26b84cc19e17395d0a917d2c7ca34dee10cfed660231f6032536ee3f
