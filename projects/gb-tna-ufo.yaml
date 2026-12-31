@@ -32,9 +32,10 @@
 # Insert the full reference, link the licence and identify the originating
 # office, date, page or folio and copy provider where known.
 #
-# Hold private letters, press cuttings, third-party publications and images
-# without reuse rights, personal contact data and non-record mirror covers.
-# Start with the last uk-holds.csv decision per page (hold or personal=y).
+# Publish letters and reports from the public, with their sketches, as the
+# government released them; a removal contact applies. Hold press cuttings,
+# books, private studies, third-party publications and images without reuse
+# rights, and non-record mirror covers.
 # Override the foreign-only hold on the ten copies of the USAF memorandum in
 # DEFE 24/1948/1 (Black Vault pp. 7, 19, 22, 28, 39, 41, 99, 141, 153, 184);
 # on pp. 99 and 141 publish the typed text only and link the scan.
@@ -45,8 +46,7 @@
 # office's text on p. 139; link the scan and leave out the newspaper's own
 # copy, edits and pictures. Hold DEFE 24/1987/1 pp. 52–68. Publish the
 # covering minutes. Hold the AIR 2/17318 exhibit.
-# Hold 8,305 pages (8,278 local, 26 press and journal pages, one exhibit).
-# Publish 40,580 pages including three with cleared text only.
+# Hold 3,213 pages and publish 45,672, including three with cleared text only.
 # Files 249–259 have no CSV rows.
 # Check covers and exclusions at import. Only the historical public copies
 # of DEFE 24/3152 and 3154 are in scope. See plan.md for the reference ledger,
