@@ -1,0 +1,26 @@
+file: 21-FR-0964.pdf
+holder_url: https://www.theblackvault.com/documentarchive/aatip-memo-unveiled-after-foia-battle-dod-inconsistencies-exposed/
+file_sha256: 29d622f1d50acb4c414b4bf102063e6a4af9214dd6c1752cddab2ed682731699
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 0e77b436d3d0f2b1cb47b0ce7ce5ea14584719bc43171c5d85007e5267775fec
+    page_sha256: fa311831ba6cf5b742df8323245cb924441c53acd57f601bdfb0157818ae3e9b
+    small_sha256: b3cf4ed42b88441784d3068bda470d5dc2cac2d9683411a74f986ea3d4a13f96
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 722de9cfd89e3ab97a7586d5401101cc39b9eaa82e464aa3a5af80d462910009
+    page_sha256: e6ff8e3b447eb41ebacd0d2e4614f782938808faccf361d606be70d9cccc736b
+    small_sha256: 1676332a64cc498450fbb50f028230f02e9658864346c8d6399f91a9e39c234d
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 259ab3312940009f60d51ddeccd2f69131bac45420774ea17e0f92662c21d17c
+    page_sha256: 741e49893e4ba68e55aeb3f01f6444700a63d5d5a13abbf94ec91e0f3e629eb2
+    small_sha256: faae8035f7cbecb4d2cf50557de174fc5714a019fa72a68850dfbde747607986
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 6017e1bed871e40207843759cdeabadd54685dfbffa2c080e35709d8981603bc
+    page_sha256: adbc2bd214d736595510f205633c5395e5155ec808d24354db8a14ebbeaa71ea
+    small_sha256: e7d089556c497a2a1dd8f469f5fcbb7237aead02398db040c3292ac83e877d00

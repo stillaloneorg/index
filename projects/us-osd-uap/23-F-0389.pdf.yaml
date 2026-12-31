@@ -1,0 +1,18 @@
+file: 23-F-0389.pdf
+holder_url: https://www.theblackvault.com/documentarchive/wp-content/uploads/2023/06/23-F-0389.pdf
+file_sha256: 36468158271b3769005d0b0b1ea458ec3cf96b263611be0a9f5f0ce3455652c3
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 928c9be8874ceb42190d60db7fd042f3fa8e1446772604a971886fcb5eb7ce7e
+    page_sha256: 2453c3ca1d2f9fbca5c6dbf62fdf87c66bedf87802a8fe4d764a0d18e5015fd9
+    small_sha256: ba58b03fe0c4b4f5a378808382f79c750ddc3f38640bddff1597c94f27bea4b3
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: bcad97be8b103edbd75bd3a3149ff9f78acea730e473dd6c86dd82998519debc
+    page_sha256: 1efd2ddffabe10292e6acd1544d41f9f003826338bfe20d2b355f7e422ab8a5e
+    small_sha256: 4f79941f10ad441e61c8df7c2a46b87e2374b25c729d7e793f1d556b220e51ec
+  - page: 3
+    text: held
+    scan: none
