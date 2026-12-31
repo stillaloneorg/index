@@ -1,0 +1,22 @@
+file: pl-prokuratura-2026-10-karwia.pdf
+holder_url: https://www.gov.pl/web/po-gdansk/prokuratorzy-z-prokuratury-okregowej-w-gdansku-prowadza-czynnosci-w-zwiazku-z-ujawnieniem-13-pazdziernika-2026-r-na-plazy-w-karwi-fragmentow-niezidentyfikowanego-obiektu
+file_sha256: 28dff6acf1ad32142d2e92c081188d60ab0af909c2f31675c4e89135727f902e
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 991b6a80192877acb922405c76ffd656acccb0a10e62ee4a3e4fb884217f2d7b
+    page_sha256: b3f32c1a0d531a63851e03f5ba0bf26b7eb809d9b17b9101189a37ca93ba8f9f
+    small_sha256: 6cfc8e676c007209de1ffde8d9798456a05c92a87c3241901e99bba7cc905752
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 747f80711e796119aab3b06eb6d4c4db22af507a2183566a615e5d9451d4675e
+    page_sha256: e0b57f5d431118f792eb7bc49ea1de11a03bc7a481ad8c1b26c14aa245457355
+    small_sha256: 0a37ee4aaace00296ffe9eb36ebb8d193a3a1e2136f4ae095c4d9abc3afa2ec1
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: fd75f571331080a9770e23c5eab519f58fbb55c0a097cc2930cae9387c4dbb1d
+    page_sha256: 1337e22836a490bf117e34ebbae0f2d0ae24d37753f2e48c6cad18e165b236ee
+    small_sha256: 71f397cdc9836b31a55c480c2107b9c64f51393e702669925c259b938322a9b9
+  - page: 4
+    text: held
+    scan: none

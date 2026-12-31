@@ -1,0 +1,22 @@
+file: pl-mon-raport-kontroli-obiekt-2023.pdf
+holder_url: https://www.gov.pl/web/obrona-narodowa/komunikat-w-sprawie-raportu-ministerstwa-obrony-narodowej-z-kontroli-funkcjonowania-systemu-obrony-powietrznej-rp
+file_sha256: fe281a8db4c5c5b20b9afa7c100d685674a729f52a12cf477beeb8c2ae1d282f
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 50dbfde71f5758ba34a676860d8b3a976a9951a32487a83dac25cd2836c1ada1
+    page_sha256: 7d611657d9080bcbfeef225fe5fe4f9da8790082ed9e269b7da5d6ffb87776c2
+    small_sha256: f0cf3101b0bcedd87746301b30146f8aea727713d8d3466a070300520020dd2e
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: dfb1f7d9f571acc3cbf317e0f68985f68658c57398d41767cde2254f16db96de
+    page_sha256: 462ea5315ce6aabeefb8a4814fcb121386600f56de08f527b6cb96b6fd988720
+    small_sha256: b486b3784b1a04f95f01add265386a674570cf94284e91906c0673ede895db47
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 5ef0a12868a2c0816f9a9e914bc9681d7f707c0d44e62eba9a7d10762748bb9e
+    page_sha256: 0a5ce8b31e238b93c8a3f20bb682543304a73301c70b93b6c31860c4b7a250b4
+    small_sha256: 08abc16403f3faf214e1a942fe7e16600fa27a71653ded2d98e708bd40eb86d4
+  - page: 4
+    text: held
+    scan: none

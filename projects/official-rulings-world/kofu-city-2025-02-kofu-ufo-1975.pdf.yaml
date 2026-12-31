@@ -1,0 +1,19 @@
+file: kofu-city-2025-02-kofu-ufo-1975.pdf
+holder_url: https://www.city.kofu.lg.jp/k003/p005514.html
+file_sha256: 5ea9e11adc0fd3c08ade9d4748119f82ff7f6c0fa011bc7b0c15b01dbed66481
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: d0f272f58292ef152669165834705e1e51997bf154beafc446629c65dd9595a4
+    page_sha256: b0b2d772e2f15ad928050aabfb9211875842a4561a3dc534427ff5b196b82506
+    small_sha256: 0faa2b63f868357b52f6bc06221752478cecd859aa4ededa8ac80e3a1d813081
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 25faee701070447adcd821c080a2794facdad89a3146a2d2fefadc0960edeb33
+    page_sha256: fb016afe9e310fd10eae1f97ad90f18666d276a68b9e7c4273846efe4040e5b9
+    small_sha256: 37643eb05911360769b06031f074854be69ee086a343525614b40b39051b3f17
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6094a150d0e0c55baf3308323468fcd78b2d18c9f0785c181190bb69d7c68cfb
+    page_sha256: 4513d041a8d1f57ee68c544de8d83376ec6112f5590396d32730cd58ca1197b2
+    small_sha256: e5d1fc679d5d683ccf9750aa80b19aa841051300efe40282ac368a3b204d915a

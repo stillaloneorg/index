@@ -1,0 +1,14 @@
+file: pl-policja-wlodawa-szczatki-obiektu.pdf
+holder_url: https://wlodawa.policja.gov.pl/lwl/informacje/aktualnosci/167557,Trwaja-czynnosci-na-miejscu-ujawnienia-szczatkow-niezidentyfikowanego-obiektu-la.html
+file_sha256: 0a620b362660cddb7299d42afefd08bd1d84e1c98cc9e9af7c69503e1da8a770
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 7898feebc6cdcdaa3778b73eb1b1fbcb5c6b5a9b97ebdac6bc2897a4ebc2363f
+    page_sha256: f25aa4591137bea3c955d1da255e00d2c87d2328dd289dbb3870deefc8eada05
+    small_sha256: b94a7c4155d338a4320681f2336e796079a1656e009a6ccf976f243c77a90555
+  - page: 2
+    text: held
+    scan: none

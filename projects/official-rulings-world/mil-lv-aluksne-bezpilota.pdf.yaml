@@ -1,0 +1,18 @@
+file: mil-lv-aluksne-bezpilota.pdf
+holder_url: https://www.mil.lv/lv/zinas/aluksnes-novada-atrasts-bezpilota-lidaparats
+file_sha256: c5ddf0da9bfa9d2cea2e6819e6d48cfcf4c24790745d287f1e71832e5bcab4d7
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: f28cc9326ca67a4caeb9575641a6b9c2c26faff646d6fa587692a3aafe28fe1b
+    page_sha256: 559529d84e2448b16b2862b506b5a06f79938995e375d0d40e1adb968235fa1b
+    small_sha256: 234793b7610483dc9a81baf4c841dbf3b8fd4cf794c1df63f7137af0da20a9fc
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 4840c8671a40135c3ab50fd7ee4b2857e532eab65d58cfef828c91df0dd7b70e
+    page_sha256: a826154f740e858101e3d49ea89e7bbb0e71f2b5d35f0bb64fd42e540bd4412c
+    small_sha256: 6d17e0b500dee1e139d61e8afdc6603e4486fc669d2b1802f0865827425c2d1f
+  - page: 3
+    text: held
+    scan: none
