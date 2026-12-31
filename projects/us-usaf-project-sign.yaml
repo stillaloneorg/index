@@ -2,8 +2,9 @@
 # case files contain incident reports, summary sheets and checklists that show
 # how investigators recorded and assessed sightings.
 # This set contains microfilm rolls 1, 2, 3, 7 and 8. The other rolls are
-# missing from this set.
-# The 5 files contain 2,776 pages, of which 2,693 are shown and 83 are omitted
+# missing from this set. The study's report of February 1949, F-TR-2274-IA, is
+# here too.
+# The 6 files contain 2,848 pages, of which 2,765 are shown and 83 are omitted
 # because they contain press material or pages added by the source archive.
 # https://archive.org/details/usaf-signm
 # Official U.S. Air Force works are in the U.S. public domain under 17 USC §105.
@@ -17,8 +18,8 @@ holder: "United States Air Force"
 language: "en"
 translation: false
 unit: page
-unit_total: 2776
-holder_units: "5 files, 2,776 pages, 2,693 shown, 83 hidden. Microfilm rolls 1, 2, 3, 7 and 8."
+unit_total: 2848
+holder_units: "6 files, 2,848 pages, 2,765 shown, 83 hidden"
 famous_cases: []
 state: draft
 gate:
