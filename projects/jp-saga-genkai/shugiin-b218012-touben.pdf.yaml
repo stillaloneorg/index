@@ -1,0 +1,15 @@
+file: shugiin-b218012-touben.pdf
+holder_url: https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b218012.htm
+file_sha256: 5a684e6a1330abcbfbfd1d13afe466bb01e3e833b1f2e65945575a632cc49872
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: c812267c37ade8c5eb2c5099d9e6e8c02a588533f407f4b9a8d98adcec1016c2
+    page_sha256: 9bbe96d5762d4cc245207e184d6d91522aca9b14598b30b58827dd142a529e9b
+    small_sha256: a6c165590a62c75dcebdb9d3f5442439bc90f860d642c2e324ae0e0e3e3ab6b3
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: ac58c81b7e0ceab79876f45c8343ca791ba30ad3895a1b8b88644cdf8b212555
+    page_sha256: 73f0b576c56d969c638ffe7e81792273b95add49a0b063db6b3a2f3763316e44
+    small_sha256: 590150bbb1eda5ca53c30e2e997180f480a196d1273538bf34469cfd97ab0c24
