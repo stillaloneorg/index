@@ -1,16 +1,17 @@
 # These UFO records include a release by the George W. Bush Presidential
-# Library under the Freedom of Information Act. They include letters from
+# Library under the Freedom of Information Act, files of the Clinton, Reagan,
+# Carter, Ford, Nixon, Kennedy, Truman and Obama libraries, and letters from
 # the public and the Government Accountability Office's report on Roswell,
 # listed once.
-# Of 2,623 pages in 134 files, 1,778 are shown and 845 are hidden because
+# Of 4,451 pages in 222 files, 3,173 are shown and 1,278 are hidden because
 # they contain copyrighted books, articles or independent artwork, or
-# because the same pages are in another file of the release.
+# because the same pages are in another file or collection.
 # https://www.archives.gov/files/foia/pra-notifications/pdf/bush43/rn-plgwb-2026-107.pdf
 # https://www.archives.gov/research/topics/uaps/presidential-libraries
 # Official works by US federal employees are in the public domain in the US.
 # The SAIC contractor report may carry separate rights.
 # Credit: National Archives, George W. Bush Presidential Library,
-# FOIA 2026-0174-P.
+# FOIA 2026-0174-P, and the presidential library named in each file's address.
 # Transcription by Still Alone.
 id: us-presidential
 kind: collection
@@ -19,8 +20,8 @@ holder: US National Archives
 language: en
 translation: false
 unit: page
-unit_total: 2623
-holder_units: "134 files, 2,623 pages, 1,778 shown, 845 hidden"
+unit_total: 4451
+holder_units: "222 files, 4,451 pages, 3,173 shown, 1,278 hidden"
 famous_cases: []
 state: open
 gate:

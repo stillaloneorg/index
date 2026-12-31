@@ -1,9 +1,11 @@
 # Hansard is the official record of debates in the UK Parliament.
+# In November and December 1912 Winston Churchill, First Lord of the Admiralty,
+# answered questions about an unknown aircraft heard over Sheerness at night.
 # Both Houses discussed flying saucers and UFOs between 1953 and 1982. The
 # House of Lords held a full debate in January 1979.
 # The Lords report of 30 June 2021 records an oral question on UFOs and the
 # exchange that followed on pages 8–9.
-# All 143 pages in 12 files are shown.
+# All 146 pages in 14 files are shown.
 # https://api.parliament.uk/historic-hansard/
 # UK Parliament material is available under the Open Parliament Licence v3.0,
 # subject to its exclusions.
@@ -14,13 +16,13 @@
 # Transcription by Still Alone.
 id: gb-hansard-ufo-debates
 kind: collection
-title: "UK Parliament debates and questions on UFOs, 1953–2021"
+title: "UK Parliament debates and questions on UFOs and unknown airships, 1912–2021"
 holder: "UK Parliament"
 language: en
 translation: false
 unit: page
-unit_total: 143
-holder_units: "12 files, 143 pages, all shown"
+unit_total: 146
+holder_units: "14 files, 146 pages, all shown"
 famous_cases: []
 state: open
 gate:
