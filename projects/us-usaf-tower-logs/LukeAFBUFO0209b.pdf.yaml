@@ -1,0 +1,22 @@
+file: LukeAFBUFO0209b.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/LukeAFBUFO0209b.pdf
+file_sha256: 58ec3aa65a302412030e67da7b464498cec07810501c31bd0356fbb7e2deba5a
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 47039599cd54bbd7d0fe2144535e5bd30576cdc7e0aae83dbf0e2d229542dc5a
+    page_sha256: 1002e60cd41e0b5c433f9b03ef8e5a917b7afea4ba8b43c5946cb5218a52c280
+    small_sha256: ccd051d9580fe1b77acebea4c5c4cfa3b5b16b696ed19ccefa2197136d2c5f26
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 1e9b5df4767b8a14237dc11eb775c3a27b76847f44cf4ab49a3d08a44b0f91a0
+    page_sha256: a0d293e5ea43b5db7dd03727fb1d49d650784a0b3223222b2f6aa97f0f0090dd
+    small_sha256: e7cb46fba3d328f3b68e84cbf255056e4c0afcaf48c382ab5504d0f74c852158
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 5db0c13c205a682095bb341529dae62d5be18d30d9219b434ef6c242f09a9dea
+    page_sha256: dded3599ea00d8f05f28e88e6b24dd2cb805efd40048c1a73a0a4391ad5ddddc
+    small_sha256: cee5d6f5393f4e8ac2dcb4455585fabfa2cb60fcdef60fb485a7d41cc7b9334e
