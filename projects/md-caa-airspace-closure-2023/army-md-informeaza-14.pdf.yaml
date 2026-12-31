@@ -1,0 +1,15 @@
+file: army-md-informeaza-14.pdf
+holder_url: https://www.army.md/ro/comunicate-de-presa/informeaza-14
+file_sha256: 3d79d5579827b4e44ee48e57cbd0b06afe1bf7ff4aac53c693f95587bde7d186
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 4cd94abbb1d78a8bae5f0f8a80e3077a8833d838614fcb8f019d2e049e8db917
+    page_sha256: 458fa83032e0136a71352078d29b64bb22aa409a88f08ba5633fab401873491b
+    small_sha256: 2933340c21924dc52f91543683a960e4e5a6044afba562a4da9e16e491b7b782
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 38e0fe856130acd018c248fe5952aa95ed5fe22997d4b9570962cc0801340d8d
+    page_sha256: f005cb0a596d96b801be895d8fdd55ca8b4bcd22d300ada874b705eaabad72a1
+    small_sha256: 5befd3bf834d50d95c9f88a736bb9da2c5b6f96f5ff398a5a4c461007a68e9d6
