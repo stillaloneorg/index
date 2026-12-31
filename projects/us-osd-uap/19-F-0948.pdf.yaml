@@ -1,0 +1,34 @@
+file: 19-F-0948.pdf
+holder_url: https://documents2.theblackvault.com/documents/dod/19-F-0948.pdf
+file_sha256: 047ee134e3a99568a6896371f4325d28ec3f638c8264eed8725b60990e3b9cf3
+page_count: 7
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 5d80b7df8d4b211025e403e67e1f8398cbbeb9079a8730ed80f388b80426218d
+    page_sha256: f874d9ac47b2fc89e65d487d26270e2d250fabc95b75a7cfb8eaab112f1b99ea
+    small_sha256: 813711d460e14febc8d2d02195847220a601c23758f7db581c3f5dd771cec552
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 0e320de71a556aaad18d53921aabbae7abdec0baf55a2d5e2c3d5e4a6d0eef0b
+    page_sha256: dec9a97c191d089425027f46849b9f70b88dbdb5d29ec1f2157cc74c05f771b9
+    small_sha256: 0f4a9f19d82e6afb6ad02d2a2b5d7c404c4e0136112f0c8d5505404c24795c23
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 7039c888711b9df3af23aa4bb6dd9cb985aaa68c22004a869c7937bb2893ed33
+    page_sha256: e3561ff4a6460d66d0cf2f9f5141d350a41b13e9b879e32d198808f629a7dfd5
+    small_sha256: 2a6940e10f0e149e2f05d66aa795317b210616d077a6bead0aa8599aaa82b35a
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 672abfd5f21a3d854d93227443a670cfce98bda90ce9b655f146c8192657a461
+    page_sha256: e93b3bc63f2e4e5a7786deaeb22a9007260d95bcb484157aaed59e19920a8581
+    small_sha256: f277dd6f6c981553d6e3c1c797156e155581d4b0cb5a66ebc0914a394e7074b4
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 456d727497669bb20420f4625cb597b602aee7c43aa93c97859054379795ea8b
+    page_sha256: f82571d79ab18e2300084b42b2c6f50fe7ce70c711ce2ad3dc389272e8d62869
+    small_sha256: 6463936e12ed21b15b9b68914e9422a64182c7720ec9fa12b982134788737e07
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 926f0cf0b5274db34f4a00e39e9d7eb0003707793b7cf11e8cd00af0a2b6c1b4
+    page_sha256: a1c855b87c120c87fda3633d0822e6b456d53f62473c3d56fc9b90f11628391e
+    small_sha256: 1453f9eb77b17a7bc34897989f02d29ed1b0837422e079be350d19f0e05d3aa6

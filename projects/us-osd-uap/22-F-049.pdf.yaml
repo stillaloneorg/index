@@ -1,0 +1,50 @@
+file: 22-F-049.pdf
+holder_url: https://documents2.theblackvault.com/documents/stratcom/22-F-049.pdf
+file_sha256: fd2b522078042bf230ee349b6c491e82cda843ab4ac3149d180d6d4947fdc463
+page_count: 11
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 1695fdec6ba6f4e1581e510cfc7c38d99ce1c0f59af1bd7602bec1b45fef79b9
+    page_sha256: b2b29ee0f41839752dc4e90fd3e060cb4162af5ea28cf0b7cb6d52a2a50d918b
+    small_sha256: 200b3d89070d9febc4b4777cc24ee7922fcaeb622c6c4f7dac19b1d245a7c651
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 5af4335660906fbdb811ccf52ebacc462e5e7129b59a92c0b39b2d64637022cc
+    page_sha256: 42eec7a71136bdfd0cfe93c5f127879ebabcc2a07aa6c9bc94c9cbbdf11cc777
+    small_sha256: 01257cb10f8903f616f6c94517e7b8a03ccfce8e042b30f5c03be52b15ef6b16
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8a55a06b7e30948f7f2d6d4704c6ba19dbcc4d0d213bd940ffd8c9de08bff5a4
+    page_sha256: 95132e73b610c4cee736548642a7ea0f42b79098be88f16e591601ba72d8830e
+    small_sha256: f9584c0cc31f80f9ec103638a146c4a2c1358bc1b475ff4ab17e8e316bc1ad72
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 92fbb6de4c744bcc549ef21faf4d49c710cdbbd951ca5a6e7432cd401f0289bb
+    page_sha256: 7602f4a06a638f91d323fec1109b7c85f535bd13e9794e7f3f3fdf93e2013aa0
+    small_sha256: 89b3faee251ca869d04fd441a9dbcd50f137d1dc41237683b174f5afe87d3915
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 9d10660a16849e67d0d1bf6370f60ee54d3df30991d4618b0e5798275e346f01
+    page_sha256: 5baee221f1b776fce896b4301428b5f6b483829ae1820963fca513231b36321f
+    small_sha256: 2b6e3c770a730cf87c54065dfb09d252b695b7bbf447cf3186cbd54dfa6a7498
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 8a423d26a286fea96624c1436311e5211a3c69f702248cc68c3c975fb8714b20
+    page_sha256: b1fd27ef89905ba5f180a0f50697c91205eb3438f5d7b26a7a5ef67d9ce3ed61
+    small_sha256: c6fd6a7d6027cfbf3b0e74a1096f164450aa92612ac0c04469176b5d50350152
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 92c9795897712fe00c60e2c1e46f5e54f5ad49f90f74a0cb5664033be0df6005
+    page_sha256: cd4bccca8ceef3e678480e80cb487a0c77a75c7d0f3a1d3a3062ad8f2774e2a9
+    small_sha256: dc7c0cd70f40e3d4bb2fc80f3d3537e6749ac08b12448b54934ffd3c279cbd67
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 00dbc8ce7d9f9e93915ba567015f8335d5aba4d94b8f8ec3554b5439e097945f
+    page_sha256: fd216d387768670a0d81c2dfc07d0adceed51d505b0aa8a0f1db55214be84c73
+    small_sha256: 9fbbe3184a64957eecd898df425b96f6c8db0c4c656800934dc0c0514663a733
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: cf5e335ba83e9b7eeea5b36d99cba1d9be14c58ab6e73f816d6903527e2f945e
+    page_sha256: 06a2b88b5982ac7664b586c6619f94e2c205822f9d0459fab43986ffc3b28acd
+    small_sha256: 6275e78d494205a584d0bfa4dbf68b625d1db3194ddef9cd878849be9c85cbca
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 1f0c98d82817f1ab9d9e5c1284b060e2b7e4144944da4554943995639291c589
+    page_sha256: 4c4dbb7d0f5bbc66cb1d2fa1963d9640af6c228cbb62dda8ed2cb90a12213a47
+    small_sha256: e40c58e1caccb74aa9eb1edc37e17bf2b9d70fc0aeeaf7abc915deb2b72d4982

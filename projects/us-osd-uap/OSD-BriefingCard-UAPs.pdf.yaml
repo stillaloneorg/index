@@ -1,0 +1,22 @@
+file: OSD-BriefingCard-UAPs.pdf
+holder_url: https://documents2.theblackvault.com/documents/osd/OSD-BriefingCard-UAPs.pdf
+file_sha256: 5742c73ccb0b059cefecb1fad2952acbe9ffa4238170f86874c988eb6c276988
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 134aee3c05aa86339e61bda5c9df7a05f5612fcc21a11e4f52cbe52ea8b3984e
+    page_sha256: 989e4814d172db34214baf2d98247150c8400a4ed071493a35f93745586180da
+    small_sha256: cd5b112613b08f8345551958fcdd1e5a9dec385f3a9a074d9864d623d877aaac
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 857a5e26696cbb3c6187fa63cb1dca23f8953cd1658ae51df05946fbe84a2f92
+    page_sha256: a2dcfd7a449a88b33b1f39d12bc7d96cde28682adf950c9cb159c0c85d80e1cc
+    small_sha256: 55a64b81d800628241508e25c1a1d94fc0b66acfd9bf4a79929ca54dc27f01b2
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 9c4d573c7e15cef849f25d1b515ca05693e75e35405479c810dd72a39168c473
+    page_sha256: 8987428157456720d3e29034beb3f07f92c010ade325feaa855ee8045cc05e2a
+    small_sha256: 06d1530780049234d7950a637928be39434091b27d80badf4127b41d4d9cde00
+  - page: 4
+    text: held
+    scan: none
