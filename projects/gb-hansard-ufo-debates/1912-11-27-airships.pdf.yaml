@@ -1,0 +1,15 @@
+file: 1912-11-27-airships.pdf
+holder_url: https://api.parliament.uk/historic-hansard/commons/1912/nov/27/airships
+file_sha256: de15f658cca3ce84a0749b5a29aa2d82cdda26e5403b31da8ce0a0bcf4e55988
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3d38b8c6664e7351d483d4e8fb4444db170907e4a79538c386cdb80fe79ca28d
+    page_sha256: f8e6b78083a8950dacfbd178948ae6ba51953bfe07716f0e7dd83f44bff6d9dd
+    small_sha256: 1d4aa34f9e66d11423ca0b3a0bb9b69d085a2c064069766ee9f1fc1d88ab7ad6
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 8139ede0cf318a05cb9885593087a76a931c2938f51e2f764e1cbcdfd7456a59
+    page_sha256: 6daef0a5c47cfc1c3f814666f0b8309eca6d84a6d1339cbe582b89efbc4b206c
+    small_sha256: e377fd8ec1f8dbc811848feafaf855ad885baa7f181b02683b2a756a8381c2e8
