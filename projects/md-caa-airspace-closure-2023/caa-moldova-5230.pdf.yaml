@@ -1,0 +1,23 @@
+file: caa-moldova-5230.pdf
+holder_url: https://www.caa.md/
+file_sha256: f8f7c3e7465645ad4334f595d02b4c530822e4d3d1ec47f6665bfd8e2a54f289
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 56a4ffd8eb35b998d6bd9713ad3dba204fd4adf5bb15a441a7649380a81ff72c
+    page_sha256: b05faecfa4efffcd67634b7afa05ebd7da3b6b95d18e4efc5b2c4bf96f8472c8
+    small_sha256: 9d41148e76f86bc8ea3b4af025d66743c62c236c2169077c3452aecd273c39ae
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 566e621ad8508423f6da9279c7a25cd545c647f19d721bcd860e74c9fefeefa4
+    page_sha256: 7060e567e29bdf39fb423d0c490a2303b84f25a53eb14c84194bb90fbbf61608
+    small_sha256: 4ea2041fcf6ed9f88f6d61876cee6efa8e89eec18d93281db6bfa9270143a248
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3ca40d0956409a9a3f55b99a710c5dcd4b65efb533e39e153701e13e78ba9d01
+    page_sha256: 9275143b812699a146da8797c7f098b9eab65c66ad5865869b22113b919bbe5c
+    small_sha256: 054383a946510774b0118877e26df87d1b482746ca863440cf1b55115a9eed0a
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 0c56503d94990bd12decccbaceb3fc0c4f96be405585f291e35f8a62852e45a4
+    page_sha256: 19507dfc796b96abfa51818d9bbb24d29b4a4610d270b93d34f27d507099f81e
+    small_sha256: 8f408517b284b2d8f3c86bedac905b9c5512c1c8faffe5e76d7ce7be2d3f7716
