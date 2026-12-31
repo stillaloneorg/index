@@ -1,0 +1,42 @@
+file: FAAStephenville.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/FAAStephenville.pdf
+file_sha256: 583027a06251e48b08b8204ec24ec8e0e0e3fa8e8d29f8cd5cb68a3e02308a64
+page_count: 9
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: cba793b36ce06a42416356f13f12e317d33505dd224764dbb87b2158a89d7e8d
+    page_sha256: 407953f0237581ca6ad92874c49d0a3efff0527ee4647811f7e081ce6822a5cd
+    small_sha256: ee896a75e1d566bed415b81d5ef36a33e2f5f696226bbd2a288d4bae4b6eb414
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 4115c6951aa4908a841ae2821bce2f9d66e4dc88acd6ec508d6e602c2139bd14
+    page_sha256: be1473dc11b0aec290aa9e0a2cf187cd5eb2456b0848eb3c96986642415e4790
+    small_sha256: 4f032ffd81b3c1bbff05ab698712e4fc706db312ed3399d0ebf15762ff99ecc9
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 7d96c8d401a2cb336f2d1b4c4ca9f775aa5582b82913d15cb9d90f0420e96c4d
+    page_sha256: 6673f66e2c90f0337a943c791562f45899f8f0a5e38e4516cfbdf8c31d6452b3
+    small_sha256: 9be3765c2b8a0c828d3f5bc00b0f4b78a0fd54fb84b700c498491686c3ee9420
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 255e5e2732571f138c3aab36da59d224a4c57c83a86eaedf9581d25b87a68ab8
+    page_sha256: d10f0139014fb0b6244c98176c09f68622b4a6d58f0bc61058e294d39386e7ba
+    small_sha256: 3f23772255e53c984b173283bbf87259db95ac34489817ff01d54a158de7199b
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 5fd158f5504fb4a122b13f0099463ef3bf13b2c31b1e334a56a47e1d2ed5a046
+    page_sha256: 2344087afd186c9c8cc18decff0a968db390b62696de1e8b696c9b441b023875
+    small_sha256: 2434fbd215b79a002b8dbec8c42c160b4f7cbb5a99ff2dc68235bd13a75191f3
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 17b6096ce1c7720f4862aa65ffbd4e2e6b9d82b11b0b78faffb0a81275af5375
+    page_sha256: 39d9ead199607119beb68a53042b57f660871dba67a14039b688e1110720aaeb
+    small_sha256: 7c5dee7b9fcf014f484d8dfecefd20b0a9f4217fe0f9bc7af3a5be1d042d1de6
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: d341449aeaa2054f783c7a0253f6e7a0cf4f006ad513381be172a564f63b65ee
+    page_sha256: e09135837d5377220261d8c875e22734cca5d4f2ffd71d46cf78279df6b2d6b9
+    small_sha256: 0eaf286667b1a2a03cf6061b9bcba5fabc4a57b7c3d0c3e5b0b65f2315cb344c
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 747b8418a0b22594b3b12bded3ea7066dc19d406fa943baf8338d538805ae3cb
+    page_sha256: 9fd988753d4207d576b0adf27202393755d9e36e7f2ef0fae7dc75630d0b50e0
+    small_sha256: 0200fffc7dc657a7d88a2b9640370709d14c2aaaf8cc5a6dec56cbad71cc9646
