@@ -1,0 +1,35 @@
+file: 26444787-20060474F-001-013-2023.pdf
+holder_url: https://catalog.archives.gov/id/297910580
+file_sha256: 81d7836d323be341af03b7633a34e9f51e9a305b564273596c2c27170e8d798a
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 48fbe20194cc4056d0d964f166537127a38d9f2f92fdf0f1a0b0cb33b565a347
+    page_sha256: bed355e6d1446c02d8074a7401b28ae9fd22eb262c50644f9ee0464fd18568ec
+    small_sha256: 7c1ae134143419200858d54380b0e38651f0e61bfd4924fa933880c241240f40
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 342462c09bdb48bbcf3efe50b5148eca7e810b0127b5708fa7020e563703a13f
+    page_sha256: 8be8b56abcb760e01229e4bc252d53345b3d08de85ddc3382e01ad8115a34c8d
+    small_sha256: 17d89c0a81ccf0080a897a7a365169bf09390bfa5db61f15d5b62b18d17f742d
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 8eee94f6f85fc463007799d50ec3f6d9a97a35551db1b95e8ae712307a964a73
+    page_sha256: 274e6ddbe50a263ff8dad81382ea91b1c5d2bd27cc2c6ca174ea506e2d1f1699
+    small_sha256: 2a99a0fde1a6c4c944c9617c163c40a7053418541dfdd5346c7859229a1b1e30
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: c7c34d67d385914b9ca63930bb623f9bdf7cf9572f0c4228c08bdf93cdd5c693
+    page_sha256: a1565505511d300d70bd1f5db8e97f6a3abf52d871bceed609539476a9823601
+    small_sha256: 8a77e2a0e5097670fdd9eb2ec1d9589ced4301e54ba50123f6c44a88a2653e75

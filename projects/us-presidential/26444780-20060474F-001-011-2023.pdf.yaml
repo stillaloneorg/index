@@ -1,0 +1,34 @@
+file: 26444780-20060474F-001-011-2023.pdf
+holder_url: https://catalog.archives.gov/id/297910576
+file_sha256: 80d3e958438d0104a06021e96c13e39868305b2c58385e45b4c1df22aa7c604c
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    text: held
+    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: aa43b570b5824068fe29be1b63f63609fa8789dd888d850a4d7c601766b0a8cc
+    page_sha256: 222bc31fa4c46cdb38b87d3d35620d0611cd298da813b470c1fba412792bed11
+    small_sha256: c36583f1568ee08e615ddedaab857c725fbc2ee48baf42825b41114fe373847c
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: cd4512e31b4c84882ec61052d45dbd4feb553ac0dc9d996ee8447148457a7ade
+    page_sha256: 7b3c378cca7303f57486ecdeffc14acb8b2da4687e7c3f08eab5ad0988b3b7d5
+    small_sha256: 1fd428f8f0d5f228ac9028ad8ce0b0efad9bf908d4df9615b56cea9d34d3dc87
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: d2d3d28aa4fd28e44bc5697b41f5d79556d51d29f8aab3caa6496f5aaa229c1c
+    page_sha256: df038c2dc42ef2907da5d38a217ed4da50e9c653ae5eca88f19e97382f7c4926
+    small_sha256: d2783418cbdbc1b0ef4703e3ae7f09ada120cf2c9952e1aec391f9f18ff6a2b8
