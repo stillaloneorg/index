@@ -1,7 +1,8 @@
 # These two Library of Congress guides point readers to books, articles and
 # other sources on UFOs selected in 1976 and 1991.
-# All 32 pages in the 2 files are shown, with the introductory ERIC summaries
-# outside the collection.
+# The government's monthly catalogue of April 1977 lists the first guide.
+# Of 334 pages in 3 files, 45 are shown and 289 are hidden: catalogue pages on
+# other publications. The introductory ERIC summaries are not included.
 # The guides occupy PDF pp. 2–21 in the 1976 source and pp. 2–13 in the 1991 source.
 # https://archive.org/details/micro_IA41153110_0687
 # https://files.eric.ed.gov/fulltext/ED342671.pdf
@@ -21,8 +22,8 @@ holder: Library of Congress, Science and Technology Division
 language: en
 translation: false
 unit: page
-unit_total: 32
-holder_units: "2 files, 32 pages, 32 shown, 0 hidden"
+unit_total: 334
+holder_units: "3 files, 334 pages, 45 shown, 289 hidden"
 famous_cases: []
 state: draft
 gate:
