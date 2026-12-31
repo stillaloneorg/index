@@ -1,0 +1,15 @@
+file: truman-library-faq-ufos.pdf
+holder_url: https://www.trumanlibrary.gov/education/trivia/ufos
+file_sha256: 0c8b9832090a11ea7542545858b6a2eecea7d775c3b0f0f20ce896443cc3e3ea
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: ff5975127567d7abff60dfbc74982636c510355fb064b47f48213a5c8e156e2d
+    page_sha256: 506d45637fc661ce58461be60d86728e53d0f912289f15b3c795a23364defe14
+    small_sha256: f66c16a25985d3d68127477c39bb36c3bf3c42771810e26bf7d1452c61387ee4
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: db48eddf528aa025ff52355f2a7307b28243b88036a2472e43a520dbc84e21c0
+    page_sha256: 014dca6d3d4fafc7492c8820869a2114d726850fcb1411eac22c1aecc6aeacfc
+    small_sha256: ebead19b93dc617ad7f7eadbb28d841177bf62e9a14f3ad3d820c6ffa1a725f6

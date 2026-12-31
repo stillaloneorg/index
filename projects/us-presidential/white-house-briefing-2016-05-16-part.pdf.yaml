@@ -1,0 +1,19 @@
+file: white-house-briefing-2016-05-16-part.pdf
+holder_url: https://obamawhitehouse.archives.gov/the-press-office/2016/05/16/daily-press-briefing-press-secretary-josh-earnest-051616
+file_sha256: 775ae489930803da35643999dd23f48e20e5290d321e8496adf21f34dfb7c30a
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 6279b7c785c34b0620144d4c0d21091a1c1bc1ca1ad4eec949a8d1f75c38b6cb
+    page_sha256: 2331888ec11c457859f786d9da6315b88dad4e49fb815d38a74865f83b3de274
+    small_sha256: 99a8a2c7e873b90c0c994ea2eb3cebb5b93592857fc08961ac99c55cb98f3622
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 38fe15a6bff7ff0fc768ced9bbe004cde7aa95ae542513150fa408329de4961e
+    page_sha256: 897d055336510dbba6528fd8dc3a11e549635216a0e47785fa5ce3cb7b8e0c21
+    small_sha256: 2062996b25289e3a5a2498a475a43ef871a8e7b934e9f771359d6fb2561e765f
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 9c0ab9b88d0b71f883ce50ee00458ee48cceac79f99ae4aca12d5203f27ed73f
+    page_sha256: 49a6ad3324bbabbc34f800ee054929f9962683c6725e1e182c834369a028610b
+    small_sha256: 8ef1c59be47e53b350971a4ce022d8547cb1806357ea1bcd4f3a89391e785f24
