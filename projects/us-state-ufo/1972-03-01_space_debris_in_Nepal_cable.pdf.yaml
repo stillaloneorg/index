@@ -1,0 +1,19 @@
+file: 1972-03-01_space_debris_in_Nepal_cable.pdf
+holder_url: https://nsarchive.gwu.edu/sites/default/files/documents/4361593/Document-34D-Space-Debris-in-Nepal-Cable-from.pdf
+file_sha256: 8fa43ea30b0de19b5272d18b0bcf0b7abceaa5c44bb141102088f86daa5e3295
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: e5e49e446099ad2c577fdb7693cce1da0977017078ed222ab343a9b17765ab3d
+    page_sha256: 914184493797dbec39b483403d808f8b789370b4fda53caba7df434a34729fe1
+    small_sha256: c011006e2eeefb8a2e14d8fb31163746a942e57b6556f7ad4e241f71314d370c
+  - page: 2
+    sha256: f997f196dd2ea7a266fdf8d4c9b59fdca6203b4452d69d7c6d7551c854244a78
+    page_sha256: ca2d13af64d6b64305720b562579e66df7604e825fd71970029d4853bde8b406
+    small_sha256: 11b9b4b03feb7a214622222f5375f4137768567f802b3341228b19ac78589d3c
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a5bf5d5254f42cf0824e9295cb231b9fb096f61804f13954b72cacbdf581631c
+    page_sha256: 56f23669f55e99b066d62dd50f5ed38cd0668951422a0afa20c1fa46223e8e50
+    small_sha256: 3d300d897e666b97f3c125d610b0ac5e4aa17027851da3b032c2aea0be93ed24
