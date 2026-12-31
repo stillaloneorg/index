@@ -1,0 +1,15 @@
+file: F-1990-00271-C09000123.pdf
+holder_url: https://foia.state.gov/Search/results.aspx?searchText=*&caseNumber=F-1990-00271
+file_sha256: 3bb7c9ea3f0c9fe8098fca4d47d0394f09a567f654368971685ac77da471d436
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: cbd8d17bcf8c2652ef3dba0fc43383e6eda1bc66c1b2284a240de800e9f3f7e2
+    page_sha256: 595202077669d9c1a85fce7c42f6c58759f139005a6de4456bf2af00d64d9a05
+    small_sha256: 45636025d878ce9a299947749859fce298d57cf2973bdb12953c3d49980eda6b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: ffd6dc4b14fc711c67b059d18989e88122d4b65ea39e1131692a1fb2c8cc6311
+    page_sha256: 39f2ee1a6c554bc7b363e72ef9676480ef69fd475b4c2a99ef1324415ff484dc
+    small_sha256: 73d1480d9b6d31b2c5cbf09ac1a0bd31f776abaebaea1164ad8562e41b7b6c2e
