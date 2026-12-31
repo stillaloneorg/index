@@ -1,0 +1,15 @@
+file: hko-press-2010-09-10-ufo-reports.pdf
+holder_url: https://www.hko.gov.hk/tc/press/pre20100910e.htm
+file_sha256: 8f7497fc2965bf93436de68283418a3a3274fac356a462d924867778b972df6b
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: ba10fb07491ce0f18aa65ff647950f8e240c9a81157cd7521ad4ff50f0d4d23d
+    page_sha256: 8f6cac10c0d34b83dd5ae1da64ca0c0a9e60c56fb304fb5d59404e5b0c1df521
+    small_sha256: deee1ff0d7995ce9c449a8c369667b788d1332105457ef3b369c43e946e6de60
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 64e79eb7f5dbff826ce0b2bbf63577958912ff67664b53dae7e9874fd11ca5b7
+    page_sha256: cf56687f72da0dc2afc38ff339beccae9cdd117738db9ce653371fecd4284182
+    small_sha256: a7bf239a34279430e1372d6aab77a5efc9db57a236c274b1c681213e787060b1
