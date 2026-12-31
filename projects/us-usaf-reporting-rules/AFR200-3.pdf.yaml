@@ -1,0 +1,26 @@
+file: AFR200-3.pdf
+holder_url: https://www.cufon.org/cufon/AFR200-3.pdf
+file_sha256: d9a227003f23c1d5e0bcf18b071de2b186e1dce54b3164caac556e69730fc2a8
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2
+    sha256: 26e2e7561a24897b0edd7eff2b41b21f29287665f25a1f83c85bd4b6d4ba9ef0
+    page_sha256: b48a38040912b91e8a7e2b8afa2eb22d8269ae9baa649e2801d0a28c86e9fe2a
+    small_sha256: 299a0b5e9a9456905e3db4e6ff9ad47c1bd3608275f22ba6f8642e862cd1b5d6
+  - page: 3
+    sha256: 4a433c5897d6558324c1f8b8987351dfc444b3c7fcee12b79abb56cd060ac5f4
+    page_sha256: 9c43f55b330911d8ffff80341a72553469a4bac0cb978d2dec0608d060df2d9d
+    small_sha256: 8eed24a502a7916480a8a8adf4a3919af1662aa08d68a9b0ac72bf123242984f
+  - page: 4
+    sha256: 2e9f958ef7edf5eee3955bf2eadf678aa36762e1aa1e2280ed7760d213c33606
+    page_sha256: 829670144e9249df01a004d6394c74e213201ced7b96177d3af996cec9c41421
+    small_sha256: b792dd2397e733bb2493c3038a034a63b749e166bae15268e457bee436e259b5
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 7030e599d2d1e7aad69fe1ea7d1c1f6ac4aebca2ce0715d15ccd9fc4410c73db
+    page_sha256: 8003bfe3562298d46e7f302d4b887c0fb3782b4dfeafa0fd9d0be911103a1d1c
+    small_sha256: d092eb85f066b328d79040b87fa0d718a3e872025ed3a120c3015f7d5fbf9aaa
