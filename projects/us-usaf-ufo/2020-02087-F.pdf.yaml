@@ -1,0 +1,26 @@
+file: 2020-02087-F.pdf
+holder_url: https://www.ufoscans.com/2020-02087-f/
+file_sha256: 666bbc717aa8b5edff9bba823372cfd3561c8b4cda796e6ff791cf458c101ed7
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 65647267e206dadb3a1780faef0132fa8fa8ac5d1ef39ae3bd9b09b0800f4409
+    page_sha256: d5ed92ee744fa5ebc77263d33ed877e6ab2ee6ecfaac27cf3658f5623bce1233
+    small_sha256: c16dfcbbe2ac0ed69771be03298f8cda652a9e5db40814dba7d9f7c7dd9757e6
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: d909a7cf8ae9b172caaccc76e5095bda43cf187f90a57c0514e82a39531f347d
+    page_sha256: c64a5b3c6af2506d1c7070a2beb8a7729894ce63715c176d008d9bb811aba19a
+    small_sha256: 2672d1a3734dda16d260282ef7964b9c0ac91e55a52855956a1cefd8fb9edd12
+  - page: 3
+    sha256: 40b344f461e960ceb2a69fa9e474b8dc17395a232644f22281b0176c5a28e197
+    page_sha256: 28a91c2b1d5db8221c250289657c48b6bed0c175b8fff5fae228ce5f90d995d6
+    small_sha256: b8c9d294dd4f115149c411681d8efc544a6c2dabca0fb743e0bda2fea764f79d
+  - page: 4
+    sha256: a6663a350deea6bede8cff5e170ac046295c7c9e6b8e269c319d2a9d5286b5ca
+    page_sha256: fa395dcccc3ab743ba3434590b38e87d920c476db5f77bdd2ef1f3f39e7449d6
+    small_sha256: 5b895d3088b0215103a8c9bfa966d2f442266465a86dcac2d075d0151231f5f3
+  - page: 5
+    text: held
+    scan: none
