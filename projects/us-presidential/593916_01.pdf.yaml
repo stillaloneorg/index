@@ -1,0 +1,23 @@
+file: 593916_01.pdf
+holder_url: https://catalog.archives.gov/id/493470218
+file_sha256: 2b5f067c5ad4318355286c79d5f7ff41d0b1aec853a90cf9cdae6cf0d2f29785
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: dca35de1ef82cd16cfd41e8788e6aa94a46862c413ce9fabae3840467e8930ba
+    page_sha256: 634ebd5ca01e34abd1ecf94e760052b292ff2198499a4e96f38a78b9af3ecf57
+    small_sha256: 8baa0d2b458de8587da98e536c49f9b4c13fe903ce8849456fade9380bf90910
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 90303f3594507d50319c5e865365e0c24be8d7b896b55106edc851603f2cef91
+    page_sha256: d9b22b8e8dcb4bd93acf6f8b7f2588202948e67c42270b465a5bb391d3a2e016
+    small_sha256: c88ce42742a289ff69c452f3ab4e48f207ee0fc42c50d7ac3964ad159240efe7
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: b38e5f4fedf1ba02003cd00f16ace6322b256a15cb9c61711a954c9666be8ef3
+    page_sha256: 29c09e2456722d6a37506cf3185395d34b53f282c80d319bad41d5f8645c72eb
+    small_sha256: 6a8e4e23192276121d578863b0682b733dc306133d177499dafb19582e81a1ee
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 078a2bb74306386efac996dbb1f4fc32a4d4ea30382db29ad547c600385f0a1f
+    page_sha256: 8a77481587e773b2432d3773da374364701d432b6c87871057b08f52baa3900f
+    small_sha256: 9a71a7d59f477e679f6a96b90726573f2e54c46dd4a59c8a67ab8a356decee25

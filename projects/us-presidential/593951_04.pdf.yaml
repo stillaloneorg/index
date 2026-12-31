@@ -1,0 +1,15 @@
+file: 593951_04.pdf
+holder_url: https://catalog.archives.gov/id/493470215
+file_sha256: b16635ed059d1f599d3063243e8a9a9790b12655babbe183f627ec39adc137fc
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: c1ea119ec7821e3316545c50a29ab9d440867061831f24936db847612507abb7
+    page_sha256: 10cc05e14110a23b8149bd6722600898cc57e7db95b3368c0a4f06e1d12ffda7
+    small_sha256: 1cc9b64a7b791da5ccfa0b7419b809157e4a8a7142c29ab8b8141ed7adbc0847
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jpx image
+    sha256: 332c85e510eb78d3000919a46e6b1a4881e646ba2ea7b72899a6888b1d8be5a9
+    page_sha256: a125bbdca07f761559c90071d4e25c2a7d423db1d09b536d640710afe144ccbc
+    small_sha256: 9d184a0bb790703f1a7e7b4317dc5363b0b1d1954eb9e1640007e428808912d7

@@ -1,0 +1,15 @@
+file: 597864_02.pdf
+holder_url: https://catalog.archives.gov/id/493468596
+file_sha256: 57f8a8b05775ca4303ff3fe5d079d2c206027059dc67cb86ff13bfb13acc600d
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 938ad574d6d1068e27bd9bc44e751c6d828199d84525a152f49b92446fd61f2f
+    page_sha256: a22e567baa4e528acc4789c5f4ae9754a140eaf856dedaf9235a65659c49d35a
+    small_sha256: f13a7a317be83d18084e6dce196b72574bc779db15ede3335e8bb96fbf794d2f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: fb67df724fc086e24cfc72de0fa6ec00bb27ebf69797e8a974018806a51c44fd
+    page_sha256: 2ce490761b4af111bce0f29d6d9f54c7c2a607f465d9cbf5028a6e4f96960339
+    small_sha256: 6e031d3317ee0243396bf0fb2b48b2b981b0593eafd2d890fcc874fd279f054e
