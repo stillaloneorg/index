@@ -1,0 +1,15 @@
+file: T-Y01-us-pursue-11.pdf
+holder_url: https://archive.org/download/curiositiescat-aaro-v1/cbfae973bda236bd_Establishment_Resourcing_Leadership_AARO_2022-07-20.pdf
+file_sha256: cbfae973bda236bd7e0f5b79da496dfef26942674f0d2e9d0ae30292dd9e998d
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 9addcb022050e3a280401ea04888ecdfdec966a99f7a60015797f59eec1efe91
+    page_sha256: 0de28e477376791b3dd7d07de2388131852bc98fed5b142cd58b62e866704cc4
+    small_sha256: a0e94dbc1f9382746814a4535c37c847b5e71684481182621257a8f2bb3aac1b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 222d001961a318d32f1a4751fe455f0acd5ec1b43208f221bce45a084ade3b58
+    page_sha256: 3c7fb26b8be438ddf5c6d75c0e0183fc775042eb17b3aabd9305d99675d2390e
+    small_sha256: e110c1757bcfe72acc34f9da698393c36cf2b3e3c04b8a4ea322b769975fce7b
