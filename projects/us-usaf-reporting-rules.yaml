@@ -1,8 +1,9 @@
 # These U.S. Air Force regulations, operational instructions and revision
 # records show how the Air Force directed personnel to report UFO sightings
 # and how those instructions changed.
-# The 8 files contain 202 pages, of which 197 are shown and 5 are omitted.
-# The omitted pages include material added by the source archive.
+# The 8 files contain 202 pages, of which 192 are shown and 10 are hidden:
+# material added by the source archives, and a copy of Regulation 200-2 of 1954
+# that private researchers typed again.
 # https://www.theblackvault.com/documentarchive/ufo-reporting-procedures-regulations/
 # Official U.S. Air Force works are in the U.S. public domain under 17 USC §105.
 # https://www.copyright.gov/title17/92chap1.html#105
@@ -18,7 +19,7 @@ language: en
 translation: false
 unit: page
 unit_total: 202
-holder_units: "8 files, 202 pages, 197 shown, 5 hidden. Regulations, instructions, revisions and related records."
+holder_units: "8 files, 202 pages, 192 shown, 10 hidden. Regulations, instructions, revisions and related records."
 famous_cases: []
 state: draft
 gate:
