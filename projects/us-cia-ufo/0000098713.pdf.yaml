@@ -1,13 +1,15 @@
 file: 0000098713.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-0000098713/0000098713.pdf
-file_sha256: null
+file_sha256: 639c9a697145a0f0e4984283994b20a87624f48223f60e324a8d3d7e3f6de595
 page_count: 2
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 9aa8c39af91f5355a5d0b7adb9ca1068dd8cf7d93c515ad78b01f06d01923cab
+    page_sha256: 11349fc795ef86741af26edba10206aa4f885f7361a3cb820fbda44f7985f650
+    small_sha256: 732f8d630b490ad98e18c9650fcc2024f084b54545afca4143b29bf9efa91be3
   - page: 2
-    text: held
-    scan: none
+    sha256: 9e0ce21a90374e776567891fd1c9e27af9b10262b5a90d54587a6a2dedd99d24
+    page_sha256: 8da311f4f4b42e5f3459e1684a6af8036c22513e12e18e934034095ce7677dde
+    small_sha256: 0a4c50adaf6ffb0b6fb86b5255172e94f5182562810ec796072c4203397312c5

@@ -1,10 +1,11 @@
 file: cia-rdp80-01601r001400030001-6.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp80-01601r001400030001-6/cia-rdp80-01601r001400030001-6.pdf
-file_sha256: null
+file_sha256: 5016928d663648f985d0fbd7881df745300b59ebe9609df51d33a646fb0e4e0e
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 49d56b7afaa46297adb843c4184011f12bfd1b696501831ff1ef19bb8130fc36
+    page_sha256: b5aa460172d378328696169f2ad218523700fef3f1a0ab17b2b758eec667f51a
+    small_sha256: 2f1e001cf27eb24fdeccc6217b538fc0ed854031ed53b880a035f2443e01045e

@@ -1,10 +1,11 @@
 file: 0005517760.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-0005517760/0005517760.pdf
-file_sha256: null
+file_sha256: a8c25f6002668e9dfcea9404c13c9cbc0222ad0311cac1a027549262bad04c94
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 7024b7989b0c977feb477640956887d86816029b2ee57a0b3c7534b8bbc7b758
+    page_sha256: e3175d44ac235333b131e598f97b2f439d95203eff37c68b1668bae7daca2844
+    small_sha256: 7961d5961578282d323f6be18299a7363eb28f1ba3c12640d26ac280e5bf66e4

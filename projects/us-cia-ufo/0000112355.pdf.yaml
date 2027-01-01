@@ -1,10 +1,11 @@
 file: 0000112355.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-0000112355/0000112355.pdf
-file_sha256: null
+file_sha256: 252e6d281fd1f3d196b7b856a253b405e513d0e9b5dd74ca9660c38dff65e861
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 3c9802c9b18b348eaf616a2cf3172905a30cc5a4cceb311e12cf6c3ab4fd31bc
+    page_sha256: e8f0370671d250420cf43962ef9507993e62710d427e9b86ced5e066eef331e6
+    small_sha256: d3dae5bddbe3db290043fcda7216104bbee9bba14a6032e63920c7eb2126dce9

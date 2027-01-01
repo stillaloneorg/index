@@ -1,10 +1,11 @@
 file: cia-rdp88-01315r000300070010-4.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp88-01315r000300070010-4/cia-rdp88-01315r000300070010-4.pdf
-file_sha256: null
+file_sha256: f5788af7c7b769830115cfc7c3ecd81135c290f636070591c2943521a0ee1a26
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: baa8f8bdbbbeb5433bc4ecadc129601ba3442e64f2e36d4425ad6bb7a16d37bd
+    page_sha256: 66ae0b4f3ab629b2a15554139f1b3bc1e94260481b5e5b6df2ae2324c7349ec8
+    small_sha256: fa2a93b0a5bdefd065a6e3a452104fbf8cd78a4f73ee745f98f69f501e99769b

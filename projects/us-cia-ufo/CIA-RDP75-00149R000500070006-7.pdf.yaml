@@ -1,10 +1,11 @@
 file: CIA-RDP75-00149R000500070006-7.pdf
 holder_url: https://archive.org/download/CIA-RDP75-00149R000500070006-7/CIA-RDP75-00149R000500070006-7.pdf
-file_sha256: null
+file_sha256: 71b81490f2561e4793d65d0138449069f2ec7f8a6fab37d6a1c26ecd29dc4da8
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 1d3869bd0cad83a84b31cb0ddbd596a02ee6b5a397e4090e339650d93374134b
+    page_sha256: 182b22323580966e00a0dc3844920670b238409806da88baa06909017d0a6c3d
+    small_sha256: 3c6cd26fedb5d5114cd0407e193276d83c7492c7565c6e6a479d0592a1611755

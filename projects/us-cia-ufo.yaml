@@ -3,9 +3,14 @@
 # written for the CIA's Center for the Study of Intelligence.
 # Five lists of the information requests the CIA received show what people
 # asked about UFOs. An entry shows what was asked, not what the CIA held.
-# The collection has 908 files and 5,841 pages, with 4,378 shown and 1,463
-# hidden. Omissions include unlicensed outside material, inserts added to
-# source copies and pages of the request lists on other subjects.
+# The CIA also kept press clippings, news wires, broadcasts and magazine
+# articles about UFOs, and two complete private works: NICAP's book The UFO
+# Evidence (1964) and Dell's magazine Flying Saucers UFO Reports. They are shown
+# as the CIA filed and released them. Their authors and publishers may still
+# hold rights; anyone can ask for a removal.
+# The collection has 908 files and 5,841 pages, with 4,904 shown and 937
+# hidden: covers added to source copies, pages from other private books and
+# journals, and pages of the request lists and reports on other subjects.
 # https://www.cia.gov/readingroom/
 # https://www.cia.gov/resources/csi/static/cia-role-study-UFOs.pdf
 # Some CIA records are available here as copies from Internet Archive.
@@ -20,7 +25,7 @@
 # Copies hosted elsewhere may contain separately copyrighted material.
 # https://www.cia.gov/site-policies/
 # Credit: Central Intelligence Agency, originating offices and credited
-# authors and photographers. Copies via Internet Archive and
+# authors, publishers and photographers. Copies via Internet Archive and
 # The Black Vault where applicable.
 # Historical article: Gerald K. Haines, “CIA’s Role in the Study of UFOs,
 # 1947–90,” Studies in Intelligence, Center for the Study of Intelligence,
@@ -34,7 +39,7 @@ language: "en"
 translation: false
 unit: page
 unit_total: 5841
-holder_units: "908 files, 5,841 pages, 1,463 hidden, 4,378 shown"
+holder_units: "908 files, 5,841 pages, 937 hidden, 4,904 shown"
 famous_cases: []
 state: approved
 gate:

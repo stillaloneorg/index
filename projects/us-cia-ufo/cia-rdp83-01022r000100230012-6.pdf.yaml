@@ -1,10 +1,11 @@
 file: cia-rdp83-01022r000100230012-6.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp83-01022r000100230012-6/cia-rdp83-01022r000100230012-6.pdf
-file_sha256: null
+file_sha256: dbe69fd71661c23baf6a36f52de02bb39761e7854b38ff8d89f7e34cfff3f21b
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 250d62e40707d3c1a5831ab16f3b8bdff7bb8f2613c4813fb99ae2ac42e41166
+    page_sha256: 04d2ced949095184ab1b12d4269ccae9e1e61a5c0b801e1b08215a607fbbb0c2
+    small_sha256: 44b2dfb588a13b232ab45256a92247874302053be4ed570e761df5def99a8d57

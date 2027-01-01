@@ -1,10 +1,11 @@
 file: cia-rdp73-00475r000100150001-0.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp73-00475r000100150001-0/cia-rdp73-00475r000100150001-0.pdf
-file_sha256: null
+file_sha256: f933762b7977893435a2c8e879a042f59a8abbb741aa80c53971ec4e52f677d6
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: d55789afa3ae2e2643ea74a5e333cd408ace606d31333130513d885c5a9108c1
+    page_sha256: fecd4aae05aa726cccbc63e8c804879cff05e6606da5fe04f9fc0c210606272c
+    small_sha256: 4fe5befb20f153e5aa987eed279e1c31b7c71022ca5eec89d31790749a286a27

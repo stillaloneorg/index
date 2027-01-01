@@ -1,22 +1,27 @@
 file: CIA-RDP81R00560R000100010010-0.pdf
 holder_url: https://archive.org/download/CIA-RDP81R00560R000100010010-0/CIA-RDP81R00560R000100010010-0.pdf
-file_sha256: null
+file_sha256: b1934b9b2c5b04794520ab58aa2ee1c3ce313a97d90e3518a8df3aa8ddf32921
 page_count: 5
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
-  - page: 2
-    text: held
-    scan: none
-  - page: 3
-    text: held
-    scan: none
-  - page: 4
-    text: held
-    scan: none
-  - page: 5
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 20f383a9885301fe10b811ef9925ad2c1faccd346c1dcf3ebde7617c27b7eabb
+    page_sha256: a56be207d4f05e437764dd0230bc8f6cbed0b17ba04884c2423f05d2aadadf6d
+    small_sha256: eb53dd71398799d4e0dc37671bd7acf27ab683dd1a3cf6341945657d901d5efa
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: c581689c422a300ff43b1a1b7fd099864dbc808a41676353ca7fe0afa87ebe60
+    page_sha256: d8d8ddab1d82c9d515084efb4662dbdcd747719f934561aa419167f8c75bf05c
+    small_sha256: 792f87af37cef4621c76a7404889211e8646dc0a191de141814f33b1a0b8c583
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: c8dcc066aed67ab2f7df49e900d6250a29904f6782cbb0180a838a32b94c45ea
+    page_sha256: dbb2f52a1ba591975144ca2a9df69dafe135e85ecf3c166c427835037bdb29cf
+    small_sha256: 5efceedb2695c6a8ef7c0c6f11dc5e7f8322a069cf0e7902f7203931a5e9efc5
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a8cbd2ac0dd90fb80c222901d15a8c0e599ce1cfc8d16618750da1a3569521ce
+    page_sha256: d4be4eebfa19c88fc58307e2e721e9d130df760cc2c9be651375b236490fcf7c
+    small_sha256: c226ddd03e1fcd2b1f379b628696743b22ca547330a423d012e35d7a1d372b79
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: aca04b51682a0e09b136b6ecc15532918b6a1f5a3bb7120d5e6aecfbdd522dc1
+    page_sha256: 1fdd714e032e09fc2ceab4b4f0c23f5c0bebc9168f2e61d6a3656dbfff0e5f2e
+    small_sha256: 7ca8113f256dffcc9b0fbf7313a9d9289555e356cb415c5edcd44613d3e8cf08

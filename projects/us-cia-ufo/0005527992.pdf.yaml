@@ -1,13 +1,15 @@
 file: 0005527992.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-0005527992/0005527992.pdf
-file_sha256: null
+file_sha256: b6bdf0a17857fba7ea174f0b286f9fe035526fd9c396372ba68a4fe68cfd8c8a
 page_count: 2
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 2cd27cb9267b008d105235ffaa15a162ef6abc3862bd8019c04b6a330c33ea1b
+    page_sha256: a7eb4fbcd32f2d7fb412a4b0672b6a336d27473ec82850515bfd229d9391af47
+    small_sha256: 532c144e68593ff20d663f3cf193207316ec8fca4af561a0e6a4160489559c83
   - page: 2
-    text: held
-    scan: none
+    sha256: 9c509584dc57d235b307b6d4b793e3e4ca25e5b3175e7ee03f781ae03828d353
+    page_sha256: 0f750496b340e7ccbe11f8cec171007510604379787acc772662ed55b5e1ddb4
+    small_sha256: ac54b3f73d3b24bb53e491aa00aca4662bc2d95aecaf5c570fa81fd600f2a6ef

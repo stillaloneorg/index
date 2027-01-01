@@ -1,10 +1,11 @@
 file: CIA-RDP90-00845R000200890001-8.pdf
 holder_url: https://archive.org/download/CIA-RDP90-00845R000200890001-8/CIA-RDP90-00845R000200890001-8.pdf
-file_sha256: null
+file_sha256: 4f965baeee50a01306cc7953cbc260326a80fcf19d01ea233665659284945bd9
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 8f9f3d533583c03a1d39fe7541f34386bdcd998cb394ffb1d78483c9e23c2dc1
+    page_sha256: eaa1751513caf595432f40f6f221faed06ef232a50575d6f25de6485ef4b580d
+    small_sha256: f26bd36f27cbb8eeaa0297120cc180610720853b2fa9c2ece5c3bc8a137be228

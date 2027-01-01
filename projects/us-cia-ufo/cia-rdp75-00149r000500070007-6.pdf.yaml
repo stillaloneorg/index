@@ -1,10 +1,11 @@
 file: cia-rdp75-00149r000500070007-6.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp75-00149r000500070007-6/cia-rdp75-00149r000500070007-6.pdf
-file_sha256: null
+file_sha256: 088cea098b088d7b23c1fcbba1f0a0cb2f24ebac4b1a6a9788fc2634df585db4
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 05a1eadb10bea8140874b1bb3a2ac1c94557934b54c4fe48847e64617d70c554
+    page_sha256: 3f23436373b2798c8af718f9ac0ef3591e02c741a6d8a2ac550eaa4151f65530
+    small_sha256: e854b8b19b9409b7f07aa312044d446a5fe607e222cf7f5bc1264ad16d6348b4

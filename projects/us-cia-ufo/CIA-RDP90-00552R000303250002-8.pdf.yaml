@@ -1,10 +1,11 @@
 file: CIA-RDP90-00552R000303250002-8.pdf
 holder_url: https://archive.org/download/CIA-RDP90-00552R000303250002-8/CIA-RDP90-00552R000303250002-8.pdf
-file_sha256: null
+file_sha256: 994927327c173df787693601496a9a3bd04e052f5e19a902fd72bd6158e4551a
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: c6caa2ebd212781770c3ec9d18d987d6ae70b1a1f7f5cf99066e4ca84b6525c6
+    page_sha256: 0cdeb379551c89a12af76e22118f54d4828fc4fe824b6938eb92eea9a7ffa4c1
+    small_sha256: 8747c5b1a6439cf33a54862c8637c48323564f59cdf7f12fbbf1889a48db676f

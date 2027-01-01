@@ -1,10 +1,11 @@
 file: CIA-RDP75-00149R000100270013-1.pdf
 holder_url: https://archive.org/download/CIA-RDP75-00149R000100270013-1/CIA-RDP75-00149R000100270013-1.pdf
-file_sha256: null
+file_sha256: 82e7a3de97402c1f7884fbecb1beeefd635dc206fe59da44ff0143d3a9ad0114
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 7a13180cfa4745f4e2ef7d2a14f3324e4c7a89e1a5ee5fe07eccd6b0af152e28
+    page_sha256: 92a9b95d866bcb291bf911bda43e91d99e8467651ac4b9a7ff8f0461c38066d6
+    small_sha256: fb780a7dce61f7f1f18abbac29a565ad0fc854718b07255d6be2c8012138e36f

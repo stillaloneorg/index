@@ -1,10 +1,11 @@
 file: cia-rdp75-00149r000100910004-0.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp75-00149r000100910004-0/cia-rdp75-00149r000100910004-0.pdf
-file_sha256: null
+file_sha256: 17cc3604e9879c4b147d414b50402451ca87d3f5ea3288105e917bb68a26eaf9
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: d87623a112511ac7893998759990cb4e26780b3a34dd8feb455ec9e211ef8813
+    page_sha256: 4b07431834971b95d1c06d93d9f53bf543ce5fc8df378648d1e6d788ee743c71
+    small_sha256: e896bb9276a24d39ad4ddb2e694f6e20b1111e7165b6b33c1a211a872eb08a51

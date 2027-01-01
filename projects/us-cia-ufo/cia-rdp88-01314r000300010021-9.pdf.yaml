@@ -1,10 +1,11 @@
 file: cia-rdp88-01314r000300010021-9.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp88-01314r000300010021-9/cia-rdp88-01314r000300010021-9.pdf
-file_sha256: null
+file_sha256: 60700e00e376c36ed1d7f9a6272d64d7379c2aad39901f885407fd692469667d
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: ee973fc39c11ba1f3e86e0e5326d0dc41d78b1cc3eb53cf2f6e527eacd6c8def
+    page_sha256: 29585dfd4e00aba49a088425a53301b7c2ad352aff26c2f310b19a4f0e9194b2
+    small_sha256: b8c0bb3617043f632dfd097754acabff959e9cb08f7764583317a2c83585e90e

@@ -1,10 +1,11 @@
 file: CIA-RDP90-00806R000100200029-7.pdf
 holder_url: https://archive.org/download/CIA-RDP90-00806R000100200029-7/CIA-RDP90-00806R000100200029-7.pdf
-file_sha256: null
+file_sha256: 97954146b24116ec2ffe3e51477814424acb56c6b361a954235ab2c6378e8a47
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 1e639dcb737748d56ce88a3662239561b1e518fa3d152640a99acdb7f0b4b59d
+    page_sha256: 25291bcb6464255ba438c6d1614617ea8bc4b636bedde43a478ece728c12fa7d
+    small_sha256: 1c5fb57e9fd42fd36a6224c218ee02e66e4ddba19faaccf3f071156eaec007ee
