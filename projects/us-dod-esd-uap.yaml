@@ -1,8 +1,8 @@
 # Pentagon reading-room records document UFO reporting procedures, official
 # briefings, correspondence, reviews of material submitted for public release
 # and past investigations, including Project Blue Book and Roswell.
-# Of 1,370 pages in 68 files, 1,080 are shown and 290 are held for rights or
-# because they cover other subjects.
+# Of 1,370 pages in 68 files, 1,135 are shown and 235 are hidden: repeated copies
+# inside one packet, and two papers whose author kept the copyright.
 # The copies come from Internet Archive captures of government files.
 # Some records appear in multiple releases with different agency redactions.
 # https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/
@@ -25,7 +25,7 @@ language: "en"
 translation: false
 unit: page
 unit_total: 1370
-holder_units: "68 files, 1,370 pages, 1,080 shown, 290 hidden"
+holder_units: "68 files, 1,370 pages, 1,135 shown, 235 hidden"
 famous_cases: []
 state: approved
 gate:
