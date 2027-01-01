@@ -1,0 +1,19 @@
+file: C0053-camara-pl-1324-2024.pdf
+holder_url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428098
+file_sha256: 5afe3fc9da8a3eb26452251641a8a1ea991d9504dce1ee5584a762bbc106e49d
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 1e06ae6b7621c2a4f9f626183fb1bbd63dacf3177def5fdef988e0f0de38566d
+    page_sha256: 8eeb6779b5ac20be0cdf8d6f76a6b22ff846f946b9bbb5a15a502efccf213d68
+    small_sha256: b97de8d8e4541c3825eacf4df93759115005efcdb8898591daf2b8be29c5bd0c
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6c51a379d7760134e9eddb2c5bae18c0cb90c983d0bbe17546ef329ace61c8ff
+    page_sha256: 3267d7b7971f574acfc98a7d506760dae289146d4f56688e79bac4fa8578b628
+    small_sha256: 33bd4d4332d1d54b87b61c462661897ace0799de9eae501396af673421497d7d
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6702b19ebd7c20acce9b20af8348a10f4b49510ba7d3e3cc132e21d39a7072a2
+    page_sha256: 6c50710be0514af04bfa710afe4c8153f1519897a0a3c59e3600dbf7db1c8d09
+    small_sha256: 59207e709b412b804ce11795261f926749b5aee22e7d8915b6ab2edae7b0d341
