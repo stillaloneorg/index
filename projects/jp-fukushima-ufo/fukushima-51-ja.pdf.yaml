@@ -1,0 +1,27 @@
+file: fukushima-51-ja.pdf
+holder_url: https://www.city.fukushima.fukushima.jp/material/files/group/3/yumetsusinno51.pdf#page=4
+file_sha256: 6bebcbd22cfe467e30eca4359d15a4932a9dd680333ebdb9815880d502ba423c
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: b1d322c6c4e39f654b3ff2cbba9c649c4657ec5661360901290cb78b85dc7ab3
+    page_sha256: 80712d42cf0adc1c07a6f21f428cd178576ac5d5f96e557d8d36ef421d7a6fdc
+    small_sha256: 90468ef17ae0569dfe82ee5c8a33a90edd983b803b5cc13d9124f45b4b552d1b
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: ff9eeeb142712b1269f8a3b1244039db9051b60bb7fee322813c88a3d837a733
+    page_sha256: 21d8eb072124ce09e6480577811cc726356cffb49f69dba92d202b2ace8e13b3
+    small_sha256: be523881588de0b27ee3ad5155c6efad275bff7f127006694d8d6db25e1f9fc5
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 80c84a30ae73c3eb9c80d95067572c1673276164248d4a274415d71b6c79caf7
+    page_sha256: 65b5267e2f97d75213efd7076e8f13bd63ef9e6e31c8efed9d5aa9f187489f7c
+    small_sha256: 2e17daca99a6f74ec3913902dfe52746734bfabd0d0bb9b10442a520ab5ca5cc
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 30b423b9e15284a7cccad3fad611ef00793d440ca2a63a1942127e99c12bf4de
+    page_sha256: 41bf50472e12251a81f3464476a86c2dcf6d5a2696e06ff7102b67387ed145e4
+    small_sha256: ea12c6f71ad88738f8a736d5676e96c9f1fdb88ad7b9e3279158790a754da5cc
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: f13844517f59ce9552194a57ee4f437b96932a1bce969695ac4d7c68d225783c
+    page_sha256: e07030c0de8917cb0f6ae44ff66c62367aa369927851cae682e09d20d54df351
+    small_sha256: 5ffdd44c6e6c9a97c6227e0ec3ea04b7ed671de043429883867cfbbe91a4e2fc

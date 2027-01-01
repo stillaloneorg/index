@@ -1,0 +1,15 @@
+file: iino-2023-08.pdf
+holder_url: https://www.city.fukushima.fukushima.jp/material/files/group/3/td202308-iino.pdf#page=1
+file_sha256: b53712fa4f20565822a5d35263a785fbb7166f9b31e1e9485ec05aa0fc701b08
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 5d577a09031a2032fb45e2cc789c192dd10b6df62ffbdf2e4a8586b48ef7fa19
+    page_sha256: 0d15f3de7200fcc9c7c0901d3beb5835012317ef29f5b309fed8b9f869b0f1d3
+    small_sha256: a3645aab691b29d43584ba84503cec09391747f3a3cdce3d3875120afd417a38
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 61c1edc1c99becb8728fac914937d79891aafa044075847777e8b19c98ec4cdf
+    page_sha256: 908b096db4cb294645c098ae75d7fdd227f0c8361994c7707be93262109bc166
+    small_sha256: 6a8386295b912aefea71c8ab07210949164ac3206457aafb24f8f383390b2d87
