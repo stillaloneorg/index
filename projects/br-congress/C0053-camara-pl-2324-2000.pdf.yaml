@@ -3,7 +3,7 @@ holder_url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposi
 file_sha256: b19283d6ed6535dc044838afcf3bece095acd2b990fbca01b06c250fb4dd8c3c
 page_count: 30
 scan: shown
-text: publish
+text: held # the same record is read in PL-2324-2000-dossie.pdf
 pages:
   - page: 1
     sha256: a4c9fba493fbf1d0e36fa6161aae1cdb0d092fe3e3284629d52f6bfc1bb5ef81
