@@ -1,0 +1,31 @@
+file: 5329-001103748.pdf
+holder_url: https://www.soumu.go.jp/main_content/001103748.pdf
+file_sha256: 79fae0a2b158bccab97431e62ecb5dc37533194c9641fbfe8e20dffe81058516
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 164dfa58f31b5a4e55b515a38ed6ecb34b00410b3adc4179c020f016c09d968d
+    page_sha256: cde7aeaf11165a4634d6b35404f038b2507f4d806972ff472a46fa62565694dd
+    small_sha256: efbd24e6250210fc81e11eddc7e772ce7f6c66ced5adfabb59eaf07f70bf6bd1
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 97d485623f406eff373d4eb9b843698f280f6786e876ff731b8068fcd04bdc01
+    page_sha256: 4a827941997bdcc3d575f38a33c262ec5bff78b13c0b424a16c016b425504827
+    small_sha256: cbff02ea50ef37c64851bb2e7a940366da213f3cc6a93da137687655648a9a7d
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 7424a7804fd6fd1e80c2b6a30a0aefa0e235c1820c459a3a30b889fdbe068dec
+    page_sha256: dbae50a5ce18382faf627b3ab3c8c20ed9e5c9a66ce84858ebc2ab6feda4d305
+    small_sha256: 3a99034a68a5b928469491a72c3a79dab621fc9dd6d27e96577154277eec48af
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: df58c19cf36625786389e7187e9e3d36f3c0b60ddd31d68aeb8a3f81d7c3c03d
+    page_sha256: 987c0b3f9893ce53a1ec2cdc1dbbf6be5a944bc5da1fa12dbbf2bb81d4fe91f7
+    small_sha256: fa99ce7803c8621b63c866b774962cda0dff995dc97750e0032eab989d86fb8b
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 0b94138c81723e74a3b19e074ee02b127b23d3206a3c4d0d78e7415fa518f914
+    page_sha256: 79eaf15c9b09d8f2df6369599de2e242c8b762f40a6c9abaf05ec931f54b538a
+    small_sha256: 0b0db26ff3decc9eeeeec18274820ea52e36b14eb4d42bd315c1558eafccd754
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: e1add6c977d856e17338a0b95347cadd3458895d1d17478710ac6d9b10bd9f32
+    page_sha256: 8bf3d1337acac9e6f176d9f642fe7ec913b0e6136fe63e02dff45024cfa91697
+    small_sha256: 9d93f77b2959c0ac5242a9f616a0e66054c8764e172528a6c39ff19cf527e382
