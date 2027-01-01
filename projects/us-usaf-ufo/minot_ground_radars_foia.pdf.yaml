@@ -1,0 +1,15 @@
+file: minot_ground_radars_foia.pdf
+holder_url: https://minotb52ufo.com/archives/786_radar_squadron_minot_airforce_station/minot_ground_radars_foia.pdf
+file_sha256: d13fd24276080a2c39bea75d66ee5ab879f8baf7bb477ed72fad0c89c7b835d4
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 430b4ce6b836ffb36d9ec44a4ca62d490cf5919a62d20e5a4c0555141a65b1fc
+    page_sha256: 05ee2f7548fc0d525ade2395fc6c50c2a6075d39cf22899308e108754a19ba0d
+    small_sha256: dd1da80b25ad3644201636efd1ace465db2cfac5b6719f56b8c48252df5b6358
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 43ee4ded65e0713acd906dd3bf83ad299b6347d6bb8ac4dfe0d0790c10f69190
+    page_sha256: 123c1a529b171c8d456106378ddd9cea46f7e5d1b4de79b42dfb29ad8c3944cc
+    small_sha256: 968c505fdb9d988f0b65703e1ca4df2231b001883869ce153b241db2ed572e2f
