@@ -1,0 +1,15 @@
+file: platte-county-mo-sheriff-cfs16-17298.pdf
+holder_url: https://www.co.platte.mo.us/sunshine-requests
+file_sha256: 80b51a2a27d1ec576dcc69b41ed7d30a1491cf3d6750743f264e669c15994ac1
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 340d80bd9644cae627cf267c9bfb0ed32bb03add95e66ef434c3c5b75b140ab5
+    page_sha256: fef96ba9e794685263dd4f238ca4f2f4eba68827c893950b5ae350d09c86367f
+    small_sha256: 264d679834dd9691a1dd28ccba9f4a942a740b6b78c8a3d52727d079c0033153
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 717ddf0cf1f8b0b8a57466788ae122e9a00d6429bd90ca194073dc8504e4dd8b
+    page_sha256: 50439e334a1450631c48b2979c37ec1f7b2f0d08d7401bdcad062fb8e7c3df80
+    small_sha256: bcc6ea957637b78c127c7e3950f481656983ec62aac323059c1b9ae0708d7579
