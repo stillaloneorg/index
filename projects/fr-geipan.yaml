@@ -1,13 +1,14 @@
 # France’s GEPAN and GEIPAN investigated reports of unidentified aerial
 # phenomena. These case files, technical notes and studies show how they
 # collected evidence and assessed sightings.
-# Of 2,239 pages in 45 files, 2,091 are shown and 148 are withheld.
+# Of 2,265 pages in 46 files, 2,117 are shown and 148 are withheld.
 # Exclusions include unlicensed outside work and material awaiting review.
 # CNES and GEIPAN are the official sources for the records.
 # https://www.geipan.fr/fr/cnes/export/cas
 # https://www.geipan.fr/fr/documentation-tab/7
 # https://www.geipan.fr/fr/documentation-tab/9
-# Some technical notes are copies from the Internet Archive.
+# Some technical notes are copies from the Internet Archive. SEPRA's report on
+# Air France flight 3532 of 28 January 1994 is a copy from a private website.
 # https://archive.org/details/FrenchUFOFiles
 # Eligible public information may be reused under France’s CRPA, subject to
 # its exceptions and with the meaning, source and last update preserved.
@@ -26,8 +27,8 @@ holder: "CNES – GEIPAN"
 language: "fr"
 translation: true
 unit: page
-unit_total: 2239
-holder_units: "45 files, 2,239 pages, 2,091 shown, 148 hidden"
+unit_total: 2265
+holder_units: "46 files, 2,265 pages, 2,117 shown, 148 hidden"
 famous_cases: []
 state: draft
 gate:

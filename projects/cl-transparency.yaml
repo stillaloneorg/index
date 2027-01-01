@@ -1,7 +1,8 @@
 # In May 2025 Chile's civil aviation authority renewed its licence for IPACO,
 # software by François Louange that analyses photos and videos of unidentified
 # objects.
-# All 10 pages of the Spanish resolution are shown in one file.
+# Of 19 pages in 3 files, 16 are shown, with all 10 pages of the resolution;
+# 3, on other subjects, are hidden.
 # The original is Resolución Exenta N° 11-00350 on the DGAC website.
 # DGAC permits unchanged copies with credit and without implied endorsement.
 # https://www.dgac.gob.cl/condiciones-de-uso
@@ -14,8 +15,8 @@ holder: Dirección General de Aeronáutica Civil
 language: es
 translation: false
 unit: page
-unit_total: 10
-holder_units: "1 file, 10 pages, all shown"
+unit_total: 19
+holder_units: "3 files, 19 pages, 16 shown and 3 hidden"
 famous_cases: []
 state: open
 gate:

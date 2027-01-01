@@ -3,7 +3,9 @@
 # The Sejm records include debate extracts from 21 March 2024 and 9 October
 # 2026 and committee records from 14 May and 1 December 2026, both on petitions
 # for a law on reporting unidentified phenomena.
-# Of 31 pages in 8 files, 18 are shown and 13, on other petitions, are
+# Further debates, one of 23 January 2025, speak of the unidentified object
+# tracked over Poland on 16 December 2022.
+# Of 391 pages in 11 files, 33 are shown and 358, on other subjects, are
 # hidden.
 # https://api.sejm.gov.pl/sejm/term10/interpellations
 # https://api.sejm.gov.pl/sejm/term10/committees/PET/sittings/124/pdf#page=7
@@ -20,8 +22,8 @@ holder: Kancelaria Sejmu, Sejm Rzeczypospolitej Polskiej
 language: pl
 translation: true
 unit: page
-unit_total: 31
-holder_units: "8 files, 31 pages, 18 shown, 13 hidden: 4 defence ministry replies, 2 Sejm debate extracts and 2 committee records"
+unit_total: 391
+holder_units: "11 files, 391 pages, 33 shown, 358 hidden: defence ministry replies, Sejm debates and committee records"
 famous_cases: []
 state: open
 gate:
