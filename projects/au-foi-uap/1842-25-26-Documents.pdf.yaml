@@ -1,0 +1,25 @@
+file: 1842-25-26-Documents.pdf
+holder_url: https://www.defence.gov.au/sites/default/files/2026-08/1842-25-26-Documents.pdf
+file_sha256: 180ffe3e98402d9ecc2bf2e5b89cfdf9ef51116cb0a2fad7a619bd04b1a8f5b3
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2d7f48a7e6295f8e2486b7fd1ebc508845543bcb432d37e3723f14aa74e3eeab
+    page_sha256: 99e306c4e9cec1e0537c461b9ecf8606acb0c9471de9285cb0b780cc5818c449
+    small_sha256: bb088ecb110f206f3382f39c4a244732048515feb2ef1fe79d2e154e7093d2b2
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2a6df9d757bba310a9e7342b2b56587891b653bbaf39fbb18d8660eb737ae0e4
+    page_sha256: 46e61ac0c20d7ed088c859e5df6d749b23dee722020ac612f7d1d955997fc58b
+    small_sha256: 6bf3aaba647d7c777ae2833f5d8cad636ae20ae6f8cab6f7d75ef500fb1f7bc4
+  - page: 3
+    text: held
+    scan: none
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 6d847ef171b0d108eac70c664b7133f7399cbedae1a8f20cf11acd8bd547aba9
+    page_sha256: df02121a332a86db6a5478b4d93866c3d028ddedbc5ae3b8bd0534c469714cb6
+    small_sha256: 9713a32b4bd4744f2bd94abecdaa69bd23e2a1259a3242fea7de6c1c985e01e6
+  - page: 5
+    text: held
+    scan: none
