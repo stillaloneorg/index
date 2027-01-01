@@ -3,7 +3,7 @@ holder_url: https://www.aeronautica.difesa.it/wp-content/uploads/2023/07/INTERCA
 file_sha256: e0286b6a9afce507d9164a04ae90f6170455486dc7f523d899617b2a5fecb081
 page_count: 13
 scan: shown
-text: publish
+text: held # the same record is read in stato-maggiore-aeronautica-ovni-table.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
     sha256: ac1f37a889c2a1fa1458e919d82c60cd2fb3f9a0780c950bb1421a145c9a8e5e
