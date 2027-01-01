@@ -1,0 +1,19 @@
+file: nankaido-earthquake-1946-report_pages_1-2_11.pdf
+holder_url: https://www.data.jma.go.jp/osaka/jishinkazan/pdf/8_syo_jishin.pdf#page=11
+file_sha256: 8cf4b1f0723626c9482f59ad1b5677f5f0e67ae46e22d211c61daac013d1ec41
+page_count: 3
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 1a41681fb06e5836e516af491005afd0cb9d5a4e4c0fde78897f62957ba5bb0c
+    page_sha256: 943eccd53bf9252ef117bbbfd1345d45f958095e0da4a04cb48ff2ded904bd45
+    small_sha256: 6ae1021309cefc14408936d4c99ec60084280c27de362ea279c27f51826a2a1f
+  - page: 2
+    sha256: 4d8ec9af19e306ab3099344e73a3aa82e8549eef579ffe4d529f8238c9d83bc8
+    page_sha256: 3d08ce32759dc4d048e9379cc60ff6bb69e93a259a97706838b9f23d9a7d4dfa
+    small_sha256: 36f41519d4e827dd1ca2fc75e6239d419413734baec3201a183fd5401d1d7f57
+  - page: 3
+    sha256: cea3f39ddb7018430ed72ad9c248e3e459bb1746bc342bbea53b5a1ef4c379c6
+    page_sha256: 358be41183555975460683102c9f164b5e213668136a0b89b87b1f84959924bb
+    small_sha256: 89e43d835dfd2c4fc94dacefa39db213dd4d6a24edb31f6d147ab445878bfeed
