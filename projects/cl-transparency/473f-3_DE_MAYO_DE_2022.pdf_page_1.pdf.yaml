@@ -1,0 +1,24 @@
+file: 473f-3_DE_MAYO_DE_2022.pdf_page_1.pdf
+holder_url: https://www.scjn.gob.mx/sites/default/files/reporte_magistratura_mundo/documento/2022-05/3%20DE%20MAYO%20DE%202022.pdf
+file_sha256: f6018a5fa39e92d56f05c41d0538359ad741591448c4de51d28739e73af82b62
+page_count: 5
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: d52ed83090a69100afefe84d811557ec38dcf1265094e92a9d2dfba38594e134
+    page_sha256: e6a41a60b98b06b4b17d59d960ddc88c4a0cda881da5ad5b892a57ee3d175d72
+    small_sha256: ab934ca6e91dcf96097135c0dcbfc7da2927f275ac39a2d46007af1c71a288a0
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 2ae9482c34eee364f43aad2c5b3e52575175d3b9e180c2a616dedf7e213fbe79
+    page_sha256: 4bf6ec0667f5f994778973d43a3f476b35cdaa59f73e180f33561615364c1b6f
+    small_sha256: 9c29113f2dd153f60e9f39d1961e614a03e6f24dc6f4882fef25794a1156c135
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
