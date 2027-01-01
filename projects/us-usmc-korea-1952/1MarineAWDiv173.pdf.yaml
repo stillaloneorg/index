@@ -1,0 +1,30 @@
+file: 1MarineAWDiv173.pdf
+holder_url: https://www.project1947.com/fig/1MarineAWDiv173.pdf
+file_sha256: 532ac952cadf98329f57e361c2815ed9a47e4f3e5c7a461ea610dba452ebb05d
+page_count: 6
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: dc0d8ef7867b3cf3e03a85d41dfc3d1bd509d32df7ec0c39469013c3d1af7a95
+    page_sha256: 834822754ed123c9c0fc16f8ab47ddd2408e4755b229bb803d5112d9bd1ab085
+    small_sha256: 36f5e829498cc31b8b87067af0c6e01ef619f13035b4c54812f47635b3b3994e
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: eb340ec5599e3bb58b2be2c048ede770eebbb96f01797399d2533c1b30fd5dad
+    page_sha256: 575b8a94673af9707b3824fcb79949c93c72eef0077b2f1dc5dfb1e7aaf03eb5
+    small_sha256: 95348c46df3babd04e11d64f32d6cdf643f5ed7fa30169e6abfa8d5de35df77f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 489166476b72747efff8177fc3f980d242cf01ba17e60218b52a093f26268244
+    page_sha256: ac8db42121f3e9495becdb4f40981e426684533950ecd9f34f626587ba3b42ca
+    small_sha256: 4efceaf8c674cf37fa7cb82a209e1eee5169c618f130253262de5bd22d02cf7e
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 387229e0bde44cd81f5500970180c86843f1321c766fa0504a00a0c99d22ffef
+    page_sha256: c4b12b9b3b871fdf554b5c850b6685aa57bea0da4ee6e149b2ee1b8986ef26a3
+    small_sha256: a06ca022bc5c70e2b38d54c93959ce065fb9c6a70ce93a4d34956e8d11117776
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: cf09510b726f73819ce488be08df0e70da70eb6b13f5489c0fafd2acf38c84d1
+    page_sha256: 728e6ba04202120e3be72c44fae6f97439a0a79ae632d0bf090ac62f0710f11f
+    small_sha256: 579d40d97cd6ab68684fec213e408263d6957c533d17818d09bd7596481cec85
