@@ -37,12 +37,14 @@ pages:
     sha256: e260f074343b074378a8329f375e15e176d7ce230cc98ef3c4cad8576ba4ec50
     page_sha256: c69ed559346526a64ce2a6664b4b240656728b8972bebb6e65b8f3652851a2f7
     small_sha256: ebf2ce11894be027151294720f7f897d9dfe2c057046c204dfe7a4b92ceb91e1
-  - page: 9
-    text: held
-    scan: none
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 141e8d7dabeb8f029dd25b1da2a5f824f69a20a70a5ff4db2e0334e8cc2c7cea
+    page_sha256: 98d641df8aad0409f65b83514d546e33dd7f665c2ac754da556c1e83c719b608
+    small_sha256: 29bf5e37d765e3193f3010f0390bd4a36f027b22d365a324ae71e1178b94ec4c
   - page: 10
-    text: held
-    scan: none
+    sha256: fdfb3afae0efa59f080ee20e4e7b14678f9ecc68057c71efa4dba7cf00ed2899
+    page_sha256: fffa7f98199d16ae2fbb3b8f5ecf1996a35b9492117d9e20caf820b360f2a65c
+    small_sha256: bdb455d098cc749680c02c15f2e608c8fab8a3f544f06ecdd390d09bcfa7824e
   - page: 11
     sha256: 3f47636fee26c86b46acb54202d35ac410aa6be6389ea8861f59409f7aa1bb64
     page_sha256: 82455936b37452ea028d21e4c810acf87a72b1a93f8e12c2f5da39b0760702ab
@@ -96,26 +98,34 @@ pages:
     page_sha256: 274d34092d74ee3f99ce8101fc33ba3c5819223933a4e2762e00518bf848bb7d
     small_sha256: 1b7a018cd35ce468a60305c0f4078b308d01dc99d5bb86994535cba20251f749
   - page: 24
-    text: held
-    scan: none
+    sha256: 91f785c4ac92a5e7ba218ec26a7af63b0d88d69f70a044cce3bf90e80e6a384b
+    page_sha256: 4b13149594653983a1b10e1ffa44d3cdd07aed32ede3eeadf5f3f710d8b97780
+    small_sha256: c20551bcc2dafe627de22471f3e1c91a5b17a2fbdf3b31c9405f4071ede759c9
   - page: 25
-    text: held
-    scan: none
+    sha256: c6a6e199ec0db962351007b387df72b6d4b006c37496f74e9c2a402ce1275f1d
+    page_sha256: 10ba2adcfa062ede00b96a29e8cd29e880fe92e22cedeb180da69426db8596dd
+    small_sha256: 6809dad1db311517f2d090a172b0cdded5c9ecdcaf2da73cc1cea30dcc957d7a
   - page: 26
-    text: held
-    scan: none
+    sha256: 8759e71a26e673e7e80c5c7f851a0bb013c34097321ee29439823ae56d2df154
+    page_sha256: a13fa1f1f29d8fa287bd103f1fb734ba8922ceede72aa802b56ddc987aaaf2fc
+    small_sha256: 094d929c62d466acc73c1219a3cdfb156dc73376f719761a9a55b0ce4e6ac51f
   - page: 27
-    text: held
-    scan: none
+    sha256: 775e4be89953bd01dec6d66455da365437f7a630a90aab4d5ace3c9fb56cc8f4
+    page_sha256: 0173c1c92bade42b8f3275f07b452656fff63bb8235bfbfd8f21926080b448c4
+    small_sha256: 0b56b39a91c867a8c4c93517c2dde120a85d1b32c7b0ad1347a05575d946590a
   - page: 28
-    text: held
-    scan: none
+    sha256: b03c0a70ecfd097ee7292ddea82a8d3ed89044f6f252197d232bcb625e4fa531
+    page_sha256: 610e847f436128b74481d4c39522b2e639864cfdeaf7d8a7e332cc9253f56b4a
+    small_sha256: 4bbc497fc7590af7779170d84cc900d84920cc92f19aec0caf42a1a8914df086
   - page: 29
-    text: held
-    scan: none
+    sha256: d23d6bfa6328ddb18c4e7e533c37bb128fcc44195f0bf61cbd103a2746631983
+    page_sha256: 1e38bebbb4f15210ba695628b9868629970a6fec916e279f114a5db8da7ac1b1
+    small_sha256: 7150d23f71948076bd3b79b1b1391156e6f4aa2005a7ff6932ba481d6407fefe
   - page: 30
-    text: held
-    scan: none
+    sha256: 1913f4b4c573331e996b165ba74ae8cd2fe7a1bb6bf51f18bca0a80f960a014d
+    page_sha256: 776df32c9099e24f7d0b690c50ac45a0ab99644ca1a3d4911b5b298d79f4885f
+    small_sha256: 1a6ec124e521bc2773db5e48c5988f0a4e9ec59c413f7689b27106333b5649b5
   - page: 31
-    text: held
-    scan: none
+    sha256: 2d526833a40ee6bf47d0ee9d04a119628ad450948e93d5111b086a9f0d16d1ad
+    page_sha256: 6434478fcd5569c91785cd8842096504bd3e357ee74c52640ec6afbebb33fe4e
+    small_sha256: cce9bcef1468f00831662d6f9ed90253daf0603c8c1dc19121ffb2248a502e96
