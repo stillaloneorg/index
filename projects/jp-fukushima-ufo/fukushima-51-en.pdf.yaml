@@ -1,0 +1,15 @@
+file: fukushima-51-en.pdf
+holder_url: https://www.city.fukushima.fukushima.jp/material/files/group/3/vol51english.pdf#page=2
+file_sha256: 5d969d18db9037e7a05aaeffd41563be315445371f9bdde76b692d05140c95ac
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 6ebc27c875f1ab0bcae0c52f8df2b8152328bd86f01c1200ca1af05efa0440dc
+    page_sha256: b6689dfe623d240517d541cd9ba4a357c5ab385bf32599392d6b354a3272f79a
+    small_sha256: b17c4d3b20b686292ea072bcd85e898b4e46a86a1d5e0c368400d6c64eaff6ae
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: 880a991c20186bfbaaa104b53703fe37bc57dac73408e40f4da388cd0ed3a36e
+    page_sha256: 103a1993478bc92fc0321c26909cb29c0aafd33a04e6a771a385e9b0a9b24492
+    small_sha256: ab466cb072e37388f06379dc474ee9790bc3dac4e4937e491d64935308480a2f
