@@ -1,0 +1,23 @@
+file: tottori-earthquakes-1943-report_pages_1-2_43-44.pdf
+holder_url: https://www.data.jma.go.jp/osaka/jishinkazan/pdf/6_syo_jishin.pdf#page=44
+file_sha256: c9643e48774bf7aff2b5cf3b47c36478b9f2f54300682919261bb4db63e43bc5
+page_count: 4
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 8d01a129e8430025c6bb31d1d6e7222371cf909bc8fb76bdad0f428d1d668d58
+    page_sha256: 5cfadcf452047f414d0f5d2c6ca5c608aa3dc0a2d53d2e087b36535e9de8bfab
+    small_sha256: fb988e19dd49b4f69868dde77b87c06a39a15601c0cdeb12faf2362084de9a3a
+  - page: 2
+    sha256: 7d727960765f8aad178c1b92e6b854e488a6dd82a0f7ccabc200f9fe86792ce7
+    page_sha256: 7b399a260229f02749d56bc09bf1cc8e90fe8ddf5387acba726305ef2d78e9b3
+    small_sha256: affe86c85172c3a3a33b1bd2b2c07af7f0d14b8a53bfdef20fae2ec66b85ae47
+  - page: 3
+    sha256: 623f3b37bc26bdc41e646c3d18a68dd5737af7cf47df777685735ced103d7fed
+    page_sha256: 00a59d3b1c5081789e3de6716be709076125421c8bc3ae0c87a51ba4f5eca270
+    small_sha256: b3b9d84c192aadb7ca07dcfde8ef9aea8d84410a76238bdd9248dd63a4fa39f6
+  - page: 4
+    sha256: 0227884ab67b0dc182f88d9ae4e385103da31712ddd73c58a8bf50f27d443c09
+    page_sha256: 0db0e59b03724cbd05f48a8dbb685eac8cf2d864a7d9df617e8de65f72aa5fc0
+    small_sha256: 5cb9066879850b13208b88514769ce576ad40797fd41318883d3312a2fbe88b2
