@@ -3,7 +3,7 @@ holder_url: https://data.oireachtas.ie/ie/oireachtas/parliamentaryBusiness/quest
 file_sha256: 49459afd1575e2967a72e5e6d9c61e80a534cb18ca3204768fd3acaa166443ff
 page_count: 37
 scan: shown
-text: publish
+text: held # the same record is read in dail-question-paper-2022-06-01.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: unexpected drawing on a stencil page
     sha256: 79e76cc73c367c6e46a7a477bad9f06484fc60011c51b6abe3e3bfd0195bb77f
