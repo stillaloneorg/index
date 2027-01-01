@@ -34,8 +34,9 @@ pages:
     page_sha256: e34557ad77b6164e43f6e48a44725f9e561e55ff4bc97a83f16fd7fe00a7299b
     small_sha256: 652ae3bdab76b6dd6e69c148491ea1f9cb6423d734c410272f7006a236233db6
   - page: 8
-    text: held
-    scan: none
+    sha256: 3e7283d59d6b8e0b78e8bda4ebe6c719e417b07e78a3a4ff0271c1d698681fb8
+    page_sha256: 23e31a17b7c1aaa65661d3ab20e716c08fda457c6ef170be1635750d5f90578f
+    small_sha256: d087579725aa62420b396d9baee1ef35335b05403bb931ac4bdaedfde3e13622
   - page: 9
     sha256: 0a08f8dd2eaf7e5b4da5dd8c873830659c3782d10f02c3a6e807b7cb7a51240a
     page_sha256: fdb23a5a1d7314071f670c61287d8e249d8896ce2f76668d17a0944a385f3757
@@ -48,9 +49,10 @@ pages:
     sha256: 4f193be066ff04dfb9e3b742c2fd9d63eafdda09c5b1780067816fbf29196cef
     page_sha256: 61ff05b4d90cec7120a6ba0b31c245718fcfb9757b326136e45a947fb5e0f8ec
     small_sha256: 480bb5611a1d7525cd6e7deaea615bb2c2c5ac17bc95410919048e6a0f81924a
-  - page: 12
-    text: held
-    scan: none
+  - page: 12 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
+    sha256: 587fa96d443c41e0b85410f305f9162d0e53232fc7c8176bdac5eb778480fd75
+    page_sha256: 307f5cd48f6c5060e711ba6c0de29a5b424f16287cd414cb587c6a1caa8932fe
+    small_sha256: 861a1cabef45dcd30e29054c10b69e55351363d1f18f473466798303e4e83973
   - page: 13
     sha256: 4bb9cf4d6a88f3b969942ddb8a5732c17ead93c6e6442d74a39412620332c50e
     page_sha256: 633b3ed842c3cbcb18f3796513b930ec3e4a050deae75411b286fd66f322623b
@@ -64,29 +66,37 @@ pages:
     page_sha256: 5ff92882f053caf09a70f4fdf242662c775b9f9cb6ef319b90c028483ca0b0fa
     small_sha256: 797f91f83f961fa984212e238f75bf8f17317b49136023ee5879cb1796a164e9
   - page: 16
-    text: held
-    scan: none
+    sha256: cd5745fabf6f42ac4837dc5a478dc00ee463a00ec30b883252df76431e12d75f
+    page_sha256: 3e83755fc47526f15cad20ec1f86ed016208d57270c6df43d2c7cf80d96a7d8a
+    small_sha256: b56a24fe70758ed596040f8bfa97106fd8e0d3ca0ca362541d011083bb7130ff
   - page: 17
-    text: held
-    scan: none
+    sha256: 88b4428f38fc3505b355787ce1c5bb0305af248e964dc6387566bd7dbf43f7bf
+    page_sha256: 830e078e198bca2e79917eb2ac96005ac6f8690b914ea5f0e4b21b5c5d72ead1
+    small_sha256: 7098e95098bedbcacf6bd9b26c2c7910e229d7d22e0807e1e0e4cc1e3afcf103
   - page: 18
-    text: held
-    scan: none
+    sha256: 2c16114a0954c696f4c395fae8140eb1c41a7996d251baca0e5f932964c453d2
+    page_sha256: 323c6d5528752fcaaf2833efcfbaf081e09c1fc10c62757dc07f76ccfbc0da0b
+    small_sha256: d2b6482d9fcf76e06fe724fb87d23b6fe062e0079252729a31a58c15ba51a080
   - page: 19
-    text: held
-    scan: none
+    sha256: 2ac20ca43752a0c48510d746abaac6de3085b4eede9dd7f3cb5f1c2f641d2955
+    page_sha256: 5d64217e84da8884457b2b35f656fc71605859ecab4e72e963b0d490b42c87eb
+    small_sha256: dbbd2c81676407f66bdc67882c8dc075a461949b516db57b2aa7c5039c42f908
   - page: 20
-    text: held
-    scan: none
+    sha256: 3bb6714954f800bb64de7fb7cb422fdcf2c9f8132048c21eb434a1d6ad2ee864
+    page_sha256: 9a65f1dcb002dfdf9d59836463a77c2780d077b6ed91d4af05ef0c9b3d181f01
+    small_sha256: d8931f33996b365e20bd70a5780e9a91a244c5e22984a4a409898b1a7218e10c
   - page: 21
-    text: held
-    scan: none
+    sha256: e7329a3fe359de34cd34463fa131b31ae0a9c13f3c96be8b8e4c0d22ab8d295e
+    page_sha256: 40f98299dac826c5aeda2cfeb9b679f9bb0415d366282115cfe9da42e68d02b4
+    small_sha256: 0c2511112925604869eb001e8e8938d295847b7f3debc98598da753eb49bab18
   - page: 22
-    text: held
-    scan: none
+    sha256: af23211974d5bd2f3e21d27486aaa91f784f85f69b28b1c4212374f93fcfcfb0
+    page_sha256: be9253480e14dc20ad74190bb1dd213c197f54751835197fbe8ba43aea20ffdf
+    small_sha256: 280bb328edc6d7572f078393e89426a43bfc79996e169e4a2d472a0d29af1f15
   - page: 23
-    text: held
-    scan: none
+    sha256: 833d2f34f185b5e2dbb0a70bca38355e4bb6e13ad6fd577fdffc909acdd8092d
+    page_sha256: 7689b934edfe704089f04a12eefcdecd8c763a04f7f4872659e801a017924efd
+    small_sha256: 6a13724fbe5ae3e1767ac5e52060223965c42b89daa810af846071632ea3864c
   - page: 24 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: stencil outside the CCITT page rule
     sha256: 0b97967a9334d64b8a1d2daac39ab168ce1dbf180dcedf49db0af477c94811f8
     page_sha256: a3f9d52015b6d0317dc6a835443c38be7892591147a034dad6394cddfc244dc6

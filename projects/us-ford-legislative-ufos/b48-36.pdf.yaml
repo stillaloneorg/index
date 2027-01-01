@@ -34,17 +34,21 @@ pages:
     page_sha256: 20c7da57a3c3ff23e95fbd07ca66441bf3a5ee24728394bc4bae81610d288c71
     small_sha256: 3ed116695b3c11938665969fd0b911039d228b6ec5a2ef22dd1bddb72497d5a2
   - page: 8
-    text: held
-    scan: none
+    sha256: 49abf39a99053ed467327a159306455f5e6abea027856e511142225788b9251a
+    page_sha256: 28ae6822486fd4d2f8ab105eec67f6989e50036fde066abe7c165941e03d5958
+    small_sha256: f7c370aff142cbf62099421d133a3f6d5fb2cfc3b21ba7fd8bc417bba8a0ddba
   - page: 9
-    text: held
-    scan: none
+    sha256: a43882adbfbb60535f61e3730d293535a24c9e2195443fe5fd5b19bbef1d23c1
+    page_sha256: fc1cdbbb5e39de97f9411bae8baaf2cf8b8ad2de931c640f4c595c0c31f7924b
+    small_sha256: dbc7a6f3d49e2390e7a4f9c5e0d9c13052f96bf9caaf5ad20267574dd9150ca3
   - page: 10
-    text: held
-    scan: none
+    sha256: 1ca4c179cba700f427e155aa995999687bdf6f702eba91b31a5bc6d5c21bc6df
+    page_sha256: 081547a65fe636b3316f95f97c630e6b64dde0c7d35ca143e161c873a087d42c
+    small_sha256: fab51fc0677444a94fabcbf58e211d91f2f2b0a988b0b565064f46d1e613f361
   - page: 11
-    text: held
-    scan: none
+    sha256: 9c68e1496880648da7bac2fc1e568065761f06f7f4734fceb2a98a39e699a6d2
+    page_sha256: 17c6a093aa3ed28aaefc55210ef95f14b460dc386de43d349500eecd655d3145
+    small_sha256: 138034985cb28bcec7edb1000c0c10c3a8ccda2147d9678559de9e53dca0f482
   - page: 12
     sha256: e8b64cb4ea9e78b12d7b0804c72e68dae68a3861ad4fcd8bc30ce89536001156
     page_sha256: 576136c8017f5cda349398197a602ac533c2bf48cfdd7beafc1abef89260b6b5
@@ -150,8 +154,9 @@ pages:
     page_sha256: 95cf787b2c386eaec2433367cb9aedfeb03c6390404e50cc0892a62c13aa82d7
     small_sha256: 879474c403b3316ca9e777b1e1abac6d3fe07bfaf79aa8c74621704371afbb9d
   - page: 38
-    text: held
-    scan: none
+    sha256: 0fdff6602a98d6928ff4f99b80af240e532ed4eac2d0dcdd15ade1f60347210b
+    page_sha256: d57901032c1ccae38e6bc80baa6a02d9acc8459dcde1bfebd77c38838bff6bee
+    small_sha256: 5e02318cf49b4eb9ecd7a59df54fc0b9f7ae8e9676151e1617fc83ec9b21cd26
   - page: 39
     sha256: b5b632a09009957a9f65d5b6d0b0d7306a01cf322ffe0e777d6b241c18f937e6
     page_sha256: 84cc02411fa6ae659ee7fa97b9a5799d80ee547253a570d2aaefe02e7d94fad2
