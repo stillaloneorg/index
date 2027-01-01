@@ -1,0 +1,39 @@
+file: bolender-memo-1969-10-20
+holder_url: https://www.nicap.org/docs/1969_10_20_Bolender_Memo.pdf
+file_sha256: 0794c99d387c96503129504c84b6c8fb36b486f386c9adfc4d52f0fe0fc416a9
+page_count: 8
+scan: shown
+text: publish
+pages:
+  - page: 1
+    sha256: 258cf661a5223136e0c7a0a648245197aff177e17c889da9163914b4b4f42cfa
+    page_sha256: e801fd1d2da0001c4229c8c7d4979bbbd7bb4e49ce60b22de4058c5a26523769
+    small_sha256: 3f09cb6817b7d94c05880abe4cff8bc6e27bc512b74e2c1e8c8ac97dd4547f11
+  - page: 2
+    sha256: 70a9fb23a560277f7dbd7672dbef382f57fa403546dd7524ef1c8e9f5fab55a1
+    page_sha256: 9d7c07af2644ba298768828b22722824c889b9b912339772d77e48c39c7bbabd
+    small_sha256: f8c900b609aaa37664db4733d0db7778bd74b387ac1a7333b712349dd631e6e9
+  - page: 3
+    sha256: 2eb08d2a15fd43dc9df7978e60b2c4ed418b5272306f1b3a631c0feaaf9f3fa3
+    page_sha256: bb7b65a382308fe5c8009a572aaf3bdb7e679e822ee280e4b626c6c6ff585f43
+    small_sha256: 58b7f295c822b9871210c8df0d2302159b9d77ac6509fb7ffa51d0467f87ce14
+  - page: 4
+    sha256: c969e5915a8efd006b70cd18d1fb0b4bf62fbd467ca6beba3673f9a133f0accd
+    page_sha256: 59050569d2a1914e5bb7df89a99e9326f46ba0305df1551f5783ec0cf0802ea2
+    small_sha256: d2070f78f2528194f0d788ffaf44cb28399b2828ab4fc75ac795329c97932cef
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 3bbeb3f69aff11b187fd7f9e59a3f5a45b6196846b7db2c557984dc1fa3bed01
+    page_sha256: 2259571099bfc7577b8276ee8d0c00e1cdd937c2549ec414486f26c9d88c06db
+    small_sha256: fb53d08347b2994be0e89b6b2feb416288232b12472cfeccc92d41a9aedfa405
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 75deec468b0ca7dff8dd0e4395f5db725119cd132648eeb51da59c7b98c8eba2
+    page_sha256: ae1c0766e802478b4aa5944ec0a8a224e773b6ded80e5eb81b246424e5be48ea
+    small_sha256: df9ee298c4729875736d5c069d100580d3fcfac21a86579e1c054e83ed365fa5
+  - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: 5545e0343b3988c3724ea58112de87c993c2ff0c687b26bd72cec8f187371efe
+    page_sha256: d4bed1e82290d9766a101b6cbe023e969ede9d694699fe3151e893594fd45da2
+    small_sha256: 64aebc23d91b69da285542289273310289f324de24e9ac6b3297d7d9237fc84b
+  - page: 8 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
+    sha256: d5599811820762b8bfe60327929cb8e40b71b9ff30f4afcd1dcc33c80b4a7f6e
+    page_sha256: 6f5f361a04433b1be529c6598fd4a0b617225e847a7567db7591802d5eed8ef1
+    small_sha256: e5d00dad515c6b06481c3d9ba5ad8da3fcd17bd1f57c6f632e5ce3becb1817da
