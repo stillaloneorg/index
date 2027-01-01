@@ -1,0 +1,65 @@
+file: 9cce-4.pdf
+holder_url: https://www.aec.go.jp/kettei/hakusho/2025/pdf/4.pdf
+file_sha256: cc0933dc041d81d6f192b30a6a3f9309e93ff545a41159bfe21343b43973b46a
+page_count: 18
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 51c6d4653fbcb310d498286d4d7685272aec73efcd37f5d4a49984a4c191fcc3
+    page_sha256: c0a26f6b13dad24445f1c3094bf92a016d44c7eea54824279b736fd4d3239d86
+    small_sha256: 61f81317bb45cabd0a7268a5eebd87ab851f93e218fac6420cf55cb62e4c5698
+  - page: 2
+    text: held
+    scan: none
+  - page: 3
+    text: held
+    scan: none
+  - page: 4
+    text: held
+    scan: none
+  - page: 5
+    text: held
+    scan: none
+  - page: 6
+    text: held
+    scan: none
+  - page: 7
+    text: held
+    scan: none
+  - page: 8
+    text: held
+    scan: none
+  - page: 9 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 3bea9eed95fe34c5fd4add6fce39bfdac91a8a54567d8038d48e2b8c7d717bbf
+    page_sha256: 1bd87e3c4b1b48431cfb66f7cd5c72d36cfdba2e4eed9b2e6cf5f61443a0bbdf
+    small_sha256: b613257e3e26b2378fda1c2c50417eb32342a64fc1478327e16d82882e1acc62
+  - page: 10 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: b0e41806fcfd86b6ff4b88047cadb23481e51d1a41114b964adc3460a6227fcf
+    page_sha256: 062c21d261b60c5e71d725fd716a063a3f57945085e0a3c0c5fd1bcc90122011
+    small_sha256: a671f05d3ec87e48af54c556b6c6e2967b54b805b57d9121b8051c4fec54d5f9
+  - page: 11 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: b84c227157875c4f15121f70cd90f688939862a1b4c2aae60aa5b3c2a0a53b6d
+    page_sha256: 9e9b077c9d06848d3ba9967ebdec0a10e8ef7266614800828ef035c4e4b93507
+    small_sha256: 69fecae11bc17e7a35c529ecea39200eb1181d2376fa80557ea6cdc24c0712f8
+  - page: 12
+    text: held
+    scan: none
+  - page: 13
+    text: held
+    scan: none
+  - page: 14
+    text: held
+    scan: none
+  - page: 15
+    text: held
+    scan: none
+  - page: 16
+    text: held
+    scan: none
+  - page: 17
+    text: held
+    scan: none
+  - page: 18
+    text: held
+    scan: none
