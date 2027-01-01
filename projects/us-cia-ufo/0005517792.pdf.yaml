@@ -1,10 +1,11 @@
 file: 0005517792.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-0005517792/0005517792.pdf
-file_sha256: null
+file_sha256: 435e52c1fc7e9573fba6f8c6c7e53ee019461d871d0f6460848f0458de397af9
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 63541d49d2a469aa09bbf17fae97f06df4204cf9d978d9b711e90b0a446d49c2
+    page_sha256: 35b6dc628dfe748ee03b9f903bb8b2c3d11d1d8bbd2aca7e5aff28eff9391bc9
+    small_sha256: b04416eb1c6a7966ba5c8b682970630e3af4e6513fb171d180d5475218f0eee5

@@ -1,10 +1,11 @@
 file: cia-rdp68-00046r000200090041-4.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp68-00046r000200090041-4/cia-rdp68-00046r000200090041-4.pdf
-file_sha256: null
+file_sha256: 00bc3561117ab65f7e74b94fe6053defb12e5071205b1590763e3c73da3e7ac8
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 471124b431bce264f5e133bf7d473dd87d98d6a98019afbd9f301daae7154bc0
+    page_sha256: 4680f308d4fb2e07c0e8a08dd36e5e33eb0bbc54312dbad6dce0086022f1ae0f
+    small_sha256: 7dea29c15464a66ecfab487697fe25573e43cc0238ca64aa4c4dfdc2a32cd03c

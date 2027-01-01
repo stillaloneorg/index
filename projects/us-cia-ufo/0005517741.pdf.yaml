@@ -1,13 +1,15 @@
 file: 0005517741.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-0005517741/0005517741.pdf
-file_sha256: null
+file_sha256: a6a29e27e360d36474ee3cb89b78ec30b25913f94dc3cb42b5d1d501d8988ce3
 page_count: 2
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 7ec25d941134bac53f4da6002f7c0ee39c499d1ee59c1f1988f5f847c2bbe1c6
+    page_sha256: abbf1c8d9d328a16d232639e9a50ac3e2a2f3f9546f25ac1cedb1b0a33d2148d
+    small_sha256: 3475532cebdf939a781214dfd41c5c0cda145da15805cc14461c561235b6bd4a
   - page: 2
-    text: held
-    scan: none
+    sha256: 730bf07dde1eb41f17fd57b7957622abf79cdc6bf0953ee35ba696fd7b2964f7
+    page_sha256: 7e71f772c8f14248da8050989d4690e64aa38812b023e8f70183e59b3111572e
+    small_sha256: 67aec5a7c5924a6b044293b0ae92ee0bd881b3c741af8e4fcc1a35ab532dd81a

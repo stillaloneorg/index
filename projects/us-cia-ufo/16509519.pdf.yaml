@@ -13,18 +13,22 @@ pages:
     sha256: 07d66f449a0b0eafca381ee80f167dfdecb502439353a0138a73d87ffe037446
     page_sha256: 255e0ee78815106a5022d4f32e3ff37b3f0a77173f3dc6ee9c04678575cc5fe4
     small_sha256: 90e2f99b8e536ab0d9a5e74c6caefcf91f4a373e014068a3facbeb98cb0c5110
-  - page: 3
-    text: held
-    scan: none
-  - page: 4
-    text: held
-    scan: none
-  - page: 5
-    text: held
-    scan: none
-  - page: 6
-    text: held
-    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: b5c809fba548982a7668c4b924dc2befc1442eea58f29f03ec79921fd8ed0d84
+    page_sha256: 4d4c2fb7da98c68f77d701c35ec5f25b262a6f031c3e2dd2382438462d15f55f
+    small_sha256: de65a71d05686921998942e1e1d1beaa4c6d534dbea330a040d7d17dc6b8e3ac
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: d905ae9590d76f7f620dc4fbc0ef9c289303851e2fd7c816eaf3367c180935cb
+    page_sha256: 0c8664ebf661e26991c3c43a725523ef94bd2fce7d4ff6e9b3561f8a9164aebd
+    small_sha256: 6c0caa62c80b40623202ce28c74510ac05ecfd2fa8de228e96900f75b4021db9
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 19908d053ea125f0ec81ff1c3796399c07b611a642df1c86930f976a47e437c5
+    page_sha256: 40d2db8b46305dbdfca25102d385c71b6d97d616663901d1fd526d363b9b4d79
+    small_sha256: c2ea09b9fb80079668fa05aae37bfa28cb83cff2b7cf5aebaf17d34c43432706
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 0fa0a781d6f948a2fe7c22f4817ea0c85a1c6af8aa2819110da36e25e48ed6fc
+    page_sha256: 32ab6f7464280cb0a4f48639284b2a3fb25cfc6cc7eb4b133069e61c85c8aa37
+    small_sha256: 3c7d9054c4c4ed6b71a0c4c917724871900e8fb04a3ccd1cd197b90cf683033c
   - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
     sha256: 9c4e024225f8ecf246161025a5898e4000d320a9183e7acd4a0c15a9639313b2
     page_sha256: 0d53aa0006f8f97a89572c3b09af61050a7d7f151c40fa6ab61570f2a15117dc

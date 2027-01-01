@@ -1,10 +1,11 @@
 file: cia-rdp90-00806r000100200074-7.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp90-00806r000100200074-7/cia-rdp90-00806r000100200074-7.pdf
-file_sha256: null
+file_sha256: 0d65130b6720b4b21760619af09b6a921de145fd7e158accdb8ff917357a5664
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: fc1a58abfcd083ef3c6740686867319e21ca846ec718b81f6847ade8f2c79b52
+    page_sha256: f7f114cf4c51a41fd9bd64f1348f47e1a6b8f4bb92a688e93342208b5b025dbe
+    small_sha256: 9c0149a9e89d5811be0b96662283efd568a59bd4fb56da7f34d668aabc3c29ca

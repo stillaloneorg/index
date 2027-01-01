@@ -1,31 +1,39 @@
 file: CIA-RDP69B00369R000200240055-8.pdf
 holder_url: https://archive.org/download/CIA-RDP69B00369R000200240055-8/CIA-RDP69B00369R000200240055-8.pdf
-file_sha256: null
+file_sha256: d9a11c26e0e7f7463fccd78e7d9b8ab6294f99c5c39b9e3f1bbda7b214928512
 page_count: 8
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 33d86221f2979a5fd9bb41127f4607fabfd243c4f80a1d3634b8e729165855eb
+    page_sha256: d37c976e549d604af9d610e79e997a44f764b81867e9f10c4fb33c0debf46f70
+    small_sha256: d969b1120fb5472544d6bca6711e71646d4b5ac1a8b98e6374216c775fe2b580
   - page: 2
-    text: held
-    scan: none
+    sha256: 82ea363e3233ab8713fb78edadb9da0fd47dc28d9b167fa9cf7f33cc666887ef
+    page_sha256: 8851b6c7df3e11881c9965233600e1d18c6c792af91fad1291a4b1386e43b9e1
+    small_sha256: f1aaee09083846190c794a01acbb3561eae0baf350ecb2d124ce80775f9f1a38
   - page: 3
-    text: held
-    scan: none
+    sha256: 678920470a59fcb1c1bae80c7f3142a54994c783084c1bd81c59b957ff94df61
+    page_sha256: e5725454acd8e629b5f3a7bfe982fbea1f597be185715a1772ab37538e9c981a
+    small_sha256: 0444b7c5545ee12922dad3785cd6122f048812f6c33417a6697ba118bf982b18
   - page: 4
-    text: held
-    scan: none
+    sha256: 2e7ac903e2f28732c88ca2f0b7fc16d3a7b247bc862ec954a4639429699c78be
+    page_sha256: 79ebc2a3dc1d226a00f8323a285a590c7098ec88ad8e592df05a9c8189479e54
+    small_sha256: 850f8ba414e809b6750f928efcd98c61060695b6e026017ca2e9f068016cdfbc
   - page: 5
-    text: held
-    scan: none
+    sha256: 6542cf7774ee9ad300336ec4f76ec9cd9a54fb65600be35fde5310096a8712b2
+    page_sha256: 1c236f2367578a7a94638f17160a5fd19dddeaf08af4117d1d4855e4b55c7fcf
+    small_sha256: 1e94d229e432050d00bfb6b76518ac0d89178f183843e0e2982192f4d2ecbf0c
   - page: 6
-    text: held
-    scan: none
+    sha256: d214cfadba7f8ff3622e17e82d0c1511d1229acdc5f5829a9a4684816d648866
+    page_sha256: 0a62d4229288320bd85439f3ed51f3bada31ca038c8edf833e07d52ed8d8a4b3
+    small_sha256: 871d20b880acb4dbbc178ebb8f96d35b787ff31544c47d1cbcb7ccfdb82477e6
   - page: 7
-    text: held
-    scan: none
+    sha256: d8ab5a39985a97ced67c5dce94344f034991e5693e763d9b154c28f29f75a906
+    page_sha256: d192bbb450af023fdccd2be23c70f7e794d588bfb85ff7e07ade14ae8d7af7dc
+    small_sha256: 0fa11163689a64e7350e40a979604f781bc7a521e5cb63db4fc05b432b4c194b
   - page: 8
-    text: held
-    scan: none
+    sha256: 568feeeaf7bf73d3b04c1c9529fae60e7616bf893ee78ec14689461ee7a6cb01
+    page_sha256: c33d796cd10964081569ee631e93809d23c961faf5aed19564c4b5236ec4777f
+    small_sha256: 19bc5b8b8d9427ec72a1bdcb0961b1070710af845ce5bc2527d826d1ff53e6a9

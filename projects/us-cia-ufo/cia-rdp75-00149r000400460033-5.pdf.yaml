@@ -1,10 +1,11 @@
 file: cia-rdp75-00149r000400460033-5.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp75-00149r000400460033-5/cia-rdp75-00149r000400460033-5.pdf
-file_sha256: null
+file_sha256: 5112ce0dfcf82673cd2ea97639254a3003c69dba8e594e2c0fd78553e170ce18
 page_count: 1
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: a4373fb42145dc2212b3bc2786c6bdd3df0021a8654b41d4e6ae3ac4e2306138
+    page_sha256: 55afc56d8a43de4ba3e3e969ef8815db7873d43f5e0d1c8bd71df95fa04f25ad
+    small_sha256: 824e85a24c212229bbaad413efa6515195ec63ae269e7fd23d5e54715a093144

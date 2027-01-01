@@ -1,10 +1,11 @@
 file: cia-rdp90-00552r000303250001-9.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp90-00552r000303250001-9/cia-rdp90-00552r000303250001-9.pdf
-file_sha256: null
+file_sha256: e16887a020ac440f1ae2275b811c9083d0e8c982e78d5743e1f568e33acc7a9f
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 3f5396f53f3f880cdfde8fd324c415c69684ad068b8139db59f41083f9cc8602
+    page_sha256: 43fc3ae06773dd40dbc68532664223f5a35963c27bd37b5fdc631d7f0667b9f3
+    small_sha256: f04acff2186aee0fd979e13511c7f62cdf28421d48d44e075ca2cb58eefc7af8

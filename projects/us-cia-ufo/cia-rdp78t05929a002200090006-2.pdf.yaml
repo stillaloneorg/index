@@ -1,10 +1,11 @@
 file: cia-rdp78t05929a002200090006-2.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp78t05929a002200090006-2/cia-rdp78t05929a002200090006-2.pdf
-file_sha256: null
+file_sha256: 9b896552f55732336b6a72f5e3372481404e9f862101bb37246fe076c7732f5c
 page_count: 1
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 8104817119a4b6680e54eea4464e1acb8177d78896814975a0a178efd4143e83
+    page_sha256: 964a4ef842aa6abb000e5a4daa9b660c7a1ea93540104e893907fa0e27c41e67
+    small_sha256: b9aad6b1aa9287ee79d1d224ee9a8340678e44111813f9c9ece1904bebdbda0c

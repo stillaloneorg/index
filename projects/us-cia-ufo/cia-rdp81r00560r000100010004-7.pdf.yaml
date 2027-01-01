@@ -6,24 +6,29 @@ scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: b06e47485be9bc1536306f47c56a3d8bd94b4e243ad8d48e9c36255c69f2edc4
+    page_sha256: 6470da1c9188b2e317dee387344c706a96068f932c44a4e2c0d0dcb7b1da3cc9
+    small_sha256: 9eca45315ef1dcda76ac38fc21269ba5d980d071d371940b1ca9556a356b81a5
   - page: 2
     sha256: d50e57842d186f23127246dd554299d45900778b14d929a3270050d47bcfb0c4
     page_sha256: d72ea6beaaf9cedf28025875b0c6e2da78cdfd27a6166a66faf295c42b72957a
     small_sha256: 9f492edc9df9184d33bfc823d1fceeb08fb7ea17a12b94c32726b6367dbdc469
-  - page: 3
-    text: held
-    scan: none
-  - page: 4
-    text: held
-    scan: none
-  - page: 5
-    text: held
-    scan: none
-  - page: 6
-    text: held
-    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: c121cb73dc71659e615d2792a98360a12e29d52086205e1e6305b0795db66957
+    page_sha256: abd84e48eb93c0e8ff54cda1542311e8999c72e0af62f3315866f7d652d6af00
+    small_sha256: 03c45312b336797bfa15cce83087ca2f491dbbc0723c4c3f39ddd2f9ade7df67
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 78c2fe0b16e41de3d3e60bca05174597f4df3fc0d5ea2215ba5b8ccfa0a10a90
+    page_sha256: def20ce5bbd0502b629816984d8061674dd200e2bdcebdb4c33a6e4a7db18bc5
+    small_sha256: e07304070f6217c9b8c6daaafd814e748e4fda7f9477b7b59504193370a073a5
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 7fbbe6b2bbe85473f48c1413016b73355d061e70be574822954a4bded5ea73e9
+    page_sha256: b3e10dc75fa4144b578683745d2262b643cdd56ae7bf806aafb07f46015d1aa6
+    small_sha256: 47d9321538cdfcd2663b347cc985d8ed594ee1ce9ce7572e1de1ca70df56605b
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 3edc60a3e3a46992e51aec22447f7b84fb54881583fb06427749463fddb306c0
+    page_sha256: f2c0a7fbe6d57b0760e18307a30bb4d8d8e923434536ae9671313f6c669e8e0f
+    small_sha256: 3a41b10d7637000edad059eea9f4cd54f42ae0ffc145f9cdac3a6daad59abc07
   - page: 7
     sha256: 23838a0c2e75d6943de4ff842204f965cf51b039c1326092d87cc5ecd74335f4
     page_sha256: bf84b9aff582c8f647f49d1e6cd2993719d235da4cfe6466b60b9d3ba0b36bd5

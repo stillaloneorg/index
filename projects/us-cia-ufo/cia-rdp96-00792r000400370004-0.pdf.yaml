@@ -1,13 +1,15 @@
 file: cia-rdp96-00792r000400370004-0.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp96-00792r000400370004-0/cia-rdp96-00792r000400370004-0.pdf
-file_sha256: null
+file_sha256: 261e8fb967b0fdb7832e2d2f1f232f5651816337afdd121cc2f2099827237427
 page_count: 2
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: 9ec6671c5ca48589cf800d699e3ebd5dcf0e791017d1d97e1faa8511555b9369
+    page_sha256: 9cf7487338da70c9485c63952e1668fa29e9e296f3703c63c79aa3a0ff658f42
+    small_sha256: 4c610fbf565bd333c4ea11ea67e1aaf1ccf4c96d9025ec0f6eeac953d56e7758
   - page: 2
-    text: held
-    scan: none
+    sha256: c4271e38c39ced15bbb3a3cc764382f610bb9cc56b80c2858ea6e058a39f960a
+    page_sha256: f0efd55ae8024a113288091b3465caf87e501442952514528f19a417dd4f5ee4
+    small_sha256: 93f0f642ee910ae2bcda26de232ea4ff1b01aeb4fff477f3ec1bc5db4a7e8a45

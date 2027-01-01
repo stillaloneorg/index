@@ -1,16 +1,19 @@
 file: 0005516572.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-0005516572/0005516572.pdf
-file_sha256: null
+file_sha256: c75961cb38a4c1190fdcdff94f3fc29da45facb199de17ca8b06b5c52ed59232
 page_count: 3
 scan: shown
 text: publish
 pages:
-  - page: 1
-    text: held
-    scan: none
-  - page: 2
-    text: held
-    scan: none
-  - page: 3
-    text: held
-    scan: none
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: ea2deec0d8a503ad93bcb0f4db403164a91285b4bba197b421bc655324d219c2
+    page_sha256: 242bc5ff50121d37677e6c6c50fa911981ad5ceb63afc5ecc0bb0bc209f2f144
+    small_sha256: 3fd4b7ddd40c8590853282faafd8198873e6ec085328c0ce3282a3fab95d893f
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: eb0c7eaf88d32b6b592d27ca1f597d0bd21433d6570ea21fa4b33067a382c295
+    page_sha256: 9a627f61f80cc2b7fae7ff6e83ded84bec58867c5735ce7827d5138fec479a76
+    small_sha256: 67fa7929858770524816e9cfdb8ed3101bcd04c727c8665e8c96d68e402b54c3
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image does not cover its page
+    sha256: 2d6b181c12a66e35b7818063b497ac1804c1960b42530e985f4cff9fbfe692cf
+    page_sha256: 6ba4245651d71bb8ad9e675c0eb0c263d2079495a21fc0cbf8841ea942e1ea56
+    small_sha256: 9719a95f66b045c1699107f5d3b03dd87379a73f0fcdd046bab48c75803a127b

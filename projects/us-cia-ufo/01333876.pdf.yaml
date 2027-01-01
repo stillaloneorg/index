@@ -13,18 +13,22 @@ pages:
     sha256: a6c9cbabb0ad33ab8d2a992a3c43a0a171ab4dcbe963c88ff73cac28508e9a65
     page_sha256: ed9ffc2f7b579382cf3aaaa9ab74ef2ed2534a5f1366c3e846569997ddb48ed1
     small_sha256: 946fef04b62062c0497355c9bacbc5c74e864d3b6509c158375d90d2c2da9858
-  - page: 3
-    text: held
-    scan: none
-  - page: 4
-    text: held
-    scan: none
-  - page: 5
-    text: held
-    scan: none
-  - page: 6
-    text: held
-    scan: none
+  - page: 3 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 95ac893930ad1041846a18afe48922d17ecb2c25d28876926a58d707b6e28aaa
+    page_sha256: 41a53e9931a192ee24b615d35027d237384dd787009f328ffe2358b4ff05bbf0
+    small_sha256: f9cbd086d60a206b7aca7d6ba625672af7fec24bd9a2e3c201f84c6e39cebc5f
+  - page: 4 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 8c232c898120db19653460684b95d748640fa2164a0054ca0c5017fdf05a8f27
+    page_sha256: d79fb5c134e22141174db92558e2153c466ab2d2f5a486866602a506dbd459ed
+    small_sha256: 7cea9699adf48251a2a17d49fe8985541a381d672012bdf38eaf61b1013b9198
+  - page: 5 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: cdaf37b6e1f1ca10816b4bdb1f38902228868f5d593574eaaf43540c3bfd20ec
+    page_sha256: 16384fd3b7b888d24e7bbe7f86310e17c3b5c6f7e5cde54edfb01093653fa7f6
+    small_sha256: cffd17d21ecc786f44d685d4b22635702dfc322ce36a51f92c5fae1d52e83882
+  - page: 6 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
+    sha256: 2c7a75b1b6f4af541f541aaa6da3d51a3fd1c3b35729e47beff5662ca9bbd7c3
+    page_sha256: 828f293e4d7917c7f5bdf6c5822fedcbbacf596cba32457baacf285d1b5dfc5a
+    small_sha256: 00d8a3893cfe864b5552ba746d3ccc31f21f5a616217e67ea4b7d14b31ffb18e
   - page: 7 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: jbig2 image
     sha256: 606fa54d8d5ef028ce5dd0ce53eca58954d0a2c2848790244efae027f0bda78f
     page_sha256: 9307e31ee73620aa253813906a6ceb9652a90ff5c26e1b2848483d684075346e

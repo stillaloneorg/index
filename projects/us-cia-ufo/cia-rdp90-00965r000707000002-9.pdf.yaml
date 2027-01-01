@@ -1,22 +1,27 @@
 file: cia-rdp90-00965r000707000002-9.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp90-00965r000707000002-9/cia-rdp90-00965r000707000002-9.pdf
-file_sha256: null
+file_sha256: 624b7b1e6f889e25bbdf876b22dea67ffbd6cb4ab0298b4a8a1d89c6bafd6ba3
 page_count: 5
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: dea357fe74c28dd3eb891ea105fcc7b4d07d51169b38830028549c57233e04eb
+    page_sha256: 95595ff86382e59dcbe2e4a53c5ab5b6103de58d6287d02bf734c543c1ebb4f1
+    small_sha256: 51512443d9589807adca77271f37d887d3e31ad7598e2997e7ff843a10397bee
   - page: 2
-    text: held
-    scan: none
+    sha256: caee998aba9ada5bd5a6f52aac6f3157eff2ee5766232ebf238ced1355a8636c
+    page_sha256: 0039338ea48a45b34feaffaf5b50a9aa3d85e9a56dd4485b71be18e84ab6faf1
+    small_sha256: f591d5d796858356cac30f03bac558ef681444f286e1624dafd9e0cf9986bfa7
   - page: 3
-    text: held
-    scan: none
+    sha256: 9aa0e0aba212616b9f995fa0c34ca394a2a4dde499fab477d8a2820ce6a88cdf
+    page_sha256: 547ccb8c558b7c5964ad7f48bade227d5bf0ec770db2eb9e2e0b92a2eb281a98
+    small_sha256: 006c55cbbe79e6c234319bf460886802da8cf45df4604d7c2c80f66092415622
   - page: 4
-    text: held
-    scan: none
+    sha256: 0252359ff599f5f7fdda376d3fa4f42b60ad8b232a87fbc29d418d0edfbd740a
+    page_sha256: 510dcbc6d9bc94ab5e0d4fcfc089a936d81c9384c147ea5ffda279b295e32a50
+    small_sha256: bb40d5ba6d4b8e04c60f03dca0ca43ca4d78f9aa707eb3065d7373269770c98f
   - page: 5
-    text: held
-    scan: none
+    sha256: 11c22bdcd403d169de9102c8350dc9a4c674b5e44240f69d96835b5142aaa5fa
+    page_sha256: 3038d60b8f2cc43314e053c91ec65ba558bc5c8652d4b66c6da1ef617efc4511
+    small_sha256: 9a705e8becfa0c44393d892cca47d581b2f110fdfb21a7ac0f80c481325afdd5

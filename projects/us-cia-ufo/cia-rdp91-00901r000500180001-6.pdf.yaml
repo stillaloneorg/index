@@ -1,16 +1,19 @@
 file: cia-rdp91-00901r000500180001-6.pdf
 holder_url: https://archive.org/download/cia-readingroom-document-cia-rdp91-00901r000500180001-6/cia-rdp91-00901r000500180001-6.pdf
-file_sha256: null
+file_sha256: 5ccc0a08f557645fca0712195fdfe7edbce6cbdc99fc09f53176970f14c12986
 page_count: 3
 scan: shown
 text: publish
 pages:
   - page: 1
-    text: held
-    scan: none
+    sha256: d1bdb72619c29d5588447e1caa34b2c4eae168ee83ad5090881b3632621cb524
+    page_sha256: 57b40761e9adb85cebaefde1ad416b2c86f5f56323b584d65fa2b6c6b59fc662
+    small_sha256: c403efb2bd95c786169c12ff01877c0d3c09c9cdff73e128d17be38406644b10
   - page: 2
-    text: held
-    scan: none
+    sha256: 55748966415856347ccb880d7215d3ae5075724bf4258aa818150920ef38e125
+    page_sha256: ef951a58ea7ce1b5ecec0541a6c43c467adf937dd99c728d61fd1881b5573569
+    small_sha256: 799e9ea7f8b289ab0b782f3cf3f9aaaf4e02db5c57a8f8fddced159dad649e5e
   - page: 3
-    text: held
-    scan: none
+    sha256: f1ea37dadb8775c9da37367679c82cb5af29d8d78199e5abb3172c4f70f6b641
+    page_sha256: b7ebe4351a042c0909ecb49e533a1216aac8a20eac6880a51b972ab319c64e41
+    small_sha256: 4edd20752c6f79763733c6acd968a54c8c4401ac797491ee72723435945f9d11
