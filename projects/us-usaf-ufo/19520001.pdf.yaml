@@ -1,0 +1,14 @@
+file: 19520001.pdf
+holder_url: https://documents.theblackvault.com/documents/ufos/19520001.pdf
+file_sha256: bd12692dd50bfca8c3f6c8774f60885208e5bb87c3e58969f76617b53904c31a
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1
+    text: held
+    scan: none
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: tiny stencils of at most 16 samples
+    sha256: 7d6ceff27aba2c114fcee40d56b3350b7adf7f81ae0e0f9bc5b8bf06207d9d20
+    page_sha256: d9e3c0bf9f8ad7c40eb46bd7a7a23da0089cfdfcc7a61191e284735a33a0f5fd
+    small_sha256: 37a644060f7657ddd8b3b706ebc9719080b2278c5c9607bcee44f7c602247d8a
