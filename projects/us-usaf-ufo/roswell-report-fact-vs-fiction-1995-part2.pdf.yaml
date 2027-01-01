@@ -3,7 +3,7 @@ holder_url: https://permanent.access.gpo.gov/lps71655/roswell.pdf
 file_sha256: fdb1f5bdcc0421339cfccb5aa7771686aa2bf26ffb81ffcb811251232b4390c7
 page_count: 493
 scan: shown
-text: publish
+text: held # the same record is read in DTIC_ADA326148.pdf
 pages:
   - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
     sha256: f07b86a293ead61fa9f00e6ba03b250102dc4386ed390998778a47ef69db8bd9
