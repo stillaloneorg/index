@@ -1,0 +1,15 @@
+file: 44e6-Annex1.pdf_page_2.pdf
+holder_url: https://www.hko.gov.hk/tc/forms/files/Annex1.pdf
+file_sha256: b4ba498b025415024568a158a11b64e12bb91b84aa40767fac2011d853b67837
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 35bd6751e3495527ced3268f72dcd818cb5dc91f4bc54887d24c487b1b723a72
+    page_sha256: f90ebf7a42ade08f38c6d14a073b5e357a7b04c21ebd04b0fcf88a1c6a953167
+    small_sha256: 2ee22dc4a10bb7adbd4517fc89ec23a16779c94820c76b7623a6cb911d38950d
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 4c9ef080ae91fd0785a6c6effa6dcefa4588f2b3bf49e26c15e94d7fda281e45
+    page_sha256: f0ba02b96e53f923004e4282999b86b3383a2992e135930fbce77b16a94cb080
+    small_sha256: 268ffe278ddc53fab1b111b4ff161b5d216065fd73eb7ba954576e2a24cdd0b8

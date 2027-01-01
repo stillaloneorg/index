@@ -1,0 +1,15 @@
+file: 07b0-AnnexI.pdf_page_2.pdf
+holder_url: https://www.hko.gov.hk/en/forms/files/AnnexI.pdf
+file_sha256: e1199ca64f604231f18d444fd7a165d07d3ae9b370ff786db13cb979a1865dde
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: 1fd16c4d03148afdf80cc4054f0bf9cb1b9b58a79e0889fb5894748648ae357e
+    page_sha256: d1566dc7a786ee3d57ee8244110bbc02476c0c7506761fe37259524be3591f73
+    small_sha256: 64f0cc55e4d906efe035dc4ea7161cec81aa527a9b8cbd745d8ccd474e549563
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: no embedded image
+    sha256: dfb42654d665d7f2bd92893bf9c38fb532768a41c482591faabacdfb785ea333
+    page_sha256: 99a9fd79242d07afe04a2357f4d0c6f71bae3927088528780f7fefad789e08f7
+    small_sha256: 5d33206d213e9ff98abb4a4a7a2441b5b72df162e66360dfcf5e751e52218c1b
