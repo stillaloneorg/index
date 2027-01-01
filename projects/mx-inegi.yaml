@@ -3,7 +3,7 @@
 # The UFO item is on p. 13 of the 2011, 2013, 2015 and 2017 questionnaires.
 # See the data dictionaries for 2011 (p. 8), 2015 (p. 28) and 2017 (p. 96),
 # and the methods reports for 2013 (pp. 34, 97) and 2015 (pp. 30, 41, 91).
-# Of 479 pages in 12 files, 55 are shown and 424 are held as unrelated.
+# Of 486 pages in 13 files, 62 are shown and 424 are held as unrelated.
 # INEGI allows copying, redistribution, publication and adaptation. Keep
 # the original metadata, credit the product, edition and source address,
 # and identify adaptations without implying INEGI endorsement.
@@ -19,8 +19,8 @@ holder: Instituto Nacional de Estadística y Geografía (INEGI)
 language: es
 translation: true
 unit: page
-unit_total: 479
-holder_units: "12 files, 479 pages, 55 shown, 424 hidden"
+unit_total: 486
+holder_units: "13 files, 486 pages, 62 shown, 424 hidden"
 famous_cases: []
 state: open
 gate:
