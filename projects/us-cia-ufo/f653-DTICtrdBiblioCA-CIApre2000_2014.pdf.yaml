@@ -5,10 +5,9 @@ page_count: 419
 scan: shown
 text: publish
 pages:
-  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: extra visible drawing
-    sha256: 9d77f1eb93b9707fe476c89db99ed4d173f68a756248b350b8f8b99f677c95f5
-    page_sha256: 1d3444382cca68ee6785190d30069ef57a04efc7c9590a4701f8cf769bc6ea37
-    small_sha256: 66eca14676941fa2384553495e4b54e4a996a89345c42354ea33dc13086b6828
+  - page: 1
+    text: held
+    scan: none
   - page: 2
     text: held
     scan: none
