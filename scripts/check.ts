@@ -1,4 +1,4 @@
-// Copied verbatim from stillaloneorg/site src/registry/validate.ts at f783458f86add7faaa50fe02fe2862e22c0699cf.
+// Copied verbatim from stillaloneorg/site src/registry/validate.ts at 2b336d17447d22d0f98c9c5a86c2f2a5ab77c22e.
 // Do not edit the copy: change the site's file and copy it again.
 // The runner below the copy checks the project files changed by a pull request.
 import { parse } from "yaml";
@@ -8,6 +8,7 @@ export type ProjectFile = {
   kind: "collection" | "checking" | "contest";
   title: string;
   holder: string;
+  credit?: string;
   language: string;
   translation: boolean;
   unit: string;
@@ -75,7 +76,7 @@ export function validateProject(path: string, text: string | null, previous: Pro
     const match = /^projects\/([a-z0-9-]+)\.yaml$/.exec(path);
     if (!match) throw new Error("project path must be projects/<id>.yaml with id matching [a-z0-9-]+");
     const project: ProjectFile = parse(text);
-    fields(project, "", ["id", "kind", "title", "holder", "language", "translation", "unit",
+    fields(project, "", ["id", "kind", "title", "holder", "credit", "language", "translation", "unit",
       "unit_total", "holder_units", "famous_cases", "state", "gate", "test_set", "kit"]);
     if (project.id !== match[1]) throw new Error(`id must match the file name: ${match[1]}`);
     if (!["collection", "checking", "contest"].includes(project.kind)) {
@@ -89,6 +90,7 @@ export function validateProject(path: string, text: string | null, previous: Pro
         (!Number.isInteger(project.unit_total) || project.unit_total < 0)) {
       throw new Error("unit_total must be a nonnegative integer or null");
     }
+    if (project.credit !== undefined && !nonempty(project.credit)) throw new Error("credit must be a non-empty string");
     if (project.holder_units !== undefined && typeof project.holder_units !== "string") {
       throw new Error("holder_units must be a string");
     }
