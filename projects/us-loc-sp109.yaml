@@ -1,9 +1,8 @@
 # In this 1966 Library of Congress report, Robert L. Chartrand and William F.
 # Brown review UFO reports and include Air Force reporting rules and a form.
-# Across 2 files, 77 of 93 pages are shown and 16 are hidden because they carry
-# outside quotations, a chart or study drawings without confirmed reuse rights.
-# In the UFOScans copy, the summary starts on PDF p. 4, and the omitted pages
-# are pp. 7–8, 10–12, 18–25 and 27–29.
+# All 93 pages in 2 files are shown, with the quotations, the chart and the
+# drawings that the report carries. In the UFOScans copy, the summary starts on
+# PDF p. 4.
 # https://www.ufoscans.com/us-library-of-congress-chartrand-brown-facts-about-unidentified-flying-objects-1966/
 # U.S. federal official-duty work is generally in the U.S. public domain.
 # https://www.loc.gov/legal/security-copyright-and-privacy/understanding-copyright/
@@ -20,7 +19,7 @@ language: en
 translation: false
 unit: page
 unit_total: 93
-holder_units: "2 files, 93 pages, 77 shown, 16 hidden"
+holder_units: "2 files, 93 pages, all shown"
 famous_cases: []
 state: draft
 gate:
