@@ -14,6 +14,7 @@ Each project has one file at `projects/<id>.yaml`. The field list is closed at e
 | `kind` | `collection`, `checking` or `contest`. |
 | `title`, `holder`, `language`, `unit` | Non-empty text for each field. |
 | `translation` | Boolean indicating whether an English translation is needed. |
+| `credit` | Optional. The exact wording the holder asked for, shown on its own line on the collection, file and document pages; an `https` address in it becomes a link. |
 | `unit_total`, `holder_units`, `famous_cases` | Optional. Respectively a non-negative integer or `null`, text describing the holder’s units, and a list of names. |
 | `state` | A new project starts in `draft`. The permitted changes are `draft → approved`, `approved → open`, `open → paused` and `paused → open`. Edits may keep the current state. |
 | `gate` | `criteria` lists public criteria as text. `thresholds` maps each name to a finite number or `null`. |
