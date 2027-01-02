@@ -1,0 +1,15 @@
+file: funai-oficio-1923-2020-presidencia.pdf
+holder_url: https://buscalai.cgu.gov.br/PedidosLai/DetalhePedido?id=2341803
+file_sha256: db9c2bd35d59cbee2ffd7f82e824f962ae342ad0efe1d1e016f048981be1ee2e
+page_count: 2
+scan: shown
+text: publish
+pages:
+  - page: 1 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: image with a soft mask
+    sha256: 1c0b6c923965f0d7b55845ed55bde19ce2adb8c1bec6a5da3fa9e5543f66c3e2
+    page_sha256: 7ec11e6238a91988091f2f651ebbcad856b1fc4d9f07894cc191d3854575d970
+    small_sha256: fd29524b26258912e57432550ec488838d7ec12f7ffc55ef5849ef6a52244597
+  - page: 2 # rendered by pdftoppm 26.11.0 at 200 dpi, packed by sharp 0.35.5: multiple embedded images
+    sha256: a615e100157482d5aa8ee70001be2e71674ffc8fb748e4ab127eca55912b0838
+    page_sha256: b110e166e8c97a6eff129a6b1425870e4d94bcdb4039b11da3cd6e22407fee92
+    small_sha256: ff27748e8360fc9d45eddaea69f76675765bde3d5c32324d0200e0539e5fa676
